@@ -7,7 +7,7 @@
     "marmelab/atomic-crm": "Atomic CRM", "moov-io/ach": "Moov ACH",
     "mautic/mautic": "Mautic", "akaunting/akaunting": "Akaunting", "Countly/countly-server": "Countly",
     "freescout-help-desk/freescout": "FreeScout", "FinancePy-Org/FinancePy": "FinancePy", "FOSSBilling/FOSSBilling": "FOSSBilling",
-    "kittendevv/Invio": "Invio", "ZUGFeRD/mustangproject": "Mustang"
+    "kittendevv/Invio": "Invio", "ZUGFeRD/mustangproject": "Mustang", "monicahq/monica": "Monica"
   },
   "merged": {
     "coreyhaines31/marketingskills#1178": "Added a reference on funnel maths: planning back from a target, coverage and conversion.",
@@ -38,6 +38,9 @@
     "FinancePy-Org/FinancePy#562": "Asset swap spreads were wrong between coupon dates. They now match a published example.",
     "FOSSBilling/FOSSBilling#4806": "Dashboard graphs left out the first and last day of the chosen dates.",
     "kittendevv/Invio#212": "The dashboard added euros and yen into one total. Each currency now has its own.",
-    "ZUGFeRD/mustangproject#1386": "A discount on part of an invoice was exported as if it covered the whole amount."
+    "ZUGFeRD/mustangproject#1386": "A discount on part of an invoice was exported as if it covered the whole amount.",
+    "monicahq/monica#8198": "Apps can now download a whole group's contact cards as one file.",
+    "monicahq/monica#8197": "Added tests that check reminder dates against the calendar in several time zones.",
+    "monicahq/monica#8196": "Reminders set for every few years could skip a year. They now stay on schedule."
   }
 }
