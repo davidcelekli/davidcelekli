@@ -61,7 +61,7 @@ def svg(name, w, h, label, parts):
 
 GREEN, CREAM, SOFT, RULE, OCHRE = "#14432b", "#fbfaf7", "#c9d6cc", "#3d6b52", "#e2b54a"
 RESULTS = [("$30M+", "revenue growth driven"), ("14+ years", "in revenue and business operations"),
-           ("3 companies", "scaled from Series B to Series D"), ("10 to 5 days", "to close the books at $100M+ ARR")]
+           ("Series B to public", "where I've scaled systems"), ("10 to 5 days", "to close the books at $100M+ ARR")]
 HERO = "David M. Celekli. I build the systems underneath revenue. " + "; ".join(f"{a} {b}" for a, b in RESULTS) + "."
 
 

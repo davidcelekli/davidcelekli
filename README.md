@@ -1,16 +1,17 @@
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/hero-mobile.svg">
-  <img src="./assets/hero.svg" width="100%" alt="David M. Celekli. I build the systems underneath revenue. $30M+ revenue growth driven, 14+ years in revenue and business operations, 3 companies scaled from Series B to Series D, month-end close cut from 10 to 5 days at $100M+ ARR.">
+  <img src="./assets/hero.svg" width="100%" alt="David M. Celekli. I build the systems underneath revenue. $30M+ revenue growth driven, 14+ years in revenue and business operations, systems scaled at companies from Series B to public, month-end close cut from 10 to 5 days at $100M+ ARR.">
 </picture>
 
 <p align="center">
   <a href="https://davidcelekli.com"><img src="https://img.shields.io/badge/Website-davidcelekli.com-14432b?style=for-the-badge&labelColor=1f5a3a" alt="Website: davidcelekli.com"></a>
   <a href="https://www.linkedin.com/in/davidmcelekli"><img src="https://img.shields.io/badge/LinkedIn-connect-14432b?style=for-the-badge&labelColor=1f5a3a" alt="LinkedIn"></a>
   <a href="https://davidcelekli.com/wiki/"><img src="https://img.shields.io/badge/RevOps_wiki-read_it-14432b?style=for-the-badge&labelColor=1f5a3a" alt="Read the RevOps wiki"></a>
-  <a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><img src="https://img.shields.io/github/issues-search?query=author%3Adavidcelekli%20type%3Apr%20is%3Amerged%20-user%3Adavidcelekli%20-repo%3Aespocrm%2Fcla&style=for-the-badge&label=Merged%20upstream&labelColor=1f5a3a&color=b5542f" alt="Pull requests merged into other people's projects"></a>
+  <a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><img src="https://img.shields.io/github/issues-search?query=author%3Adavidcelekli%20type%3Apr%20is%3Amerged%20-user%3Adavidcelekli%20-user%3Arudycelekli%20-repo%3Aespocrm%2Fcla&style=for-the-badge&label=Merged%20upstream&labelColor=1f5a3a&color=b5542f" alt="Pull requests merged into other people's projects"></a>
+  <a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests"><img src="https://img.shields.io/github/issues-search?query=author%3Adavidcelekli%20type%3Apr%20is%3Aopen%20-user%3Adavidcelekli%20-user%3Arudycelekli&style=for-the-badge&label=Open%20upstream&labelColor=1f5a3a&color=14432b" alt="Pull requests open in other people's projects"></a>
 </p>
 
-I run revenue and business operations, and I write the software that does it. Wherever I work, I tend to bring the same things:
+I run revenue and business operations, and I write the software that does it. I've helped two companies grow from Series B through Series D, and scaled revenue systems at Series D and public tech companies. Wherever I work, I tend to bring the same things:
 
 - **Operations built from the ground up.** I often join early or start the function, then set up the team, systems and operating cadences the company grows on.
 - **One set of numbers.** CRM, contracts, billing and finance data agree, so leadership, sales and finance plan from the same facts.
@@ -66,9 +67,9 @@ On 50 simulated business scenarios, GPT-6.2 Sol wrote one report with the skills
 
 Without the skills it was slightly better at diagnosis (50 of 50 against 48) and faster. Ratings by human practitioners are still pending. [Method and misses](https://github.com/davidcelekli/davidc-revops/blob/main/bench/HELD-OUT-LIVE-RETRIEVAL.md). The evaluation used [Gradia](https://www.gradiahq.com), by Rudy Celekli, which I collaborate on.
 
-## Fixes merged upstream
+## Upstream contributions
 
-As of December 15, 2026: 20 pull requests merged across 15 projects, and about 150 more open for review. Most of them reproduce a fault, fix its cause and add a test. A few add tests or reference material a project was missing.
+As of December 16, 2026: **20 pull requests merged across 15 projects**, and **183 open across 103 projects**. Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. The badges at the top show today's counts.
 
 | Project | What was wrong, or missing |
 |:--|:--|
@@ -84,9 +85,9 @@ As of December 15, 2026: 20 pull requests merged across 15 projects, and about 1
 | **[Opik](https://github.com/comet-ml/opik/pull/10314)** | With a window size of zero, an AI judge scored an empty conversation and gave no warning. |
 | **[Marketing Skills](https://github.com/coreyhaines31/marketingskills/pull/1178)** | Added a reference on funnel maths: planning back from a target, coverage and conversion. |
 
-Also merged: [Cube](https://github.com/cube-js/cube/pull/13449), [Umami](https://github.com/umami-software/umami/pull/4886), [Ghostfolio](https://github.com/ghostfolio/ghostfolio/pull/8582), [Bigcapital](https://github.com/bigcapitalhq/bigcapital/pull/1842), [Moov ACH](https://github.com/moov-io/ach/pull/2057) and [DeskcommCRM](https://github.com/melgarafael/DeskcommCRM/pull/6360).
+Also merged: [Sure](https://github.com/we-promise/sure/pull/6499), [Invoice Ninja](https://github.com/invoiceninja/invoiceninja/pull/13591), [Marketing Skills](https://github.com/coreyhaines31/marketingskills/pull/1177), [Cube](https://github.com/cube-js/cube/pull/13449), [Umami](https://github.com/umami-software/umami/pull/4886), [Ghostfolio](https://github.com/ghostfolio/ghostfolio/pull/8582), [Bigcapital](https://github.com/bigcapitalhq/bigcapital/pull/1842), [Moov ACH](https://github.com/moov-io/ach/pull/2057) and [DeskcommCRM](https://github.com/melgarafael/DeskcommCRM/pull/6360).
 
-[**See every merged pull request**](https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-repo%3Aespocrm%2Fcla&type=pullrequests) · [**See what's open**](https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli&type=pullrequests)
+[**See every merged pull request**](https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests) · [**See what's open**](https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests)
 
 ## Where I learned it
 
