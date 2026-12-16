@@ -64,7 +64,7 @@ Without the skills it was slightly better at diagnosis (50 of 50 against 48) and
 ## Upstream contributions
 
 <!-- contributions:start -->
-**29 pull requests merged across 23 projects, and 177 open across 98 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 16, 2026.</sub>
+**32 pull requests merged across 24 projects, and 176 open across 98 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 16, 2026.</sub>
 
 ### Merged, by project stars
 
@@ -73,6 +73,7 @@ Without the skills it was slightly better at diagnosis (50 of 50 against 48) and
 | **[Marketing Skills](https://github.com/coreyhaines31/marketingskills)** | 66.7k | Added a reference on funnel maths: planning back from a target, coverage and conversion. [#1178](https://github.com/coreyhaines31/marketingskills/pull/1178)<br>The Performance Max ad guide had the wrong asset counts. They now match Google's. [#1177](https://github.com/coreyhaines31/marketingskills/pull/1177) |
 | **[Umami](https://github.com/umami-software/umami)** | 40.9k | Added the first tests for the retention and UTM reports. [#4886](https://github.com/umami-software/umami/pull/4886) |
 | **[Actual Budget](https://github.com/actualbudget/actual)** | 30.9k | Splitting $10.01 in half lost a cent. Percentage splits now add up to the exact total. [#9945](https://github.com/actualbudget/actual/pull/9945) |
+| **[monicahq/monica](https://github.com/monicahq/monica)** | 26.1k | feat(api): download a group as a vCard [#8198](https://github.com/monicahq/monica/pull/8198)<br>test(tests): check reminder dates against the calendar in several time zones [#8197](https://github.com/monicahq/monica/pull/8197)<br>fix(reminders): keep multi-year reminders on schedule for dates without a year [#8196](https://github.com/monicahq/monica/pull/8196) |
 | **[Opik](https://github.com/comet-ml/opik)** | 23.6k | With a window size of zero, an AI judge scored an empty conversation and gave no warning. [#10314](https://github.com/comet-ml/opik/pull/10314) |
 | **[Cube](https://github.com/cube-js/cube)** | 21.4k | Table columns and the annotations they're built from had mismatched types. [#13449](https://github.com/cube-js/cube/pull/13449) |
 | **[Sure](https://github.com/we-promise/sure)** | 19.6k | The AI assistant gave partial totals as whole ones when an exchange rate was missing. [#6499](https://github.com/we-promise/sure/pull/6499)<br>The assistant subtracted salary from "recurring spend". Income and spend are now reported apart. [#6407](https://github.com/we-promise/sure/pull/6407)<br>Importing `-12,50` from a European bank file booked 1,250. Decimal commas are now read correctly. [#6406](https://github.com/we-promise/sure/pull/6406) |
@@ -92,7 +93,7 @@ Without the skills it was slightly better at diagnosis (50 of 50 against 48) and
 | **[Atomic CRM](https://github.com/marmelab/atomic-crm)** | 1.5k | One deal in a custom stage blanked a month of the revenue chart. [#456](https://github.com/marmelab/atomic-crm/pull/456) |
 | **[Invio](https://github.com/kittendevv/Invio)** | 1.2k | The dashboard added euros and yen into one total. Each currency now has its own. [#212](https://github.com/kittendevv/Invio/pull/212) |
 | **[Moov ACH](https://github.com/moov-io/ach)** | 575 | Added tests that check a payment file's control totals against sums worked out by hand. [#2057](https://github.com/moov-io/ach/pull/2057) |
-| **[Mustang](https://github.com/ZUGFeRD/mustangproject)** | 522 | A discount on part of an invoice was exported as if it covered the whole amount. [#1386](https://github.com/ZUGFeRD/mustangproject/pull/1386) |
+| **[Mustang](https://github.com/ZUGFeRD/mustangproject)** | 523 | A discount on part of an invoice was exported as if it covered the whole amount. [#1386](https://github.com/ZUGFeRD/mustangproject/pull/1386) |
 
 ### Open for review, by project stars
 
@@ -118,7 +119,6 @@ Without the skills it was slightly better at diagnosis (50 of 50 against 48) and
 | [plausible/analytics](https://github.com/plausible/analytics) | 30.1k | [2](https://github.com/plausible/analytics/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [getredash/redash](https://github.com/getredash/redash) | 28.9k | [3](https://github.com/getredash/redash/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [promptfoo/promptfoo](https://github.com/promptfoo/promptfoo) | 28.5k | [1](https://github.com/promptfoo/promptfoo/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
-| [monicahq/monica](https://github.com/monicahq/monica) | 26.1k | [3](https://github.com/monicahq/monica/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [krayin/laravel-crm](https://github.com/krayin/laravel-crm) | 24.4k | [2](https://github.com/krayin/laravel-crm/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [comet-ml/opik](https://github.com/comet-ml/opik) | 23.6k | [1](https://github.com/comet-ml/opik/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [airbytehq/airbyte](https://github.com/airbytehq/airbyte) | 22.5k | [2](https://github.com/airbytehq/airbyte/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
@@ -154,6 +154,7 @@ Without the skills it was slightly better at diagnosis (50 of 50 against 48) and
 | [HiEventsDev/Hi.Events](https://github.com/HiEventsDev/Hi.Events) | 4.2k | [1](https://github.com/HiEventsDev/Hi.Events/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [portfolio-performance/portfolio](https://github.com/portfolio-performance/portfolio) | 4.2k | [3](https://github.com/portfolio-performance/portfolio/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [frappe/crm](https://github.com/frappe/crm) | 4.1k | [3](https://github.com/frappe/crm/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
+| [espocrm/espocrm](https://github.com/espocrm/espocrm) | 3.7k | [1](https://github.com/espocrm/espocrm/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [truera/trulens](https://github.com/truera/trulens) | 3.7k | [1](https://github.com/truera/trulens/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [SQLMesh/sqlmesh](https://github.com/SQLMesh/sqlmesh) | 3.4k | [1](https://github.com/SQLMesh/sqlmesh/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [rilldata/rill](https://github.com/rilldata/rill) | 3.0k | [3](https://github.com/rilldata/rill/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
@@ -175,7 +176,7 @@ Without the skills it was slightly better at diagnosis (50 of 50 against 48) and
 | [alpacahq/alpaca-py](https://github.com/alpacahq/alpaca-py) | 1.6k | [1](https://github.com/alpacahq/alpaca-py/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [marmelab/atomic-crm](https://github.com/marmelab/atomic-crm) | 1.5k | [2](https://github.com/marmelab/atomic-crm/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [langchain-ai/openevals](https://github.com/langchain-ai/openevals) | 1.3k | [3](https://github.com/langchain-ai/openevals/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
-| [agentscope-ai/OpenJudge](https://github.com/agentscope-ai/OpenJudge) | 1.2k | [1](https://github.com/agentscope-ai/OpenJudge/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
+| [agentscope-ai/OpenJudge](https://github.com/agentscope-ai/OpenJudge) | 1.2k | [2](https://github.com/agentscope-ai/OpenJudge/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [datacontract/datacontract-cli](https://github.com/datacontract/datacontract-cli) | 1.1k | [1](https://github.com/datacontract/datacontract-cli/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [braintrustdata/autoevals](https://github.com/braintrustdata/autoevals) | 1.1k | [2](https://github.com/braintrustdata/autoevals/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [dynamiq-ai/dynamiq](https://github.com/dynamiq-ai/dynamiq) | 1.1k | [1](https://github.com/dynamiq-ai/dynamiq/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
@@ -184,14 +185,14 @@ Without the skills it was slightly better at diagnosis (50 of 50 against 48) and
 | [maks-sh/scikit-uplift](https://github.com/maks-sh/scikit-uplift) | 822 | [1](https://github.com/maks-sh/scikit-uplift/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [brexhq/CrabTrap](https://github.com/brexhq/CrabTrap) | 811 | [2](https://github.com/brexhq/CrabTrap/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [pdovhomilja/nextcrm-app](https://github.com/pdovhomilja/nextcrm-app) | 755 | [1](https://github.com/pdovhomilja/nextcrm-app/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
-| [DjangoCRM/django-crm](https://github.com/DjangoCRM/django-crm) | 662 | [2](https://github.com/DjangoCRM/django-crm/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
-| [blnkfinance/blnk](https://github.com/blnkfinance/blnk) | 627 | [2](https://github.com/blnkfinance/blnk/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
+| [DjangoCRM/django-crm](https://github.com/DjangoCRM/django-crm) | 663 | [2](https://github.com/DjangoCRM/django-crm/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
+| [blnkfinance/blnk](https://github.com/blnkfinance/blnk) | 628 | [2](https://github.com/blnkfinance/blnk/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [moov-io/ach](https://github.com/moov-io/ach) | 575 | [2](https://github.com/moov-io/ach/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [elementary-data/dbt-data-reliability](https://github.com/elementary-data/dbt-data-reliability) | 531 | [2](https://github.com/elementary-data/dbt-data-reliability/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [eval-sys/mcpmark](https://github.com/eval-sys/mcpmark) | 479 | [1](https://github.com/eval-sys/mcpmark/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [getlago/lago-api](https://github.com/getlago/lago-api) | 448 | [2](https://github.com/getlago/lago-api/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [langfuse/langfuse-docs](https://github.com/langfuse/langfuse-docs) | 268 | [1](https://github.com/langfuse/langfuse-docs/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
-| [sendbird/cc-plugin-codex](https://github.com/sendbird/cc-plugin-codex) | 242 | [1](https://github.com/sendbird/cc-plugin-codex/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
+| [sendbird/cc-plugin-codex](https://github.com/sendbird/cc-plugin-codex) | 243 | [1](https://github.com/sendbird/cc-plugin-codex/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [accordproject/concerto](https://github.com/accordproject/concerto) | 228 | [1](https://github.com/accordproject/concerto/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [ucbepic/DataAgentBench](https://github.com/ucbepic/DataAgentBench) | 222 | [3](https://github.com/ucbepic/DataAgentBench/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [ServiceNow/EnterpriseOps-Gym](https://github.com/ServiceNow/EnterpriseOps-Gym) | 151 | [1](https://github.com/ServiceNow/EnterpriseOps-Gym/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
