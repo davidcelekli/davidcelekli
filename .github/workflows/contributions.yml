@@ -2,7 +2,8 @@
 name: Update contributions
 on:
   schedule:
-    - cron: "17 13 * * *"
+    - cron: "17 5 * * *"
+      timezone: "America/New_York"
   workflow_dispatch:
 permissions:
   contents: write
