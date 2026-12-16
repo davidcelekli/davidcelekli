@@ -4,7 +4,10 @@
     "comet-ml/opik": "Opik", "cube-js/cube": "Cube", "we-promise/sure": "Sure", "invoiceninja/invoiceninja": "Invoice Ninja",
     "wealthfolio/wealthfolio": "Wealthfolio", "ghostfolio/ghostfolio": "Ghostfolio", "Dolibarr/dolibarr": "Dolibarr",
     "melgarafael/DeskcommCRM": "DeskcommCRM", "bigcapitalhq/bigcapital": "Bigcapital", "espocrm/espocrm": "EspoCRM",
-    "marmelab/atomic-crm": "Atomic CRM", "moov-io/ach": "Moov ACH"
+    "marmelab/atomic-crm": "Atomic CRM", "moov-io/ach": "Moov ACH",
+    "mautic/mautic": "Mautic", "akaunting/akaunting": "Akaunting", "Countly/countly-server": "Countly",
+    "freescout-help-desk/freescout": "FreeScout", "FinancePy-Org/FinancePy": "FinancePy", "FOSSBilling/FOSSBilling": "FOSSBilling",
+    "kittendevv/Invio": "Invio", "ZUGFeRD/mustangproject": "Mustang"
   },
   "merged": {
     "coreyhaines31/marketingskills#1178": "Added a reference on funnel maths: planning back from a target, coverage and conversion.",
@@ -26,6 +29,15 @@
     "espocrm/espocrm#3930": "Opportunity reports dropped deals closed on the last day of a date range.",
     "espocrm/espocrm#3920": "Editing a deal's name or description reset its custom win probability.",
     "marmelab/atomic-crm#456": "One deal in a custom stage blanked a month of the revenue chart.",
-    "moov-io/ach#2057": "Added tests that check a payment file's control totals against sums worked out by hand."
+    "moov-io/ach#2057": "Added tests that check a payment file's control totals against sums worked out by hand.",
+    "mautic/mautic#18590": "Added tests for how an email A/B test picks its winner, including ties and no opens.",
+    "akaunting/akaunting#3468": "A 10% discount on a 100 line was saved as 9. It's now saved as 10.",
+    "akaunting/akaunting#3466": "Added the first tests of the tax summary's figures, on accrual and cash basis.",
+    "Countly/countly-server#8349": "Date ranges in Australia and New Zealand were an hour off when they began or ended on a clock-change day.",
+    "freescout-help-desk/freescout#5951": "Conversations a customer was only copied on were missing from their profile. They now have a Cc tab.",
+    "FinancePy-Org/FinancePy#562": "Asset swap spreads were wrong between coupon dates. They now match a published example.",
+    "FOSSBilling/FOSSBilling#4806": "Dashboard graphs left out the first and last day of the chosen dates.",
+    "kittendevv/Invio#212": "The dashboard added euros and yen into one total. Each currency now has its own.",
+    "ZUGFeRD/mustangproject#1386": "A discount on part of an invoice was exported as if it covered the whole amount."
   }
 }
