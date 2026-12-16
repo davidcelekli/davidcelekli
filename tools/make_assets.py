@@ -4,6 +4,7 @@ python3 tools/make_assets.py --fonts <folder with the two woff2 files>
 Fonts: Bricolage Grotesque and Figtree (both SIL Open Font License 1.1). Needs fonttools and brotli.
 """
 import argparse
+import json
 import re
 from pathlib import Path
 
@@ -51,12 +52,16 @@ def text(x, y, s, size, fill, family="text", weight=400, anchor="start", track=0
     return f'<g fill="{fill}" transform="translate({x0:.1f} {y}) scale({k:.4f} {-k:.4f})">{body}</g>', width
 
 
-def svg(name, w, h, label, parts):
+def drawing(w, h, label, parts):
     head = f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="{label}"><title>{label}</title>'
     body = "".join(parts)
     used = set(re.findall(r'href="#(g\d+)"', body))
     defs = "".join(f'<path id="{g}" d="{d}"/>' for d, g in glyph_ids.items() if g in used)
-    (OUT / name).write_text(f"{head}<defs>{defs}</defs>{body}</svg>\n")
+    return f"{head}<defs>{defs}</defs>{body}</svg>\n"
+
+
+def svg(name, w, h, label, parts):
+    (OUT / name).write_text(drawing(w, h, label, parts))
 
 
 GREEN, CREAM, SOFT, RULE, OCHRE = "#14432b", "#fbfaf7", "#c9d6cc", "#3d6b52", "#e2b54a"
@@ -111,6 +116,54 @@ THEMES = {"light": dict(bg="#fbfaf7", head="#1f5a3a", headtext="#fbfaf7", ink="#
 MAP = "How the RevOps skills fit together. " + " ".join(f"{a} {b}: {', '.join(s)}." for a, b, s in STAGES) + " The complete audit runs across every stage, and 270 wiki pages with 541 source notes sit underneath."
 
 
+# The five link boxes under the hero. Each image is a fifth of the width; the gaps are drawn inside it, so the row's
+# outer edges line up with the hero. (file, words on a computer, words on a phone, has a count)
+BOXES = [("website", "davidcelekli.com", "Website", False), ("linkedin", "LinkedIn", "LinkedIn", False),
+         ("wiki", "RevOps wiki", "Wiki", False), ("merged", "Merged upstream", "Merged", True),
+         ("open", "Open upstream", "Open", True)]
+RUST, LEAF = "#b5542f", "#1f5a3a"
+
+
+def digits():
+    """Outlines and widths of 0-9, so the daily job can write a count without any fonts."""
+    _, glyphs, cmap, hmtx = font("text", 600)
+    out = {}
+    for ch in "0123456789":
+        pen = SVGPathPen(glyphs)
+        glyphs[cmap[ord(ch)]].draw(pen)
+        out[ch] = [re.sub(r"-?\d+\.\d+", lambda m: str(round(float(m[0]))), pen.getCommands()), hmtx[cmap[ord(ch)]][0]]
+    return out
+
+
+def boxes():
+    """Link boxes go to assets/. The two with counts go to tools/count_boxes.json, which update_contributions.py fills in."""
+    counted = {"digits": digits(), "boxes": {}}
+    for small in (False, True):
+        slot, h, gap = (100, 70, 5) if small else (210, 44, 8)
+        box = (5 * slot - 4 * gap) / 5
+        for i, (name, wide_words, small_words, count) in enumerate(BOXES):
+            file, words = f"box-{name}{'-mobile' if small else ''}.svg", small_words if small else wide_words
+            x = i * (box + gap - slot)
+            p = [f'<rect x="{x:.1f}" width="{box:.1f}" height="{h}" fill="{LEAF}"/>']
+            if not count:
+                p.append(text(x + box / 2, 41 if small else 28, words, 19 if small else 17, CREAM, weight=600, anchor="middle")[0])
+                svg(file, slot, h, words, p)
+                continue
+            fill = RUST if name == "merged" else GREEN
+            if small:
+                p.append(f'<rect x="{x:.1f}" width="{box:.1f}" height="38" fill="{fill}"/>')
+                p.append(text(x + box / 2, 59, words, 17, CREAM, weight=600, anchor="middle")[0])
+                at = [x + box / 2, 27, 23]
+            else:
+                side = 50
+                p.append(f'<rect x="{x + box - side:.1f}" width="{side}" height="{h}" fill="{fill}"/>')
+                p.append(text(x + (box - side) / 2, 28, words, 17, CREAM, weight=600, anchor="middle")[0])
+                at = [x + box - side / 2, 28, 18]
+            counted["boxes"][file] = {"count": name, "x": round(at[0], 1), "y": at[1], "size": at[2], "fill": CREAM,
+                                      "svg": drawing(slot, h, f"{words}: NUMBER", [*p, "<!-- count -->"])}
+    (OUT.parent / "tools" / "count_boxes.json").write_text(json.dumps(counted, indent=1) + "\n")
+
+
 def map_wide(theme, c):
     w, h, m, gap = 1280, 520, 32, 10
     cw = (w - 2 * m - 5 * gap) / 6
@@ -157,6 +210,7 @@ def map_small(theme, c):
 OUT.mkdir(exist_ok=True)
 hero_wide()
 hero_small()
+boxes()
 for name, colours in THEMES.items():
     map_wide(name, colours)
     map_small(name, colours)

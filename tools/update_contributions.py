@@ -1,4 +1,4 @@
-"""Rewrite the contributions section of README.md from GitHub's own data.
+"""Rewrite the contributions section of README.md, and the two count boxes under the hero, from GitHub's own data.
 
 GITHUB_TOKEN=... python3 tools/update_contributions.py
 
@@ -102,6 +102,21 @@ def section(merged, opened, notes, today):
     return "\n".join(out)
 
 
+def draw_counts(counts):
+    """Write the merged and open boxes. Shapes come from make_assets.py; only the number changes here."""
+    data = json.loads((ROOT / "tools" / "count_boxes.json").read_text())
+    for file, box in data["boxes"].items():
+        number, k = str(counts[box["count"]]), box["size"] / 1000
+        x, paths = 0, []
+        for ch in number:
+            outline, advance = data["digits"][ch]
+            paths.append(f'<path transform="translate({x})" d="{outline}"/>')
+            x += advance
+        drawn = (f'<g fill="{box["fill"]}" transform="translate({box["x"] - x * k / 2:.1f} {box["y"]}) scale({k} {-k})">'
+                 f'{"".join(paths)}</g>')
+        (ROOT / "assets" / file).write_text(box["svg"].replace("<!-- count -->", drawn).replace("NUMBER", number))
+
+
 def main():
     notes = json.loads((ROOT / "tools" / "contributions.json").read_text())
     merged, opened = pull_requests("merged"), pull_requests("open")
@@ -112,6 +127,7 @@ def main():
         sys.exit("README.md needs one start marker and one end marker, in that order")
     new = section(merged, opened, notes, datetime.datetime.now(datetime.timezone.utc).date())
     README.write_text(f"{text.split(START)[0]}{START}\n{new}\n{END}{text.split(END)[1]}")
+    draw_counts({"merged": len(merged), "open": len(opened)})
     for pr in merged:
         key = f"{pr['repository']['nameWithOwner']}#{pr['number']}"
         if key not in notes["merged"]:

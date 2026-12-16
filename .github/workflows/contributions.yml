@@ -18,8 +18,8 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
       - run: |
-          git diff --quiet README.md && exit 0
+          git diff --quiet README.md assets && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Update contributions" README.md
+          git commit -m "Update contributions" README.md assets
           git push
