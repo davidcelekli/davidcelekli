@@ -1,0 +1,31 @@
+{
+  "names": {
+    "coreyhaines31/marketingskills": "Marketing Skills", "umami-software/umami": "Umami", "actualbudget/actual": "Actual Budget",
+    "comet-ml/opik": "Opik", "cube-js/cube": "Cube", "we-promise/sure": "Sure", "invoiceninja/invoiceninja": "Invoice Ninja",
+    "wealthfolio/wealthfolio": "Wealthfolio", "ghostfolio/ghostfolio": "Ghostfolio", "Dolibarr/dolibarr": "Dolibarr",
+    "melgarafael/DeskcommCRM": "DeskcommCRM", "bigcapitalhq/bigcapital": "Bigcapital", "espocrm/espocrm": "EspoCRM",
+    "marmelab/atomic-crm": "Atomic CRM", "moov-io/ach": "Moov ACH"
+  },
+  "merged": {
+    "coreyhaines31/marketingskills#1178": "Added a reference on funnel maths: planning back from a target, coverage and conversion.",
+    "coreyhaines31/marketingskills#1177": "The Performance Max ad guide had the wrong asset counts. They now match Google's.",
+    "umami-software/umami#4886": "Added the first tests for the retention and UTM reports.",
+    "actualbudget/actual#9945": "Splitting $10.01 in half lost a cent. Percentage splits now add up to the exact total.",
+    "comet-ml/opik#10314": "With a window size of zero, an AI judge scored an empty conversation and gave no warning.",
+    "cube-js/cube#13449": "Table columns and the annotations they're built from had mismatched types.",
+    "we-promise/sure#6499": "The AI assistant gave partial totals as whole ones when an exchange rate was missing.",
+    "we-promise/sure#6407": "The assistant subtracted salary from \"recurring spend\". Income and spend are now reported apart.",
+    "we-promise/sure#6406": "Importing `-12,50` from a European bank file booked 1,250. Decimal commas are now read correctly.",
+    "invoiceninja/invoiceninja#13591": "The preview of recurring expense dates drifted by a day or more in some time zones.",
+    "invoiceninja/invoiceninja#13588": "Rotessa payments sent near midnight carried yesterday's date and were rejected.",
+    "wealthfolio/wealthfolio#2973": "Asked for a five-year return, the assistant could answer with the all-time figure.",
+    "ghostfolio/ghostfolio#8582": "The AI prompt left the holdings section blank for an empty portfolio and could show `-0.000%`.",
+    "Dolibarr/dolibarr#44269": "A rounding setting added VAT back onto totals that shouldn't include it.",
+    "melgarafael/DeskcommCRM#6360": "The count of recurring deals covered only the first currency. It now covers all of them.",
+    "bigcapitalhq/bigcapital#1842": "Added tests for invoice totals, amounts due and paid status.",
+    "espocrm/espocrm#3930": "Opportunity reports dropped deals closed on the last day of a date range.",
+    "espocrm/espocrm#3920": "Editing a deal's name or description reset its custom win probability.",
+    "marmelab/atomic-crm#456": "One deal in a custom stage blanked a month of the revenue chart.",
+    "moov-io/ach#2057": "Added tests that check a payment file's control totals against sums worked out by hand."
+  }
+}

@@ -1,0 +1,123 @@
+"""Rewrite the contributions section of README.md from GitHub's own data.
+
+GITHUB_TOKEN=... python3 tools/update_contributions.py
+
+Counts pull requests by davidcelekli in other people's projects, with each project's stars, and sorts by stars.
+Descriptions of merged ones come from tools/contributions.json; a new merge shows its own title until one is written.
+On any doubt about the data it stops and leaves README.md as it was. Standard library only.
+"""
+import datetime
+import json
+import os
+import sys
+import urllib.request
+from pathlib import Path
+
+AUTHOR = "davidcelekli"
+OWN = {"davidcelekli", "rudycelekli"}  # not upstream work
+PAPERWORK = {"espocrm/cla"}  # a licence sign-up
+TOP_OPEN = 10
+ROOT = Path(__file__).resolve().parent.parent
+README = ROOT / "README.md"
+START, END = "<!-- contributions:start -->", "<!-- contributions:end -->"
+QUERY = """query($q: String!, $after: String) { search(query: $q, type: ISSUE, first: 100, after: $after) {
+  issueCount pageInfo { hasNextPage endCursor }
+  nodes { ... on PullRequest { number title url repository { nameWithOwner stargazerCount isPrivate owner { login } } } } } }"""
+
+
+def graphql(variables):
+    body = json.dumps({"query": QUERY, "variables": variables}).encode()
+    request = urllib.request.Request("https://api.github.com/graphql", body, {
+        "Authorization": f"Bearer {os.environ['GITHUB_TOKEN']}", "User-Agent": "profile-readme"})
+    with urllib.request.urlopen(request, timeout=60) as reply:
+        data = json.load(reply)
+    if data.get("errors"):
+        sys.exit(f"GitHub returned errors: {data['errors']}")
+    return data["data"]["search"]
+
+
+def pull_requests(state):
+    found, after = {}, None
+    while True:
+        page = graphql({"q": f"author:{AUTHOR} type:pr is:{state} is:public -user:{' -user:'.join(sorted(OWN))}", "after": after})
+        found.update({n["url"]: n for n in page["nodes"] if n})
+        if not page["pageInfo"]["hasNextPage"]:
+            break
+        after = page["pageInfo"]["endCursor"]
+    if len(found) != page["issueCount"]:
+        sys.exit(f"{state}: read {len(found)} of {page['issueCount']}; README.md left as it was")
+    return [n for n in found.values() if n["repository"]["nameWithOwner"] not in PAPERWORK and not n["repository"]["isPrivate"]]
+
+
+def by_project(prs):
+    """[(repository, its pull requests newest first)], most stars first."""
+    groups = {}
+    for pr in prs:
+        groups.setdefault(pr["repository"]["nameWithOwner"], []).append(pr)
+    rows = [(g[0]["repository"], sorted(g, key=lambda p: -p["number"])) for g in groups.values()]
+    return sorted(rows, key=lambda r: (-r[0]["stargazerCount"], r[0]["nameWithOwner"].lower()))
+
+
+def stars(n):
+    return f"{n / 1000:.1f}k" if n >= 1000 else str(n)
+
+
+def plain(text):
+    """A pull request title, safe inside a table cell."""
+    for a, b in (("\\", "\\\\"), ("|", "\\|"), ("<", "&lt;"), ("[", "\\["), ("]", "\\]"), ("\n", " "), ("@", "@&#8203;")):
+        text = text.replace(a, b)
+    return text
+
+
+def count(n, one):
+    return f"{n} {one}" if n == 1 else f"{n} {one}s"
+
+
+def open_rows(rows):
+    out = ["| Project | Stars | Open |", "|:--|--:|--:|"]
+    for repo, prs in rows:
+        name = repo["nameWithOwner"]
+        out.append(f"| [{name}](https://github.com/{name}) | {stars(repo['stargazerCount'])} | "
+                   f"[{len(prs)}](https://github.com/{name}/pulls?q=is%3Apr+is%3Aopen+author%3A{AUTHOR}) |")
+    return out
+
+
+def section(merged, opened, notes, today):
+    m, o = by_project(merged), by_project(opened)
+    out = [f"**{count(len(merged), 'pull request')} merged across {count(len(m), 'project')}, and {len(opened)} open across "
+           f"{count(len(o), 'project')}.** Most fix a wrong result at its cause; the rest add tests, features or reference "
+           f"material a project was missing. <sub>Counts and stars update daily from GitHub, last on {today:%B} {today.day}, {today.year}.</sub>",
+           "", "### Merged, by project stars", "", "| Project | Stars | What was wrong, or missing |", "|:--|--:|:--|"]
+    for repo, prs in m:
+        name = repo["nameWithOwner"]
+        lines = []
+        for p in prs:
+            number = p["number"]
+            what = notes["merged"].get(f"{name}#{number}") or plain(p["title"])
+            lines.append(f"{what} [#{number}]({p['url']})")
+        out.append(f"| **[{notes['names'].get(name, name)}](https://github.com/{name})** | {stars(repo['stargazerCount'])} | {'<br>'.join(lines)} |")
+    out += ["", "### Open for review, by project stars", "", *open_rows(o[:TOP_OPEN])]
+    if len(o) > TOP_OPEN:
+        out += ["", "<details>", f"<summary><strong>The other {count(len(o) - TOP_OPEN, 'project')}</strong></summary>", "", *open_rows(o[TOP_OPEN:]), "", "</details>"]
+    return "\n".join(out)
+
+
+def main():
+    notes = json.loads((ROOT / "tools" / "contributions.json").read_text())
+    merged, opened = pull_requests("merged"), pull_requests("open")
+    if len(merged) < 0.8 * len(notes["merged"]) or not opened:
+        sys.exit(f"only {len(merged)} merged and {len(opened)} open found; README.md left as it was")
+    text = README.read_text()
+    if text.count(START) != 1 or text.count(END) != 1 or text.index(START) > text.index(END):
+        sys.exit("README.md needs one start marker and one end marker, in that order")
+    new = section(merged, opened, notes, datetime.datetime.now(datetime.timezone.utc).date())
+    README.write_text(f"{text.split(START)[0]}{START}\n{new}\n{END}{text.split(END)[1]}")
+    for pr in merged:
+        key = f"{pr['repository']['nameWithOwner']}#{pr['number']}"
+        if key not in notes["merged"]:
+            print(f"no description yet for {key}: {pr['title']}")
+    print(f"{len(merged)} merged, {len(opened)} open")
+
+
+if __name__ == "__main__":
+    main()
