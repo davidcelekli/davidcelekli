@@ -8,7 +8,9 @@
     "mautic/mautic": "Mautic", "akaunting/akaunting": "Akaunting", "Countly/countly-server": "Countly",
     "freescout-help-desk/freescout": "FreeScout", "FinancePy-Org/FinancePy": "FinancePy", "FOSSBilling/FOSSBilling": "FOSSBilling",
     "kittendevv/Invio": "Invio", "ZUGFeRD/mustangproject": "Mustang", "monicahq/monica": "Monica",
-    "Asymptote-Labs/agent-beacon": "Agent Beacon"
+    "Asymptote-Labs/agent-beacon": "Agent Beacon",
+    "securo-finance/securo": "Securo", "dgunning/edgartools": "EdgarTools", "piratuks/invoice-builder": "Invoice Builder",
+    "dynamiq-ai/dynamiq": "Dynamiq", "rhesis-ai/rhesis": "Rhesis", "hidai25/eval-view": "EvalView"
   },
   "merged": {
     "coreyhaines31/marketingskills#1178": "Added a reference on funnel maths: planning back from a target, coverage and conversion.",
@@ -46,6 +48,16 @@
     "invoiceninja/invoiceninja#13609": "Profit and loss converted every invoice in a currency at one invoice's exchange rate. Each now uses its own.",
     "invoiceninja/invoiceninja#13606": "Invoices not yet due looked overdue in the aged receivables detail report. They now show as not due.",
     "melgarafael/DeskcommCRM#6469": "The test for swapping the AI model that checks promises to customers now covers promises backed by company policy.",
-    "Asymptote-Labs/agent-beacon#1871": "If an AI evaluator skipped a question, the gap was scored as zero and averaged in. The evaluation now fails instead."
+    "Asymptote-Labs/agent-beacon#1871": "If an AI evaluator skipped a question, the gap was scored as zero and averaged in. The evaluation now fails instead.",
+    "comet-ml/opik#10427": "Asked for a score from 0 to 10, an AI judge could reply 85 and have it recorded as 0.84. That's now an error.",
+    "akaunting/akaunting#3465": "Changing the date on a recurring invoice could create it again and email the customer twice.",
+    "melgarafael/DeskcommCRM#6471": "The forecast now shows how much of it comes from open deals whose close date has already passed.",
+    "securo-finance/securo#2514": "Bank files that mark money in and out as \"Crédito\" and \"Débito\" could import all spending as income.",
+    "FinancePy-Org/FinancePy#567": "Gamma for American options came out as zero at many stock prices and several times too high at others.",
+    "dgunning/edgartools#2146": "An AI judge's unreadable reply was scored 3 out of 5 and could decide a comparison. It's now left out.",
+    "piratuks/invoice-builder#394": "Added an aged receivables table that shows who owes money and how late it is.",
+    "dynamiq-ai/dynamiq#1232": "A text-similarity score (BLEU) checked only the first sentence of an answer. It now covers the whole answer.",
+    "rhesis-ai/rhesis#3529": "One accepted case out of one showed as a green 100%. The tile now shows the margin of error and needs more evidence to turn green.",
+    "hidai25/eval-view#289": "Test runs that crashed were left out of the pass rate, so 2 passes in 10 runs showed as 100%."
   }
 }
