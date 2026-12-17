@@ -64,7 +64,7 @@ Without the skills it was slightly better at diagnosis (50 of 50 against 48) and
 ## Upstream contributions
 
 <!-- contributions:start -->
-**35 pull requests merged across 24 projects, and 188 open across 112 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 17, 2026.</sub>
+**36 pull requests merged across 25 projects, and 187 open across 111 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 17, 2026.</sub>
 
 ### Merged, by project stars
 
@@ -86,13 +86,14 @@ Without the skills it was slightly better at diagnosis (50 of 50 against 48) and
 | **[Countly](https://github.com/Countly/countly-server)** | 5.9k | Date ranges in Australia and New Zealand were an hour off when they began or ended on a clock-change day. [#8349](https://github.com/Countly/countly-server/pull/8349) |
 | **[DeskcommCRM](https://github.com/melgarafael/DeskcommCRM)** | 5.8k | The test for swapping the AI model that checks promises to customers now covers promises backed by company policy. [#6469](https://github.com/melgarafael/DeskcommCRM/pull/6469)<br>The count of recurring deals covered only the first currency. It now covers all of them. [#6360](https://github.com/melgarafael/DeskcommCRM/pull/6360) |
 | **[FreeScout](https://github.com/freescout-help-desk/freescout)** | 4.7k | Conversations a customer was only copied on were missing from their profile. They now have a Cc tab. [#5951](https://github.com/freescout-help-desk/freescout/pull/5951) |
+| **[Asymptote-Labs/agent-beacon](https://github.com/Asymptote-Labs/agent-beacon)** | 4.5k | memory: fail an evaluation whose reply skips a rubric question [#1871](https://github.com/Asymptote-Labs/agent-beacon/pull/1871) |
 | **[Bigcapital](https://github.com/bigcapitalhq/bigcapital)** | 4.3k | Added tests for invoice totals, amounts due and paid status. [#1842](https://github.com/bigcapitalhq/bigcapital/pull/1842) |
 | **[EspoCRM](https://github.com/espocrm/espocrm)** | 3.7k | Opportunity reports dropped deals closed on the last day of a date range. [#3930](https://github.com/espocrm/espocrm/pull/3930)<br>Editing a deal's name or description reset its custom win probability. [#3920](https://github.com/espocrm/espocrm/pull/3920) |
 | **[FinancePy](https://github.com/FinancePy-Org/FinancePy)** | 3.3k | Asset swap spreads were wrong between coupon dates. They now match a published example. [#562](https://github.com/FinancePy-Org/FinancePy/pull/562) |
 | **[FOSSBilling](https://github.com/FOSSBilling/FOSSBilling)** | 1.8k | Dashboard graphs left out the first and last day of the chosen dates. [#4806](https://github.com/FOSSBilling/FOSSBilling/pull/4806) |
 | **[Atomic CRM](https://github.com/marmelab/atomic-crm)** | 1.5k | One deal in a custom stage blanked a month of the revenue chart. [#456](https://github.com/marmelab/atomic-crm/pull/456) |
 | **[Invio](https://github.com/kittendevv/Invio)** | 1.2k | The dashboard added euros and yen into one total. Each currency now has its own. [#212](https://github.com/kittendevv/Invio/pull/212) |
-| **[Moov ACH](https://github.com/moov-io/ach)** | 575 | Added tests that check a payment file's control totals against sums worked out by hand. [#2057](https://github.com/moov-io/ach/pull/2057) |
+| **[Moov ACH](https://github.com/moov-io/ach)** | 576 | Added tests that check a payment file's control totals against sums worked out by hand. [#2057](https://github.com/moov-io/ach/pull/2057) |
 | **[Mustang](https://github.com/ZUGFeRD/mustangproject)** | 523 | A discount on part of an invoice was exported as if it covered the whole amount. [#1386](https://github.com/ZUGFeRD/mustangproject/pull/1386) |
 
 ### Open for review, by project stars
@@ -111,7 +112,7 @@ Without the skills it was slightly better at diagnosis (50 of 50 against 48) and
 | [langfuse/langfuse](https://github.com/langfuse/langfuse) | 38.7k | [2](https://github.com/langfuse/langfuse/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 
 <details>
-<summary><strong>The other 102 projects</strong></summary>
+<summary><strong>The other 101 projects</strong></summary>
 
 | Project | Stars | Open |
 |:--|--:|--:|
@@ -155,7 +156,6 @@ Without the skills it was slightly better at diagnosis (50 of 50 against 48) and
 | [Agenta-AI/agenta](https://github.com/Agenta-AI/agenta) | 5.0k | [4](https://github.com/Agenta-AI/agenta/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm) | 4.9k | [4](https://github.com/ArnasDon/wacrm/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [securo-finance/securo](https://github.com/securo-finance/securo) | 4.9k | [1](https://github.com/securo-finance/securo/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
-| [Asymptote-Labs/agent-beacon](https://github.com/Asymptote-Labs/agent-beacon) | 4.5k | [1](https://github.com/Asymptote-Labs/agent-beacon/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [bigcapitalhq/bigcapital](https://github.com/bigcapitalhq/bigcapital) | 4.3k | [1](https://github.com/bigcapitalhq/bigcapital/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [nyllon-software/SignuDoc](https://github.com/nyllon-software/SignuDoc) | 4.3k | [1](https://github.com/nyllon-software/SignuDoc/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [HiEventsDev/Hi.Events](https://github.com/HiEventsDev/Hi.Events) | 4.2k | [1](https://github.com/HiEventsDev/Hi.Events/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
@@ -198,7 +198,7 @@ Without the skills it was slightly better at diagnosis (50 of 50 against 48) and
 | [pdovhomilja/nextcrm-app](https://github.com/pdovhomilja/nextcrm-app) | 755 | [1](https://github.com/pdovhomilja/nextcrm-app/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [DjangoCRM/django-crm](https://github.com/DjangoCRM/django-crm) | 663 | [2](https://github.com/DjangoCRM/django-crm/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [blnkfinance/blnk](https://github.com/blnkfinance/blnk) | 630 | [2](https://github.com/blnkfinance/blnk/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
-| [moov-io/ach](https://github.com/moov-io/ach) | 575 | [2](https://github.com/moov-io/ach/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
+| [moov-io/ach](https://github.com/moov-io/ach) | 576 | [2](https://github.com/moov-io/ach/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [elementary-data/dbt-data-reliability](https://github.com/elementary-data/dbt-data-reliability) | 531 | [2](https://github.com/elementary-data/dbt-data-reliability/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [boringdata/boring-semantic-layer](https://github.com/boringdata/boring-semantic-layer) | 498 | [1](https://github.com/boringdata/boring-semantic-layer/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [eval-sys/mcpmark](https://github.com/eval-sys/mcpmark) | 479 | [1](https://github.com/eval-sys/mcpmark/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
