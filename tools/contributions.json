@@ -7,7 +7,8 @@
     "marmelab/atomic-crm": "Atomic CRM", "moov-io/ach": "Moov ACH",
     "mautic/mautic": "Mautic", "akaunting/akaunting": "Akaunting", "Countly/countly-server": "Countly",
     "freescout-help-desk/freescout": "FreeScout", "FinancePy-Org/FinancePy": "FinancePy", "FOSSBilling/FOSSBilling": "FOSSBilling",
-    "kittendevv/Invio": "Invio", "ZUGFeRD/mustangproject": "Mustang", "monicahq/monica": "Monica"
+    "kittendevv/Invio": "Invio", "ZUGFeRD/mustangproject": "Mustang", "monicahq/monica": "Monica",
+    "Asymptote-Labs/agent-beacon": "Agent Beacon"
   },
   "merged": {
     "coreyhaines31/marketingskills#1178": "Added a reference on funnel maths: planning back from a target, coverage and conversion.",
@@ -44,6 +45,7 @@
     "monicahq/monica#8196": "Reminders set for every few years could skip a year. They now stay on schedule.",
     "invoiceninja/invoiceninja#13609": "Profit and loss converted every invoice in a currency at one invoice's exchange rate. Each now uses its own.",
     "invoiceninja/invoiceninja#13606": "Invoices not yet due looked overdue in the aged receivables detail report. They now show as not due.",
-    "melgarafael/DeskcommCRM#6469": "The test for swapping the AI model that checks promises to customers now covers promises backed by company policy."
+    "melgarafael/DeskcommCRM#6469": "The test for swapping the AI model that checks promises to customers now covers promises backed by company policy.",
+    "Asymptote-Labs/agent-beacon#1871": "If an AI evaluator skipped a question, the gap was scored as zero and averaged in. The evaluation now fails instead."
   }
 }
