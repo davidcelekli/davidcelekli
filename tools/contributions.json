@@ -41,6 +41,9 @@
     "ZUGFeRD/mustangproject#1386": "A discount on part of an invoice was exported as if it covered the whole amount.",
     "monicahq/monica#8198": "Apps can now download a whole group's contact cards as one file.",
     "monicahq/monica#8197": "Added tests that check reminder dates against the calendar in several time zones.",
-    "monicahq/monica#8196": "Reminders set for every few years could skip a year. They now stay on schedule."
+    "monicahq/monica#8196": "Reminders set for every few years could skip a year. They now stay on schedule.",
+    "invoiceninja/invoiceninja#13609": "Profit and loss converted every invoice in a currency at one invoice's exchange rate. Each now uses its own.",
+    "invoiceninja/invoiceninja#13606": "Invoices not yet due looked overdue in the aged receivables detail report. They now show as not due.",
+    "melgarafael/DeskcommCRM#6469": "The test for swapping the AI model that checks promises to customers now covers promises backed by company policy."
   }
 }
