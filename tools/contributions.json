@@ -58,6 +58,8 @@
     "piratuks/invoice-builder#394": "Added an aged receivables table that shows who owes money and how late it is.",
     "dynamiq-ai/dynamiq#1232": "A text-similarity score (BLEU) checked only the first sentence of an answer. It now covers the whole answer.",
     "rhesis-ai/rhesis#3529": "One accepted case out of one showed as a green 100%. The tile now shows the margin of error and needs more evidence to turn green.",
-    "hidai25/eval-view#289": "Test runs that crashed were left out of the pass rate, so 2 passes in 10 runs showed as 100%."
+    "hidai25/eval-view#289": "Test runs that crashed were left out of the pass rate, so 2 passes in 10 runs showed as 100%.",
+    "hidai25/eval-view#290": "The retry setting did nothing for agents tested over HTTP, so one temporary server error failed the test.",
+    "moov-io/ach#2056": "Merging payment files could quietly replace a payment's trace number, depending on which file came first."
   }
 }
