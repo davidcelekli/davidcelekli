@@ -75,6 +75,7 @@
     "ifixai-ai/iFixAi#472": "Reports now show how far the AI judges on a panel agreed, so a split grade no longer looks like a unanimous one.",
     "comet-ml/opik#10537": "A perfect 10/10 answer could fail the scoring check because of a float rounding error, about 1 time in 100. It now passes.",
     "FinancePy-Org/FinancePy#572": "Fixed the time-decay figure (theta) from one option pricing model. It could be off by a factor of four, or even have the wrong sign.",
-    "FinancePy-Org/FinancePy#574": "That same pricing model ignored the requested step count, so asking for more steps never made the price more accurate. Now it does."
+    "FinancePy-Org/FinancePy#574": "That same pricing model ignored the requested step count, so asking for more steps never made the price more accurate. Now it does.",
+    "melgarafael/DeskcommCRM#6597": "Managers now see a proposal's gross margin while they build it. Items with no known cost are left out and flagged, never counted as free."
   }
 }
