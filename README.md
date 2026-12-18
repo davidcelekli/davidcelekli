@@ -58,7 +58,7 @@ These are the second round. The first run passed 493 of 600 checks and 37 of 100
 ## Upstream contributions
 
 <!-- contributions:start -->
-**53 pull requests merged across 33 projects, and 201 open across 119 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 18, 2026.</sub>
+**55 pull requests merged across 34 projects, and 205 open across 120 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 18, 2026.</sub>
 
 ### Merged, by project stars
 
@@ -88,10 +88,11 @@ These are the second round. The first run passed 493 of 600 checks and 37 of 100
 | **[FinancePy](https://github.com/FinancePy-Org/FinancePy)** | 3.3k | Gamma for American options came out as zero at many stock prices and several times too high at others. [#567](https://github.com/FinancePy-Org/FinancePy/pull/567)<br>Asset swap spreads were wrong between coupon dates. They now match a published example. [#562](https://github.com/FinancePy-Org/FinancePy/pull/562) |
 | **[EdgarTools](https://github.com/dgunning/edgartools)** | 3.0k | An AI judge's unreadable reply was scored 3 out of 5 and could decide a comparison. It's now left out. [#2146](https://github.com/dgunning/edgartools/pull/2146) |
 | **[FOSSBilling](https://github.com/FOSSBilling/FOSSBilling)** | 1.8k | Dashboard graphs left out the first and last day of the chosen dates. [#4806](https://github.com/FOSSBilling/FOSSBilling/pull/4806) |
-| **[Invoice Builder](https://github.com/piratuks/invoice-builder)** | 1.7k | Added an aged receivables table that shows who owes money and how late it is. [#394](https://github.com/piratuks/invoice-builder/pull/394) |
+| **[Invoice Builder](https://github.com/piratuks/invoice-builder)** | 1.7k | fix(invoices): keep partly paid invoices partly paid when unmarking paid [#396](https://github.com/piratuks/invoice-builder/pull/396)<br>Added an aged receivables table that shows who owes money and how late it is. [#394](https://github.com/piratuks/invoice-builder/pull/394) |
 | **[Atomic CRM](https://github.com/marmelab/atomic-crm)** | 1.5k | One deal in a custom stage blanked a month of the revenue chart. [#456](https://github.com/marmelab/atomic-crm/pull/456) |
 | **[Invio](https://github.com/kittendevv/Invio)** | 1.2k | The dashboard added euros and yen into one total. Each currency now has its own. [#212](https://github.com/kittendevv/Invio/pull/212) |
 | **[Dynamiq](https://github.com/dynamiq-ai/dynamiq)** | 1.1k | A text-similarity score (BLEU) checked only the first sentence of an answer. It now covers the whole answer. [#1232](https://github.com/dynamiq-ai/dynamiq/pull/1232) |
+| **[MigoXLab/dingo](https://github.com/MigoXLab/dingo)** | 772 | fix(agent-eval): reject unusable judge scores instead of grading them [#563](https://github.com/MigoXLab/dingo/pull/563) |
 | **[NextCRM](https://github.com/pdovhomilja/nextcrm-app)** | 756 | Nothing ever marked unpaid invoices as overdue. A daily job now does, so reminders and revenue totals can rely on it. [#620](https://github.com/pdovhomilja/nextcrm-app/pull/620) |
 | **[Moov ACH](https://github.com/moov-io/ach)** | 576 | Added tests that check a payment file's control totals against sums worked out by hand. [#2057](https://github.com/moov-io/ach/pull/2057)<br>Merging payment files could quietly replace a payment's trace number, depending on which file came first. [#2056](https://github.com/moov-io/ach/pull/2056) |
 | **[Mustang](https://github.com/ZUGFeRD/mustangproject)** | 525 | A discount on part of an invoice was exported as if it covered the whole amount. [#1386](https://github.com/ZUGFeRD/mustangproject/pull/1386) |
@@ -114,7 +115,7 @@ These are the second round. The first run passed 493 of 600 checks and 37 of 100
 | [langfuse/langfuse](https://github.com/langfuse/langfuse) | 38.8k | [2](https://github.com/langfuse/langfuse/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 
 <details>
-<summary><strong>The other 109 projects</strong></summary>
+<summary><strong>The other 110 projects</strong></summary>
 
 | Project | Stars | Open |
 |:--|--:|--:|
@@ -125,7 +126,7 @@ These are the second round. The first run passed 493 of 600 checks and 37 of 100
 | [plausible/analytics](https://github.com/plausible/analytics) | 30.1k | [2](https://github.com/plausible/analytics/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [getredash/redash](https://github.com/getredash/redash) | 28.9k | [3](https://github.com/getredash/redash/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [promptfoo/promptfoo](https://github.com/promptfoo/promptfoo) | 28.6k | [1](https://github.com/promptfoo/promptfoo/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
-| [krayin/laravel-crm](https://github.com/krayin/laravel-crm) | 24.4k | [2](https://github.com/krayin/laravel-crm/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
+| [krayin/laravel-crm](https://github.com/krayin/laravel-crm) | 24.4k | [3](https://github.com/krayin/laravel-crm/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [comet-ml/opik](https://github.com/comet-ml/opik) | 23.7k | [2](https://github.com/comet-ml/opik/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [airbytehq/airbyte](https://github.com/airbytehq/airbyte) | 22.5k | [2](https://github.com/airbytehq/airbyte/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [matomo-org/matomo](https://github.com/matomo-org/matomo) | 22.1k | [2](https://github.com/matomo-org/matomo/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
@@ -149,7 +150,8 @@ These are the second round. The first run passed 493 of 600 checks and 37 of 100
 | [ever-co/gauzy](https://github.com/ever-co/gauzy) | 9.0k | [1](https://github.com/ever-co/gauzy/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [growthbook/growthbook](https://github.com/growthbook/growthbook) | 8.7k | [2](https://github.com/growthbook/growthbook/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [AI4Finance-Foundation/FinRobot](https://github.com/AI4Finance-Foundation/FinRobot) | 8.6k | [3](https://github.com/AI4Finance-Foundation/FinRobot/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
-| [Dolibarr/dolibarr](https://github.com/Dolibarr/dolibarr) | 8.0k | [1](https://github.com/Dolibarr/dolibarr/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
+| [Tencent/AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard) | 8.0k | [1](https://github.com/Tencent/AI-Infra-Guard/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
+| [Dolibarr/dolibarr](https://github.com/Dolibarr/dolibarr) | 8.0k | [3](https://github.com/Dolibarr/dolibarr/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [gepa-ai/gepa](https://github.com/gepa-ai/gepa) | 7.9k | [2](https://github.com/gepa-ai/gepa/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [open-compass/opencompass](https://github.com/open-compass/opencompass) | 7.7k | [1](https://github.com/open-compass/opencompass/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [Openpanel-dev/openpanel](https://github.com/Openpanel-dev/openpanel) | 7.4k | [2](https://github.com/Openpanel-dev/openpanel/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
@@ -171,6 +173,7 @@ These are the second round. The first run passed 493 of 600 checks and 37 of 100
 | [frappe/crm](https://github.com/frappe/crm) | 4.1k | [3](https://github.com/frappe/crm/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [espocrm/espocrm](https://github.com/espocrm/espocrm) | 3.7k | [1](https://github.com/espocrm/espocrm/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [truera/trulens](https://github.com/truera/trulens) | 3.7k | [1](https://github.com/truera/trulens/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
+| [fatfreecrm/fat_free_crm](https://github.com/fatfreecrm/fat_free_crm) | 3.6k | [1](https://github.com/fatfreecrm/fat_free_crm/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [SQLMesh/sqlmesh](https://github.com/SQLMesh/sqlmesh) | 3.4k | [1](https://github.com/SQLMesh/sqlmesh/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [FinancePy-Org/FinancePy](https://github.com/FinancePy-Org/FinancePy) | 3.3k | [2](https://github.com/FinancePy-Org/FinancePy/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [rilldata/rill](https://github.com/rilldata/rill) | 3.0k | [3](https://github.com/rilldata/rill/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
@@ -190,7 +193,6 @@ These are the second round. The first run passed 493 of 600 checks and 37 of 100
 | [dj-stripe/dj-stripe](https://github.com/dj-stripe/dj-stripe) | 1.8k | [1](https://github.com/dj-stripe/dj-stripe/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [FOSSBilling/FOSSBilling](https://github.com/FOSSBilling/FOSSBilling) | 1.8k | [1](https://github.com/FOSSBilling/FOSSBilling/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills) | 1.8k | [5](https://github.com/forcedotcom/sf-skills/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
-| [piratuks/invoice-builder](https://github.com/piratuks/invoice-builder) | 1.7k | [1](https://github.com/piratuks/invoice-builder/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [alpacahq/alpaca-py](https://github.com/alpacahq/alpaca-py) | 1.6k | [1](https://github.com/alpacahq/alpaca-py/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [horilla/horilla-hr](https://github.com/horilla/horilla-hr) | 1.6k | [1](https://github.com/horilla/horilla-hr/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [oss-apps/split-pro](https://github.com/oss-apps/split-pro) | 1.5k | [1](https://github.com/oss-apps/split-pro/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
