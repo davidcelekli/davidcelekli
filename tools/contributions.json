@@ -90,6 +90,9 @@
     "Countly/countly-server#8368": "A metric that drops to zero now shows a fall of 100%, instead of an infinite change on dashboards and emailed reports.",
     "rhesis-ai/rhesis#3554": "Custom metrics that grade with a category (such as \"polite\") always came out as a Fail. They now pass when they should.",
     "comet-ml/opik#10527": "Added a scorer that compares an experiment with an earlier run, and says whether the score really changed or just moved by chance.",
-    "moov-io/ach#2058": "The command-line tool can now write a reversal of a payment file, which only the API and web app could do before."
+    "moov-io/ach#2058": "The command-line tool can now write a reversal of a payment file, which only the API and web app could do before.",
+    "melgarafael/DeskcommCRM#6628": "The margin note now gives the reason each item is left out, such as no cost on file, a price still to be set or a different currency. Before, it always said the cost was missing.",
+    "OfinTech/ofinTech-Desk#174": "A test meant to stop one workspace from reading another's saved memories had quietly stopped checking them, while still reporting a pass. It checks them again.",
+    "pdovhomilja/nextcrm-app#639": "A payment reminder that timed out could be sent twice, a day apart. It's now retried within minutes in a way that can't send it twice."
   }
 }
