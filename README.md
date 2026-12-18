@@ -58,7 +58,7 @@ These are the second round. The first run passed 493 of 600 checks and 37 of 100
 ## Upstream contributions
 
 <!-- contributions:start -->
-**59 pull requests merged across 35 projects, and 203 open across 120 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 18, 2026.</sub>
+**59 pull requests merged across 35 projects, and 207 open across 122 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 18, 2026.</sub>
 
 ### Merged, by project stars
 
@@ -116,7 +116,7 @@ These are the second round. The first run passed 493 of 600 checks and 37 of 100
 | [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) | 36.2k | [2](https://github.com/AgriciDaniel/claude-seo/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 
 <details>
-<summary><strong>The other 110 projects</strong></summary>
+<summary><strong>The other 112 projects</strong></summary>
 
 | Project | Stars | Open |
 |:--|--:|--:|
@@ -160,6 +160,7 @@ These are the second round. The first run passed 493 of 600 checks and 37 of 100
 | [Giskard-AI/giskard-oss](https://github.com/Giskard-AI/giskard-oss) | 6.0k | [2](https://github.com/Giskard-AI/giskard-oss/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [Countly/countly-server](https://github.com/Countly/countly-server) | 5.9k | [1](https://github.com/Countly/countly-server/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [SuiteCRM/SuiteCRM](https://github.com/SuiteCRM/SuiteCRM) | 5.9k | [1](https://github.com/SuiteCRM/SuiteCRM/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
+| [melgarafael/DeskcommCRM](https://github.com/melgarafael/DeskcommCRM) | 5.8k | [1](https://github.com/melgarafael/DeskcommCRM/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) | 5.0k | [2](https://github.com/NVIDIA/SkillEvaluator/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [Nixtla/statsforecast](https://github.com/Nixtla/statsforecast) | 5.0k | [1](https://github.com/Nixtla/statsforecast/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [Agenta-AI/agenta](https://github.com/Agenta-AI/agenta) | 5.0k | [4](https://github.com/Agenta-AI/agenta/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
@@ -206,8 +207,9 @@ These are the second round. The first run passed 493 of 600 checks and 37 of 100
 | [bird-bench/BIRD-Interact](https://github.com/bird-bench/BIRD-Interact) | 1.0k | [1](https://github.com/bird-bench/BIRD-Interact/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [maks-sh/scikit-uplift](https://github.com/maks-sh/scikit-uplift) | 823 | [1](https://github.com/maks-sh/scikit-uplift/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [brexhq/CrabTrap](https://github.com/brexhq/CrabTrap) | 811 | [2](https://github.com/brexhq/CrabTrap/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
-| [MigoXLab/dingo](https://github.com/MigoXLab/dingo) | 772 | [1](https://github.com/MigoXLab/dingo/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
-| [pdovhomilja/nextcrm-app](https://github.com/pdovhomilja/nextcrm-app) | 756 | [1](https://github.com/pdovhomilja/nextcrm-app/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
+| [MigoXLab/dingo](https://github.com/MigoXLab/dingo) | 772 | [2](https://github.com/MigoXLab/dingo/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
+| [pdovhomilja/nextcrm-app](https://github.com/pdovhomilja/nextcrm-app) | 756 | [2](https://github.com/pdovhomilja/nextcrm-app/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
+| [0din-ai/ai-scanner](https://github.com/0din-ai/ai-scanner) | 690 | [1](https://github.com/0din-ai/ai-scanner/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [DjangoCRM/django-crm](https://github.com/DjangoCRM/django-crm) | 665 | [2](https://github.com/DjangoCRM/django-crm/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [blnkfinance/blnk](https://github.com/blnkfinance/blnk) | 630 | [2](https://github.com/blnkfinance/blnk/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [moov-io/ach](https://github.com/moov-io/ach) | 576 | [1](https://github.com/moov-io/ach/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
