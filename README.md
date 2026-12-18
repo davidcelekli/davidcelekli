@@ -58,7 +58,7 @@ These are the second round. The first run passed 493 of 600 checks and 37 of 100
 ## Upstream contributions
 
 <!-- contributions:start -->
-**59 pull requests merged across 35 projects, and 207 open across 122 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 18, 2026.</sub>
+**59 pull requests merged across 35 projects, and 210 open across 125 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 18, 2026.</sub>
 
 ### Merged, by project stars
 
@@ -116,7 +116,7 @@ These are the second round. The first run passed 493 of 600 checks and 37 of 100
 | [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) | 36.2k | [2](https://github.com/AgriciDaniel/claude-seo/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 
 <details>
-<summary><strong>The other 112 projects</strong></summary>
+<summary><strong>The other 115 projects</strong></summary>
 
 | Project | Stars | Open |
 |:--|--:|--:|
@@ -152,6 +152,7 @@ These are the second round. The first run passed 493 of 600 checks and 37 of 100
 | [AI4Finance-Foundation/FinRobot](https://github.com/AI4Finance-Foundation/FinRobot) | 8.6k | [3](https://github.com/AI4Finance-Foundation/FinRobot/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [Tencent/AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard) | 8.0k | [1](https://github.com/Tencent/AI-Infra-Guard/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [Dolibarr/dolibarr](https://github.com/Dolibarr/dolibarr) | 8.0k | [3](https://github.com/Dolibarr/dolibarr/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
+| [btcpayserver/btcpayserver](https://github.com/btcpayserver/btcpayserver) | 8.0k | [1](https://github.com/btcpayserver/btcpayserver/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [gepa-ai/gepa](https://github.com/gepa-ai/gepa) | 7.9k | [2](https://github.com/gepa-ai/gepa/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [open-compass/opencompass](https://github.com/open-compass/opencompass) | 7.7k | [1](https://github.com/open-compass/opencompass/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [Openpanel-dev/openpanel](https://github.com/Openpanel-dev/openpanel) | 7.4k | [2](https://github.com/Openpanel-dev/openpanel/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
@@ -166,6 +167,7 @@ These are the second round. The first run passed 493 of 600 checks and 37 of 100
 | [Agenta-AI/agenta](https://github.com/Agenta-AI/agenta) | 5.0k | [4](https://github.com/Agenta-AI/agenta/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm) | 5.0k | [4](https://github.com/ArnasDon/wacrm/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [freescout-help-desk/freescout](https://github.com/freescout-help-desk/freescout) | 4.7k | [1](https://github.com/freescout-help-desk/freescout/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
+| [opensourcepos/opensourcepos](https://github.com/opensourcepos/opensourcepos) | 4.6k | [1](https://github.com/opensourcepos/opensourcepos/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [Asymptote-Labs/agent-beacon](https://github.com/Asymptote-Labs/agent-beacon) | 4.5k | [1](https://github.com/Asymptote-Labs/agent-beacon/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [bigcapitalhq/bigcapital](https://github.com/bigcapitalhq/bigcapital) | 4.3k | [1](https://github.com/bigcapitalhq/bigcapital/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [nyllon-software/SignuDoc](https://github.com/nyllon-software/SignuDoc) | 4.3k | [1](https://github.com/nyllon-software/SignuDoc/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
@@ -211,6 +213,7 @@ These are the second round. The first run passed 493 of 600 checks and 37 of 100
 | [pdovhomilja/nextcrm-app](https://github.com/pdovhomilja/nextcrm-app) | 756 | [2](https://github.com/pdovhomilja/nextcrm-app/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [0din-ai/ai-scanner](https://github.com/0din-ai/ai-scanner) | 690 | [1](https://github.com/0din-ai/ai-scanner/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [DjangoCRM/django-crm](https://github.com/DjangoCRM/django-crm) | 665 | [2](https://github.com/DjangoCRM/django-crm/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
+| [DRYTRIX/TimeTracker](https://github.com/DRYTRIX/TimeTracker) | 656 | [1](https://github.com/DRYTRIX/TimeTracker/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [blnkfinance/blnk](https://github.com/blnkfinance/blnk) | 630 | [2](https://github.com/blnkfinance/blnk/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [moov-io/ach](https://github.com/moov-io/ach) | 576 | [1](https://github.com/moov-io/ach/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [elementary-data/dbt-data-reliability](https://github.com/elementary-data/dbt-data-reliability) | 530 | [2](https://github.com/elementary-data/dbt-data-reliability/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
