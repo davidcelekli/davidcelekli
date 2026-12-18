@@ -64,7 +64,7 @@ Without the skills it was slightly better at diagnosis (50 of 50 against 48) and
 ## Upstream contributions
 
 <!-- contributions:start -->
-**48 pull requests merged across 31 projects, and 186 open across 112 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 18, 2026.</sub>
+**48 pull requests merged across 31 projects, and 190 open across 116 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 18, 2026.</sub>
 
 ### Merged, by project stars
 
@@ -118,7 +118,7 @@ Without the skills it was slightly better at diagnosis (50 of 50 against 48) and
 | [langfuse/langfuse](https://github.com/langfuse/langfuse) | 38.8k | [2](https://github.com/langfuse/langfuse/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 
 <details>
-<summary><strong>The other 102 projects</strong></summary>
+<summary><strong>The other 106 projects</strong></summary>
 
 | Project | Stars | Open |
 |:--|--:|--:|
@@ -152,6 +152,7 @@ Without the skills it was slightly better at diagnosis (50 of 50 against 48) and
 | [ever-co/gauzy](https://github.com/ever-co/gauzy) | 9.0k | [1](https://github.com/ever-co/gauzy/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [growthbook/growthbook](https://github.com/growthbook/growthbook) | 8.7k | [2](https://github.com/growthbook/growthbook/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [AI4Finance-Foundation/FinRobot](https://github.com/AI4Finance-Foundation/FinRobot) | 8.6k | [3](https://github.com/AI4Finance-Foundation/FinRobot/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
+| [Dolibarr/dolibarr](https://github.com/Dolibarr/dolibarr) | 8.0k | [1](https://github.com/Dolibarr/dolibarr/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [open-compass/opencompass](https://github.com/open-compass/opencompass) | 7.7k | [1](https://github.com/open-compass/opencompass/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [Openpanel-dev/openpanel](https://github.com/Openpanel-dev/openpanel) | 7.4k | [2](https://github.com/Openpanel-dev/openpanel/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [evidence-dev/evidence](https://github.com/evidence-dev/evidence) | 7.2k | [2](https://github.com/evidence-dev/evidence/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
@@ -163,6 +164,8 @@ Without the skills it was slightly better at diagnosis (50 of 50 against 48) and
 | [Nixtla/statsforecast](https://github.com/Nixtla/statsforecast) | 5.0k | [1](https://github.com/Nixtla/statsforecast/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [Agenta-AI/agenta](https://github.com/Agenta-AI/agenta) | 5.0k | [4](https://github.com/Agenta-AI/agenta/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm) | 5.0k | [4](https://github.com/ArnasDon/wacrm/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
+| [freescout-help-desk/freescout](https://github.com/freescout-help-desk/freescout) | 4.7k | [1](https://github.com/freescout-help-desk/freescout/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
+| [Asymptote-Labs/agent-beacon](https://github.com/Asymptote-Labs/agent-beacon) | 4.5k | [1](https://github.com/Asymptote-Labs/agent-beacon/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [bigcapitalhq/bigcapital](https://github.com/bigcapitalhq/bigcapital) | 4.3k | [1](https://github.com/bigcapitalhq/bigcapital/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [nyllon-software/SignuDoc](https://github.com/nyllon-software/SignuDoc) | 4.3k | [1](https://github.com/nyllon-software/SignuDoc/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [HiEventsDev/Hi.Events](https://github.com/HiEventsDev/Hi.Events) | 4.2k | [1](https://github.com/HiEventsDev/Hi.Events/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
@@ -218,6 +221,7 @@ Without the skills it was slightly better at diagnosis (50 of 50 against 48) and
 | [accordproject/concerto](https://github.com/accordproject/concerto) | 228 | [1](https://github.com/accordproject/concerto/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [ucbepic/DataAgentBench](https://github.com/ucbepic/DataAgentBench) | 223 | [3](https://github.com/ucbepic/DataAgentBench/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [ServiceNow/EnterpriseOps-Gym](https://github.com/ServiceNow/EnterpriseOps-Gym) | 151 | [1](https://github.com/ServiceNow/EnterpriseOps-Gym/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
+| [hidai25/eval-view](https://github.com/hidai25/eval-view) | 145 | [1](https://github.com/hidai25/eval-view/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [every-app/open-crm](https://github.com/every-app/open-crm) | 84 | [1](https://github.com/every-app/open-crm/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [NEON-Rutger/B2B-revops-skills](https://github.com/NEON-Rutger/B2B-revops-skills) | 70 | [2](https://github.com/NEON-Rutger/B2B-revops-skills/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [fivetran/dbt_stripe](https://github.com/fivetran/dbt_stripe) | 65 | [1](https://github.com/fivetran/dbt_stripe/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
