@@ -12,7 +12,8 @@
     "securo-finance/securo": "Securo", "dgunning/edgartools": "EdgarTools", "piratuks/invoice-builder": "Invoice Builder",
     "dynamiq-ai/dynamiq": "Dynamiq", "rhesis-ai/rhesis": "Rhesis", "hidai25/eval-view": "EvalView",
     "NVIDIA/SkillEvaluator": "NVIDIA SkillEvaluator",
-    "pdovhomilja/nextcrm-app": "NextCRM"
+    "pdovhomilja/nextcrm-app": "NextCRM",
+    "MigoXLab/dingo": "Dingo"
   },
   "merged": {
     "coreyhaines31/marketingskills#1178": "Added a reference on funnel maths: planning back from a target, coverage and conversion.",
@@ -67,6 +68,8 @@
     "melgarafael/DeskcommCRM#6573": "Added a test set that checks whether the AI that spots customers trying to manipulate the assistant can tell them from ordinary hard bargaining.",
     "NVIDIA/SkillEvaluator#1157": "When an AI agent was scored with and without a skill on different checks, the score without it came out wrong, once as 1.4 on a 0-to-1 scale.",
     "melgarafael/DeskcommCRM#6588": "Extended that test set beyond retail, with clinic and real-estate conversations that use the same trigger words as an attack.",
-    "pdovhomilja/nextcrm-app#620": "Nothing ever marked unpaid invoices as overdue. A daily job now does, so reminders and revenue totals can rely on it."
+    "pdovhomilja/nextcrm-app#620": "Nothing ever marked unpaid invoices as overdue. A daily job now does, so reminders and revenue totals can rely on it.",
+    "MigoXLab/dingo#563": "The judge that grades agent runs passed results on scores it should have rejected, such as \"NaN\" or 85 out of 10. It now flags those scores as errors.",
+    "piratuks/invoice-builder#396": "Unmarking a partly paid invoice as paid left it showing as paid. It now goes back to partly paid, with the balance still due."
   }
 }
