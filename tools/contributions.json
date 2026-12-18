@@ -10,7 +10,8 @@
     "kittendevv/Invio": "Invio", "ZUGFeRD/mustangproject": "Mustang", "monicahq/monica": "Monica",
     "Asymptote-Labs/agent-beacon": "Agent Beacon",
     "securo-finance/securo": "Securo", "dgunning/edgartools": "EdgarTools", "piratuks/invoice-builder": "Invoice Builder",
-    "dynamiq-ai/dynamiq": "Dynamiq", "rhesis-ai/rhesis": "Rhesis", "hidai25/eval-view": "EvalView"
+    "dynamiq-ai/dynamiq": "Dynamiq", "rhesis-ai/rhesis": "Rhesis", "hidai25/eval-view": "EvalView",
+    "NVIDIA/SkillEvaluator": "NVIDIA SkillEvaluator"
   },
   "merged": {
     "coreyhaines31/marketingskills#1178": "Added a reference on funnel maths: planning back from a target, coverage and conversion.",
@@ -62,6 +63,7 @@
     "hidai25/eval-view#290": "The retry setting did nothing for agents tested over HTTP, so one temporary server error failed the test.",
     "moov-io/ach#2056": "Merging payment files could quietly replace a payment's trace number, depending on which file came first.",
     "freescout-help-desk/freescout#5964": "Searching by name to merge a customer listed the customer you were merging, and picking it failed.",
-    "melgarafael/DeskcommCRM#6573": "Added a test set that checks whether the AI that spots customers trying to manipulate the assistant can tell them from ordinary hard bargaining."
+    "melgarafael/DeskcommCRM#6573": "Added a test set that checks whether the AI that spots customers trying to manipulate the assistant can tell them from ordinary hard bargaining.",
+    "NVIDIA/SkillEvaluator#1157": "When an AI agent was scored with and without a skill on different checks, the score without it came out wrong, once as 1.4 on a 0-to-1 scale."
   }
 }
