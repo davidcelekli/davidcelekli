@@ -43,15 +43,16 @@ Install them in Claude Code:
 
 ### Do the skills help?
 
-On 50 simulated business scenarios, GPT-6.2 Sol wrote one report with the skills and wiki and one without. Both could search the web. A separate run of the same model graded them without knowing which was which.
+On the 100 simulated companies the skills are tested on, Claude Sonnet 5.5 wrote two 90-day plans for each company, one with the skills and wiki and one without. Both could search the web. A separate run of the same model graded each pair without knowing which plan was which.
 
 | | With the skills | Without |
 |:--|--:|--:|
-| Rubric checks passed | 291 of 300 | 229 of 300 |
-| Reports passing all six checks | 42 of 50 | 3 of 50 |
-| Median time per report | 35.6 s | 20.4 s |
+| Rubric checks passed | 493 of 600 | 351 of 600 |
+| Plans passing all six checks | 37 of 100 | 4 of 100 |
+| Judge preferred | 91 of 100 | 9 of 100 |
+| Median time per plan | 79.7 s | 52.0 s |
 
-Without the skills it was slightly better at diagnosis (50 of 50 against 48) and faster. Ratings by human practitioners are still pending. [Method and misses](https://github.com/davidcelekli/davidc-revops/blob/main/bench/HELD-OUT-LIVE-RETRIEVAL.md). The evaluation used [Gradia](https://www.gradiahq.com), by Rudy Celekli, which I collaborate on.
+Without the skills it was better at stating what it didn't know (93 of 100 against 81) and faster. The skills were tuned on these companies, so this is not a held-out test. An earlier held-out run on 50 new scenarios, with GPT-6.2 Sol, passed 291 of 300 checks with the skills and 229 without. Ratings by human practitioners are still pending. [Method and misses](https://github.com/davidcelekli/davidc-revops/blob/main/bench/skills-ab/README.md). The earlier run used [Gradia](https://www.gradiahq.com), by Rudy Celekli, which I collaborate on.
 
 ## Upstream contributions
 
