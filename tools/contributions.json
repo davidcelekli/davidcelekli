@@ -60,6 +60,8 @@
     "rhesis-ai/rhesis#3529": "One accepted case out of one showed as a green 100%. The tile now shows the margin of error and needs more evidence to turn green.",
     "hidai25/eval-view#289": "Test runs that crashed were left out of the pass rate, so 2 passes in 10 runs showed as 100%.",
     "hidai25/eval-view#290": "The retry setting did nothing for agents tested over HTTP, so one temporary server error failed the test.",
-    "moov-io/ach#2056": "Merging payment files could quietly replace a payment's trace number, depending on which file came first."
+    "moov-io/ach#2056": "Merging payment files could quietly replace a payment's trace number, depending on which file came first.",
+    "freescout-help-desk/freescout#5964": "Searching by name to merge a customer listed the customer you were merging, and picking it failed.",
+    "melgarafael/DeskcommCRM#6573": "Added a test set that checks whether the AI that spots customers trying to manipulate the assistant can tell them from ordinary hard bargaining."
   }
 }
