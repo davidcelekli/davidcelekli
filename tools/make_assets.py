@@ -65,9 +65,9 @@ def svg(name, w, h, label, parts):
 
 
 GREEN, CREAM, SOFT, RULE, OCHRE = "#14432b", "#fbfaf7", "#c9d6cc", "#3d6b52", "#e2b54a"
-RESULTS = [("$30M+", "revenue growth driven"), ("14+ years", "in revenue and business operations"),
-           ("Series B to public", "where I've scaled systems"), ("10 to 5 days", "to close the books at $100M+ ARR")]
-HERO = "David M. Celekli. I build the systems underneath revenue. " + "; ".join(f"{a} {b}" for a, b in RESULTS) + "."
+RESULTS = [("18 agent skills", "and an end-to-end audit"), ("270 wiki pages", "with 541 source notes"),
+           ("147 questions", "in an open metrics benchmark"), ("MIT licence", "runs on your own exports")]
+HERO = "David M. Celekli. I build the systems underneath revenue. Open-source tools for revenue operations: " + "; ".join(f"{a} {b}" for a, b in RESULTS) + "."
 
 
 def hero_wide():
@@ -77,7 +77,7 @@ def hero_wide():
     p.append(text(64, 190, "I build the systems", 36, CREAM, "display", 400, track=-0.01)[0])
     p.append(text(64, 234, "underneath revenue.", 36, CREAM, "display", 400, track=-0.01)[0])
     p.append(f'<rect x="64" y="276" width="56" height="4" fill="{OCHRE}"/>')
-    p.append(text(64, 318, "Revenue operations, finance and AI", 21, SOFT)[0])
+    p.append(text(64, 318, "Open-source tools for revenue operations", 21, SOFT)[0])
     p.append(text(64, 348, "San Francisco", 21, SOFT)[0])
     x0, x1 = 700, 1216
     for i, (big, small) in enumerate(RESULTS):
@@ -96,7 +96,7 @@ def hero_small():
     p.append(text(44, 182, "I build the systems", 44, CREAM, "display", 400, track=-0.01)[0])
     p.append(text(44, 234, "underneath revenue.", 44, CREAM, "display", 400, track=-0.01)[0])
     p.append(f'<rect x="44" y="276" width="64" height="5" fill="{OCHRE}"/>')
-    p.append(text(44, 330, "Revenue operations, finance and AI", 30, SOFT)[0])
+    p.append(text(44, 330, "Open-source tools for revenue operations", 30, SOFT)[0])
     for i, (big, small) in enumerate(RESULTS):
         y = 372 + i * 92
         p.append(f'<rect x="44" y="{y}" width="{w - 88}" height="1.5" fill="{RULE}"/>')

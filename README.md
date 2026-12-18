@@ -1,19 +1,11 @@
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/hero-mobile.svg">
-  <img src="./assets/hero.svg" width="100%" alt="David M. Celekli. I build the systems underneath revenue. $30M+ revenue growth driven, 14+ years in revenue and business operations, systems scaled at companies from Series B to public, month-end close cut from 10 to 5 days at $100M+ ARR.">
+  <img src="./assets/hero.svg" width="100%" alt="David M. Celekli. I build the systems underneath revenue. Open-source tools for revenue operations: 18 agent skills and an end-to-end audit, 270 wiki pages with 541 source notes, 147 questions in an open metrics benchmark, MIT licence and runs on your own exports.">
 </picture>
 
 <p align="center"><a href="https://davidcelekli.com"><picture><source media="(max-width: 600px)" srcset="./assets/box-website-mobile.svg"><img src="./assets/box-website.svg" width="20%" alt="Website: davidcelekli.com"></picture></a><a href="https://www.linkedin.com/in/davidmcelekli"><picture><source media="(max-width: 600px)" srcset="./assets/box-linkedin-mobile.svg"><img src="./assets/box-linkedin.svg" width="20%" alt="LinkedIn"></picture></a><a href="https://davidcelekli.com/wiki/"><picture><source media="(max-width: 600px)" srcset="./assets/box-wiki-mobile.svg"><img src="./assets/box-wiki.svg" width="20%" alt="Read the RevOps wiki"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-merged-mobile.svg"><img src="./assets/box-merged.svg" width="20%" alt="Pull requests merged into other people's projects"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-open-mobile.svg"><img src="./assets/box-open.svg" width="20%" alt="Pull requests open in other people's projects"></picture></a></p>
 
-I run revenue and business operations, and I write the software that does it. I've led the growth of companies from Series B to Series D, and scaled revenue systems at later-stage and public tech companies. Wherever I work, I tend to bring the same things:
-
-- **Operations built from the ground up.** I often join early or start the function, then set up the team, systems and operating cadences the company grows on.
-- **One set of numbers.** CRM, contracts, billing and finance data agree, so leadership, sales and finance plan from the same facts.
-- **A faster path from quote to cash.** Pricing, approvals, order forms, billing and the month-end close take less time and fewer manual steps.
-- **Plans people can trust.** Forecasts, territories, capacity models and customer health scores rest on how the business really performs.
-- **Less manual work.** I build the tools and AI workflows myself, so teams can grow revenue without adding headcount at the same pace.
-
-In the open I do two things: publish the RevOps tools I'd want on day one of a new job, and fix the wrong numbers I find in other people's finance, CRM and analytics software.
+I work in revenue operations, and I write open-source software for it. Here I do two things: publish the RevOps tools I'd want on day one of a new job, and fix the wrong numbers I find in other people's finance, CRM and analytics software. My career and results are on [davidcelekli.com](https://davidcelekli.com).
 
 ## What I build in the open
 
@@ -234,21 +226,6 @@ Without the skills it was slightly better at diagnosis (50 of 50 against 48) and
 
 [**See every merged pull request**](https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests) · [**See what's open**](https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests)
 
-## Where I learned it
-
-| When | Where | One result |
-|:--|:--|:--|
-| 2026–now | **Firecrawl**, Founding Lead, Deployment Operations | SOC 2 readiness from 30% to 95% in two months |
-| 2024–26 | **People Data Labs**, Head of Revenue Operations | CPQ live in one quarter, saving about 8 hours per user each month |
-| 2019–24 | **Ease**, Founding Business Operations Manager, then Head of BI and Analytics | Built the systems under a $30M ARR increase, from 60 to 250 people |
-| 2018–19 | **Workday**, Senior Analyst, Global Sales Reporting | Dashboards used by 150+ sales and operations people |
-| 2018 | **ScienceLogic**, Business Analyst, Global Sales Operations | 95% forecast accuracy across three territories |
-| 2012–18 | **comScore**, Financial Analyst, then Senior Analyst, Revenue Operations | Month-end close from 15 days to 5 |
-
-M.A. in International Economics and Finance, Brandeis. B.S. in Financial Mathematics, Istanbul Bilgi University.
-
-**What I work with:** Salesforce, CPQ and Apex · SQL and ETL · Python and TypeScript · LLM APIs, agents, MCP and RAG · Tableau and Metabase
-
 ## Get in touch
 
-If your forecast, quotes, contracts and invoices don't agree with each other, I'd like to hear about it. Write to me through [davidcelekli.com](https://davidcelekli.com) or on [LinkedIn](https://www.linkedin.com/in/davidmcelekli).
+Found a wrong number in one of these tools, or want a skill for something they don't cover? [Open an issue](https://github.com/davidcelekli/davidc-revops/issues) or a pull request. For anything else, write to me through [davidcelekli.com](https://davidcelekli.com) or on [LinkedIn](https://www.linkedin.com/in/davidmcelekli).
