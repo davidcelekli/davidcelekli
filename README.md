@@ -43,15 +43,17 @@ Install them in Claude Code:
 
 ### Do the skills help?
 
-On the 100 simulated companies the skills are tested on, Claude Sonnet 5.5 wrote two 90-day plans for each company, one with the skills and wiki and one without. Both could search the web. A separate run of the same model graded each pair without knowing which plan was which.
+Claude Sonnet 5.5 wrote two 90-day plans for each of 100 simulated business scenarios, one with the skills and wiki and one without. Both could search the web. A separate run of the same model graded each pair without knowing which plan was which, then graded them again with the order swapped.
 
 | | With the skills | Without |
 |:--|--:|--:|
-| Rubric checks passed | 556 of 600 | 312 of 600 |
-| Plans passing all six checks | 63 of 100 | 0 of 100 |
+| Rubric checks passed | 566 of 600 | 282 of 600 |
+| Plans passing all six checks | 79 of 100 | 0 of 100 |
 | Judge preferred | 98 of 100 | 2 of 100 |
+| States what it doesn't know | 93 of 100 | 88 of 100 |
+| Median time per plan | 37 s | 19 s |
 
-These numbers are after one round of fixes. The first run (493 of 600, 37 of 100 passing all six) showed five gaps in how the skills guide a plan written from interviews. The rules were written from half the companies. On the other half, plans passing all six checks rose from 23 to 30 of 50. Without the skills the model is still better at stating what it doesn't know. Because the skills were tuned on these companies, this is not a held-out test. An earlier held-out run on 50 new scenarios, with GPT-6.2 Sol, passed 291 of 300 checks with the skills and 229 without. Ratings by human practitioners are still pending. [Method and misses](https://github.com/davidcelekli/davidc-revops/blob/main/bench/skills-ab/README.md). The earlier run used [Gradia](https://www.gradiahq.com), by Rudy Celekli, which I collaborate on.
+These are the second round. The first run passed 493 of 600 checks and 37 of 100 plans passed all six; without the skills the model was then better at stating what it didn't know (93 against 81), because the skills led plans to quote outside figures as facts. Two rounds of fixes to the plan-writing rules followed. The skill was then frozen and tested on 100 new scenarios built from the same library of interview notes, so they are not fully unseen. Rerunning the first 100 on the frozen skill gave 580 of 600 checks and 84 plans passing all six, with no check worse than before. The judge agreed with its own swapped regrade on 92.6% of checks. An earlier held-out run on 50 new scenarios, with GPT-6.2 Sol, passed 291 of 300 checks with the skills and 229 without. Ratings by human practitioners are still pending. [Every round, rubric, dataset and verdict](https://github.com/davidcelekli/davidc-revops/blob/main/bench/skills-ab/README.md). Dataset checks and judge statistics use [Gradia](https://www.gradiahq.com), by Rudy Celekli, which I collaborate on.
 
 ## Upstream contributions
 
