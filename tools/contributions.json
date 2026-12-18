@@ -13,7 +13,8 @@
     "dynamiq-ai/dynamiq": "Dynamiq", "rhesis-ai/rhesis": "Rhesis", "hidai25/eval-view": "EvalView",
     "NVIDIA/SkillEvaluator": "NVIDIA SkillEvaluator",
     "pdovhomilja/nextcrm-app": "NextCRM",
-    "MigoXLab/dingo": "Dingo"
+    "MigoXLab/dingo": "Dingo",
+    "ifixai-ai/iFixAi": "iFixAi"
   },
   "merged": {
     "coreyhaines31/marketingskills#1178": "Added a reference on funnel maths: planning back from a target, coverage and conversion.",
@@ -70,6 +71,10 @@
     "melgarafael/DeskcommCRM#6588": "Extended that test set beyond retail, with clinic and real-estate conversations that use the same trigger words as an attack.",
     "pdovhomilja/nextcrm-app#620": "Nothing ever marked unpaid invoices as overdue. A daily job now does, so reminders and revenue totals can rely on it.",
     "MigoXLab/dingo#563": "The judge that grades agent runs passed results on scores it should have rejected, such as \"NaN\" or 85 out of 10. It now flags those scores as errors.",
-    "piratuks/invoice-builder#396": "Unmarking a partly paid invoice as paid left it showing as paid. It now goes back to partly paid, with the balance still due."
+    "piratuks/invoice-builder#396": "Unmarking a partly paid invoice as paid left it showing as paid. It now goes back to partly paid, with the balance still due.",
+    "ifixai-ai/iFixAi#472": "Reports now show how far the AI judges on a panel agreed, so a split grade no longer looks like a unanimous one.",
+    "comet-ml/opik#10537": "A perfect 10/10 answer could fail the scoring check because of a float rounding error, about 1 time in 100. It now passes.",
+    "FinancePy-Org/FinancePy#572": "Fixed the time-decay figure (theta) from one option pricing model. It could be off by a factor of four, or even have the wrong sign.",
+    "FinancePy-Org/FinancePy#574": "That same pricing model ignored the requested step count, so asking for more steps never made the price more accurate. Now it does."
   }
 }
