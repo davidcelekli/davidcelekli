@@ -15,7 +15,8 @@
     "pdovhomilja/nextcrm-app": "NextCRM",
     "MigoXLab/dingo": "Dingo",
     "ifixai-ai/iFixAi": "iFixAi",
-    "laravel/cashier-stripe": "Laravel Cashier", "DRYTRIX/TimeTracker": "TimeTracker", "OfinTech/ofinTech-Desk": "ofinTech Desk"
+    "laravel/cashier-stripe": "Laravel Cashier", "DRYTRIX/TimeTracker": "TimeTracker", "OfinTech/ofinTech-Desk": "ofinTech Desk",
+    "ever-co/gauzy": "Ever Gauzy"
   },
   "merged": {
     "coreyhaines31/marketingskills#1178": "Added a reference on funnel maths: planning back from a target, coverage and conversion.",
@@ -93,6 +94,7 @@
     "moov-io/ach#2058": "The command-line tool can now write a reversal of a payment file, which only the API and web app could do before.",
     "melgarafael/DeskcommCRM#6628": "The margin note now gives the reason each item is left out, such as no cost on file, a price still to be set or a different currency. Before, it always said the cost was missing.",
     "OfinTech/ofinTech-Desk#174": "A test meant to stop one workspace from reading another's saved memories had quietly stopped checking them, while still reporting a pass. It checks them again.",
-    "pdovhomilja/nextcrm-app#639": "A payment reminder that timed out could be sent twice, a day apart. It's now retried within minutes in a way that can't send it twice."
+    "pdovhomilja/nextcrm-app#639": "A payment reminder that timed out could be sent twice, a day apart. It's now retried within minutes in a way that can't send it twice.",
+    "ever-co/gauzy#12450": "A client could have only one deal, so a renewal, repeat order or upsell for an existing customer couldn't be entered. Clients can now have as many deals as they need."
   }
 }
