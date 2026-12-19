@@ -98,6 +98,7 @@
     "ever-co/gauzy#12450": "A client could have only one deal, so a renewal, repeat order or upsell for an existing customer couldn't be entered. Clients can now have as many deals as they need.",
     "moov-io/ach#2085": "Reversing a file of bill payments (CIE credits) produced a file the library itself then rejected. The payment rules allow those reversals, so the library now accepts them.",
     "melgarafael/DeskcommCRM#6640": "Added a fixed test set for the AI that suggests a conversation's sales stage. Its accuracy no longer depends on grading by a second model.",
-    "melgarafael/DeskcommCRM#6643": "The stage-suggesting AI's reply was misread: \"lost, not won\" was recorded as won. The first stage in the reply now counts, and a negated one is skipped."
+    "melgarafael/DeskcommCRM#6643": "The stage-suggesting AI's reply was misread: \"lost, not won\" was recorded as won. The first stage in the reply now counts, and a negated one is skipped.",
+    "NVIDIA/SkillEvaluator#1158": "The script checker counted each `elif` as one more level of nesting, so flat if/elif chains were flagged as \"deeply nested\". It flagged 16 false warnings on my RevOps skills, and none now."
   }
 }
