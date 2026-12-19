@@ -58,7 +58,7 @@ These are the second round. The first run passed 493 of 600 checks and 37 of 100
 ## Upstream contributions
 
 <!-- contributions:start -->
-**77 pull requests merged across 39 projects, and 207 open across 126 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 19, 2026.</sub>
+**78 pull requests merged across 39 projects, and 206 open across 125 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 19, 2026.</sub>
 
 ### Merged, by project stars
 
@@ -98,7 +98,7 @@ These are the second round. The first run passed 493 of 600 checks and 37 of 100
 | **[Dingo](https://github.com/MigoXLab/dingo)** | 772 | The judge that grades agent runs passed results on scores it should have rejected, such as "NaN" or 85 out of 10. It now flags those scores as errors. [#563](https://github.com/MigoXLab/dingo/pull/563) |
 | **[NextCRM](https://github.com/pdovhomilja/nextcrm-app)** | 758 | A payment reminder that timed out could be sent twice, a day apart. It's now retried within minutes in a way that can't send it twice. [#639](https://github.com/pdovhomilja/nextcrm-app/pull/639)<br>The invoice list now marks a row as overdue only when the daily overdue job would. Credit notes and invoices with nothing left to pay no longer show in red. [#636](https://github.com/pdovhomilja/nextcrm-app/pull/636)<br>Added payment reminder emails for overdue invoices, on a schedule the admin sets. They're off by default. [#635](https://github.com/pdovhomilja/nextcrm-app/pull/635)<br>Nothing ever marked unpaid invoices as overdue. A daily job now does, so reminders and revenue totals can rely on it. [#620](https://github.com/pdovhomilja/nextcrm-app/pull/620) |
 | **[TimeTracker](https://github.com/DRYTRIX/TimeTracker)** | 658 | The AI forecast now reads a risk the model writes as a single line of text, instead of splitting it into one risk per letter. [#1088](https://github.com/DRYTRIX/TimeTracker/pull/1088)<br>Quotes past their end date now expire and the customer gets the email that says so. The acceptance rate no longer goes above 100%. [#1087](https://github.com/DRYTRIX/TimeTracker/pull/1087) |
-| **[Moov ACH](https://github.com/moov-io/ach)** | 577 | The command-line tool can now write a reversal of a payment file, which only the API and web app could do before. [#2058](https://github.com/moov-io/ach/pull/2058)<br>Added tests that check a payment file's control totals against sums worked out by hand. [#2057](https://github.com/moov-io/ach/pull/2057)<br>Merging payment files could quietly replace a payment's trace number, depending on which file came first. [#2056](https://github.com/moov-io/ach/pull/2056) |
+| **[Moov ACH](https://github.com/moov-io/ach)** | 577 | fix: let CIE batches validate after a reversal [#2085](https://github.com/moov-io/ach/pull/2085)<br>The command-line tool can now write a reversal of a payment file, which only the API and web app could do before. [#2058](https://github.com/moov-io/ach/pull/2058)<br>Added tests that check a payment file's control totals against sums worked out by hand. [#2057](https://github.com/moov-io/ach/pull/2057)<br>Merging payment files could quietly replace a payment's trace number, depending on which file came first. [#2056](https://github.com/moov-io/ach/pull/2056) |
 | **[Mustang](https://github.com/ZUGFeRD/mustangproject)** | 526 | A discount on part of an invoice was exported as if it covered the whole amount. [#1386](https://github.com/ZUGFeRD/mustangproject/pull/1386) |
 | **[Rhesis](https://github.com/rhesis-ai/rhesis)** | 410 | Custom metrics that grade with a category (such as "polite") always came out as a Fail. They now pass when they should. [#3554](https://github.com/rhesis-ai/rhesis/pull/3554)<br>One accepted case out of one showed as a green 100%. The tile now shows the margin of error and needs more evidence to turn green. [#3529](https://github.com/rhesis-ai/rhesis/pull/3529) |
 | **[EvalView](https://github.com/hidai25/eval-view)** | 145 | The retry setting did nothing for agents tested over HTTP, so one temporary server error failed the test. [#290](https://github.com/hidai25/eval-view/pull/290)<br>Test runs that crashed were left out of the pass rate, so 2 passes in 10 runs showed as 100%. [#289](https://github.com/hidai25/eval-view/pull/289) |
@@ -120,7 +120,7 @@ These are the second round. The first run passed 493 of 600 checks and 37 of 100
 | [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) | 36.2k | [2](https://github.com/AgriciDaniel/claude-seo/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 
 <details>
-<summary><strong>The other 116 projects</strong></summary>
+<summary><strong>The other 115 projects</strong></summary>
 
 | Project | Stars | Open |
 |:--|--:|--:|
@@ -217,7 +217,6 @@ These are the second round. The first run passed 493 of 600 checks and 37 of 100
 | [DjangoCRM/django-crm](https://github.com/DjangoCRM/django-crm) | 665 | [2](https://github.com/DjangoCRM/django-crm/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [DRYTRIX/TimeTracker](https://github.com/DRYTRIX/TimeTracker) | 658 | [1](https://github.com/DRYTRIX/TimeTracker/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [blnkfinance/blnk](https://github.com/blnkfinance/blnk) | 630 | [2](https://github.com/blnkfinance/blnk/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
-| [moov-io/ach](https://github.com/moov-io/ach) | 577 | [1](https://github.com/moov-io/ach/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [elementary-data/dbt-data-reliability](https://github.com/elementary-data/dbt-data-reliability) | 530 | [2](https://github.com/elementary-data/dbt-data-reliability/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [ZUGFeRD/mustangproject](https://github.com/ZUGFeRD/mustangproject) | 526 | [1](https://github.com/ZUGFeRD/mustangproject/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [boringdata/boring-semantic-layer](https://github.com/boringdata/boring-semantic-layer) | 498 | [1](https://github.com/boringdata/boring-semantic-layer/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
