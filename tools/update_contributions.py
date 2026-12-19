@@ -9,6 +9,7 @@ On any doubt about the data it stops and leaves README.md as it was. Standard li
 import datetime
 import json
 import os
+import re
 import sys
 import urllib.request
 from pathlib import Path
@@ -124,6 +125,15 @@ def replace(text, markers, new):
     return f"{text.split(start)[0]}{start}\n{new}\n{end}{text.split(end)[1]}"
 
 
+def stamp_boxes(text, counts):
+    """Put each count in its box's image address, so a new count is a new address and no browser shows a cached old one."""
+    for box, n in counts.items():
+        text, found = re.subn(rf"\./assets/box-{box}(-mobile)?\.svg(\?v=\d+)?", rf"./assets/box-{box}\g<1>.svg?v={n}", text)
+        if found != 2:
+            sys.exit(f"README.md should show the {box} box twice (wide and narrow), found {found}")
+    return text
+
+
 def draw_counts(counts):
     """Write the merged and open boxes. Shapes come from make_assets.py; only the number changes here."""
     data = json.loads((ROOT / "tools" / "count_boxes.json").read_text())
@@ -146,7 +156,8 @@ def main():
         sys.exit(f"only {len(merged)} merged and {len(opened)} open found; README.md left as it was")
     today = datetime.datetime.now(datetime.timezone.utc).date()
     text = replace(README.read_text(), (START, END), section(merged, opened, notes, today))
-    README.write_text(replace(text, GLANCE, glance(merged, opened, notes, today)))
+    text = replace(text, GLANCE, glance(merged, opened, notes, today))
+    README.write_text(stamp_boxes(text, {"merged": len(merged), "open": len(opened)}))
     draw_counts({"merged": len(merged), "open": len(opened)})
     for pr in merged:
         key = f"{pr['repository']['nameWithOwner']}#{pr['number']}"
