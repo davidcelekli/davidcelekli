@@ -1,4 +1,4 @@
-"""Rewrite the contributions section of README.md, and the two count boxes under the hero, from GitHub's own data.
+"""Rewrite the contributions section and the numbers table of README.md, and the two count boxes under the hero, from GitHub's own data.
 
 GITHUB_TOKEN=... python3 tools/update_contributions.py
 
@@ -20,6 +20,7 @@ TOP_OPEN = 10
 ROOT = Path(__file__).resolve().parent.parent
 README = ROOT / "README.md"
 START, END = "<!-- contributions:start -->", "<!-- contributions:end -->"
+GLANCE = ("<!-- glance:start -->", "<!-- glance:end -->")
 QUERY = """query($q: String!, $after: String) { search(query: $q, type: ISSUE, first: 100, after: $after) {
   issueCount pageInfo { hasNextPage endCursor }
   nodes { ... on PullRequest { number title url repository { nameWithOwner stargazerCount isPrivate owner { login } } } } } }"""
@@ -102,6 +103,27 @@ def section(merged, opened, notes, today):
     return "\n".join(out)
 
 
+def glance(merged, opened, notes, today):
+    """The numbers table near the top. Stars are counted once per project; they are the projects' reach, not mine."""
+    m, o = by_project(merged), by_project(opened)
+    reach = {r["nameWithOwner"]: r["stargazerCount"] for r, _ in m + o}
+    rows = [("Years in revenue operations", notes["years"].replace(" years", "")),
+            ("Merged pull requests", f"{len(merged):,} across {count(len(m), 'project')}"),
+            ("Open pull requests", f"{len(opened):,} across {count(len(o), 'project')}"),
+            ("Stars of projects I've merged into", f"{sum(r['stargazerCount'] for r, _ in m):,}"),
+            ("Stars of all projects I've contributed to", f"{sum(reach.values()):,} across {count(len(reach), 'project')}")]
+    return "\n".join(["| Measure | Value |", "|:--|--:|", *(f"| {a} | {b} |" for a, b in rows), "",
+                      f"<sub>From GitHub's public API, updated daily, last on {today:%B} {today.day}, {today.year}. "
+                      "Stars show each project's reach, not personal credit; a project is counted once.</sub>"])
+
+
+def replace(text, markers, new):
+    start, end = markers
+    if text.count(start) != 1 or text.count(end) != 1 or text.index(start) > text.index(end):
+        sys.exit(f"README.md needs one {start} and one {end}, in that order")
+    return f"{text.split(start)[0]}{start}\n{new}\n{end}{text.split(end)[1]}"
+
+
 def draw_counts(counts):
     """Write the merged and open boxes. Shapes come from make_assets.py; only the number changes here."""
     data = json.loads((ROOT / "tools" / "count_boxes.json").read_text())
@@ -122,11 +144,9 @@ def main():
     merged, opened = pull_requests("merged"), pull_requests("open")
     if len(merged) < 0.8 * len(notes["merged"]) or not opened:
         sys.exit(f"only {len(merged)} merged and {len(opened)} open found; README.md left as it was")
-    text = README.read_text()
-    if text.count(START) != 1 or text.count(END) != 1 or text.index(START) > text.index(END):
-        sys.exit("README.md needs one start marker and one end marker, in that order")
-    new = section(merged, opened, notes, datetime.datetime.now(datetime.timezone.utc).date())
-    README.write_text(f"{text.split(START)[0]}{START}\n{new}\n{END}{text.split(END)[1]}")
+    today = datetime.datetime.now(datetime.timezone.utc).date()
+    text = replace(README.read_text(), (START, END), section(merged, opened, notes, today))
+    README.write_text(replace(text, GLANCE, glance(merged, opened, notes, today)))
     draw_counts({"merged": len(merged), "open": len(opened)})
     for pr in merged:
         key = f"{pr['repository']['nameWithOwner']}#{pr['number']}"

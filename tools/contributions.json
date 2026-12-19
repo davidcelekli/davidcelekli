@@ -1,4 +1,5 @@
 {
+  "years": "14+ years",
   "names": {
     "coreyhaines31/marketingskills": "Marketing Skills", "umami-software/umami": "Umami", "actualbudget/actual": "Actual Budget",
     "comet-ml/opik": "Opik", "cube-js/cube": "Cube", "we-promise/sure": "Sure", "invoiceninja/invoiceninja": "Invoice Ninja",
@@ -17,7 +18,8 @@
     "ifixai-ai/iFixAi": "iFixAi",
     "laravel/cashier-stripe": "Laravel Cashier", "DRYTRIX/TimeTracker": "TimeTracker", "OfinTech/ofinTech-Desk": "ofinTech Desk",
     "ever-co/gauzy": "Ever Gauzy",
-    "portfolio-performance/portfolio": "Portfolio Performance"
+    "portfolio-performance/portfolio": "Portfolio Performance",
+    "opensourcepos/opensourcepos": "Open Source Point of Sale"
   },
   "merged": {
     "coreyhaines31/marketingskills#1178": "Added a reference on funnel maths: planning back from a target, coverage and conversion.",
@@ -103,6 +105,12 @@
     "NVIDIA/SkillEvaluator#1158": "The script checker counted each `elif` as one more level of nesting, so flat if/elif chains were flagged as \"deeply nested\". It flagged 16 false warnings on my RevOps skills, and none now.",
     "NVIDIA/SkillEvaluator#1159": "Reports rounded a score onto the threshold it had missed, such as \"Scored 0.40, FAIL, below the 0.40 threshold\" for 0.3958. They now add the decimals needed to show which side it falls on.",
     "MigoXLab/dingo#565": "The query-difficulty score copied the AI judge's own sum, even when its arithmetic was wrong. It's now worked out from the judge's three ratings using the published formula.",
-    "portfolio-performance/portfolio#6501": "When a holding was split across categories, a number overflow made the split figures wrong: a 30,000 EUR gain showed as 2,329.88. The math now uses a wider number type."
+    "portfolio-performance/portfolio#6501": "When a holding was split across categories, a number overflow made the split figures wrong: a 30,000 EUR gain showed as 2,329.88. The math now uses a wider number type.",
+    "pdovhomilja/nextcrm-app#643": "Payment reminders went to the account's general email, even when the invoice had been sent to another address such as accounts payable. They now go where the invoice went.",
+    "DRYTRIX/TimeTracker#1094": "The deal forecast added dollars, euros and pounds into one number with no currency. Each currency now has its own total.",
+    "opensourcepos/opensourcepos#4928": "The discounts report ignored quantity: $2 off each of 3 items showed as $2, not $6. It now matches the receipts it summarises.",
+    "MigoXLab/dingo#564": "When the AI judge failed to answer, the record still counted as a pass in the summary score. Those records are now left out of the score.",
+    "freescout-help-desk/freescout#5965": "Searching by name to change a conversation's customer still offered the customer it already had. That person is now left out of the results.",
+    "portfolio-performance/portfolio#6503": "Added tests that run a small two-year portfolio through the performance calculations and compare each result with a value worked out by hand."
   }
 }
