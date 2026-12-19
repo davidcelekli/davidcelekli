@@ -58,7 +58,7 @@ These are the second round. The first run passed 493 of 600 checks and 37 of 100
 ## Upstream contributions
 
 <!-- contributions:start -->
-**78 pull requests merged across 39 projects, and 209 open across 128 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 19, 2026.</sub>
+**79 pull requests merged across 39 projects, and 214 open across 131 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 19, 2026.</sub>
 
 ### Merged, by project stars
 
@@ -80,7 +80,7 @@ These are the second round. The first run passed 493 of 600 checks and 37 of 100
 | **[Ever Gauzy](https://github.com/ever-co/gauzy)** | 9.0k | A client could have only one deal, so a renewal, repeat order or upsell for an existing customer couldn't be entered. Clients can now have as many deals as they need. [#12450](https://github.com/ever-co/gauzy/pull/12450) |
 | **[Dolibarr](https://github.com/Dolibarr/dolibarr)** | 8.0k | Copying a proposal with updated prices kept the old price on lines entered with tax included. [#44567](https://github.com/Dolibarr/dolibarr/pull/44567)<br>Copying a proposal with updated prices turned a customer price of 1,500 into 1. [#44566](https://github.com/Dolibarr/dolibarr/pull/44566)<br>Splitting a discount in two saved 0 as both parts' amounts in the foreign currency. [#44555](https://github.com/Dolibarr/dolibarr/pull/44555)<br>A rounding setting added VAT back onto totals that shouldn't include it. [#44269](https://github.com/Dolibarr/dolibarr/pull/44269) |
 | **[Countly](https://github.com/Countly/countly-server)** | 5.9k | A metric that drops to zero now shows a fall of 100%, instead of an infinite change on dashboards and emailed reports. [#8368](https://github.com/Countly/countly-server/pull/8368)<br>Date ranges in Australia and New Zealand were an hour off when they began or ended on a clock-change day. [#8349](https://github.com/Countly/countly-server/pull/8349) |
-| **[DeskcommCRM](https://github.com/melgarafael/DeskcommCRM)** | 5.8k | The margin note now gives the reason each item is left out, such as no cost on file, a price still to be set or a different currency. Before, it always said the cost was missing. [#6628](https://github.com/melgarafael/DeskcommCRM/pull/6628)<br>Managers now see a proposal's gross margin while they build it. Items with no known cost are left out and flagged, never counted as free. [#6597](https://github.com/melgarafael/DeskcommCRM/pull/6597)<br>Extended that test set beyond retail, with clinic and real-estate conversations that use the same trigger words as an attack. [#6588](https://github.com/melgarafael/DeskcommCRM/pull/6588)<br>Added a test set that checks whether the AI that spots customers trying to manipulate the assistant can tell them from ordinary hard bargaining. [#6573](https://github.com/melgarafael/DeskcommCRM/pull/6573)<br>The forecast now shows how much of it comes from open deals whose close date has already passed. [#6471](https://github.com/melgarafael/DeskcommCRM/pull/6471)<br>The test for swapping the AI model that checks promises to customers now covers promises backed by company policy. [#6469](https://github.com/melgarafael/DeskcommCRM/pull/6469)<br>The count of recurring deals covered only the first currency. It now covers all of them. [#6360](https://github.com/melgarafael/DeskcommCRM/pull/6360) |
+| **[DeskcommCRM](https://github.com/melgarafael/DeskcommCRM)** | 5.8k | test(ia): golden set do classificador de estágio do funil [#6640](https://github.com/melgarafael/DeskcommCRM/pull/6640)<br>The margin note now gives the reason each item is left out, such as no cost on file, a price still to be set or a different currency. Before, it always said the cost was missing. [#6628](https://github.com/melgarafael/DeskcommCRM/pull/6628)<br>Managers now see a proposal's gross margin while they build it. Items with no known cost are left out and flagged, never counted as free. [#6597](https://github.com/melgarafael/DeskcommCRM/pull/6597)<br>Extended that test set beyond retail, with clinic and real-estate conversations that use the same trigger words as an attack. [#6588](https://github.com/melgarafael/DeskcommCRM/pull/6588)<br>Added a test set that checks whether the AI that spots customers trying to manipulate the assistant can tell them from ordinary hard bargaining. [#6573](https://github.com/melgarafael/DeskcommCRM/pull/6573)<br>The forecast now shows how much of it comes from open deals whose close date has already passed. [#6471](https://github.com/melgarafael/DeskcommCRM/pull/6471)<br>The test for swapping the AI model that checks promises to customers now covers promises backed by company policy. [#6469](https://github.com/melgarafael/DeskcommCRM/pull/6469)<br>The count of recurring deals covered only the first currency. It now covers all of them. [#6360](https://github.com/melgarafael/DeskcommCRM/pull/6360) |
 | **[NVIDIA SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator)** | 5.0k | When an AI agent was scored with and without a skill on different checks, the score without it came out wrong, once as 1.4 on a 0-to-1 scale. [#1157](https://github.com/NVIDIA/SkillEvaluator/pull/1157) |
 | **[Securo](https://github.com/securo-finance/securo)** | 4.9k | Bank files that mark money in and out as "Crédito" and "Débito" could import all spending as income. [#2514](https://github.com/securo-finance/securo/pull/2514) |
 | **[FreeScout](https://github.com/freescout-help-desk/freescout)** | 4.7k | Searching by name to merge a customer listed the customer you were merging, and picking it failed. [#5964](https://github.com/freescout-help-desk/freescout/pull/5964)<br>Conversations a customer was only copied on were missing from their profile. They now have a Cc tab. [#5951](https://github.com/freescout-help-desk/freescout/pull/5951) |
@@ -120,7 +120,7 @@ These are the second round. The first run passed 493 of 600 checks and 37 of 100
 | [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) | 36.2k | [2](https://github.com/AgriciDaniel/claude-seo/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 
 <details>
-<summary><strong>The other 118 projects</strong></summary>
+<summary><strong>The other 121 projects</strong></summary>
 
 | Project | Stars | Open |
 |:--|--:|--:|
@@ -143,7 +143,7 @@ These are the second round. The first run passed 493 of 600 checks and 37 of 100
 | [vibrantlabsai/ragas](https://github.com/vibrantlabsai/ragas) | 16.6k | [1](https://github.com/vibrantlabsai/ragas/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [rybbit-io/rybbit](https://github.com/rybbit-io/rybbit) | 13.5k | [4](https://github.com/rybbit-io/rybbit/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [openreplay/openreplay](https://github.com/openreplay/openreplay) | 13.3k | [2](https://github.com/openreplay/openreplay/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
-| [mautic/mautic](https://github.com/mautic/mautic) | 11.3k | [1](https://github.com/mautic/mautic/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
+| [mautic/mautic](https://github.com/mautic/mautic) | 11.3k | [2](https://github.com/mautic/mautic/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [invoiceninja/invoiceninja](https://github.com/invoiceninja/invoiceninja) | 10.8k | [2](https://github.com/invoiceninja/invoiceninja/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [akaunting/akaunting](https://github.com/akaunting/akaunting) | 10.4k | [1](https://github.com/akaunting/akaunting/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [wealthfolio/wealthfolio](https://github.com/wealthfolio/wealthfolio) | 10.0k | [2](https://github.com/wealthfolio/wealthfolio/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
@@ -188,6 +188,7 @@ These are the second round. The first run passed 493 of 600 checks and 37 of 100
 | [skfolio/skfolio](https://github.com/skfolio/skfolio) | 2.8k | [2](https://github.com/skfolio/skfolio/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [sierra-research/tau2-bench](https://github.com/sierra-research/tau2-bench) | 2.6k | [2](https://github.com/sierra-research/tau2-bench/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [beancount/fava](https://github.com/beancount/fava) | 2.6k | [3](https://github.com/beancount/fava/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
+| [pretix/pretix](https://github.com/pretix/pretix) | 2.6k | [1](https://github.com/pretix/pretix/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [sqlpage/SQLPage](https://github.com/sqlpage/SQLPage) | 2.6k | [1](https://github.com/sqlpage/SQLPage/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [laravel/cashier-stripe](https://github.com/laravel/cashier-stripe) | 2.5k | [1](https://github.com/laravel/cashier-stripe/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [openmeterio/openmeter](https://github.com/openmeterio/openmeter) | 2.5k | [3](https://github.com/openmeterio/openmeter/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
@@ -216,16 +217,17 @@ These are the second round. The first run passed 493 of 600 checks and 37 of 100
 | [MigoXLab/dingo](https://github.com/MigoXLab/dingo) | 772 | [2](https://github.com/MigoXLab/dingo/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [pdovhomilja/nextcrm-app](https://github.com/pdovhomilja/nextcrm-app) | 758 | [1](https://github.com/pdovhomilja/nextcrm-app/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [0din-ai/ai-scanner](https://github.com/0din-ai/ai-scanner) | 690 | [1](https://github.com/0din-ai/ai-scanner/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
-| [DjangoCRM/django-crm](https://github.com/DjangoCRM/django-crm) | 665 | [2](https://github.com/DjangoCRM/django-crm/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
+| [DjangoCRM/django-crm](https://github.com/DjangoCRM/django-crm) | 666 | [2](https://github.com/DjangoCRM/django-crm/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [DRYTRIX/TimeTracker](https://github.com/DRYTRIX/TimeTracker) | 658 | [1](https://github.com/DRYTRIX/TimeTracker/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [blnkfinance/blnk](https://github.com/blnkfinance/blnk) | 630 | [2](https://github.com/blnkfinance/blnk/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [elementary-data/dbt-data-reliability](https://github.com/elementary-data/dbt-data-reliability) | 530 | [2](https://github.com/elementary-data/dbt-data-reliability/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [ZUGFeRD/mustangproject](https://github.com/ZUGFeRD/mustangproject) | 526 | [1](https://github.com/ZUGFeRD/mustangproject/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
-| [boringdata/boring-semantic-layer](https://github.com/boringdata/boring-semantic-layer) | 498 | [1](https://github.com/boringdata/boring-semantic-layer/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
+| [boringdata/boring-semantic-layer](https://github.com/boringdata/boring-semantic-layer) | 499 | [1](https://github.com/boringdata/boring-semantic-layer/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [eval-sys/mcpmark](https://github.com/eval-sys/mcpmark) | 479 | [1](https://github.com/eval-sys/mcpmark/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [venturedrake/laravel-crm](https://github.com/venturedrake/laravel-crm) | 478 | [1](https://github.com/venturedrake/laravel-crm/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [getlago/lago-api](https://github.com/getlago/lago-api) | 448 | [2](https://github.com/getlago/lago-api/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [rhesis-ai/rhesis](https://github.com/rhesis-ai/rhesis) | 410 | [1](https://github.com/rhesis-ai/rhesis/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
+| [strands-agents/evals](https://github.com/strands-agents/evals) | 286 | [1](https://github.com/strands-agents/evals/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [langfuse/langfuse-docs](https://github.com/langfuse/langfuse-docs) | 268 | [1](https://github.com/langfuse/langfuse-docs/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [sendbird/cc-plugin-codex](https://github.com/sendbird/cc-plugin-codex) | 244 | [1](https://github.com/sendbird/cc-plugin-codex/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [accordproject/concerto](https://github.com/accordproject/concerto) | 228 | [1](https://github.com/accordproject/concerto/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
@@ -242,6 +244,7 @@ These are the second round. The first run passed 493 of 600 checks and 37 of 100
 | [every-app/open-analytics](https://github.com/every-app/open-analytics) | 57 | [1](https://github.com/every-app/open-analytics/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [fivetran/dbt_salesforce](https://github.com/fivetran/dbt_salesforce) | 55 | [1](https://github.com/fivetran/dbt_salesforce/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [fivetran/dbt_zuora](https://github.com/fivetran/dbt_zuora) | 3 | [1](https://github.com/fivetran/dbt_zuora/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
+| [DefaultHQ/revopsskills](https://github.com/DefaultHQ/revopsskills) | 1 | [2](https://github.com/DefaultHQ/revopsskills/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 
 </details>
 <!-- contributions:end -->
