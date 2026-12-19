@@ -19,7 +19,10 @@
     "laravel/cashier-stripe": "Laravel Cashier", "DRYTRIX/TimeTracker": "TimeTracker", "OfinTech/ofinTech-Desk": "ofinTech Desk",
     "ever-co/gauzy": "Ever Gauzy",
     "portfolio-performance/portfolio": "Portfolio Performance",
-    "opensourcepos/opensourcepos": "Open Source Point of Sale"
+    "opensourcepos/opensourcepos": "Open Source Point of Sale",
+    "datacontract/datacontract-cli": "Data Contract CLI",
+    "maks-sh/scikit-uplift": "scikit-uplift",
+    "pigontech/inkvoice": "Inkvoice"
   },
   "merged": {
     "coreyhaines31/marketingskills#1178": "Added a reference on funnel maths: planning back from a target, coverage and conversion.",
@@ -111,6 +114,13 @@
     "opensourcepos/opensourcepos#4928": "The discounts report ignored quantity: $2 off each of 3 items showed as $2, not $6. It now matches the receipts it summarises.",
     "MigoXLab/dingo#564": "When the AI judge failed to answer, the record still counted as a pass in the summary score. Those records are now left out of the score.",
     "freescout-help-desk/freescout#5965": "Searching by name to change a conversation's customer still offered the customer it already had. That person is now left out of the results.",
-    "portfolio-performance/portfolio#6503": "Added tests that run a small two-year portfolio through the performance calculations and compare each result with a value worked out by hand."
+    "portfolio-performance/portfolio#6503": "Added tests that run a small two-year portfolio through the performance calculations and compare each result with a value worked out by hand.",
+    "Dolibarr/dolibarr#44608": "With per-customer prices, prices came back as display text like \"1,500.00\", which code then read as 1. An invoice for 2 hours at 1,500 came out at 2.00. Prices now come back as numbers.",
+    "FinancePy-Org/FinancePy#582": "Added tests that check each option's risk sensitivities against the change in its own price when the inputs are nudged, across more than 2,000 cases.",
+    "datacontract/datacontract-cli#1923": "The breaking-change check ignored freshness limits on nested fields, so loosening one from 1 hour to 48 passed CI unnoticed. It's now flagged as breaking.",
+    "maks-sh/scikit-uplift#303": "The total row's standard error was the sum of the bands' errors, so it grew with the number of bands and could make a real effect look like noise. It's now computed for the whole sample.",
+    "rhesis-ai/rhesis#3550": "When the AI judge returned an unusable answer, the metric was reported as a success and the result couldn't even be sent. It's now reported as an error.",
+    "pigontech/inkvoice#78": "The cash-flow forecast skipped February for invoices that recur on the 31st, though the scheduler bills them on the 28th. The forecast now matches the scheduler.",
+    "OfinTech/ofinTech-Desk#178": "Added a collections agent that compares what customers owe month over month: days sales outstanding, debt over 60 and 90 days, and how much the five largest customers hold."
   }
 }
