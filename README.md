@@ -32,7 +32,7 @@ I've spent 14+ years in revenue operations, building the systems underneath reve
 | Project | What it gives you |
 |:--|:--|
 | **[davidc&#8209;revops](https://github.com/davidcelekli/davidc-revops)** | 18 agent skills and an end-to-end audit. They read the exports you already have and show the evidence behind each answer. MIT. |
-| **[RevOps wiki](https://davidcelekli.com/wiki/)** | 288 pages on metrics, failure modes, roles and stages, from first touch to renewal, with 588 source notes behind them. |
+| **[RevOps wiki](https://davidcelekli.com/wiki/)** | 288 pages on metrics, failure modes, roles and stages, from first touch to renewal, with 588 source notes behind them. Each of the 83 metrics has a machine-readable definition the skills are tested against. |
 | **[RevOps Metrics](https://github.com/davidcelekli/revops-metrics-bench-data)** | 147 simulated questions that test whether a model can calculate NRR, pipeline coverage, win rate and four other metrics from a stated rule. |
 
 <picture>
