@@ -99,6 +99,8 @@
     "moov-io/ach#2085": "Reversing a file of bill payments (CIE credits) produced a file the library itself then rejected. The payment rules allow those reversals, so the library now accepts them.",
     "melgarafael/DeskcommCRM#6640": "Added a fixed test set for the AI that suggests a conversation's sales stage. Its accuracy no longer depends on grading by a second model.",
     "melgarafael/DeskcommCRM#6643": "The stage-suggesting AI's reply was misread: \"lost, not won\" was recorded as won. The first stage in the reply now counts, and a negated one is skipped.",
-    "NVIDIA/SkillEvaluator#1158": "The script checker counted each `elif` as one more level of nesting, so flat if/elif chains were flagged as \"deeply nested\". It flagged 16 false warnings on my RevOps skills, and none now."
+    "NVIDIA/SkillEvaluator#1158": "The script checker counted each `elif` as one more level of nesting, so flat if/elif chains were flagged as \"deeply nested\". It flagged 16 false warnings on my RevOps skills, and none now.",
+    "NVIDIA/SkillEvaluator#1159": "Reports rounded a score onto the threshold it had missed, such as \"Scored 0.40, FAIL, below the 0.40 threshold\" for 0.3958. They now add the decimals needed to show which side it falls on.",
+    "MigoXLab/dingo#565": "The query-difficulty score copied the AI judge's own sum, even when its arithmetic was wrong. It's now worked out from the judge's three ratings using the published formula."
   }
 }
