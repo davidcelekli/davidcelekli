@@ -16,7 +16,8 @@
     "MigoXLab/dingo": "Dingo",
     "ifixai-ai/iFixAi": "iFixAi",
     "laravel/cashier-stripe": "Laravel Cashier", "DRYTRIX/TimeTracker": "TimeTracker", "OfinTech/ofinTech-Desk": "ofinTech Desk",
-    "ever-co/gauzy": "Ever Gauzy"
+    "ever-co/gauzy": "Ever Gauzy",
+    "portfolio-performance/portfolio": "Portfolio Performance"
   },
   "merged": {
     "coreyhaines31/marketingskills#1178": "Added a reference on funnel maths: planning back from a target, coverage and conversion.",
@@ -101,6 +102,7 @@
     "melgarafael/DeskcommCRM#6643": "The stage-suggesting AI's reply was misread: \"lost, not won\" was recorded as won. The first stage in the reply now counts, and a negated one is skipped.",
     "NVIDIA/SkillEvaluator#1158": "The script checker counted each `elif` as one more level of nesting, so flat if/elif chains were flagged as \"deeply nested\". It flagged 16 false warnings on my RevOps skills, and none now.",
     "NVIDIA/SkillEvaluator#1159": "Reports rounded a score onto the threshold it had missed, such as \"Scored 0.40, FAIL, below the 0.40 threshold\" for 0.3958. They now add the decimals needed to show which side it falls on.",
-    "MigoXLab/dingo#565": "The query-difficulty score copied the AI judge's own sum, even when its arithmetic was wrong. It's now worked out from the judge's three ratings using the published formula."
+    "MigoXLab/dingo#565": "The query-difficulty score copied the AI judge's own sum, even when its arithmetic was wrong. It's now worked out from the judge's three ratings using the published formula.",
+    "portfolio-performance/portfolio#6501": "When a holding was split across categories, a number overflow made the split figures wrong: a 30,000 EUR gain showed as 2,329.88. The math now uses a wider number type."
   }
 }
