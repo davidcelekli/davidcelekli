@@ -122,6 +122,10 @@
     "rhesis-ai/rhesis#3550": "When the AI judge returned an unusable answer, the metric was reported as a success and the result couldn't even be sent. It's now reported as an error.",
     "pigontech/inkvoice#78": "The cash-flow forecast skipped February for invoices that recur on the 31st, though the scheduler bills them on the 28th. The forecast now matches the scheduler.",
     "OfinTech/ofinTech-Desk#178": "Added a collections agent that compares what customers owe month over month: days sales outstanding, debt over 60 and 90 days, and how much the five largest customers hold.",
-    "OfinTech/ofinTech-Desk#179": "A single test run of each agent template could hide mistakes that only happen sometimes. The benchmark can now repeat each run and report passes out of attempts, such as 2 of 2."
+    "OfinTech/ofinTech-Desk#179": "A single test run of each agent template could hide mistakes that only happen sometimes. The benchmark can now repeat each run and report passes out of attempts, such as 2 of 2.",
+    "DRYTRIX/TimeTracker#1099": "Accepted quotes now show what was actually invoiced against them, with the difference when currencies match. Draft and cancelled invoices are left out.",
+    "DRYTRIX/TimeTracker#1100": "A break-time test failed near midnight when the server's date and the app's work date differed. The tests now use fixed work dates, including a shift that crosses midnight.",
+    "OfinTech/ofinTech-Desk#180": "Added a month-end payables review: the closing balance against the ledger, the largest supplier balance, unapplied payments, and possible duplicate supplier payments for an accountant to check.",
+    "melgarafael/DeskcommCRM#6672": "Two AI models can both get 19 of 20 deal stages right but make opposite mistakes, such as calling a won deal lost or a lost deal won. The comparison report now shows which stages each model confuses."
   }
 }
