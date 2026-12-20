@@ -121,6 +121,7 @@
     "maks-sh/scikit-uplift#303": "The total row's standard error was the sum of the bands' errors, so it grew with the number of bands and could make a real effect look like noise. It's now computed for the whole sample.",
     "rhesis-ai/rhesis#3550": "When the AI judge returned an unusable answer, the metric was reported as a success and the result couldn't even be sent. It's now reported as an error.",
     "pigontech/inkvoice#78": "The cash-flow forecast skipped February for invoices that recur on the 31st, though the scheduler bills them on the 28th. The forecast now matches the scheduler.",
-    "OfinTech/ofinTech-Desk#178": "Added a collections agent that compares what customers owe month over month: days sales outstanding, debt over 60 and 90 days, and how much the five largest customers hold."
+    "OfinTech/ofinTech-Desk#178": "Added a collections agent that compares what customers owe month over month: days sales outstanding, debt over 60 and 90 days, and how much the five largest customers hold.",
+    "OfinTech/ofinTech-Desk#179": "A single test run of each agent template could hide mistakes that only happen sometimes. The benchmark can now repeat each run and report passes out of attempts, such as 2 of 2."
   }
 }
