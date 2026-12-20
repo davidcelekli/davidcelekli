@@ -3,7 +3,7 @@
   <img src="./assets/hero.svg" width="100%" alt="David M. Celekli. I build the systems underneath revenue. Open-source tools for revenue operations: 18 agent skills and an end-to-end audit, 288 wiki pages with 588 source notes, 147 questions in an open metrics benchmark, MIT licence and runs on your own exports.">
 </picture>
 
-<p align="center"><a href="https://davidcelekli.com"><picture><source media="(max-width: 600px)" srcset="./assets/box-website-mobile.svg"><img src="./assets/box-website.svg" width="20%" alt="Website: davidcelekli.com"></picture></a><a href="https://www.linkedin.com/in/davidmcelekli"><picture><source media="(max-width: 600px)" srcset="./assets/box-linkedin-mobile.svg"><img src="./assets/box-linkedin.svg" width="20%" alt="LinkedIn"></picture></a><a href="https://davidcelekli.com/wiki/"><picture><source media="(max-width: 600px)" srcset="./assets/box-wiki-mobile.svg"><img src="./assets/box-wiki.svg" width="20%" alt="Read the RevOps wiki"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-merged-mobile.svg?v=97"><img src="./assets/box-merged.svg?v=97" width="20%" alt="Pull requests merged into other people's projects"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-open-mobile.svg?v=205"><img src="./assets/box-open.svg?v=205" width="20%" alt="Pull requests open in other people's projects"></picture></a></p>
+<p align="center"><a href="https://davidcelekli.com"><picture><source media="(max-width: 600px)" srcset="./assets/box-website-mobile.svg"><img src="./assets/box-website.svg" width="20%" alt="Website: davidcelekli.com"></picture></a><a href="https://www.linkedin.com/in/davidmcelekli"><picture><source media="(max-width: 600px)" srcset="./assets/box-linkedin-mobile.svg"><img src="./assets/box-linkedin.svg" width="20%" alt="LinkedIn"></picture></a><a href="https://davidcelekli.com/wiki/"><picture><source media="(max-width: 600px)" srcset="./assets/box-wiki-mobile.svg"><img src="./assets/box-wiki.svg" width="20%" alt="Read the RevOps wiki"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-merged-mobile.svg?v=98"><img src="./assets/box-merged.svg?v=98" width="20%" alt="Pull requests merged into other people's projects"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-open-mobile.svg?v=215"><img src="./assets/box-open.svg?v=215" width="20%" alt="Pull requests open in other people's projects"></picture></a></p>
 
 I've spent 14+ years in revenue operations, building the systems underneath revenue: territory models, forecasting, pipeline, quote-to-cash, usage-based billing and GTM data. In the open I do three things. I publish the RevOps tools I'd want on day one of a new job. I fix the wrong numbers I find in other people's finance, CRM and analytics software. And I write about questions outside work, starting with zero. My career and results are on [davidcelekli.com](https://davidcelekli.com).
 
@@ -13,12 +13,12 @@ I've spent 14+ years in revenue operations, building the systems underneath reve
 | Measure | Value |
 |:--|--:|
 | Years in revenue operations | 14+ |
-| Merged pull requests | 97 across 44 projects |
-| Open pull requests | 205 across 126 projects |
-| Stars of projects I've merged into | 416,879 |
-| Stars of all projects I've contributed to | 1,383,221 across 138 projects |
+| Merged pull requests | 98 across 44 projects |
+| Open pull requests | 215 across 135 projects |
+| Stars of projects I've merged into | 416,932 |
+| Stars of all projects I've contributed to | 1,485,189 across 143 projects |
 
-<sub>From GitHub's public API, updated daily, last on December 19, 2026. Stars show each project's reach, not personal credit; a project is counted once.</sub>
+<sub>From GitHub's public API, updated daily, last on December 20, 2026. Stars show each project's reach, not personal credit; a project is counted once.</sub>
 <!-- glance:end -->
 
 | What | Where |
@@ -91,7 +91,7 @@ These are the fourth round: 98 new scenarios, fixed before the plan-writing rule
 ## Upstream contributions
 
 <!-- contributions:start -->
-**97 pull requests merged across 44 projects, and 205 open across 126 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 19, 2026.</sub>
+**98 pull requests merged across 44 projects, and 215 open across 135 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 20, 2026.</sub>
 
 ### Merged, by project stars
 
@@ -140,28 +140,29 @@ These are the fourth round: 98 new scenarios, fixed before the plan-writing rule
 | **[Rhesis](https://github.com/rhesis-ai/rhesis)** | 410 | Custom metrics that grade with a category (such as "polite") always came out as a Fail. They now pass when they should. [#3554](https://github.com/rhesis-ai/rhesis/pull/3554)<br>When the AI judge returned an unusable answer, the metric was reported as a success and the result couldn't even be sent. It's now reported as an error. [#3550](https://github.com/rhesis-ai/rhesis/pull/3550)<br>One accepted case out of one showed as a green 100%. The tile now shows the margin of error and needs more evidence to turn green. [#3529](https://github.com/rhesis-ai/rhesis/pull/3529) |
 | **[Inkvoice](https://github.com/pigontech/inkvoice)** | 162 | The cash-flow forecast skipped February for invoices that recur on the 31st, though the scheduler bills them on the 28th. The forecast now matches the scheduler. [#78](https://github.com/pigontech/inkvoice/pull/78) |
 | **[EvalView](https://github.com/hidai25/eval-view)** | 145 | The retry setting did nothing for agents tested over HTTP, so one temporary server error failed the test. [#290](https://github.com/hidai25/eval-view/pull/290)<br>Test runs that crashed were left out of the pass rate, so 2 passes in 10 runs showed as 100%. [#289](https://github.com/hidai25/eval-view/pull/289) |
-| **[ofinTech Desk](https://github.com/OfinTech/ofinTech-Desk)** | 114 | Added a collections agent that compares what customers owe month over month: days sales outstanding, debt over 60 and 90 days, and how much the five largest customers hold. [#178](https://github.com/OfinTech/ofinTech-Desk/pull/178)<br>A test meant to stop one workspace from reading another's saved memories had quietly stopped checking them, while still reporting a pass. It checks them again. [#174](https://github.com/OfinTech/ofinTech-Desk/pull/174)<br>Added an evaluation that runs each catalogue agent on sample company books and checks every figure it reports. [#157](https://github.com/OfinTech/ofinTech-Desk/pull/157) |
+| **[ofinTech Desk](https://github.com/OfinTech/ofinTech-Desk)** | 114 | Report repeatability in catalog agent evaluations [#179](https://github.com/OfinTech/ofinTech-Desk/pull/179)<br>Added a collections agent that compares what customers owe month over month: days sales outstanding, debt over 60 and 90 days, and how much the five largest customers hold. [#178](https://github.com/OfinTech/ofinTech-Desk/pull/178)<br>A test meant to stop one workspace from reading another's saved memories had quietly stopped checking them, while still reporting a pass. It checks them again. [#174](https://github.com/OfinTech/ofinTech-Desk/pull/174)<br>Added an evaluation that runs each catalogue agent on sample company books and checks every figure it reports. [#157](https://github.com/OfinTech/ofinTech-Desk/pull/157) |
 
 ### Open for review, by project stars
 
 | Project | Stars | Open |
 |:--|--:|--:|
+| [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | 85.4k | [1](https://github.com/opendatalab/MinerU/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | 84.8k | [1](https://github.com/ruvnet/ruflo/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [openbq-org/OpenBB](https://github.com/openbq-org/OpenBB) | 76.6k | [1](https://github.com/openbq-org/OpenBB/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | 67.3k | [4](https://github.com/coreyhaines31/marketingskills/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [odoo/odoo](https://github.com/odoo/odoo) | 56.6k | [1](https://github.com/odoo/odoo/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
-| [metabase/metabase](https://github.com/metabase/metabase) | 51.0k | [2](https://github.com/metabase/metabase/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
+| [metabase/metabase](https://github.com/metabase/metabase) | 51.0k | [3](https://github.com/metabase/metabase/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [ifixai-ai/iFixAi](https://github.com/ifixai-ai/iFixAi) | 47.5k | [1](https://github.com/ifixai-ai/iFixAi/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [wshobson/agents](https://github.com/wshobson/agents) | 44.0k | [2](https://github.com/wshobson/agents/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [PostHog/posthog](https://github.com/PostHog/posthog) | 41.7k | [1](https://github.com/PostHog/posthog/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [umami-software/umami](https://github.com/umami-software/umami) | 40.9k | [3](https://github.com/umami-software/umami/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
-| [langfuse/langfuse](https://github.com/langfuse/langfuse) | 38.8k | [2](https://github.com/langfuse/langfuse/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 
 <details>
-<summary><strong>The other 116 projects</strong></summary>
+<summary><strong>The other 125 projects</strong></summary>
 
 | Project | Stars | Open |
 |:--|--:|--:|
+| [langfuse/langfuse](https://github.com/langfuse/langfuse) | 38.8k | [2](https://github.com/langfuse/langfuse/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) | 36.3k | [2](https://github.com/AgriciDaniel/claude-seo/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [getzep/graphiti](https://github.com/getzep/graphiti) | 33.7k | [1](https://github.com/getzep/graphiti/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) | 31.4k | [1](https://github.com/alirezarezvani/claude-skills/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
@@ -182,6 +183,7 @@ These are the fourth round: 98 new scenarios, fixed before the plan-writing rule
 | [vibrantlabsai/ragas](https://github.com/vibrantlabsai/ragas) | 16.6k | [1](https://github.com/vibrantlabsai/ragas/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [rybbit-io/rybbit](https://github.com/rybbit-io/rybbit) | 13.5k | [4](https://github.com/rybbit-io/rybbit/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [openreplay/openreplay](https://github.com/openreplay/openreplay) | 13.3k | [2](https://github.com/openreplay/openreplay/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
+| [NVIDIA/personaplex](https://github.com/NVIDIA/personaplex) | 12.5k | [1](https://github.com/NVIDIA/personaplex/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [mautic/mautic](https://github.com/mautic/mautic) | 11.3k | [2](https://github.com/mautic/mautic/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [invoiceninja/invoiceninja](https://github.com/invoiceninja/invoiceninja) | 10.8k | [2](https://github.com/invoiceninja/invoiceninja/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [akaunting/akaunting](https://github.com/akaunting/akaunting) | 10.4k | [1](https://github.com/akaunting/akaunting/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
@@ -192,6 +194,7 @@ These are the fourth round: 98 new scenarios, fixed before the plan-writing rule
 | [growthbook/growthbook](https://github.com/growthbook/growthbook) | 8.7k | [2](https://github.com/growthbook/growthbook/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [AI4Finance-Foundation/FinRobot](https://github.com/AI4Finance-Foundation/FinRobot) | 8.6k | [3](https://github.com/AI4Finance-Foundation/FinRobot/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [Tencent/AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard) | 8.0k | [1](https://github.com/Tencent/AI-Infra-Guard/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
+| [Dolibarr/dolibarr](https://github.com/Dolibarr/dolibarr) | 8.0k | [1](https://github.com/Dolibarr/dolibarr/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [btcpayserver/btcpayserver](https://github.com/btcpayserver/btcpayserver) | 8.0k | [1](https://github.com/btcpayserver/btcpayserver/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [gepa-ai/gepa](https://github.com/gepa-ai/gepa) | 7.9k | [2](https://github.com/gepa-ai/gepa/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [open-compass/opencompass](https://github.com/open-compass/opencompass) | 7.7k | [1](https://github.com/open-compass/opencompass/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
@@ -201,6 +204,7 @@ These are the fourth round: 98 new scenarios, fixed before the plan-writing rule
 | [Giskard-AI/giskard-oss](https://github.com/Giskard-AI/giskard-oss) | 6.0k | [2](https://github.com/Giskard-AI/giskard-oss/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [SuiteCRM/SuiteCRM](https://github.com/SuiteCRM/SuiteCRM) | 5.9k | [1](https://github.com/SuiteCRM/SuiteCRM/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [Countly/countly-server](https://github.com/Countly/countly-server) | 5.9k | [1](https://github.com/Countly/countly-server/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
+| [melgarafael/DeskcommCRM](https://github.com/melgarafael/DeskcommCRM) | 5.8k | [1](https://github.com/melgarafael/DeskcommCRM/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) | 5.1k | [1](https://github.com/NVIDIA/SkillEvaluator/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [Nixtla/statsforecast](https://github.com/Nixtla/statsforecast) | 5.0k | [1](https://github.com/Nixtla/statsforecast/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm) | 5.0k | [4](https://github.com/ArnasDon/wacrm/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
@@ -237,14 +241,18 @@ These are the fourth round: 98 new scenarios, fixed before the plan-writing rule
 | [alpacahq/alpaca-py](https://github.com/alpacahq/alpaca-py) | 1.6k | [1](https://github.com/alpacahq/alpaca-py/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [horilla/horilla-hr](https://github.com/horilla/horilla-hr) | 1.6k | [1](https://github.com/horilla/horilla-hr/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [oss-apps/split-pro](https://github.com/oss-apps/split-pro) | 1.5k | [1](https://github.com/oss-apps/split-pro/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
+| [NVlabs/nanolize](https://github.com/NVlabs/nanolize) | 1.5k | [1](https://github.com/NVlabs/nanolize/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [marmelab/atomic-crm](https://github.com/marmelab/atomic-crm) | 1.5k | [2](https://github.com/marmelab/atomic-crm/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
+| [NVIDIA-NeMo/Gym](https://github.com/NVIDIA-NeMo/Gym) | 1.4k | [1](https://github.com/NVIDIA-NeMo/Gym/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [langchain-ai/openevals](https://github.com/langchain-ai/openevals) | 1.3k | [3](https://github.com/langchain-ai/openevals/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [kittendevv/Invio](https://github.com/kittendevv/Invio) | 1.2k | [1](https://github.com/kittendevv/Invio/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [agentscope-ai/OpenJudge](https://github.com/agentscope-ai/OpenJudge) | 1.2k | [2](https://github.com/agentscope-ai/OpenJudge/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
+| [datacontract/datacontract-cli](https://github.com/datacontract/datacontract-cli) | 1.1k | [1](https://github.com/datacontract/datacontract-cli/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [braintrustdata/autoevals](https://github.com/braintrustdata/autoevals) | 1.1k | [2](https://github.com/braintrustdata/autoevals/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [dynamiq-ai/dynamiq](https://github.com/dynamiq-ai/dynamiq) | 1.1k | [2](https://github.com/dynamiq-ai/dynamiq/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [frappe/insights](https://github.com/frappe/insights) | 1.1k | [3](https://github.com/frappe/insights/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [bird-bench/BIRD-Interact](https://github.com/bird-bench/BIRD-Interact) | 1.0k | [1](https://github.com/bird-bench/BIRD-Interact/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
+| [NVIDIA/AutoFA](https://github.com/NVIDIA/AutoFA) | 926 | [1](https://github.com/NVIDIA/AutoFA/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [brexhq/CrabTrap](https://github.com/brexhq/CrabTrap) | 811 | [2](https://github.com/brexhq/CrabTrap/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [MigoXLab/dingo](https://github.com/MigoXLab/dingo) | 772 | [1](https://github.com/MigoXLab/dingo/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [pdovhomilja/nextcrm-app](https://github.com/pdovhomilja/nextcrm-app) | 758 | [1](https://github.com/pdovhomilja/nextcrm-app/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
@@ -266,6 +274,7 @@ These are the fourth round: 98 new scenarios, fixed before the plan-writing rule
 | [ucbepic/DataAgentBench](https://github.com/ucbepic/DataAgentBench) | 224 | [3](https://github.com/ucbepic/DataAgentBench/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [OCA/commission](https://github.com/OCA/commission) | 174 | [1](https://github.com/OCA/commission/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [Panelica/pnlcs](https://github.com/Panelica/pnlcs) | 163 | [1](https://github.com/Panelica/pnlcs/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
+| [pigontech/inkvoice](https://github.com/pigontech/inkvoice) | 162 | [1](https://github.com/pigontech/inkvoice/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [ServiceNow/EnterpriseOps-Gym](https://github.com/ServiceNow/EnterpriseOps-Gym) | 151 | [1](https://github.com/ServiceNow/EnterpriseOps-Gym/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [hidai25/eval-view](https://github.com/hidai25/eval-view) | 145 | [2](https://github.com/hidai25/eval-view/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [OfinTech/ofinTech-Desk](https://github.com/OfinTech/ofinTech-Desk) | 114 | [1](https://github.com/OfinTech/ofinTech-Desk/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
