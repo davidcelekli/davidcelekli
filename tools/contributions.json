@@ -22,7 +22,8 @@
     "opensourcepos/opensourcepos": "Open Source Point of Sale",
     "datacontract/datacontract-cli": "Data Contract CLI",
     "maks-sh/scikit-uplift": "scikit-uplift",
-    "pigontech/inkvoice": "Inkvoice"
+    "pigontech/inkvoice": "Inkvoice",
+    "agentscope-ai/OpenJudge": "OpenJudge"
   },
   "merged": {
     "coreyhaines31/marketingskills#1178": "Added a reference on funnel maths: planning back from a target, coverage and conversion.",
@@ -126,6 +127,10 @@
     "DRYTRIX/TimeTracker#1099": "Accepted quotes now show what was actually invoiced against them, with the difference when currencies match. Draft and cancelled invoices are left out.",
     "DRYTRIX/TimeTracker#1100": "A break-time test failed near midnight when the server's date and the app's work date differed. The tests now use fixed work dates, including a shift that crosses midnight.",
     "OfinTech/ofinTech-Desk#180": "Added a month-end payables review: the closing balance against the ledger, the largest supplier balance, unapplied payments, and possible duplicate supplier payments for an accountant to check.",
-    "melgarafael/DeskcommCRM#6672": "Two AI models can both get 19 of 20 deal stages right but make opposite mistakes, such as calling a won deal lost or a lost deal won. The comparison report now shows which stages each model confuses."
+    "melgarafael/DeskcommCRM#6672": "Two AI models can both get 19 of 20 deal stages right but make opposite mistakes, such as calling a won deal lost or a lost deal won. The comparison report now shows which stages each model confuses.",
+    "agentscope-ai/OpenJudge#296": "When the AI judge timed out, 17 graders scored the agent 0, the same as the worst verdict, so a network problem looked like a bad agent. They now report an error, which averages and votes skip.",
+    "agentscope-ai/OpenJudge#295": "When the judge failed on one side of a comparison, the benchmark still counted the pair, as always right or always wrong. Failed pairs are now left out and counted separately.",
+    "MigoXLab/dingo#566": "Added a command that compares an AI judge's saved decisions with human labels: how often they agree, wrong passes, wrong fails, and how many cases went unscored.",
+    "freescout-help-desk/freescout#5972": "Added a \"Waiting for reply\" search that lists open conversations where the customer wrote last, oldest first."
   }
 }
