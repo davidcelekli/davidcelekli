@@ -27,6 +27,10 @@
     "NVIDIA/AutoFA": "NVIDIA AutoFA"
   },
   "merged": {
+    "wshobson/agents#878": "An agent could approve its own work by creating the approval file inside the project. Approval now has to come from the user, from outside the project, and it lifts only the review rules, not the whole policy.",
+    "comet-ml/opik#10558": "The TypeScript version of the AI-judge scorer accepted scores off its 0-to-10 scale, such as 15 or 100 recorded as 96% or 100%. It could also turn an unreadable reply into a blank score or reject a perfect 10. Off-scale and unreadable replies are now errors, and perfect scores count.",
+    "NVIDIA/SkillEvaluator#1166": "Added an example that tests a receivables-ageing skill by running the same tasks with and without it, graded by code that checks the balances and ageing buckets.",
+    "pigontech/inkvoice#82": "The cash-flow forecast dropped invoices already past due, so money owed from earlier months never appeared. It now shows overdue receivables as their own figure, kept out of the expected total.",
     "coreyhaines31/marketingskills#1178": "Added a reference on funnel maths: planning back from a target, coverage and conversion.",
     "coreyhaines31/marketingskills#1177": "The Performance Max ad guide had the wrong asset counts. They now match Google's.",
     "umami-software/umami#4886": "Added the first tests for the retention and UTM reports.",
