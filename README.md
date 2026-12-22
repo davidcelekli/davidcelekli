@@ -5,7 +5,7 @@
 
 <p align="center"><a href="https://davidcelekli.com"><picture><source media="(max-width: 600px)" srcset="./assets/box-website-mobile.svg"><img src="./assets/box-website.svg" width="20%" alt="Website: davidcelekli.com"></picture></a><a href="https://www.linkedin.com/in/davidmcelekli"><picture><source media="(max-width: 600px)" srcset="./assets/box-linkedin-mobile.svg"><img src="./assets/box-linkedin.svg" width="20%" alt="LinkedIn"></picture></a><a href="https://davidcelekli.com/wiki/"><picture><source media="(max-width: 600px)" srcset="./assets/box-wiki-mobile.svg"><img src="./assets/box-wiki.svg" width="20%" alt="Read the RevOps wiki"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-merged-mobile.svg?v=115"><img src="./assets/box-merged.svg?v=115" width="20%" alt="Pull requests merged into other people's projects"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-open-mobile.svg?v=203"><img src="./assets/box-open.svg?v=203" width="20%" alt="Pull requests open in other people's projects"></picture></a></p>
 
-I've spent 14+ years in revenue operations, building the systems underneath revenue: territory models, forecasting, pipeline, quote-to-cash, usage-based billing and GTM data. In the open I do three things. I publish the RevOps tools I'd want on day one of a new job. I fix the wrong numbers I find in other people's finance, CRM and analytics software. And I write about questions outside work, starting with zero. My career and results are on [davidcelekli.com](https://davidcelekli.com).
+I've spent 14+ years in revenue operations, building the systems underneath revenue: territory models, forecasting, pipeline, quote-to-cash, usage-based billing and GTM data. In the open I do three things. I publish the RevOps tools I'd want on day one of a new job. I fix the wrong numbers I find in other people's finance, CRM and analytics software. And I write about questions outside work, starting with zero. My career and results are on [davidcelekli.com](https://davidcelekli.com), and the method behind the work is on [davidcelekli.github.io](https://davidcelekli.github.io/).
 
 ## At a glance
 
@@ -25,6 +25,7 @@ I've spent 14+ years in revenue operations, building the systems underneath reve
 |:--|:--|
 | **RevOps tools** | [18 agent skills and an end-to-end audit](https://github.com/davidcelekli/davidc-revops), a [288-page wiki](https://davidcelekli.com/wiki/) with 588 source notes, and a [147-question metrics benchmark](https://github.com/davidcelekli/revops-metrics-bench-data) |
 | **Upstream fixes** | [The full list below](#upstream-contributions), sorted by project stars |
+| **Method** | [davidcelekli.github.io](https://davidcelekli.github.io/): how targets are picked and fixes proven, the 14 ways AI judges produced wrong scores, how the wiki, skills and evals were built, and the eval roadmap. Eval statistics use [Gradia](https://www.gradiahq.com) |
 | **Writing** | ["ZERO"](https://play.google.com/store/books/details?id=KH3KEQAAQBAJ), a free 59-page ebook, and the [zero thesis](https://github.com/davidcelekli/zero-thesis) behind it |
 
 ## What I build in the open
@@ -288,4 +289,4 @@ These are the fourth round: 98 new scenarios, fixed before the plan-writing rule
 
 ## Get in touch
 
-Found a wrong number in one of these tools, or want a skill for something they don't cover? [Open an issue](https://github.com/davidcelekli/davidc-revops/issues) or a pull request. For anything else, write to me through [davidcelekli.com](https://davidcelekli.com) or on [LinkedIn](https://www.linkedin.com/in/davidmcelekli).
+Found a wrong number in one of these tools, or want a skill for something they don't cover? [Open an issue](https://github.com/davidcelekli/davidc-revops/issues) or a pull request. For anything else, write to me through [davidcelekli.com](https://davidcelekli.com) or on [LinkedIn](https://www.linkedin.com/in/davidmcelekli). The method behind all of this is at [davidcelekli.github.io](https://davidcelekli.github.io/).
