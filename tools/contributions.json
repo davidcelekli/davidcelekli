@@ -23,7 +23,8 @@
     "datacontract/datacontract-cli": "Data Contract CLI",
     "maks-sh/scikit-uplift": "scikit-uplift",
     "pigontech/inkvoice": "Inkvoice",
-    "agentscope-ai/OpenJudge": "OpenJudge"
+    "agentscope-ai/OpenJudge": "OpenJudge",
+    "NVIDIA/AutoFA": "NVIDIA AutoFA"
   },
   "merged": {
     "coreyhaines31/marketingskills#1178": "Added a reference on funnel maths: planning back from a target, coverage and conversion.",
@@ -131,6 +132,15 @@
     "agentscope-ai/OpenJudge#296": "When the AI judge timed out, 17 graders scored the agent 0, the same as the worst verdict, so a network problem looked like a bad agent. They now report an error, which averages and votes skip.",
     "agentscope-ai/OpenJudge#295": "When the judge failed on one side of a comparison, the benchmark still counted the pair, as always right or always wrong. Failed pairs are now left out and counted separately.",
     "MigoXLab/dingo#566": "Added a command that compares an AI judge's saved decisions with human labels: how often they agree, wrong passes, wrong fails, and how many cases went unscored.",
-    "freescout-help-desk/freescout#5972": "Added a \"Waiting for reply\" search that lists open conversations where the customer wrote last, oldest first."
+    "freescout-help-desk/freescout#5972": "Added a \"Waiting for reply\" search that lists open conversations where the customer wrote last, oldest first.",
+    "wshobson/agents#891": "The plugin evaluator accepted a setting for several AI judges but always ran just one. `--judges N` now runs up to five and reports each score and how far they disagree.",
+    "laravel/cashier-stripe#1902": "Invoice payments stopped at Stripe's first page of 10, so an invoice paid in more instalments showed missing payments and a wrong total. Every page is now fetched.",
+    "FinancePy-Org/FinancePy#599": "Bonds can now return their coupon and principal payments as data, with payment dates, so treasury tools can put them in a cash forecast without reading printed output.",
+    "NVIDIA/AutoFA#73": "Added tests that a fault report keeps model errors apart from grading errors, sends judge disagreements for review, and doesn't count a timed-out judge as a vote.",
+    "dynamiq-ai/dynamiq#1241": "Three answer-checking evaluators crashed when the AI judge replied \"null\" instead of an empty list. They now read it as empty.",
+    "dynamiq-ai/dynamiq#1240": "The fact-checking evaluator scored every answer 0 when its mode was written \"PRECISION\", and quietly used a different score for any other spelling. Only valid modes are now accepted.",
+    "rhesis-ai/rhesis#3585": "Reviewers tuning a metric can now filter cases by outcome, such as rejected, errored or not yet reviewed, instead of scrolling the whole list.",
+    "ZUGFeRD/mustangproject#1387": "When a German e-invoice had both payment terms text and an early-payment discount, the discount was written on the same line as the text, and importers missed it. It now starts on its own line.",
+    "moov-io/ach#2086": "The ACH command-line tool can now print a file's checked totals as JSON (entry counts and debit and credit amounts), so reconciliation jobs can use them without exporting payment records."
   }
 }
