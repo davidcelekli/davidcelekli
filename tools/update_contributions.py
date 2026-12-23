@@ -14,6 +14,7 @@ import json
 import os
 import re
 import sys
+import urllib.parse
 import urllib.request
 from pathlib import Path
 
@@ -25,33 +26,80 @@ ROOT = Path(__file__).resolve().parent.parent
 README = ROOT / "README.md"
 START, END = "<!-- contributions:start -->", "<!-- contributions:end -->"
 GLANCE = ("<!-- glance:start -->", "<!-- glance:end -->")
-QUERY = """query($q: String!, $after: String) { search(query: $q, type: ISSUE, first: 100, after: $after) {
-  issueCount pageInfo { hasNextPage endCursor }
-  nodes { ... on PullRequest { number title url repository { nameWithOwner stargazerCount isPrivate owner { login } } } } } }"""
+API = "https://api.github.com"
+_repos = {}
 
 
-def graphql(variables):
-    body = json.dumps({"query": QUERY, "variables": variables}).encode()
-    request = urllib.request.Request("https://api.github.com/graphql", body, {
-        "Authorization": f"Bearer {os.environ['GITHUB_TOKEN']}", "User-Agent": "profile-readme"})
-    with urllib.request.urlopen(request, timeout=60) as reply:
-        data = json.load(reply)
+def call(request):
+    """Send a request to GitHub, retrying once on a timeout or server error."""
+    for attempt in (1, 2):
+        try:
+            with urllib.request.urlopen(request, timeout=60) as reply:
+                return json.load(reply)
+        except (TimeoutError, OSError) as error:  # urllib's HTTP and network errors are OSErrors
+            if attempt == 2 or getattr(error, "code", 500) < 500:
+                raise
+
+
+def headers():
+    h = {"User-Agent": "profile-readme", "Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28"}
+    if os.environ.get("GITHUB_TOKEN"):
+        h["Authorization"] = f"Bearer {os.environ['GITHUB_TOKEN']}"
+    return h
+
+
+def rest(path):
+    """GET from GitHub's REST API. Everything read is public; the token only raises the rate limit.
+    (GraphQL search under the Actions token returned counts with no pull requests, so search goes through REST.)"""
+    return call(urllib.request.Request(API + path, headers=headers()))
+
+
+def graphql(query):
+    data = call(urllib.request.Request(API + "/graphql", json.dumps({"query": query}).encode(), headers()))
     if data.get("errors"):
         sys.exit(f"GitHub returned errors: {data['errors']}")
-    return data["data"]["search"]
+    return data["data"]
+
+
+def repositories(names):
+    """Canonical name, stars and visibility of each project, fifty to a request."""
+    todo = sorted(set(names) - set(_repos))
+    for start in range(0, len(todo), 50):
+        chunk = todo[start:start + 50]
+        fields = " ".join(f'r{i}: repository(owner: {json.dumps(n.split("/")[0])}, name: {json.dumps(n.split("/")[1])}) '
+                          "{ nameWithOwner stargazerCount isPrivate owner { login } }" for i, n in enumerate(chunk))
+        data = graphql(f"query {{ {fields} }}")
+        for i, n in enumerate(chunk):
+            if not data.get(f"r{i}"):
+                sys.exit(f"could not read {n}; README.md left as it was")
+            _repos[n] = data[f"r{i}"]
+    return _repos
 
 
 def pull_requests(state):
-    found, after = {}, None
+    query = f"author:{AUTHOR} type:pr is:{state} is:public -user:{' -user:'.join(sorted(OWN))}"
+    found, page = {}, 1
     while True:
-        page = graphql({"q": f"author:{AUTHOR} type:pr is:{state} is:public -user:{' -user:'.join(sorted(OWN))}", "after": after})
-        found.update({n["url"]: n for n in page["nodes"] if n})
-        if not page["pageInfo"]["hasNextPage"]:
+        data = rest("/search/issues?" + urllib.parse.urlencode({"q": query, "sort": "created", "order": "asc", "per_page": 100, "page": page}))
+        if data.get("incomplete_results"):
+            sys.exit(f"{state}: GitHub search timed out; README.md left as it was")
+        found.update({item["html_url"]: item for item in data["items"]})
+        if len(data["items"]) < 100 or len(found) >= data["total_count"]:
             break
-        after = page["pageInfo"]["endCursor"]
-    if len(found) != page["issueCount"]:
-        sys.exit(f"{state}: read {len(found)} of {page['issueCount']}; README.md left as it was")
-    return [n for n in found.values() if n["repository"]["nameWithOwner"] not in PAPERWORK and not n["repository"]["isPrivate"]]
+        page += 1
+    if len(found) != data["total_count"]:
+        sys.exit(f"{state}: read {len(found)} of {data['total_count']}; README.md left as it was")
+    names = {item["html_url"]: item["repository_url"].split("/repos/", 1)[1] for item in found.values()}
+    repos = repositories(n for n in names.values() if n not in PAPERWORK)
+    prs = []
+    for item in found.values():
+        name = names[item["html_url"]]
+        if name in PAPERWORK:
+            continue
+        repo = repos[name]
+        if not repo["isPrivate"]:
+            prs.append({"number": item["number"], "title": item["title"], "url": item["html_url"], "repository": repo})
+    return prs
 
 
 def by_project(prs):

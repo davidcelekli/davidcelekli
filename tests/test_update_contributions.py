@@ -2,10 +2,12 @@
 import copy
 import datetime
 import json
+import re
 import shutil
 import sys
 import tempfile
 import unittest
+import urllib.parse
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
@@ -16,15 +18,24 @@ import update_contributions as u  # noqa: E402
 DAY = datetime.date(2026, 12, 22)
 
 
-def search_from(found):
-    """A stand-in for GitHub search, serving the fixture in pages of 100 like the API."""
-    def graphql(variables):
-        rows = found["merged" if "is:merged" in variables["q"] else "open"]
-        start = int(variables["after"] or 0)
-        more = start + 100 < len(rows)
-        return {"issueCount": len(rows), "pageInfo": {"hasNextPage": more, "endCursor": str(start + 100)},
-                "nodes": rows[start:start + 100]}
-    return graphql
+def search_from(found, short=False):
+    """Stand-ins for GitHub: REST search over the fixture in pages of 100, and GraphQL repository lookups."""
+    def rest(path):
+        query = urllib.parse.parse_qs(urllib.parse.urlsplit(path).query)
+        rows = found["merged" if "is:merged" in query["q"][0] else "open"]
+        page = int(query["page"][0])
+        items = [{"number": n["number"], "title": n["title"], "html_url": n["url"],
+                  "repository_url": f"https://api.github.com/repos/{n['repository']['nameWithOwner']}"}
+                 for n in rows[(page - 1) * 100:page * 100]]
+        if short and page * 100 >= len(rows):
+            items = items[:-1]
+        return {"total_count": len(rows), "incomplete_results": False, "items": items}
+
+    def graphql(query):
+        repos = {n["repository"]["nameWithOwner"]: n["repository"] for rows in found.values() for n in rows}
+        return {alias: repos[f"{owner}/{name}"] for alias, owner, name in
+                re.findall(r'(r\d+): repository\(owner: "([^"]+)", name: "([^"]+)"\)', query)}
+    return rest, graphql
 
 
 class Profile(unittest.TestCase):
@@ -34,10 +45,11 @@ class Profile(unittest.TestCase):
         shutil.copytree(FIXTURES / "tools", self.dir / "tools")
         (self.dir / "assets").mkdir()
         shutil.copy(FIXTURES / "README-before.md", self.dir / "README.md")
-        self.saved = {k: getattr(u, k) for k in ("ROOT", "README", "graphql")}
+        self.saved = {k: getattr(u, k) for k in ("ROOT", "README", "rest", "graphql")}
         u.ROOT, u.README = self.dir, self.dir / "README.md"
         self.found = json.loads((FIXTURES / "search-2026-12-22.json").read_text())
-        u.graphql = search_from(self.found)
+        u.rest, u.graphql = search_from(self.found)
+        u._repos.clear()
 
     def tearDown(self):
         for k, v in self.saved.items():
@@ -56,6 +68,7 @@ class Profile(unittest.TestCase):
     def test_the_daily_run_refreshes_stars_and_date_without_a_new_pr(self):
         u.main([], today=DAY)
         self.found["merged"][0]["repository"]["stargazerCount"] += 1000
+        u._repos.clear()
         u.main([], today=DAY + datetime.timedelta(days=1))
         self.assertIn("last on December 23, 2026", self.readme())
 
@@ -77,15 +90,10 @@ class Profile(unittest.TestCase):
         self.assertFalse(body.exists())
 
     def test_a_short_read_writes_nothing(self):
-        def short(variables):
-            page = search_from(self.found)(variables)
-            page["nodes"] = page["nodes"][:-1] if not page["pageInfo"]["hasNextPage"] else page["nodes"]
-            return page
-        u.graphql = short
+        u.rest, u.graphql = search_from(self.found, short=True)
         with self.assertRaises(SystemExit):
             u.main([], today=DAY)
         self.assertEqual(self.readme(), (FIXTURES / "README-before.md").read_text())
-
 
 if __name__ == "__main__":
     unittest.main()
