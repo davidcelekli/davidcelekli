@@ -1,11 +1,14 @@
 """Rewrite the contributions section and the numbers table of README.md, and the two count boxes under the hero, from GitHub's own data.
 
-GITHUB_TOKEN=... python3 tools/update_contributions.py
+GITHUB_TOKEN=... python3 tools/update_contributions.py [--issue-body FILE]
+
+--issue-body FILE  if a merge has no description yet, write the list there as Markdown, for the workflow's issue.
 
 Counts pull requests by davidcelekli in other people's projects, with each project's stars, and sorts by stars.
 Descriptions of merged ones come from tools/contributions.json; a new merge shows its own title until one is written.
 On any doubt about the data it stops and leaves README.md as it was. Standard library only.
 """
+import argparse
 import datetime
 import json
 import os
@@ -149,20 +152,39 @@ def draw_counts(counts):
         (ROOT / "assets" / file).write_text(box["svg"].replace("<!-- count -->", drawn).replace("NUMBER", number))
 
 
-def main():
+def key(pr):
+    return f"{pr['repository']['nameWithOwner']}#{pr['number']}"
+
+
+def undescribed(merged, notes):
+    return [pr for pr in merged if key(pr) not in notes["merged"]]
+
+
+def issue_body(missing):
+    rows = "\n".join(f"- [{key(pr)}]({pr['url']}) {pr['title']}" for pr in missing)
+    return (f"These merged pull requests have no plain-language description yet, so the README shows their own titles.\n\n{rows}\n\n"
+            "Add each to `merged` in `tools/contributions.json` (and the project to `names` if it is new). "
+            "Pushing that file refreshes the README.\n")
+
+
+def main(argv=None, today=None):
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--issue-body", type=Path)
+    args = parser.parse_args(argv)
     notes = json.loads((ROOT / "tools" / "contributions.json").read_text())
     merged, opened = pull_requests("merged"), pull_requests("open")
     if len(merged) < 0.8 * len(notes["merged"]) or not opened:
         sys.exit(f"only {len(merged)} merged and {len(opened)} open found; README.md left as it was")
-    today = datetime.datetime.now(datetime.timezone.utc).date()
+    missing = undescribed(merged, notes)
+    if args.issue_body and missing:
+        args.issue_body.write_text(issue_body(missing))
+    today = today or datetime.datetime.now(datetime.timezone.utc).date()
     text = replace(README.read_text(), (START, END), section(merged, opened, notes, today))
     text = replace(text, GLANCE, glance(merged, opened, notes, today))
     README.write_text(stamp_boxes(text, {"merged": len(merged), "open": len(opened)}))
     draw_counts({"merged": len(merged), "open": len(opened)})
-    for pr in merged:
-        key = f"{pr['repository']['nameWithOwner']}#{pr['number']}"
-        if key not in notes["merged"]:
-            print(f"no description yet for {key}: {pr['title']}")
+    for pr in missing:
+        print(f"no description yet for {key(pr)}: {pr['title']}")
     print(f"{len(merged)} merged, {len(opened)} open")
 
 

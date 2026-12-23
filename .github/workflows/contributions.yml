@@ -1,22 +1,41 @@
-# Keeps the contributions section of README.md current: counts, stars and order.
+# Keeps the contributions section of README.md current. GitHub sends no event when a PR merges in someone else's
+# project, so this polls search once a day, refreshing counts, stars and the date. A merge with no description
+# opens an issue asking for one; the README shows the PR's own title until tools/contributions.json describes it.
 name: Update contributions
 on:
   schedule:
     - cron: "17 5 * * *"
       timezone: "America/New_York"
+  push:
+    branches: [main]
+    paths: [tools/contributions.json]
   workflow_dispatch:
 permissions:
   contents: write
+  issues: write
 concurrency: contributions
 jobs:
   update:
     runs-on: ubuntu-latest
     timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+      ISSUE_TITLE: Merged pull requests waiting for a description
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - run: python3 tools/update_contributions.py
+      - run: python3 -m unittest discover tests
+      - run: python3 tools/update_contributions.py --issue-body "$RUNNER_TEMP/issue.md"
         env:
           GITHUB_TOKEN: ${{ github.token }}
+      - name: Ask for descriptions
+        run: |
+          number=$(gh issue list --state open --search "in:title \"$ISSUE_TITLE\"" --json number --jq '.[0].number // empty')
+          if [ -f "$RUNNER_TEMP/issue.md" ]; then
+            if [ -n "$number" ]; then gh issue edit "$number" --body-file "$RUNNER_TEMP/issue.md"
+            else gh issue create --title "$ISSUE_TITLE" --body-file "$RUNNER_TEMP/issue.md"; fi
+          elif [ -n "$number" ]; then
+            gh issue close "$number" --comment "Every merged pull request has a description."
+          fi
       - run: |
           git diff --quiet README.md assets && exit 0
           git config user.name "github-actions[bot]"

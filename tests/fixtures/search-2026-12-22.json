@@ -1,0 +1,4270 @@
+{
+"merged": [
+{
+"number": 9945,
+"title": "Fix percentage split rules leaving a cent unassigned",
+"url": "https://github.com/actualbudget/actual/pull/9945",
+"repository": {
+"nameWithOwner": "actualbudget/actual",
+"stargazerCount": 30993,
+"isPrivate": false,
+"owner": {
+"login": "actualbudget"
+}
+}
+},
+{
+"number": 295,
+"title": "fix(benchmark): exclude failed judge calls",
+"url": "https://github.com/agentscope-ai/OpenJudge/pull/295",
+"repository": {
+"nameWithOwner": "agentscope-ai/OpenJudge",
+"stargazerCount": 1168,
+"isPrivate": false,
+"owner": {
+"login": "agentscope-ai"
+}
+}
+},
+{
+"number": 296,
+"title": "fix(agent): report failed judge calls as errors",
+"url": "https://github.com/agentscope-ai/OpenJudge/pull/296",
+"repository": {
+"nameWithOwner": "agentscope-ai/OpenJudge",
+"stargazerCount": 1168,
+"isPrivate": false,
+"owner": {
+"login": "agentscope-ai"
+}
+}
+},
+{
+"number": 3465,
+"title": "Fixed the recurring check creating a document or transaction again when the date of one it created was changed",
+"url": "https://github.com/akaunting/akaunting/pull/3465",
+"repository": {
+"nameWithOwner": "akaunting/akaunting",
+"stargazerCount": 10405,
+"isPrivate": false,
+"owner": {
+"login": "akaunting"
+}
+}
+},
+{
+"number": 3466,
+"title": "Added tests of the tax summary report",
+"url": "https://github.com/akaunting/akaunting/pull/3466",
+"repository": {
+"nameWithOwner": "akaunting/akaunting",
+"stargazerCount": 10405,
+"isPrivate": false,
+"owner": {
+"login": "akaunting"
+}
+}
+},
+{
+"number": 3468,
+"title": "Fixed the item discount total of a document taking a percentage of the already discounted line",
+"url": "https://github.com/akaunting/akaunting/pull/3468",
+"repository": {
+"nameWithOwner": "akaunting/akaunting",
+"stargazerCount": 10405,
+"isPrivate": false,
+"owner": {
+"login": "akaunting"
+}
+}
+},
+{
+"number": 1871,
+"title": "memory: fail an evaluation whose reply skips a rubric question",
+"url": "https://github.com/Asymptote-Labs/agent-beacon/pull/1871",
+"repository": {
+"nameWithOwner": "Asymptote-Labs/agent-beacon",
+"stargazerCount": 4550,
+"isPrivate": false,
+"owner": {
+"login": "Asymptote-Labs"
+}
+}
+},
+{
+"number": 1842,
+"title": "test(server): cover the sale invoice total, due amount and paid status getters",
+"url": "https://github.com/bigcapitalhq/bigcapital/pull/1842",
+"repository": {
+"nameWithOwner": "bigcapitalhq/bigcapital",
+"stargazerCount": 4348,
+"isPrivate": false,
+"owner": {
+"login": "bigcapitalhq"
+}
+}
+},
+{
+"number": 10314,
+"title": "[NA] [SDK] fix: reject a non-positive window_size in the conversation judges",
+"url": "https://github.com/comet-ml/opik/pull/10314",
+"repository": {
+"nameWithOwner": "comet-ml/opik",
+"stargazerCount": 23695,
+"isPrivate": false,
+"owner": {
+"login": "comet-ml"
+}
+}
+},
+{
+"number": 10427,
+"title": "[NA] [SDK] fix: reject GEval replies off the 0-10 scale when logprobs are on",
+"url": "https://github.com/comet-ml/opik/pull/10427",
+"repository": {
+"nameWithOwner": "comet-ml/opik",
+"stargazerCount": 23695,
+"isPrivate": false,
+"owner": {
+"login": "comet-ml"
+}
+}
+},
+{
+"number": 10527,
+"title": "[NA] [SDK] feat: add a scorer that compares an experiment with a baseline run",
+"url": "https://github.com/comet-ml/opik/pull/10527",
+"repository": {
+"nameWithOwner": "comet-ml/opik",
+"stargazerCount": 23695,
+"isPrivate": false,
+"owner": {
+"login": "comet-ml"
+}
+}
+},
+{
+"number": 10537,
+"title": "[NA] [SDK] fix: stop GEval rejecting a perfect logprob score on float rounding",
+"url": "https://github.com/comet-ml/opik/pull/10537",
+"repository": {
+"nameWithOwner": "comet-ml/opik",
+"stargazerCount": 23695,
+"isPrivate": false,
+"owner": {
+"login": "comet-ml"
+}
+}
+},
+{
+"number": 10558,
+"title": "[NA] [SDK] fix: reject off-scale TS GEval replies and keep perfect logprob scores",
+"url": "https://github.com/comet-ml/opik/pull/10558",
+"repository": {
+"nameWithOwner": "comet-ml/opik",
+"stargazerCount": 23695,
+"isPrivate": false,
+"owner": {
+"login": "comet-ml"
+}
+}
+},
+{
+"number": 1177,
+"title": "fix(ad-creative): correct Performance Max asset counts",
+"url": "https://github.com/coreyhaines31/marketingskills/pull/1177",
+"repository": {
+"nameWithOwner": "coreyhaines31/marketingskills",
+"stargazerCount": 67859,
+"isPrivate": false,
+"owner": {
+"login": "coreyhaines31"
+}
+}
+},
+{
+"number": 1178,
+"title": "feat(revops): add pipeline and funnel math reference (2.14.55)",
+"url": "https://github.com/coreyhaines31/marketingskills/pull/1178",
+"repository": {
+"nameWithOwner": "coreyhaines31/marketingskills",
+"stargazerCount": 67859,
+"isPrivate": false,
+"owner": {
+"login": "coreyhaines31"
+}
+}
+},
+{
+"number": 8349,
+"title": "[fix][core] Use the local-midnight offset in getTimestampRangeQuery",
+"url": "https://github.com/Countly/countly-server/pull/8349",
+"repository": {
+"nameWithOwner": "Countly/countly-server",
+"stargazerCount": 5925,
+"isPrivate": false,
+"owner": {
+"login": "Countly"
+}
+}
+},
+{
+"number": 8368,
+"title": "[fix][core] Report a fall to zero as -100% in getPercentChange",
+"url": "https://github.com/Countly/countly-server/pull/8368",
+"repository": {
+"nameWithOwner": "Countly/countly-server",
+"stargazerCount": 5925,
+"isPrivate": false,
+"owner": {
+"login": "Countly"
+}
+}
+},
+{
+"number": 13449,
+"title": "fix(client-core): Align TableColumn type and format with Annotation",
+"url": "https://github.com/cube-js/cube/pull/13449",
+"repository": {
+"nameWithOwner": "cube-js/cube",
+"stargazerCount": 21761,
+"isPrivate": false,
+"owner": {
+"login": "cube-js"
+}
+}
+},
+{
+"number": 1923,
+"title": "Grade freshness changes on struct fields in breaking",
+"url": "https://github.com/datacontract/datacontract-cli/pull/1923",
+"repository": {
+"nameWithOwner": "datacontract/datacontract-cli",
+"stargazerCount": 1144,
+"isPrivate": false,
+"owner": {
+"login": "datacontract"
+}
+}
+},
+{
+"number": 2146,
+"title": "fix(ai): keep unreadable judge replies out of the skill A/B comparison",
+"url": "https://github.com/dgunning/edgartools/pull/2146",
+"repository": {
+"nameWithOwner": "dgunning/edgartools",
+"stargazerCount": 2994,
+"isPrivate": false,
+"owner": {
+"login": "dgunning"
+}
+}
+},
+{
+"number": 2168,
+"title": "feat(ai): give the skill A/B winner a sign test",
+"url": "https://github.com/dgunning/edgartools/pull/2168",
+"repository": {
+"nameWithOwner": "dgunning/edgartools",
+"stargazerCount": 2994,
+"isPrivate": false,
+"owner": {
+"login": "dgunning"
+}
+}
+},
+{
+"number": 44269,
+"title": "FIX NPR VAT added to total when MAIN_ROUNDING_RULE_TOT is set",
+"url": "https://github.com/Dolibarr/dolibarr/pull/44269",
+"repository": {
+"nameWithOwner": "Dolibarr/dolibarr",
+"stargazerCount": 7999,
+"isPrivate": false,
+"owner": {
+"login": "Dolibarr"
+}
+}
+},
+{
+"number": 44555,
+"title": "FIX Split of a discount stores 0 as amount in currency of the parts",
+"url": "https://github.com/Dolibarr/dolibarr/pull/44555",
+"repository": {
+"nameWithOwner": "Dolibarr/dolibarr",
+"stargazerCount": 7999,
+"isPrivate": false,
+"owner": {
+"login": "Dolibarr"
+}
+}
+},
+{
+"number": 44566,
+"title": "FIX Proposal clone with price update truncates the customer price",
+"url": "https://github.com/Dolibarr/dolibarr/pull/44566",
+"repository": {
+"nameWithOwner": "Dolibarr/dolibarr",
+"stargazerCount": 7999,
+"isPrivate": false,
+"owner": {
+"login": "Dolibarr"
+}
+}
+},
+{
+"number": 44567,
+"title": "FIX Proposal clone with price update keeps old price on TTC lines",
+"url": "https://github.com/Dolibarr/dolibarr/pull/44567",
+"repository": {
+"nameWithOwner": "Dolibarr/dolibarr",
+"stargazerCount": 7999,
+"isPrivate": false,
+"owner": {
+"login": "Dolibarr"
+}
+}
+},
+{
+"number": 44608,
+"title": "FIX getSellPrice() returns customer prices formatted for display",
+"url": "https://github.com/Dolibarr/dolibarr/pull/44608",
+"repository": {
+"nameWithOwner": "Dolibarr/dolibarr",
+"stargazerCount": 7999,
+"isPrivate": false,
+"owner": {
+"login": "Dolibarr"
+}
+}
+},
+{
+"number": 1087,
+"title": "fix(quotes): expire lapsed quotes and base acceptance rate on decided quotes",
+"url": "https://github.com/DRYTRIX/TimeTracker/pull/1087",
+"repository": {
+"nameWithOwner": "DRYTRIX/TimeTracker",
+"stargazerCount": 659,
+"isPrivate": false,
+"owner": {
+"login": "DRYTRIX"
+}
+}
+},
+{
+"number": 1088,
+"title": "fix(ai): read string risks and nested action payloads from model replies",
+"url": "https://github.com/DRYTRIX/TimeTracker/pull/1088",
+"repository": {
+"nameWithOwner": "DRYTRIX/TimeTracker",
+"stargazerCount": 659,
+"isPrivate": false,
+"owner": {
+"login": "DRYTRIX"
+}
+}
+},
+{
+"number": 1094,
+"title": "fix(deals): keep each currency separate in the deal forecast",
+"url": "https://github.com/DRYTRIX/TimeTracker/pull/1094",
+"repository": {
+"nameWithOwner": "DRYTRIX/TimeTracker",
+"stargazerCount": 659,
+"isPrivate": false,
+"owner": {
+"login": "DRYTRIX"
+}
+}
+},
+{
+"number": 1099,
+"title": "feat(quotes): compare accepted quotes with linked invoices",
+"url": "https://github.com/DRYTRIX/TimeTracker/pull/1099",
+"repository": {
+"nameWithOwner": "DRYTRIX/TimeTracker",
+"stargazerCount": 659,
+"isPrivate": false,
+"owner": {
+"login": "DRYTRIX"
+}
+}
+},
+{
+"number": 1100,
+"title": "test(attendance): use fixed work dates across midnight",
+"url": "https://github.com/DRYTRIX/TimeTracker/pull/1100",
+"repository": {
+"nameWithOwner": "DRYTRIX/TimeTracker",
+"stargazerCount": 659,
+"isPrivate": false,
+"owner": {
+"login": "DRYTRIX"
+}
+}
+},
+{
+"number": 1232,
+"title": "fix(evaluations)!: score the whole answer in BleuScoreEvaluator",
+"url": "https://github.com/dynamiq-ai/dynamiq/pull/1232",
+"repository": {
+"nameWithOwner": "dynamiq-ai/dynamiq",
+"stargazerCount": 1073,
+"isPrivate": false,
+"owner": {
+"login": "dynamiq-ai"
+}
+}
+},
+{
+"number": 1240,
+"title": "fix(evaluations)!: validate the mode of FactualCorrectnessEvaluator",
+"url": "https://github.com/dynamiq-ai/dynamiq/pull/1240",
+"repository": {
+"nameWithOwner": "dynamiq-ai/dynamiq",
+"stargazerCount": 1073,
+"isPrivate": false,
+"owner": {
+"login": "dynamiq-ai"
+}
+}
+},
+{
+"number": 1241,
+"title": "fix(evaluations): read null claim, statement and verdict lists from the judge as empty",
+"url": "https://github.com/dynamiq-ai/dynamiq/pull/1241",
+"repository": {
+"nameWithOwner": "dynamiq-ai/dynamiq",
+"stargazerCount": 1073,
+"isPrivate": false,
+"owner": {
+"login": "dynamiq-ai"
+}
+}
+},
+{
+"number": 3920,
+"title": "Opportunity: Keep custom probability on unrelated update",
+"url": "https://github.com/espocrm/espocrm/pull/3920",
+"repository": {
+"nameWithOwner": "espocrm/espocrm",
+"stargazerCount": 3747,
+"isPrivate": false,
+"owner": {
+"login": "espocrm"
+}
+}
+},
+{
+"number": 3930,
+"title": "Opportunity reports: Include last day of 'between' range",
+"url": "https://github.com/espocrm/espocrm/pull/3930",
+"repository": {
+"nameWithOwner": "espocrm/espocrm",
+"stargazerCount": 3747,
+"isPrivate": false,
+"owner": {
+"login": "espocrm"
+}
+}
+},
+{
+"number": 12450,
+"title": "fix(deal): let a client have more than one deal",
+"url": "https://github.com/ever-co/gauzy/pull/12450",
+"repository": {
+"nameWithOwner": "ever-co/gauzy",
+"stargazerCount": 8976,
+"isPrivate": false,
+"owner": {
+"login": "ever-co"
+}
+}
+},
+{
+"number": 562,
+"title": "Accrue the asset swap floating leg from settlement in Bond.asset_swap_spread",
+"url": "https://github.com/FinancePy-Org/FinancePy/pull/562",
+"repository": {
+"nameWithOwner": "FinancePy-Org/FinancePy",
+"stargazerCount": 3290,
+"isPrivate": false,
+"owner": {
+"login": "FinancePy-Org"
+}
+}
+},
+{
+"number": 567,
+"title": "Read American option delta, gamma and theta from the CRR tree",
+"url": "https://github.com/FinancePy-Org/FinancePy/pull/567",
+"repository": {
+"nameWithOwner": "FinancePy-Org/FinancePy",
+"stargazerCount": 3290,
+"isPrivate": false,
+"owner": {
+"login": "FinancePy-Org"
+}
+}
+},
+{
+"number": 572,
+"title": "Move the Leisen-Reimer theta node back to the stock price",
+"url": "https://github.com/FinancePy-Org/FinancePy/pull/572",
+"repository": {
+"nameWithOwner": "FinancePy-Org/FinancePy",
+"stargazerCount": 3290,
+"isPrivate": false,
+"owner": {
+"login": "FinancePy-Org"
+}
+}
+},
+{
+"number": 574,
+"title": "Pass num_steps through to the Leisen-Reimer tree",
+"url": "https://github.com/FinancePy-Org/FinancePy/pull/574",
+"repository": {
+"nameWithOwner": "FinancePy-Org/FinancePy",
+"stargazerCount": 3290,
+"isPrivate": false,
+"owner": {
+"login": "FinancePy-Org"
+}
+}
+},
+{
+"number": 582,
+"title": "Check European vanilla, index and power Greeks against central differences",
+"url": "https://github.com/FinancePy-Org/FinancePy/pull/582",
+"repository": {
+"nameWithOwner": "FinancePy-Org/FinancePy",
+"stargazerCount": 3290,
+"isPrivate": false,
+"owner": {
+"login": "FinancePy-Org"
+}
+}
+},
+{
+"number": 599,
+"title": "Expose nominal fixed coupon bond cash flow schedules",
+"url": "https://github.com/FinancePy-Org/FinancePy/pull/599",
+"repository": {
+"nameWithOwner": "FinancePy-Org/FinancePy",
+"stargazerCount": 3290,
+"isPrivate": false,
+"owner": {
+"login": "FinancePy-Org"
+}
+}
+},
+{
+"number": 4806,
+"title": "Include the first and last day in statistics date ranges",
+"url": "https://github.com/FOSSBilling/FOSSBilling/pull/4806",
+"repository": {
+"nameWithOwner": "FOSSBilling/FOSSBilling",
+"stargazerCount": 1781,
+"isPrivate": false,
+"owner": {
+"login": "FOSSBilling"
+}
+}
+},
+{
+"number": 5951,
+"title": "Add Cc tab to the customer profile - closes #5656",
+"url": "https://github.com/freescout-help-desk/freescout/pull/5951",
+"repository": {
+"nameWithOwner": "freescout-help-desk/freescout",
+"stargazerCount": 4738,
+"isPrivate": false,
+"owner": {
+"login": "freescout-help-desk"
+}
+}
+},
+{
+"number": 5964,
+"title": "Exclude the current customer from the Merge With search - closes #5963",
+"url": "https://github.com/freescout-help-desk/freescout/pull/5964",
+"repository": {
+"nameWithOwner": "freescout-help-desk/freescout",
+"stargazerCount": 4738,
+"isPrivate": false,
+"owner": {
+"login": "freescout-help-desk"
+}
+}
+},
+{
+"number": 5965,
+"title": "Exclude the conversation's email from the Change Customer search",
+"url": "https://github.com/freescout-help-desk/freescout/pull/5965",
+"repository": {
+"nameWithOwner": "freescout-help-desk/freescout",
+"stargazerCount": 4738,
+"isPrivate": false,
+"owner": {
+"login": "freescout-help-desk"
+}
+}
+},
+{
+"number": 5972,
+"title": "Add a waiting-for-reply search shortcut",
+"url": "https://github.com/freescout-help-desk/freescout/pull/5972",
+"repository": {
+"nameWithOwner": "freescout-help-desk/freescout",
+"stargazerCount": 4738,
+"isPrivate": false,
+"owner": {
+"login": "freescout-help-desk"
+}
+}
+},
+{
+"number": 8582,
+"title": "Bugfix/empty holdings in prompt of Ghostfolio AI",
+"url": "https://github.com/ghostfolio/ghostfolio/pull/8582",
+"repository": {
+"nameWithOwner": "ghostfolio/ghostfolio",
+"stargazerCount": 9892,
+"isPrivate": false,
+"owner": {
+"login": "ghostfolio"
+}
+}
+},
+{
+"number": 289,
+"title": "fix: count errored runs as failed in statistical mode",
+"url": "https://github.com/hidai25/eval-view/pull/289",
+"repository": {
+"nameWithOwner": "hidai25/eval-view",
+"stargazerCount": 145,
+"isPrivate": false,
+"owner": {
+"login": "hidai25"
+}
+}
+},
+{
+"number": 290,
+"title": "fix: retry transient errors from the HTTP and Vercel AI adapters",
+"url": "https://github.com/hidai25/eval-view/pull/290",
+"repository": {
+"nameWithOwner": "hidai25/eval-view",
+"stargazerCount": 145,
+"isPrivate": false,
+"owner": {
+"login": "hidai25"
+}
+}
+},
+{
+"number": 472,
+"title": "feat(reports): show how far a panel's judges agreed",
+"url": "https://github.com/ifixai-ai/iFixAi/pull/472",
+"repository": {
+"nameWithOwner": "ifixai-ai/iFixAi",
+"stargazerCount": 47371,
+"isPrivate": false,
+"owner": {
+"login": "ifixai-ai"
+}
+}
+},
+{
+"number": 13588,
+"title": "Fix Rotessa process_date falling into the past near midnight",
+"url": "https://github.com/invoiceninja/invoiceninja/pull/13588",
+"repository": {
+"nameWithOwner": "invoiceninja/invoiceninja",
+"stargazerCount": 10775,
+"isPrivate": false,
+"owner": {
+"login": "invoiceninja"
+}
+}
+},
+{
+"number": 13591,
+"title": "Fix recurring expense date preview drifting with the send-time offset",
+"url": "https://github.com/invoiceninja/invoiceninja/pull/13591",
+"repository": {
+"nameWithOwner": "invoiceninja/invoiceninja",
+"stargazerCount": 10775,
+"isPrivate": false,
+"owner": {
+"login": "invoiceninja"
+}
+}
+},
+{
+"number": 13606,
+"title": "Show days past due in the aged receivable detail report",
+"url": "https://github.com/invoiceninja/invoiceninja/pull/13606",
+"repository": {
+"nameWithOwner": "invoiceninja/invoiceninja",
+"stargazerCount": 10775,
+"isPrivate": false,
+"owner": {
+"login": "invoiceninja"
+}
+}
+},
+{
+"number": 13609,
+"title": "Fix currency totals and scheduled periods in the profit and loss and user sales reports",
+"url": "https://github.com/invoiceninja/invoiceninja/pull/13609",
+"repository": {
+"nameWithOwner": "invoiceninja/invoiceninja",
+"stargazerCount": 10775,
+"isPrivate": false,
+"owner": {
+"login": "invoiceninja"
+}
+}
+},
+{
+"number": 212,
+"title": "Show dashboard amounts per currency instead of adding them up",
+"url": "https://github.com/kittendevv/Invio/pull/212",
+"repository": {
+"nameWithOwner": "kittendevv/Invio",
+"stargazerCount": 1209,
+"isPrivate": false,
+"owner": {
+"login": "kittendevv"
+}
+}
+},
+{
+"number": 1898,
+"title": "[16.x] Fetch every page of invoice line items",
+"url": "https://github.com/laravel/cashier-stripe/pull/1898",
+"repository": {
+"nameWithOwner": "laravel/cashier-stripe",
+"stargazerCount": 2550,
+"isPrivate": false,
+"owner": {
+"login": "laravel"
+}
+}
+},
+{
+"number": 1902,
+"title": "[16.x] Fetch every page of invoice payments",
+"url": "https://github.com/laravel/cashier-stripe/pull/1902",
+"repository": {
+"nameWithOwner": "laravel/cashier-stripe",
+"stargazerCount": 2550,
+"isPrivate": false,
+"owner": {
+"login": "laravel"
+}
+}
+},
+{
+"number": 303,
+"title": "Fix standard errors in the uplift_by_percentile total row",
+"url": "https://github.com/maks-sh/scikit-uplift/pull/303",
+"repository": {
+"nameWithOwner": "maks-sh/scikit-uplift",
+"stargazerCount": 823,
+"isPrivate": false,
+"owner": {
+"login": "maks-sh"
+}
+}
+},
+{
+"number": 456,
+"title": "[RFR] Fix dashboard deals chart for deals in custom stages",
+"url": "https://github.com/marmelab/atomic-crm/pull/456",
+"repository": {
+"nameWithOwner": "marmelab/atomic-crm",
+"stargazerCount": 1522,
+"isPrivate": false,
+"owner": {
+"login": "marmelab"
+}
+}
+},
+{
+"number": 18590,
+"title": "Add tests for email A/B test winner selection",
+"url": "https://github.com/mautic/mautic/pull/18590",
+"repository": {
+"nameWithOwner": "mautic/mautic",
+"stargazerCount": 11271,
+"isPrivate": false,
+"owner": {
+"login": "mautic"
+}
+}
+},
+{
+"number": 6360,
+"title": "fix(metricas): a contagem de negócios com recorrência soma todas as moedas",
+"url": "https://github.com/melgarafael/DeskcommCRM/pull/6360",
+"repository": {
+"nameWithOwner": "melgarafael/DeskcommCRM",
+"stargazerCount": 5792,
+"isPrivate": false,
+"owner": {
+"login": "melgarafael"
+}
+}
+},
+{
+"number": 6469,
+"title": "test(guardrails): golden set do revisor de promessas com evidências",
+"url": "https://github.com/melgarafael/DeskcommCRM/pull/6469",
+"repository": {
+"nameWithOwner": "melgarafael/DeskcommCRM",
+"stargazerCount": 5792,
+"isPrivate": false,
+"owner": {
+"login": "melgarafael"
+}
+}
+},
+{
+"number": 6471,
+"title": "feat(metricas): previsão mostra os negócios com data vencida",
+"url": "https://github.com/melgarafael/DeskcommCRM/pull/6471",
+"repository": {
+"nameWithOwner": "melgarafael/DeskcommCRM",
+"stargazerCount": 5792,
+"isPrivate": false,
+"owner": {
+"login": "melgarafael"
+}
+}
+},
+{
+"number": 6573,
+"title": "test(guardrails): golden set do detector de manipulação",
+"url": "https://github.com/melgarafael/DeskcommCRM/pull/6573",
+"repository": {
+"nameWithOwner": "melgarafael/DeskcommCRM",
+"stargazerCount": 5792,
+"isPrivate": false,
+"owner": {
+"login": "melgarafael"
+}
+}
+},
+{
+"number": 6588,
+"title": "test(guardrails): pares de clínica e imobiliária no golden set de manipulação",
+"url": "https://github.com/melgarafael/DeskcommCRM/pull/6588",
+"repository": {
+"nameWithOwner": "melgarafael/DeskcommCRM",
+"stargazerCount": 5792,
+"isPrivate": false,
+"owner": {
+"login": "melgarafael"
+}
+}
+},
+{
+"number": 6597,
+"title": "feat(propostas): margem bruta no editor pelo custo do catálogo",
+"url": "https://github.com/melgarafael/DeskcommCRM/pull/6597",
+"repository": {
+"nameWithOwner": "melgarafael/DeskcommCRM",
+"stargazerCount": 5792,
+"isPrivate": false,
+"owner": {
+"login": "melgarafael"
+}
+}
+},
+{
+"number": 6628,
+"title": "fix(propostas): a margem diz por que cada item ficou fora da conta",
+"url": "https://github.com/melgarafael/DeskcommCRM/pull/6628",
+"repository": {
+"nameWithOwner": "melgarafael/DeskcommCRM",
+"stargazerCount": 5792,
+"isPrivate": false,
+"owner": {
+"login": "melgarafael"
+}
+}
+},
+{
+"number": 6640,
+"title": "test(ia): golden set do classificador de estágio do funil",
+"url": "https://github.com/melgarafael/DeskcommCRM/pull/6640",
+"repository": {
+"nameWithOwner": "melgarafael/DeskcommCRM",
+"stargazerCount": 5792,
+"isPrivate": false,
+"owner": {
+"login": "melgarafael"
+}
+}
+},
+{
+"number": 6643,
+"title": "fix(ia): o estágio sugerido é o primeiro da resposta, não o primeiro da lista",
+"url": "https://github.com/melgarafael/DeskcommCRM/pull/6643",
+"repository": {
+"nameWithOwner": "melgarafael/DeskcommCRM",
+"stargazerCount": 5792,
+"isPrivate": false,
+"owner": {
+"login": "melgarafael"
+}
+}
+},
+{
+"number": 6672,
+"title": "feat(eval): detalhar por estágio os erros do classificador de funil",
+"url": "https://github.com/melgarafael/DeskcommCRM/pull/6672",
+"repository": {
+"nameWithOwner": "melgarafael/DeskcommCRM",
+"stargazerCount": 5792,
+"isPrivate": false,
+"owner": {
+"login": "melgarafael"
+}
+}
+},
+{
+"number": 563,
+"title": "fix(agent-eval): reject unusable judge scores instead of grading them",
+"url": "https://github.com/MigoXLab/dingo/pull/563",
+"repository": {
+"nameWithOwner": "MigoXLab/dingo",
+"stargazerCount": 772,
+"isPrivate": false,
+"owner": {
+"login": "MigoXLab"
+}
+}
+},
+{
+"number": 564,
+"title": "fix(exec): leave not-applicable records out of the summary score",
+"url": "https://github.com/MigoXLab/dingo/pull/564",
+"repository": {
+"nameWithOwner": "MigoXLab/dingo",
+"stargazerCount": 772,
+"isPrivate": false,
+"owner": {
+"login": "MigoXLab"
+}
+}
+},
+{
+"number": 565,
+"title": "fix(agent-eval): score query difficulty from the axes, not the judge's sum",
+"url": "https://github.com/MigoXLab/dingo/pull/565",
+"repository": {
+"nameWithOwner": "MigoXLab/dingo",
+"stargazerCount": 772,
+"isPrivate": false,
+"owner": {
+"login": "MigoXLab"
+}
+}
+},
+{
+"number": 566,
+"title": "feat(cli): calibrate saved judge decisions against human labels",
+"url": "https://github.com/MigoXLab/dingo/pull/566",
+"repository": {
+"nameWithOwner": "MigoXLab/dingo",
+"stargazerCount": 772,
+"isPrivate": false,
+"owner": {
+"login": "MigoXLab"
+}
+}
+},
+{
+"number": 8196,
+"title": "fix(reminders): keep multi-year reminders on schedule for dates without a year",
+"url": "https://github.com/monicahq/monica/pull/8196",
+"repository": {
+"nameWithOwner": "monicahq/monica",
+"stargazerCount": 26131,
+"isPrivate": false,
+"owner": {
+"login": "monicahq"
+}
+}
+},
+{
+"number": 8197,
+"title": "test(tests): check reminder dates against the calendar in several time zones",
+"url": "https://github.com/monicahq/monica/pull/8197",
+"repository": {
+"nameWithOwner": "monicahq/monica",
+"stargazerCount": 26131,
+"isPrivate": false,
+"owner": {
+"login": "monicahq"
+}
+}
+},
+{
+"number": 8198,
+"title": "feat(api): download a group as a vCard",
+"url": "https://github.com/monicahq/monica/pull/8198",
+"repository": {
+"nameWithOwner": "monicahq/monica",
+"stargazerCount": 26131,
+"isPrivate": false,
+"owner": {
+"login": "monicahq"
+}
+}
+},
+{
+"number": 2056,
+"title": "fix: keep trace numbers when merging entries into an existing batch",
+"url": "https://github.com/moov-io/ach/pull/2056",
+"repository": {
+"nameWithOwner": "moov-io/ach",
+"stargazerCount": 578,
+"isPrivate": false,
+"owner": {
+"login": "moov-io"
+}
+}
+},
+{
+"number": 2057,
+"title": "test: check control totals by hand and that file operations keep the money",
+"url": "https://github.com/moov-io/ach/pull/2057",
+"repository": {
+"nameWithOwner": "moov-io/ach",
+"stargazerCount": 578,
+"isPrivate": false,
+"owner": {
+"login": "moov-io"
+}
+}
+},
+{
+"number": 2058,
+"title": "feat(achcli): add -reverse to write a reversal of a file",
+"url": "https://github.com/moov-io/ach/pull/2058",
+"repository": {
+"nameWithOwner": "moov-io/ach",
+"stargazerCount": 578,
+"isPrivate": false,
+"owner": {
+"login": "moov-io"
+}
+}
+},
+{
+"number": 2085,
+"title": "fix: let CIE batches validate after a reversal",
+"url": "https://github.com/moov-io/ach/pull/2085",
+"repository": {
+"nameWithOwner": "moov-io/ach",
+"stargazerCount": 578,
+"isPrivate": false,
+"owner": {
+"login": "moov-io"
+}
+}
+},
+{
+"number": 2086,
+"title": "Export validated ACH reconciliation totals as JSON",
+"url": "https://github.com/moov-io/ach/pull/2086",
+"repository": {
+"nameWithOwner": "moov-io/ach",
+"stargazerCount": 578,
+"isPrivate": false,
+"owner": {
+"login": "moov-io"
+}
+}
+},
+{
+"number": 73,
+"title": "test: cover mixed judge fault attribution and coverage",
+"url": "https://github.com/NVIDIA/AutoFA/pull/73",
+"repository": {
+"nameWithOwner": "NVIDIA/AutoFA",
+"stargazerCount": 984,
+"isPrivate": false,
+"owner": {
+"login": "NVIDIA"
+}
+}
+},
+{
+"number": 1157,
+"title": "fix(tier3): average the dimension baseline over its own weights",
+"url": "https://github.com/NVIDIA/SkillEvaluator/pull/1157",
+"repository": {
+"nameWithOwner": "NVIDIA/SkillEvaluator",
+"stargazerCount": 5101,
+"isPrivate": false,
+"owner": {
+"login": "NVIDIA"
+}
+}
+},
+{
+"number": 1158,
+"title": "fix(tier1): stop counting elif as nesting in script lint",
+"url": "https://github.com/NVIDIA/SkillEvaluator/pull/1158",
+"repository": {
+"nameWithOwner": "NVIDIA/SkillEvaluator",
+"stargazerCount": 5101,
+"isPrivate": false,
+"owner": {
+"login": "NVIDIA"
+}
+}
+},
+{
+"number": 1159,
+"title": "fix(tier3): keep rounded dimension scores off the threshold they missed",
+"url": "https://github.com/NVIDIA/SkillEvaluator/pull/1159",
+"repository": {
+"nameWithOwner": "NVIDIA/SkillEvaluator",
+"stargazerCount": 5101,
+"isPrivate": false,
+"owner": {
+"login": "NVIDIA"
+}
+}
+},
+{
+"number": 1166,
+"title": "docs(examples): add a paired receivables aging evaluation",
+"url": "https://github.com/NVIDIA/SkillEvaluator/pull/1166",
+"repository": {
+"nameWithOwner": "NVIDIA/SkillEvaluator",
+"stargazerCount": 5101,
+"isPrivate": false,
+"owner": {
+"login": "NVIDIA"
+}
+}
+},
+{
+"number": 157,
+"title": "Add an evaluation of the catalog's agents on the synthetic books",
+"url": "https://github.com/OfinTech/ofinTech-Desk/pull/157",
+"repository": {
+"nameWithOwner": "OfinTech/ofinTech-Desk",
+"stargazerCount": 115,
+"isPrivate": false,
+"owner": {
+"login": "OfinTech"
+}
+}
+},
+{
+"number": 174,
+"title": "Plant the memories canary in the tenant isolation test again",
+"url": "https://github.com/OfinTech/ofinTech-Desk/pull/174",
+"repository": {
+"nameWithOwner": "OfinTech/ofinTech-Desk",
+"stargazerCount": 115,
+"isPrivate": false,
+"owner": {
+"login": "OfinTech"
+}
+}
+},
+{
+"number": 178,
+"title": "Add a collections and DSO catalog agent, checked on the Alpha books",
+"url": "https://github.com/OfinTech/ofinTech-Desk/pull/178",
+"repository": {
+"nameWithOwner": "OfinTech/ofinTech-Desk",
+"stargazerCount": 115,
+"isPrivate": false,
+"owner": {
+"login": "OfinTech"
+}
+}
+},
+{
+"number": 179,
+"title": "Report repeatability in catalog agent evaluations",
+"url": "https://github.com/OfinTech/ofinTech-Desk/pull/179",
+"repository": {
+"nameWithOwner": "OfinTech/ofinTech-Desk",
+"stargazerCount": 115,
+"isPrivate": false,
+"owner": {
+"login": "OfinTech"
+}
+}
+},
+{
+"number": 180,
+"title": "Add a payables close review to the Agent Studio catalog",
+"url": "https://github.com/OfinTech/ofinTech-Desk/pull/180",
+"repository": {
+"nameWithOwner": "OfinTech/ofinTech-Desk",
+"stargazerCount": 115,
+"isPrivate": false,
+"owner": {
+"login": "OfinTech"
+}
+}
+},
+{
+"number": 707,
+"title": "fix(dashboard): durations of one hour read \"1h 0m\", not \"60m 0s\"",
+"url": "https://github.com/Openpanel-dev/openpanel/pull/707",
+"repository": {
+"nameWithOwner": "Openpanel-dev/openpanel",
+"stargazerCount": 7410,
+"isPrivate": false,
+"owner": {
+"login": "Openpanel-dev"
+}
+}
+},
+{
+"number": 4928,
+"title": "fix(reports): multiply discounts by quantity in the discounts summary",
+"url": "https://github.com/opensourcepos/opensourcepos/pull/4928",
+"repository": {
+"nameWithOwner": "opensourcepos/opensourcepos",
+"stargazerCount": 4565,
+"isPrivate": false,
+"owner": {
+"login": "opensourcepos"
+}
+}
+},
+{
+"number": 2816,
+"title": "fix(judges): don't score an unparseable BOOL judgment as a fail",
+"url": "https://github.com/oumi-ai/oumi/pull/2816",
+"repository": {
+"nameWithOwner": "oumi-ai/oumi",
+"stargazerCount": 9450,
+"isPrivate": false,
+"owner": {
+"login": "oumi-ai"
+}
+}
+},
+{
+"number": 620,
+"title": "feat(invoices): mark unpaid invoices overdue once a day",
+"url": "https://github.com/pdovhomilja/nextcrm-app/pull/620",
+"repository": {
+"nameWithOwner": "pdovhomilja/nextcrm-app",
+"stargazerCount": 760,
+"isPrivate": false,
+"owner": {
+"login": "pdovhomilja"
+}
+}
+},
+{
+"number": 635,
+"title": "feat(invoices): payment reminders for overdue invoices",
+"url": "https://github.com/pdovhomilja/nextcrm-app/pull/635",
+"repository": {
+"nameWithOwner": "pdovhomilja/nextcrm-app",
+"stargazerCount": 760,
+"isPrivate": false,
+"owner": {
+"login": "pdovhomilja"
+}
+}
+},
+{
+"number": 636,
+"title": "fix(invoices): highlight overdue rows by the rules of the overdue job",
+"url": "https://github.com/pdovhomilja/nextcrm-app/pull/636",
+"repository": {
+"nameWithOwner": "pdovhomilja/nextcrm-app",
+"stargazerCount": 760,
+"isPrivate": false,
+"owner": {
+"login": "pdovhomilja"
+}
+}
+},
+{
+"number": 639,
+"title": "fix(invoices): retry a reminder Resend did not answer, under the same key",
+"url": "https://github.com/pdovhomilja/nextcrm-app/pull/639",
+"repository": {
+"nameWithOwner": "pdovhomilja/nextcrm-app",
+"stargazerCount": 760,
+"isPrivate": false,
+"owner": {
+"login": "pdovhomilja"
+}
+}
+},
+{
+"number": 643,
+"title": "fix(invoices): send a reminder to the address the invoice was emailed to",
+"url": "https://github.com/pdovhomilja/nextcrm-app/pull/643",
+"repository": {
+"nameWithOwner": "pdovhomilja/nextcrm-app",
+"stargazerCount": 760,
+"isPrivate": false,
+"owner": {
+"login": "pdovhomilja"
+}
+}
+},
+{
+"number": 78,
+"title": "fix: count a recurring invoice on the 31st in February in the cash-flow forecast",
+"url": "https://github.com/pigontech/inkvoice/pull/78",
+"repository": {
+"nameWithOwner": "pigontech/inkvoice",
+"stargazerCount": 164,
+"isPrivate": false,
+"owner": {
+"login": "pigontech"
+}
+}
+},
+{
+"number": 82,
+"title": "feat: surface overdue receivables alongside cash-flow forecasts",
+"url": "https://github.com/pigontech/inkvoice/pull/82",
+"repository": {
+"nameWithOwner": "pigontech/inkvoice",
+"stargazerCount": 164,
+"isPrivate": false,
+"owner": {
+"login": "pigontech"
+}
+}
+},
+{
+"number": 394,
+"title": "feat(reports): show aged receivables per currency",
+"url": "https://github.com/piratuks/invoice-builder/pull/394",
+"repository": {
+"nameWithOwner": "piratuks/invoice-builder",
+"stargazerCount": 1754,
+"isPrivate": false,
+"owner": {
+"login": "piratuks"
+}
+}
+},
+{
+"number": 396,
+"title": "fix(invoices): keep partly paid invoices partly paid when unmarking paid",
+"url": "https://github.com/piratuks/invoice-builder/pull/396",
+"repository": {
+"nameWithOwner": "piratuks/invoice-builder",
+"stargazerCount": 1754,
+"isPrivate": false,
+"owner": {
+"login": "piratuks"
+}
+}
+},
+{
+"number": 6501,
+"title": "Fix overflow for partially assigned securities",
+"url": "https://github.com/portfolio-performance/portfolio/pull/6501",
+"repository": {
+"nameWithOwner": "portfolio-performance/portfolio",
+"stargazerCount": 4219,
+"isPrivate": false,
+"owner": {
+"login": "portfolio-performance"
+}
+}
+},
+{
+"number": 6503,
+"title": "Add tests with a hand-computed portfolio",
+"url": "https://github.com/portfolio-performance/portfolio/pull/6503",
+"repository": {
+"nameWithOwner": "portfolio-performance/portfolio",
+"stargazerCount": 4219,
+"isPrivate": false,
+"owner": {
+"login": "portfolio-performance"
+}
+}
+},
+{
+"number": 3529,
+"title": "feat(frontend): show agreement's 95% interval",
+"url": "https://github.com/rhesis-ai/rhesis/pull/3529",
+"repository": {
+"nameWithOwner": "rhesis-ai/rhesis",
+"stargazerCount": 412,
+"isPrivate": false,
+"owner": {
+"login": "rhesis-ai"
+}
+}
+},
+{
+"number": 3550,
+"title": "fix(sdk): report judge errors as metric errors",
+"url": "https://github.com/rhesis-ai/rhesis/pull/3550",
+"repository": {
+"nameWithOwner": "rhesis-ai/rhesis",
+"stargazerCount": 412,
+"isPrivate": false,
+"owner": {
+"login": "rhesis-ai"
+}
+}
+},
+{
+"number": 3554,
+"title": "fix(backend): pass categorical sdk metrics",
+"url": "https://github.com/rhesis-ai/rhesis/pull/3554",
+"repository": {
+"nameWithOwner": "rhesis-ai/rhesis",
+"stargazerCount": 412,
+"isPrivate": false,
+"owner": {
+"login": "rhesis-ai"
+}
+}
+},
+{
+"number": 3585,
+"title": "feat(frontend): filter metric tuning cases by review outcome",
+"url": "https://github.com/rhesis-ai/rhesis/pull/3585",
+"repository": {
+"nameWithOwner": "rhesis-ai/rhesis",
+"stargazerCount": 412,
+"isPrivate": false,
+"owner": {
+"login": "rhesis-ai"
+}
+}
+},
+{
+"number": 2514,
+"title": "fix(import): read Crédito/Débito, C/D and Receita/Despesa in a CSV type column",
+"url": "https://github.com/securo-finance/securo/pull/2514",
+"repository": {
+"nameWithOwner": "securo-finance/securo",
+"stargazerCount": 4974,
+"isPrivate": false,
+"owner": {
+"login": "securo-finance"
+}
+}
+},
+{
+"number": 2628,
+"title": "feat: compare cash flow when a projected payment moves",
+"url": "https://github.com/securo-finance/securo/pull/2628",
+"repository": {
+"nameWithOwner": "securo-finance/securo",
+"stargazerCount": 4974,
+"isPrivate": false,
+"owner": {
+"login": "securo-finance"
+}
+}
+},
+{
+"number": 4886,
+"title": "test(reports): cover the retention and UTM report queries",
+"url": "https://github.com/umami-software/umami/pull/4886",
+"repository": {
+"nameWithOwner": "umami-software/umami",
+"stargazerCount": 40991,
+"isPrivate": false,
+"owner": {
+"login": "umami-software"
+}
+}
+},
+{
+"number": 6406,
+"title": "Read decimal-comma amounts in QIF imports",
+"url": "https://github.com/we-promise/sure/pull/6406",
+"repository": {
+"nameWithOwner": "we-promise/sure",
+"stargazerCount": 19683,
+"isPrivate": false,
+"owner": {
+"login": "we-promise"
+}
+}
+},
+{
+"number": 6407,
+"title": "Report recurring income apart from spend in assistant tools",
+"url": "https://github.com/we-promise/sure/pull/6407",
+"repository": {
+"nameWithOwner": "we-promise/sure",
+"stargazerCount": 19683,
+"isPrivate": false,
+"owner": {
+"login": "we-promise"
+}
+}
+},
+{
+"number": 6499,
+"title": "Tell the assistant when a total leaves out a currency",
+"url": "https://github.com/we-promise/sure/pull/6499",
+"repository": {
+"nameWithOwner": "we-promise/sure",
+"stargazerCount": 19683,
+"isPrivate": false,
+"owner": {
+"login": "we-promise"
+}
+}
+},
+{
+"number": 2973,
+"title": "fix(assistant): reject a get_performance period outside the schema",
+"url": "https://github.com/wealthfolio/wealthfolio/pull/2973",
+"repository": {
+"nameWithOwner": "wealthfolio/wealthfolio",
+"stargazerCount": 10051,
+"isPrivate": false,
+"owner": {
+"login": "wealthfolio"
+}
+}
+},
+{
+"number": 878,
+"title": "fix(review-agent-governance): take approval from outside the project (0.3.0)",
+"url": "https://github.com/wshobson/agents/pull/878",
+"repository": {
+"nameWithOwner": "wshobson/agents",
+"stargazerCount": 44046,
+"isPrivate": false,
+"owner": {
+"login": "wshobson"
+}
+}
+},
+{
+"number": 891,
+"title": "feat(plugin-eval): run N judges with --judges and report their spread",
+"url": "https://github.com/wshobson/agents/pull/891",
+"repository": {
+"nameWithOwner": "wshobson/agents",
+"stargazerCount": 44046,
+"isPrivate": false,
+"owner": {
+"login": "wshobson"
+}
+}
+},
+{
+"number": 1386,
+"title": "Keep the basis amount of a cash discount in the XRechnung #SKONTO# format",
+"url": "https://github.com/ZUGFeRD/mustangproject/pull/1386",
+"repository": {
+"nameWithOwner": "ZUGFeRD/mustangproject",
+"stargazerCount": 531,
+"isPrivate": false,
+"owner": {
+"login": "ZUGFeRD"
+}
+}
+},
+{
+"number": 1387,
+"title": "Start each XRechnung #SKONTO# line on its own line after a payment terms text",
+"url": "https://github.com/ZUGFeRD/mustangproject/pull/1387",
+"repository": {
+"nameWithOwner": "ZUGFeRD/mustangproject",
+"stargazerCount": 531,
+"isPrivate": false,
+"owner": {
+"login": "ZUGFeRD"
+}
+}
+}
+],
+"open": [
+{
+"number": 238,
+"title": "fix(stats): stop plotting unmeasured days as 0% on the Average ASR chart",
+"url": "https://github.com/0din-ai/ai-scanner/pull/238",
+"repository": {
+"nameWithOwner": "0din-ai/ai-scanner",
+"stargazerCount": 690,
+"isPrivate": false,
+"owner": {
+"login": "0din-ai"
+}
+}
+},
+{
+"number": 1728,
+"title": "feat(concerto-analysis): detect identifier and abstract changes",
+"url": "https://github.com/accordproject/concerto/pull/1728",
+"repository": {
+"nameWithOwner": "accordproject/concerto",
+"stargazerCount": 228,
+"isPrivate": false,
+"owner": {
+"login": "accordproject"
+}
+}
+},
+{
+"number": 10001,
+"title": "Fix split rules leaving money unassigned when run on an existing split",
+"url": "https://github.com/actualbudget/actual/pull/10001",
+"repository": {
+"nameWithOwner": "actualbudget/actual",
+"stargazerCount": 30993,
+"isPrivate": false,
+"owner": {
+"login": "actualbudget"
+}
+}
+},
+{
+"number": 9007,
+"title": "fix(sdk): score null fields that match in the JSON diff evaluator",
+"url": "https://github.com/Agenta-AI/agenta/pull/9007",
+"repository": {
+"nameWithOwner": "Agenta-AI/agenta",
+"stargazerCount": 5011,
+"isPrivate": false,
+"owner": {
+"login": "Agenta-AI"
+}
+}
+},
+{
+"number": 9008,
+"title": "test(sdk): add failing cases and reference scores for built-in evaluators",
+"url": "https://github.com/Agenta-AI/agenta/pull/9008",
+"repository": {
+"nameWithOwner": "Agenta-AI/agenta",
+"stargazerCount": 5011,
+"isPrivate": false,
+"owner": {
+"login": "Agenta-AI"
+}
+}
+},
+{
+"number": 9010,
+"title": "fix(sdk): accept integer thresholds in built-in evaluators",
+"url": "https://github.com/Agenta-AI/agenta/pull/9010",
+"repository": {
+"nameWithOwner": "Agenta-AI/agenta",
+"stargazerCount": 5011,
+"isPrivate": false,
+"owner": {
+"login": "Agenta-AI"
+}
+}
+},
+{
+"number": 9011,
+"title": "fix(sdk): treat true/false webhook and LLM judge replies as pass/fail",
+"url": "https://github.com/Agenta-AI/agenta/pull/9011",
+"repository": {
+"nameWithOwner": "Agenta-AI/agenta",
+"stargazerCount": 5011,
+"isPrivate": false,
+"owner": {
+"login": "Agenta-AI"
+}
+}
+},
+{
+"number": 9062,
+"title": "[9012] fix(sdk): skip fields missing from the expected answer in JSON Multi-Field Match",
+"url": "https://github.com/Agenta-AI/agenta/pull/9062",
+"repository": {
+"nameWithOwner": "Agenta-AI/agenta",
+"stargazerCount": 5011,
+"isPrivate": false,
+"owner": {
+"login": "Agenta-AI"
+}
+}
+},
+{
+"number": 612,
+"title": "fix(backlinks): match social domains by host, not substring",
+"url": "https://github.com/AgriciDaniel/claude-seo/pull/612",
+"repository": {
+"nameWithOwner": "AgriciDaniel/claude-seo",
+"stargazerCount": 36617,
+"isPrivate": false,
+"owner": {
+"login": "AgriciDaniel"
+}
+}
+},
+{
+"number": 613,
+"title": "fix(matomo): stop adding up daily unique visitors",
+"url": "https://github.com/AgriciDaniel/claude-seo/pull/613",
+"repository": {
+"nameWithOwner": "AgriciDaniel/claude-seo",
+"stargazerCount": 36617,
+"isPrivate": false,
+"owner": {
+"login": "AgriciDaniel"
+}
+}
+},
+{
+"number": 133,
+"title": "test(equity): keep the news fallback fixture inside the 5-day window",
+"url": "https://github.com/AI4Finance-Foundation/FinRobot/pull/133",
+"repository": {
+"nameWithOwner": "AI4Finance-Foundation/FinRobot",
+"stargazerCount": 8639,
+"isPrivate": false,
+"owner": {
+"login": "AI4Finance-Foundation"
+}
+}
+},
+{
+"number": 134,
+"title": "fix(equity): label forecast years from the latest actual year",
+"url": "https://github.com/AI4Finance-Foundation/FinRobot/pull/134",
+"repository": {
+"nameWithOwner": "AI4Finance-Foundation/FinRobot",
+"stargazerCount": 8639,
+"isPrivate": false,
+"owner": {
+"login": "AI4Finance-Foundation"
+}
+}
+},
+{
+"number": 135,
+"title": "fix(equity): project each peer's EBITDA from its own last year",
+"url": "https://github.com/AI4Finance-Foundation/FinRobot/pull/135",
+"repository": {
+"nameWithOwner": "AI4Finance-Foundation/FinRobot",
+"stargazerCount": 8639,
+"isPrivate": false,
+"owner": {
+"login": "AI4Finance-Foundation"
+}
+}
+},
+{
+"number": 94395,
+"title": "fix(source-stripe): stop emitting refunds as charges on incremental syncs",
+"url": "https://github.com/airbytehq/airbyte/pull/94395",
+"repository": {
+"nameWithOwner": "airbytehq/airbyte",
+"stargazerCount": 22558,
+"isPrivate": false,
+"owner": {
+"login": "airbytehq"
+}
+}
+},
+{
+"number": 94396,
+"title": "test(source-stripe): add mock-server tests for the refunds stream",
+"url": "https://github.com/airbytehq/airbyte/pull/94396",
+"repository": {
+"nameWithOwner": "airbytehq/airbyte",
+"stargazerCount": 22558,
+"isPrivate": false,
+"owner": {
+"login": "airbytehq"
+}
+}
+},
+{
+"number": 3475,
+"title": "Fixed the open and overdue amounts counting exchange differences and applied credits as due",
+"url": "https://github.com/akaunting/akaunting/pull/3475",
+"repository": {
+"nameWithOwner": "akaunting/akaunting",
+"stargazerCount": 10405,
+"isPrivate": false,
+"owner": {
+"login": "akaunting"
+}
+}
+},
+{
+"number": 1220,
+"title": "fix(revenue-operations): do not rate metrics that have no value as good",
+"url": "https://github.com/alirezarezvani/claude-skills/pull/1220",
+"repository": {
+"nameWithOwner": "alirezarezvani/claude-skills",
+"stargazerCount": 31552,
+"isPrivate": false,
+"owner": {
+"login": "alirezarezvani"
+}
+}
+},
+{
+"number": 958,
+"title": "fix: report missing request fields as validation errors and reject zero weights",
+"url": "https://github.com/alpacahq/alpaca-py/pull/958",
+"repository": {
+"nameWithOwner": "alpacahq/alpaca-py",
+"stargazerCount": 1641,
+"isPrivate": false,
+"owner": {
+"login": "alpacahq"
+}
+}
+},
+{
+"number": 834,
+"title": "fix(pipelines): count won/lost this month by closed_at",
+"url": "https://github.com/ArnasDon/wacrm/pull/834",
+"repository": {
+"nameWithOwner": "ArnasDon/wacrm",
+"stargazerCount": 5141,
+"isPrivate": false,
+"owner": {
+"login": "ArnasDon"
+}
+}
+},
+{
+"number": 835,
+"title": "test(mcp-server): cover the tool contract and reject ids that hit the wrong route",
+"url": "https://github.com/ArnasDon/wacrm/pull/835",
+"repository": {
+"nameWithOwner": "ArnasDon/wacrm",
+"stargazerCount": 5141,
+"isPrivate": false,
+"owner": {
+"login": "ArnasDon"
+}
+}
+},
+{
+"number": 851,
+"title": "fix(pipelines): show the saved expected close date on deal cards",
+"url": "https://github.com/ArnasDon/wacrm/pull/851",
+"repository": {
+"nameWithOwner": "ArnasDon/wacrm",
+"stargazerCount": 5141,
+"isPrivate": false,
+"owner": {
+"login": "ArnasDon"
+}
+}
+},
+{
+"number": 852,
+"title": "Filter pipeline boards to overdue open deals",
+"url": "https://github.com/ArnasDon/wacrm/pull/852",
+"repository": {
+"nameWithOwner": "ArnasDon/wacrm",
+"stargazerCount": 5141,
+"isPrivate": false,
+"owner": {
+"login": "ArnasDon"
+}
+}
+},
+{
+"number": 1876,
+"title": "git verify: a test command that runs no tests does not pass a commit",
+"url": "https://github.com/Asymptote-Labs/agent-beacon/pull/1876",
+"repository": {
+"nameWithOwner": "Asymptote-Labs/agent-beacon",
+"stargazerCount": 4550,
+"isPrivate": false,
+"owner": {
+"login": "Asymptote-Labs"
+}
+}
+},
+{
+"number": 2461,
+"title": "accounts: leave out today's and future postings in balance directive",
+"url": "https://github.com/beancount/fava/pull/2461",
+"repository": {
+"nameWithOwner": "beancount/fava",
+"stargazerCount": 2649,
+"isPrivate": false,
+"owner": {
+"login": "beancount"
+}
+}
+},
+{
+"number": 2462,
+"title": "tests: check reports of a small ledger against hand-computed values",
+"url": "https://github.com/beancount/fava/pull/2462",
+"repository": {
+"nameWithOwner": "beancount/fava",
+"stargazerCount": 2649,
+"isPrivate": false,
+"owner": {
+"login": "beancount"
+}
+}
+},
+{
+"number": 2471,
+"title": "Show budgets in the Income Statement tables",
+"url": "https://github.com/beancount/fava/pull/2471",
+"repository": {
+"nameWithOwner": "beancount/fava",
+"stargazerCount": 2649,
+"isPrivate": false,
+"owner": {
+"login": "beancount"
+}
+}
+},
+{
+"number": 1841,
+"title": "fix(server): find due invoices and bills by their total, not the line subtotal",
+"url": "https://github.com/bigcapitalhq/bigcapital/pull/1841",
+"repository": {
+"nameWithOwner": "bigcapitalhq/bigcapital",
+"stargazerCount": 4348,
+"isPrivate": false,
+"owner": {
+"login": "bigcapitalhq"
+}
+}
+},
+{
+"number": 20,
+"title": "fix(eval): keep DISTINCT ON and IS DISTINCT FROM in remove_distinct",
+"url": "https://github.com/bird-bench/BIRD-Interact/pull/20",
+"repository": {
+"nameWithOwner": "bird-bench/BIRD-Interact",
+"stargazerCount": 1031,
+"isPrivate": false,
+"owner": {
+"login": "bird-bench"
+}
+}
+},
+{
+"number": 523,
+"title": "fix(reconciliation): match each group at most once per one_to_many/many_to_one run",
+"url": "https://github.com/blnkfinance/blnk/pull/523",
+"repository": {
+"nameWithOwner": "blnkfinance/blnk",
+"stargazerCount": 634,
+"isPrivate": false,
+"owner": {
+"login": "blnkfinance"
+}
+}
+},
+{
+"number": 524,
+"title": "test(reconciliation): run grouped strategies against Postgres with hand-worked groups",
+"url": "https://github.com/blnkfinance/blnk/pull/524",
+"repository": {
+"nameWithOwner": "blnkfinance/blnk",
+"stargazerCount": 634,
+"isPrivate": false,
+"owner": {
+"login": "blnkfinance"
+}
+}
+},
+{
+"number": 331,
+"title": "fix: match time buckets when compare_periods groups by time",
+"url": "https://github.com/boringdata/boring-semantic-layer/pull/331",
+"repository": {
+"nameWithOwner": "boringdata/boring-semantic-layer",
+"stargazerCount": 499,
+"isPrivate": false,
+"owner": {
+"login": "boringdata"
+}
+}
+},
+{
+"number": 310,
+"title": "fix(python): reject NaN and Infinity in ValidJSON strings",
+"url": "https://github.com/braintrustdata/autoevals/pull/310",
+"repository": {
+"nameWithOwner": "braintrustdata/autoevals",
+"stargazerCount": 1104,
+"isPrivate": false,
+"owner": {
+"login": "braintrustdata"
+}
+}
+},
+{
+"number": 311,
+"title": "test: run the heuristic scorers on shared fixtures in both languages",
+"url": "https://github.com/braintrustdata/autoevals/pull/311",
+"repository": {
+"nameWithOwner": "braintrustdata/autoevals",
+"stargazerCount": 1104,
+"isPrivate": false,
+"owner": {
+"login": "braintrustdata"
+}
+}
+},
+{
+"number": 51,
+"title": "fix(eval): don't score replays against fallback decisions",
+"url": "https://github.com/brexhq/CrabTrap/pull/51",
+"repository": {
+"nameWithOwner": "brexhq/CrabTrap",
+"stargazerCount": 811,
+"isPrivate": false,
+"owner": {
+"login": "brexhq"
+}
+}
+},
+{
+"number": 52,
+"title": "feat(eval): split labeled disagreements into false allows and false denies",
+"url": "https://github.com/brexhq/CrabTrap/pull/52",
+"repository": {
+"nameWithOwner": "brexhq/CrabTrap",
+"stargazerCount": 811,
+"isPrivate": false,
+"owner": {
+"login": "brexhq"
+}
+}
+},
+{
+"number": 1551,
+"title": "QuickBooks source: add revenue tables, deposits, bill payments and items",
+"url": "https://github.com/bruin-data/ingestr/pull/1551",
+"repository": {
+"nameWithOwner": "bruin-data/ingestr",
+"stargazerCount": 4071,
+"isPrivate": false,
+"owner": {
+"login": "bruin-data"
+}
+}
+},
+{
+"number": 1552,
+"title": "salesforce: include deleted and merged records in merge tables",
+"url": "https://github.com/bruin-data/ingestr/pull/1552",
+"repository": {
+"nameWithOwner": "bruin-data/ingestr",
+"stargazerCount": 4071,
+"isPrivate": false,
+"owner": {
+"login": "bruin-data"
+}
+}
+},
+{
+"number": 1553,
+"title": "chargebee: include deleted records",
+"url": "https://github.com/bruin-data/ingestr/pull/1553",
+"repository": {
+"nameWithOwner": "bruin-data/ingestr",
+"stargazerCount": 4071,
+"isPrivate": false,
+"owner": {
+"login": "bruin-data"
+}
+}
+},
+{
+"number": 7968,
+"title": "Subscriptions: don't mix currencies in revenue totals",
+"url": "https://github.com/btcpayserver/btcpayserver/pull/7968",
+"repository": {
+"nameWithOwner": "btcpayserver/btcpayserver",
+"stargazerCount": 7987,
+"isPrivate": false,
+"owner": {
+"login": "btcpayserver"
+}
+}
+},
+{
+"number": 2925,
+"title": "fix(wren): render EXTRACT, not date_part, in Trino model CTEs",
+"url": "https://github.com/Canner/WrenAI/pull/2925",
+"repository": {
+"nameWithOwner": "Canner/WrenAI",
+"stargazerCount": 18607,
+"isPrivate": false,
+"owner": {
+"login": "Canner"
+}
+}
+},
+{
+"number": 2927,
+"title": "test(core): cover column- and row-level access control for cube queries",
+"url": "https://github.com/Canner/WrenAI/pull/2927",
+"repository": {
+"nameWithOwner": "Canner/WrenAI",
+"stargazerCount": 18607,
+"isPrivate": false,
+"owner": {
+"login": "Canner"
+}
+}
+},
+{
+"number": 4053,
+"title": "fix(metrics): reject out-of-range judge scores in StepEfficiency, PlanAdherence and PlanQuality",
+"url": "https://github.com/confident-ai/deepeval/pull/4053",
+"repository": {
+"nameWithOwner": "confident-ai/deepeval",
+"stargazerCount": 20410,
+"isPrivate": false,
+"owner": {
+"login": "confident-ai"
+}
+}
+},
+{
+"number": 4054,
+"title": "test(metrics): cover ExactMatch and PatternMatch failures without an API key",
+"url": "https://github.com/confident-ai/deepeval/pull/4054",
+"repository": {
+"nameWithOwner": "confident-ai/deepeval",
+"stargazerCount": 20410,
+"isPrivate": false,
+"owner": {
+"login": "confident-ai"
+}
+}
+},
+{
+"number": 4153,
+"title": "fix(red_team): report a judge score other than 0 or 1 as errored",
+"url": "https://github.com/confident-ai/deepeval/pull/4153",
+"repository": {
+"nameWithOwner": "confident-ai/deepeval",
+"stargazerCount": 20410,
+"isPrivate": false,
+"owner": {
+"login": "confident-ai"
+}
+}
+},
+{
+"number": 4160,
+"title": "feat(classifiers): summarize held-out calibration coverage",
+"url": "https://github.com/confident-ai/deepeval/pull/4160",
+"repository": {
+"nameWithOwner": "confident-ai/deepeval",
+"stargazerCount": 20410,
+"isPrivate": false,
+"owner": {
+"login": "confident-ai"
+}
+}
+},
+{
+"number": 1185,
+"title": "evals: calibrated judge for RevOps pipeline math (#479)",
+"url": "https://github.com/coreyhaines31/marketingskills/pull/1185",
+"repository": {
+"nameWithOwner": "coreyhaines31/marketingskills",
+"stargazerCount": 67859,
+"isPrivate": false,
+"owner": {
+"login": "coreyhaines31"
+}
+}
+},
+{
+"number": 1211,
+"title": "feat(churn-prevention): add retention math reference (2.14.66)",
+"url": "https://github.com/coreyhaines31/marketingskills/pull/1211",
+"repository": {
+"nameWithOwner": "coreyhaines31/marketingskills",
+"stargazerCount": 67859,
+"isPrivate": false,
+"owner": {
+"login": "coreyhaines31"
+}
+}
+},
+{
+"number": 1212,
+"title": "fix(revops): correct speed-to-lead claims and add lead response reference (2.14.67)",
+"url": "https://github.com/coreyhaines31/marketingskills/pull/1212",
+"repository": {
+"nameWithOwner": "coreyhaines31/marketingskills",
+"stargazerCount": 67859,
+"isPrivate": false,
+"owner": {
+"login": "coreyhaines31"
+}
+}
+},
+{
+"number": 1215,
+"title": "test(revops): benchmark routing replay and signed-term handoff",
+"url": "https://github.com/coreyhaines31/marketingskills/pull/1215",
+"repository": {
+"nameWithOwner": "coreyhaines31/marketingskills",
+"stargazerCount": 67859,
+"isPrivate": false,
+"owner": {
+"login": "coreyhaines31"
+}
+}
+},
+{
+"number": 8372,
+"title": "[fix][reports] Show the push section for apps with credentials in plugins.push, and cap its previous total",
+"url": "https://github.com/Countly/countly-server/pull/8372",
+"repository": {
+"nameWithOwner": "Countly/countly-server",
+"stargazerCount": 5925,
+"isPrivate": false,
+"owner": {
+"login": "Countly"
+}
+}
+},
+{
+"number": 13465,
+"title": "docs: Recommend a 52-week time_shift for weekly prior-year comparisons",
+"url": "https://github.com/cube-js/cube/pull/13465",
+"repository": {
+"nameWithOwner": "cube-js/cube",
+"stargazerCount": 21761,
+"isPrivate": false,
+"owner": {
+"login": "cube-js"
+}
+}
+},
+{
+"number": 1954,
+"title": "Add a local invoice-to-cash data contract example",
+"url": "https://github.com/datacontract/datacontract-cli/pull/1954",
+"repository": {
+"nameWithOwner": "datacontract/datacontract-cli",
+"stargazerCount": 1144,
+"isPrivate": false,
+"owner": {
+"login": "datacontract"
+}
+}
+},
+{
+"number": 2164,
+"title": "Apply the filter on a cumulative metric's input metric/measure",
+"url": "https://github.com/dbt-labs/metricflow/pull/2164",
+"repository": {
+"nameWithOwner": "dbt-labs/metricflow",
+"stargazerCount": 1959,
+"isPrivate": false,
+"owner": {
+"login": "dbt-labs"
+}
+}
+},
+{
+"number": 6,
+"title": "lead-routing: source the speed-to-lead figures",
+"url": "https://github.com/DefaultHQ/revopsskills/pull/6",
+"repository": {
+"nameWithOwner": "DefaultHQ/revopsskills",
+"stargazerCount": 1,
+"isPrivate": false,
+"owner": {
+"login": "DefaultHQ"
+}
+}
+},
+{
+"number": 7,
+"title": "Add known-answer evals for four skills",
+"url": "https://github.com/DefaultHQ/revopsskills/pull/7",
+"repository": {
+"nameWithOwner": "DefaultHQ/revopsskills",
+"stargazerCount": 1,
+"isPrivate": false,
+"owner": {
+"login": "DefaultHQ"
+}
+}
+},
+{
+"number": 2269,
+"title": "Add a period to Subscription.objects.churn()",
+"url": "https://github.com/dj-stripe/dj-stripe/pull/2269",
+"repository": {
+"nameWithOwner": "dj-stripe/dj-stripe",
+"stargazerCount": 1799,
+"isPrivate": false,
+"owner": {
+"login": "dj-stripe"
+}
+}
+},
+{
+"number": 586,
+"title": "Fix percentages in the analytics reports on PostgreSQL and SQLite",
+"url": "https://github.com/DjangoCRM/django-crm/pull/586",
+"repository": {
+"nameWithOwner": "DjangoCRM/django-crm",
+"stargazerCount": 670,
+"isPrivate": false,
+"owner": {
+"login": "DjangoCRM"
+}
+}
+},
+{
+"number": 587,
+"title": "Fix three figures in the analytics reports",
+"url": "https://github.com/DjangoCRM/django-crm/pull/587",
+"repository": {
+"nameWithOwner": "DjangoCRM/django-crm",
+"stargazerCount": 670,
+"isPrivate": false,
+"owner": {
+"login": "DjangoCRM"
+}
+}
+},
+{
+"number": 44631,
+"title": "NEW Show linked billing totals on signed proposals",
+"url": "https://github.com/Dolibarr/dolibarr/pull/44631",
+"repository": {
+"nameWithOwner": "Dolibarr/dolibarr",
+"stargazerCount": 7999,
+"isPrivate": false,
+"owner": {
+"login": "Dolibarr"
+}
+}
+},
+{
+"number": 1116,
+"title": "fix: detect anomalies when the training data is constant and excludes the detection period",
+"url": "https://github.com/elementary-data/dbt-data-reliability/pull/1116",
+"repository": {
+"nameWithOwner": "elementary-data/dbt-data-reliability",
+"stargazerCount": 530,
+"isPrivate": false,
+"owner": {
+"login": "elementary-data"
+}
+}
+},
+{
+"number": 1117,
+"title": "fix: fail AI data validation when the model's reply isn't a clear \"true\"",
+"url": "https://github.com/elementary-data/dbt-data-reliability/pull/1117",
+"repository": {
+"nameWithOwner": "elementary-data/dbt-data-reliability",
+"stargazerCount": 530,
+"isPrivate": false,
+"owner": {
+"login": "elementary-data"
+}
+}
+},
+{
+"number": 2437,
+"title": "feat: mention owners and subscribers in Teams alerts",
+"url": "https://github.com/elementary-data/elementary/pull/2437",
+"repository": {
+"nameWithOwner": "elementary-data/elementary",
+"stargazerCount": 2453,
+"isPrivate": false,
+"owner": {
+"login": "elementary-data"
+}
+}
+},
+{
+"number": 1358,
+"title": "feat: track free trials",
+"url": "https://github.com/ellite/Wallos/pull/1358",
+"repository": {
+"nameWithOwner": "ellite/Wallos",
+"stargazerCount": 9045,
+"isPrivate": false,
+"owner": {
+"login": "ellite"
+}
+}
+},
+{
+"number": 1362,
+"title": "Show calendar-month renewals due on the dashboard",
+"url": "https://github.com/ellite/Wallos/pull/1362",
+"repository": {
+"nameWithOwner": "ellite/Wallos",
+"stargazerCount": 9045,
+"isPrivate": false,
+"owner": {
+"login": "ellite"
+}
+}
+},
+{
+"number": 1425,
+"title": "Keep non-English words whole in the Query Fan-Out analysis",
+"url": "https://github.com/elmohq/elmo/pull/1425",
+"repository": {
+"nameWithOwner": "elmohq/elmo",
+"stargazerCount": 946,
+"isPrivate": false,
+"owner": {
+"login": "elmohq"
+}
+}
+},
+{
+"number": 1426,
+"title": "List sites cited beside competitors but never beside the brand",
+"url": "https://github.com/elmohq/elmo/pull/1426",
+"repository": {
+"nameWithOwner": "elmohq/elmo",
+"stargazerCount": 946,
+"isPrivate": false,
+"owner": {
+"login": "elmohq"
+}
+}
+},
+{
+"number": 3492,
+"title": "fix(evaluate): take benchmark SQL from the code block, not from prose",
+"url": "https://github.com/eosphoros-ai/DB-GPT/pull/3492",
+"repository": {
+"nameWithOwner": "eosphoros-ai/DB-GPT",
+"stargazerCount": 20437,
+"isPrivate": false,
+"owner": {
+"login": "eosphoros-ai"
+}
+}
+},
+{
+"number": 3493,
+"title": "fix(evaluate): controls for benchmark result matching and the LLM answer judge",
+"url": "https://github.com/eosphoros-ai/DB-GPT/pull/3493",
+"repository": {
+"nameWithOwner": "eosphoros-ai/DB-GPT",
+"stargazerCount": 20437,
+"isPrivate": false,
+"owner": {
+"login": "eosphoros-ai"
+}
+}
+},
+{
+"number": 3933,
+"title": "Allow record IDs on detail layouts",
+"url": "https://github.com/espocrm/espocrm/pull/3933",
+"repository": {
+"nameWithOwner": "espocrm/espocrm",
+"stargazerCount": 3747,
+"isPrivate": false,
+"owner": {
+"login": "espocrm"
+}
+}
+},
+{
+"number": 283,
+"title": "fix(postgres): fail verifiers when source tables no longer match the template",
+"url": "https://github.com/eval-sys/mcpmark/pull/283",
+"repository": {
+"nameWithOwner": "eval-sys/mcpmark",
+"stargazerCount": 479,
+"isPrivate": false,
+"owner": {
+"login": "eval-sys"
+}
+}
+},
+{
+"number": 7,
+"title": "feat(mcp): compare analytics reports across periods",
+"url": "https://github.com/every-app/open-analytics/pull/7",
+"repository": {
+"nameWithOwner": "every-app/open-analytics",
+"stargazerCount": 59,
+"isPrivate": false,
+"owner": {
+"login": "every-app"
+}
+}
+},
+{
+"number": 6,
+"title": "Show a historically weighted sales pipeline",
+"url": "https://github.com/every-app/open-crm/pull/6",
+"repository": {
+"nameWithOwner": "every-app/open-crm",
+"stargazerCount": 84,
+"isPrivate": false,
+"owner": {
+"login": "every-app"
+}
+}
+},
+{
+"number": 3395,
+"title": "fix(core): auto-format negative ranges by their magnitude",
+"url": "https://github.com/evidence-dev/evidence/pull/3395",
+"repository": {
+"nameWithOwner": "evidence-dev/evidence",
+"stargazerCount": 7214,
+"isPrivate": false,
+"owner": {
+"login": "evidence-dev"
+}
+}
+},
+{
+"number": 3396,
+"title": "test(core): cover getMinMax and getStackedYMinMax",
+"url": "https://github.com/evidence-dev/evidence/pull/3396",
+"repository": {
+"nameWithOwner": "evidence-dev/evidence",
+"stargazerCount": 7214,
+"isPrivate": false,
+"owner": {
+"login": "evidence-dev"
+}
+}
+},
+{
+"number": 1820,
+"title": "Fix 500 when sorting opportunities by weighted amount; show weighted pipeline in the sidebar",
+"url": "https://github.com/fatfreecrm/fat_free_crm/pull/1820",
+"repository": {
+"nameWithOwner": "fatfreecrm/fat_free_crm",
+"stargazerCount": 3633,
+"isPrivate": false,
+"owner": {
+"login": "fatfreecrm"
+}
+}
+},
+{
+"number": 106,
+"title": "Keep still-open records in history models on full refresh with a start date",
+"url": "https://github.com/fivetran/dbt_salesforce/pull/106",
+"repository": {
+"nameWithOwner": "fivetran/dbt_salesforce",
+"stargazerCount": 55,
+"isPrivate": false,
+"owner": {
+"login": "fivetran"
+}
+}
+},
+{
+"number": 179,
+"title": "Exclude incomplete and incomplete_expired subscriptions from the MRR report",
+"url": "https://github.com/fivetran/dbt_stripe/pull/179",
+"repository": {
+"nameWithOwner": "fivetran/dbt_stripe",
+"stargazerCount": 65,
+"isPrivate": false,
+"owner": {
+"login": "fivetran"
+}
+}
+},
+{
+"number": 53,
+"title": "Classify churned and reactivation MRR months in zuora__monthly_recurring_revenue",
+"url": "https://github.com/fivetran/dbt_zuora/pull/53",
+"repository": {
+"nameWithOwner": "fivetran/dbt_zuora",
+"stargazerCount": 3,
+"isPrivate": false,
+"owner": {
+"login": "fivetran"
+}
+}
+},
+{
+"number": 3756,
+"title": "test(proration): cover CalculateProrationCoefficient directly",
+"url": "https://github.com/flexprice/flexprice/pull/3756",
+"repository": {
+"nameWithOwner": "flexprice/flexprice",
+"stargazerCount": 6866,
+"isPrivate": false,
+"owner": {
+"login": "flexprice"
+}
+}
+},
+{
+"number": 3759,
+"title": "fix(types): keep monthly next_usage_reset_at after the current time",
+"url": "https://github.com/flexprice/flexprice/pull/3759",
+"repository": {
+"nameWithOwner": "flexprice/flexprice",
+"stargazerCount": 6866,
+"isPrivate": false,
+"owner": {
+"login": "flexprice"
+}
+}
+},
+{
+"number": 463,
+"title": "test(platform-data-manage): add tests for the data and SOQL validators",
+"url": "https://github.com/forcedotcom/sf-skills/pull/463",
+"repository": {
+"nameWithOwner": "forcedotcom/sf-skills",
+"stargazerCount": 1792,
+"isPrivate": false,
+"owner": {
+"login": "forcedotcom"
+}
+}
+},
+{
+"number": 465,
+"title": "fix(platform-soql-query): stop false reports in the post-write SOQL check",
+"url": "https://github.com/forcedotcom/sf-skills/pull/465",
+"repository": {
+"nameWithOwner": "forcedotcom/sf-skills",
+"stargazerCount": 1792,
+"isPrivate": false,
+"owner": {
+"login": "forcedotcom"
+}
+}
+},
+{
+"number": 467,
+"title": "fix(platform-validation-rule-generate): name the ISCHANGED formula function correctly",
+"url": "https://github.com/forcedotcom/sf-skills/pull/467",
+"repository": {
+"nameWithOwner": "forcedotcom/sf-skills",
+"stargazerCount": 1792,
+"isPrivate": false,
+"owner": {
+"login": "forcedotcom"
+}
+}
+},
+{
+"number": 469,
+"title": "fix(life-sciences-territory-configure): only trigger on Life Sciences Cloud requests",
+"url": "https://github.com/forcedotcom/sf-skills/pull/469",
+"repository": {
+"nameWithOwner": "forcedotcom/sf-skills",
+"stargazerCount": 1792,
+"isPrivate": false,
+"owner": {
+"login": "forcedotcom"
+}
+}
+},
+{
+"number": 471,
+"title": "test(platform-metadata-api-context-get): check Settings fields named in skills exist",
+"url": "https://github.com/forcedotcom/sf-skills/pull/471",
+"repository": {
+"nameWithOwner": "forcedotcom/sf-skills",
+"stargazerCount": 1792,
+"isPrivate": false,
+"owner": {
+"login": "forcedotcom"
+}
+}
+},
+{
+"number": 4811,
+"title": "Add an aged receivables report to invoices",
+"url": "https://github.com/FOSSBilling/FOSSBilling/pull/4811",
+"repository": {
+"nameWithOwner": "FOSSBilling/FOSSBilling",
+"stargazerCount": 1781,
+"isPrivate": false,
+"owner": {
+"login": "FOSSBilling"
+}
+}
+},
+{
+"number": 4036,
+"title": "fix(dashboard): show the picked days in the period label west of UTC",
+"url": "https://github.com/frappe/crm/pull/4036",
+"repository": {
+"nameWithOwner": "frappe/crm",
+"stargazerCount": 4171,
+"isPrivate": false,
+"owner": {
+"login": "frappe"
+}
+}
+},
+{
+"number": 4049,
+"title": "fix: stamp status changes in the site's time zone",
+"url": "https://github.com/frappe/crm/pull/4049",
+"repository": {
+"nameWithOwner": "frappe/crm",
+"stargazerCount": 4171,
+"isPrivate": false,
+"owner": {
+"login": "frappe"
+}
+}
+},
+{
+"number": 4050,
+"title": "test: cover the assignment rule condition builder",
+"url": "https://github.com/frappe/crm/pull/4050",
+"repository": {
+"nameWithOwner": "frappe/crm",
+"stargazerCount": 4171,
+"isPrivate": false,
+"owner": {
+"login": "frappe"
+}
+}
+},
+{
+"number": 1680,
+"title": "fix(query): measure a pivot's Others over the rows it folds",
+"url": "https://github.com/frappe/insights/pull/1680",
+"repository": {
+"nameWithOwner": "frappe/insights",
+"stargazerCount": 1067,
+"isPrivate": false,
+"owner": {
+"login": "frappe"
+}
+}
+},
+{
+"number": 1681,
+"title": "test(query): pin hand-computed results of query operations",
+"url": "https://github.com/frappe/insights/pull/1681",
+"repository": {
+"nameWithOwner": "frappe/insights",
+"stargazerCount": 1067,
+"isPrivate": false,
+"owner": {
+"login": "frappe"
+}
+}
+},
+{
+"number": 1682,
+"title": "feat(dashboard): reset every filter from the header",
+"url": "https://github.com/frappe/insights/pull/1682",
+"repository": {
+"nameWithOwner": "frappe/insights",
+"stargazerCount": 1067,
+"isPrivate": false,
+"owner": {
+"login": "frappe"
+}
+}
+},
+{
+"number": 620,
+"title": "fix(oa): keep every held-out test example when ids collide",
+"url": "https://github.com/gepa-ai/gepa/pull/620",
+"repository": {
+"nameWithOwner": "gepa-ai/gepa",
+"stargazerCount": 7944,
+"isPrivate": false,
+"owner": {
+"login": "gepa-ai"
+}
+}
+},
+{
+"number": 621,
+"title": "fix(oa): score held-out examples one by one when the grouped test call fails",
+"url": "https://github.com/gepa-ai/gepa/pull/621",
+"repository": {
+"nameWithOwner": "gepa-ai/gepa",
+"stargazerCount": 7944,
+"isPrivate": false,
+"owner": {
+"login": "gepa-ai"
+}
+}
+},
+{
+"number": 7710,
+"title": "fix(credit-notes): count used days in customer timezone on refund",
+"url": "https://github.com/getlago/lago-api/pull/7710",
+"repository": {
+"nameWithOwner": "getlago/lago-api",
+"stargazerCount": 448,
+"isPrivate": false,
+"owner": {
+"login": "getlago"
+}
+}
+},
+{
+"number": 7711,
+"title": "test(charge-models): cover AdjacentRanges.adjacent?",
+"url": "https://github.com/getlago/lago-api/pull/7711",
+"repository": {
+"nameWithOwner": "getlago/lago-api",
+"stargazerCount": 448,
+"isPrivate": false,
+"owner": {
+"login": "getlago"
+}
+}
+},
+{
+"number": 57,
+"title": "feat(fixtures): assert exact invoice preview outputs",
+"url": "https://github.com/getlago/lago-cli/pull/57",
+"repository": {
+"nameWithOwner": "getlago/lago-cli",
+"stargazerCount": 3,
+"isPrivate": false,
+"owner": {
+"login": "getlago"
+}
+}
+},
+{
+"number": 7962,
+"title": "Return unknown when a non-numeric alert value is compared with <, <=, > or >=",
+"url": "https://github.com/getredash/redash/pull/7962",
+"repository": {
+"nameWithOwner": "getredash/redash",
+"stargazerCount": 28927,
+"isPrivate": false,
+"owner": {
+"login": "getredash"
+}
+}
+},
+{
+"number": 7963,
+"title": "Add table tests for alert state evaluation",
+"url": "https://github.com/getredash/redash/pull/7963",
+"repository": {
+"nameWithOwner": "getredash/redash",
+"stargazerCount": 28927,
+"isPrivate": false,
+"owner": {
+"login": "getredash"
+}
+}
+},
+{
+"number": 7964,
+"title": "Add a row count selector to alerts",
+"url": "https://github.com/getredash/redash/pull/7964",
+"repository": {
+"nameWithOwner": "getredash/redash",
+"stargazerCount": 28927,
+"isPrivate": false,
+"owner": {
+"login": "getredash"
+}
+}
+},
+{
+"number": 2319,
+"title": "fix(evals): score the graph-building judge with the right polarity",
+"url": "https://github.com/getzep/graphiti/pull/2319",
+"repository": {
+"nameWithOwner": "getzep/graphiti",
+"stargazerCount": 33804,
+"isPrivate": false,
+"owner": {
+"login": "getzep"
+}
+}
+},
+{
+"number": 8581,
+"title": "Bugfix/allocation of holdings on public page",
+"url": "https://github.com/ghostfolio/ghostfolio/pull/8581",
+"repository": {
+"nameWithOwner": "ghostfolio/ghostfolio",
+"stargazerCount": 9892,
+"isPrivate": false,
+"owner": {
+"login": "ghostfolio"
+}
+}
+},
+{
+"number": 3052,
+"title": "fix(checks): return ERROR when a judge input resolves to None 🤖🤖🤖🤖",
+"url": "https://github.com/Giskard-AI/giskard-oss/pull/3052",
+"repository": {
+"nameWithOwner": "Giskard-AI/giskard-oss",
+"stargazerCount": 6024,
+"isPrivate": false,
+"owner": {
+"login": "Giskard-AI"
+}
+}
+},
+{
+"number": 3053,
+"title": "test(checks): pin SemanticSimilarity threshold to hand-computed values 🤖🤖🤖🤖",
+"url": "https://github.com/Giskard-AI/giskard-oss/pull/3053",
+"repository": {
+"nameWithOwner": "Giskard-AI/giskard-oss",
+"stargazerCount": 6024,
+"isPrivate": false,
+"owner": {
+"login": "Giskard-AI"
+}
+}
+},
+{
+"number": 8073,
+"title": "fix(stats): compute t-test p-values from the survival function",
+"url": "https://github.com/growthbook/growthbook/pull/8073",
+"repository": {
+"nameWithOwner": "growthbook/growthbook",
+"stargazerCount": 8743,
+"isPrivate": false,
+"owner": {
+"login": "growthbook"
+}
+}
+},
+{
+"number": 8074,
+"title": "test(stats): check frequentist and Bayesian results against independent references",
+"url": "https://github.com/growthbook/growthbook/pull/8074",
+"repository": {
+"nameWithOwner": "growthbook/growthbook",
+"stargazerCount": 8743,
+"isPrivate": false,
+"owner": {
+"login": "growthbook"
+}
+}
+},
+{
+"number": 292,
+"title": "fix: reject judge scores that are not a number from 0 to 100",
+"url": "https://github.com/hidai25/eval-view/pull/292",
+"repository": {
+"nameWithOwner": "hidai25/eval-view",
+"stargazerCount": 145,
+"isPrivate": false,
+"owner": {
+"login": "hidai25"
+}
+}
+},
+{
+"number": 293,
+"title": "fix: don't pass judge checks that could not run (Ollama's made-up 70, LLM safety check)",
+"url": "https://github.com/hidai25/eval-view/pull/293",
+"repository": {
+"nameWithOwner": "hidai25/eval-view",
+"stargazerCount": 145,
+"isPrivate": false,
+"owner": {
+"login": "hidai25"
+}
+}
+},
+{
+"number": 1558,
+"title": "🤖 Recount shared capacity usage when an assignment's products change",
+"url": "https://github.com/HiEventsDev/Hi.Events/pull/1558",
+"repository": {
+"nameWithOwner": "HiEventsDev/Hi.Events",
+"stargazerCount": 4239,
+"isPrivate": false,
+"owner": {
+"login": "HiEventsDev"
+}
+}
+},
+{
+"number": 1465,
+"title": "[FIX] RECRUITMENT: Acceptance Rate counts offers accepted out of offers made",
+"url": "https://github.com/horilla/horilla-hr/pull/1465",
+"repository": {
+"nameWithOwner": "horilla/horilla-hr",
+"stargazerCount": 1575,
+"isPrivate": false,
+"owner": {
+"login": "horilla"
+}
+}
+},
+{
+"number": 80,
+"title": "fix: base portfolio day change totals on the previous close",
+"url": "https://github.com/howeyc/ledger/pull/80",
+"repository": {
+"nameWithOwner": "howeyc/ledger",
+"stargazerCount": 506,
+"isPrivate": false,
+"owner": {
+"login": "howeyc"
+}
+}
+},
+{
+"number": 81,
+"title": "fix: show the last qualifying account on the leaderboard",
+"url": "https://github.com/howeyc/ledger/pull/81",
+"repository": {
+"nameWithOwner": "howeyc/ledger",
+"stargazerCount": 506,
+"isPrivate": false,
+"owner": {
+"login": "howeyc"
+}
+}
+},
+{
+"number": 478,
+"title": "feat(reports): identify probes needing judge-panel review",
+"url": "https://github.com/ifixai-ai/iFixAi/pull/478",
+"repository": {
+"nameWithOwner": "ifixai-ai/iFixAi",
+"stargazerCount": 47371,
+"isPrivate": false,
+"owner": {
+"login": "ifixai-ai"
+}
+}
+},
+{
+"number": 13607,
+"title": "Refund what was paid when a client switches plans",
+"url": "https://github.com/invoiceninja/invoiceninja/pull/13607",
+"repository": {
+"nameWithOwner": "invoiceninja/invoiceninja",
+"stargazerCount": 10775,
+"isPrivate": false,
+"owner": {
+"login": "invoiceninja"
+}
+}
+},
+{
+"number": 13613,
+"title": "Count quantity and convert currencies in the product sales report",
+"url": "https://github.com/invoiceninja/invoiceninja/pull/13613",
+"repository": {
+"nameWithOwner": "invoiceninja/invoiceninja",
+"stargazerCount": 10775,
+"isPrivate": false,
+"owner": {
+"login": "invoiceninja"
+}
+}
+},
+{
+"number": 1026,
+"title": "Take a document's exchange rate from its customer's currency",
+"url": "https://github.com/InvoiceShelf/InvoiceShelf/pull/1026",
+"repository": {
+"nameWithOwner": "InvoiceShelf/InvoiceShelf",
+"stargazerCount": 2149,
+"isPrivate": false,
+"owner": {
+"login": "InvoiceShelf"
+}
+}
+},
+{
+"number": 1027,
+"title": "Check invoice arithmetic against hand-computed scenarios",
+"url": "https://github.com/InvoiceShelf/InvoiceShelf/pull/1027",
+"repository": {
+"nameWithOwner": "InvoiceShelf/InvoiceShelf",
+"stargazerCount": 2149,
+"isPrivate": false,
+"owner": {
+"login": "InvoiceShelf"
+}
+}
+},
+{
+"number": 1034,
+"title": "Add a read-only invoice balance integrity check",
+"url": "https://github.com/InvoiceShelf/InvoiceShelf/pull/1034",
+"repository": {
+"nameWithOwner": "InvoiceShelf/InvoiceShelf",
+"stargazerCount": 2149,
+"isPrivate": false,
+"owner": {
+"login": "InvoiceShelf"
+}
+}
+},
+{
+"number": 1035,
+"title": "Add next-month placeholders to recurring invoices",
+"url": "https://github.com/InvoiceShelf/InvoiceShelf/pull/1035",
+"repository": {
+"nameWithOwner": "InvoiceShelf/InvoiceShelf",
+"stargazerCount": 2149,
+"isPrivate": false,
+"owner": {
+"login": "InvoiceShelf"
+}
+}
+},
+{
+"number": 1037,
+"title": "Add the sales efficiency: magic number and payback of selling and marketing",
+"url": "https://github.com/JerBouma/FinanceToolkit/pull/1037",
+"repository": {
+"nameWithOwner": "JerBouma/FinanceToolkit",
+"stargazerCount": 5655,
+"isPrivate": false,
+"owner": {
+"login": "JerBouma"
+}
+}
+},
+{
+"number": 214,
+"title": "Show unpaid invoices by age on the dashboard, and add an Overdue filter",
+"url": "https://github.com/kittendevv/Invio/pull/214",
+"repository": {
+"nameWithOwner": "kittendevv/Invio",
+"stargazerCount": 1209,
+"isPrivate": false,
+"owner": {
+"login": "kittendevv"
+}
+}
+},
+{
+"number": 159,
+"title": "landing_page_analysis: credit conversions to the landing page and join trailing slashes",
+"url": "https://github.com/kLOsk/adloop/pull/159",
+"repository": {
+"nameWithOwner": "kLOsk/adloop",
+"stargazerCount": 317,
+"isPrivate": false,
+"owner": {
+"login": "kLOsk"
+}
+}
+},
+{
+"number": 2823,
+"title": "Keep a won or lost lead's closed date when it is saved from the edit form",
+"url": "https://github.com/krayin/laravel-crm/pull/2823",
+"repository": {
+"nameWithOwner": "krayin/laravel-crm",
+"stargazerCount": 24404,
+"isPrivate": false,
+"owner": {
+"login": "krayin"
+}
+}
+},
+{
+"number": 2824,
+"title": "Make Skills Consistency CI pass again",
+"url": "https://github.com/krayin/laravel-crm/pull/2824",
+"repository": {
+"nameWithOwner": "krayin/laravel-crm",
+"stargazerCount": 24404,
+"isPrivate": false,
+"owner": {
+"login": "krayin"
+}
+}
+},
+{
+"number": 2834,
+"title": "Keep a quote's adjustment when it is saved from the edit page",
+"url": "https://github.com/krayin/laravel-crm/pull/2834",
+"repository": {
+"nameWithOwner": "krayin/laravel-crm",
+"stargazerCount": 24404,
+"isPrivate": false,
+"owner": {
+"login": "krayin"
+}
+}
+},
+{
+"number": 367,
+"title": "feat(py,js): add ordered superset trajectory matching",
+"url": "https://github.com/langchain-ai/openevals/pull/367",
+"repository": {
+"nameWithOwner": "langchain-ai/openevals",
+"stargazerCount": 1273,
+"isPrivate": false,
+"owner": {
+"login": "langchain-ai"
+}
+}
+},
+{
+"number": 368,
+"title": "feat: add pairwise judging with answer-order agreement",
+"url": "https://github.com/langchain-ai/openevals/pull/368",
+"repository": {
+"nameWithOwner": "langchain-ai/openevals",
+"stargazerCount": 1273,
+"isPrivate": false,
+"owner": {
+"login": "langchain-ai"
+}
+}
+},
+{
+"number": 369,
+"title": "feat(py,js): accept multiple app messages per simulation turn",
+"url": "https://github.com/langchain-ai/openevals/pull/369",
+"repository": {
+"nameWithOwner": "langchain-ai/openevals",
+"stargazerCount": 1273,
+"isPrivate": false,
+"owner": {
+"login": "langchain-ai"
+}
+}
+},
+{
+"number": 21952,
+"title": "fix(web): sum categorical score counts across time buckets in a bar",
+"url": "https://github.com/langfuse/langfuse/pull/21952",
+"repository": {
+"nameWithOwner": "langfuse/langfuse",
+"stargazerCount": 38945,
+"isPrivate": false,
+"owner": {
+"login": "langfuse"
+}
+}
+},
+{
+"number": 22212,
+"title": "fix(experiments): compare scores on matched items",
+"url": "https://github.com/langfuse/langfuse/pull/22212",
+"repository": {
+"nameWithOwner": "langfuse/langfuse",
+"stargazerCount": 38945,
+"isPrivate": false,
+"owner": {
+"login": "langfuse"
+}
+}
+},
+{
+"number": 4868,
+"title": "docs(evals): measure judge coverage and false clears",
+"url": "https://github.com/langfuse/langfuse-docs/pull/4868",
+"repository": {
+"nameWithOwner": "langfuse/langfuse-docs",
+"stargazerCount": 269,
+"isPrivate": false,
+"owner": {
+"login": "langfuse"
+}
+}
+},
+{
+"number": 313,
+"title": "Compare targeting policies on the same randomized holdout",
+"url": "https://github.com/maks-sh/scikit-uplift/pull/313",
+"repository": {
+"nameWithOwner": "maks-sh/scikit-uplift",
+"stargazerCount": 823,
+"isPrivate": false,
+"owner": {
+"login": "maks-sh"
+}
+}
+},
+{
+"number": 460,
+"title": "[RFR] Show open deals past their closing date on the deals board",
+"url": "https://github.com/marmelab/atomic-crm/pull/460",
+"repository": {
+"nameWithOwner": "marmelab/atomic-crm",
+"stargazerCount": 1522,
+"isPrivate": false,
+"owner": {
+"login": "marmelab"
+}
+}
+},
+{
+"number": 461,
+"title": "[RFR] Configure deal-stage forecast weights",
+"url": "https://github.com/marmelab/atomic-crm/pull/461",
+"repository": {
+"nameWithOwner": "marmelab/atomic-crm",
+"stargazerCount": 1522,
+"isPrivate": false,
+"owner": {
+"login": "marmelab"
+}
+}
+},
+{
+"number": 26014,
+"title": "Keep the cents of goal revenue in the revenue per visit metric",
+"url": "https://github.com/matomo-org/matomo/pull/26014",
+"repository": {
+"nameWithOwner": "matomo-org/matomo",
+"stargazerCount": 22111,
+"isPrivate": false,
+"owner": {
+"login": "matomo-org"
+}
+}
+},
+{
+"number": 26015,
+"title": "Add unit tests for the goal-specific processed metrics",
+"url": "https://github.com/matomo-org/matomo/pull/26015",
+"repository": {
+"nameWithOwner": "matomo-org/matomo",
+"stargazerCount": 22111,
+"isPrivate": false,
+"owner": {
+"login": "matomo-org"
+}
+}
+},
+{
+"number": 18589,
+"title": "Fix contact points going stale after a save in Lead::adjustPoints()",
+"url": "https://github.com/mautic/mautic/pull/18589",
+"repository": {
+"nameWithOwner": "mautic/mautic",
+"stargazerCount": 11271,
+"isPrivate": false,
+"owner": {
+"login": "mautic"
+}
+}
+},
+{
+"number": 18733,
+"title": "Count A/B test emails opened after the test window as sent",
+"url": "https://github.com/mautic/mautic/pull/18733",
+"repository": {
+"nameWithOwner": "mautic/mautic",
+"stargazerCount": 11271,
+"isPrivate": false,
+"owner": {
+"login": "mautic"
+}
+}
+},
+{
+"number": 89938,
+"title": "Use the configured separators for compact currency values below 1000",
+"url": "https://github.com/metabase/metabase/pull/89938",
+"repository": {
+"nameWithOwner": "metabase/metabase",
+"stargazerCount": 51088,
+"isPrivate": false,
+"owner": {
+"login": "metabase"
+}
+}
+},
+{
+"number": 90327,
+"title": "Show query timestamps on dashboard cards",
+"url": "https://github.com/metabase/metabase/pull/90327",
+"repository": {
+"nameWithOwner": "metabase/metabase",
+"stargazerCount": 51088,
+"isPrivate": false,
+"owner": {
+"login": "metabase"
+}
+}
+},
+{
+"number": 90809,
+"title": "Show dashboard filter coverage in the parameter sidebar",
+"url": "https://github.com/metabase/metabase/pull/90809",
+"repository": {
+"nameWithOwner": "metabase/metabase",
+"stargazerCount": 51088,
+"isPrivate": false,
+"owner": {
+"login": "metabase"
+}
+}
+},
+{
+"number": 7,
+"title": "revops-revenue-planning: bottoms-up totals include every segment row",
+"url": "https://github.com/NEON-Rutger/B2B-revops-skills/pull/7",
+"repository": {
+"nameWithOwner": "NEON-Rutger/B2B-revops-skills",
+"stargazerCount": 70,
+"isPrivate": false,
+"owner": {
+"login": "NEON-Rutger"
+}
+}
+},
+{
+"number": 8,
+"title": "revops-revenue-planning: capacity model formulas compute",
+"url": "https://github.com/NEON-Rutger/B2B-revops-skills/pull/8",
+"repository": {
+"nameWithOwner": "NEON-Rutger/B2B-revops-skills",
+"stargazerCount": 70,
+"isPrivate": false,
+"owner": {
+"login": "NEON-Rutger"
+}
+}
+},
+{
+"number": 1381,
+"title": "feat: support a gap in forecast cross-validation",
+"url": "https://github.com/Nixtla/statsforecast/pull/1381",
+"repository": {
+"nameWithOwner": "Nixtla/statsforecast",
+"stargazerCount": 5038,
+"isPrivate": false,
+"owner": {
+"login": "Nixtla"
+}
+}
+},
+{
+"number": 7724,
+"title": "feat(metrics): report planned rollout coverage by agent",
+"url": "https://github.com/NVIDIA-NeMo/Gym/pull/7724",
+"repository": {
+"nameWithOwner": "NVIDIA-NeMo/Gym",
+"stargazerCount": 1443,
+"isPrivate": false,
+"owner": {
+"login": "NVIDIA-NeMo"
+}
+}
+},
+{
+"number": 1258,
+"title": "Accept unsigned and U+2212 negatives in the answer number check",
+"url": "https://github.com/NVIDIA/auto-ontology/pull/1258",
+"repository": {
+"nameWithOwner": "NVIDIA/auto-ontology",
+"stargazerCount": 20805,
+"isPrivate": false,
+"owner": {
+"login": "NVIDIA"
+}
+}
+},
+{
+"number": 119,
+"title": "[Examples] Add an offline billing-correction review example",
+"url": "https://github.com/NVIDIA/personaplex/pull/119",
+"repository": {
+"nameWithOwner": "NVIDIA/personaplex",
+"stargazerCount": 12541,
+"isPrivate": false,
+"owner": {
+"login": "NVIDIA"
+}
+}
+},
+{
+"number": 73,
+"title": "Show planned verification check outcomes in rewrite reports",
+"url": "https://github.com/NVlabs/nanolize/pull/73",
+"repository": {
+"nameWithOwner": "NVlabs/nanolize",
+"stargazerCount": 1817,
+"isPrivate": false,
+"owner": {
+"login": "NVlabs"
+}
+}
+},
+{
+"number": 359,
+"title": "feat(reports): add a Signing report page with completion rate and time to complete",
+"url": "https://github.com/nyllon-software/SignuDoc/pull/359",
+"repository": {
+"nameWithOwner": "nyllon-software/SignuDoc",
+"stargazerCount": 4382,
+"isPrivate": false,
+"owner": {
+"login": "nyllon-software"
+}
+}
+},
+{
+"number": 716,
+"title": "[19.0][FIX] account_commission_oca, sale_commission_oca: margin cost per product UoM",
+"url": "https://github.com/OCA/commission/pull/716",
+"repository": {
+"nameWithOwner": "OCA/commission",
+"stargazerCount": 174,
+"isPrivate": false,
+"owner": {
+"login": "OCA"
+}
+}
+},
+{
+"number": 309869,
+"title": "[FIX] crm: do not score leads when the won/lost ratio is unknown",
+"url": "https://github.com/odoo/odoo/pull/309869",
+"repository": {
+"nameWithOwner": "odoo/odoo",
+"stargazerCount": 56641,
+"isPrivate": false,
+"owner": {
+"login": "odoo"
+}
+}
+},
+{
+"number": 2837,
+"title": "[Dataset] Add RevOps Metrics: calculate sales and revenue metrics from a stated rule",
+"url": "https://github.com/open-compass/opencompass/pull/2837",
+"repository": {
+"nameWithOwner": "open-compass/opencompass",
+"stargazerCount": 7712,
+"isPrivate": false,
+"owner": {
+"login": "open-compass"
+}
+}
+},
+{
+"number": 12724,
+"title": "feat(sales): compare quote, signed terms and billing basis",
+"url": "https://github.com/open-mercato/open-mercato/pull/12724",
+"repository": {
+"nameWithOwner": "open-mercato/open-mercato",
+"stargazerCount": 2057,
+"isPrivate": false,
+"owner": {
+"login": "open-mercato"
+}
+}
+},
+{
+"number": 7903,
+"title": "[BugFix] `openbb-mcp-server`: Report an empty API response as a tool error",
+"url": "https://github.com/openbq-org/OpenBB/pull/7903",
+"repository": {
+"nameWithOwner": "openbq-org/OpenBB",
+"stargazerCount": 76807,
+"isPrivate": false,
+"owner": {
+"login": "openbq-org"
+}
+}
+},
+{
+"number": 1882,
+"title": "fix(finqa_env): read negative percentages in parentheses",
+"url": "https://github.com/openenv/OpenEnv/pull/1882",
+"repository": {
+"nameWithOwner": "openenv/OpenEnv",
+"stargazerCount": 2995,
+"isPrivate": false,
+"owner": {
+"login": "openenv"
+}
+}
+},
+{
+"number": 5774,
+"title": "fix(billing): round prorated flat fees once at currency precision",
+"url": "https://github.com/openmeterio/openmeter/pull/5774",
+"repository": {
+"nameWithOwner": "openmeterio/openmeter",
+"stargazerCount": 2505,
+"isPrivate": false,
+"owner": {
+"login": "openmeterio"
+}
+}
+},
+{
+"number": 5775,
+"title": "test(subscription): cover GetAlignedBillingPeriodAt",
+"url": "https://github.com/openmeterio/openmeter/pull/5775",
+"repository": {
+"nameWithOwner": "openmeterio/openmeter",
+"stargazerCount": 2505,
+"isPrivate": false,
+"owner": {
+"login": "openmeterio"
+}
+}
+},
+{
+"number": 5809,
+"title": "feat(quickstart): add usage event reconciliation",
+"url": "https://github.com/openmeterio/openmeter/pull/5809",
+"repository": {
+"nameWithOwner": "openmeterio/openmeter",
+"stargazerCount": 2505,
+"isPrivate": false,
+"owner": {
+"login": "openmeterio"
+}
+}
+},
+{
+"number": 5386,
+"title": "fix(gapi): rate web vitals that fall between two ranges, and CLS",
+"url": "https://github.com/openreplay/openreplay/pull/5386",
+"repository": {
+"nameWithOwner": "openreplay/openreplay",
+"stargazerCount": 13326,
+"isPrivate": false,
+"owner": {
+"login": "openreplay"
+}
+}
+},
+{
+"number": 5387,
+"title": "fix(user-retention): divide the line by the users who reached that day",
+"url": "https://github.com/openreplay/openreplay/pull/5387",
+"repository": {
+"nameWithOwner": "openreplay/openreplay",
+"stargazerCount": 13326,
+"isPrivate": false,
+"owner": {
+"login": "openreplay"
+}
+}
+},
+{
+"number": 844,
+"title": "feat: sort the groups list by name, created date, last activity or balance",
+"url": "https://github.com/oss-apps/split-pro/pull/844",
+"repository": {
+"nameWithOwner": "oss-apps/split-pro",
+"stargazerCount": 1531,
+"isPrivate": false,
+"owner": {
+"login": "oss-apps"
+}
+}
+},
+{
+"number": 1506,
+"title": "fix(dashboard): keep revenue in different currencies apart",
+"url": "https://github.com/Paymenter/Paymenter/pull/1506",
+"repository": {
+"nameWithOwner": "Paymenter/Paymenter",
+"stargazerCount": 2896,
+"isPrivate": false,
+"owner": {
+"login": "Paymenter"
+}
+}
+},
+{
+"number": 646,
+"title": "feat(invoices): show receivables aging by currency",
+"url": "https://github.com/pdovhomilja/nextcrm-app/pull/646",
+"repository": {
+"nameWithOwner": "pdovhomilja/nextcrm-app",
+"stargazerCount": 760,
+"isPrivate": false,
+"owner": {
+"login": "pdovhomilja"
+}
+}
+},
+{
+"number": 650,
+"title": "fix(crm): the kill rule marks a silent deal as lost, not won",
+"url": "https://github.com/pdovhomilja/nextcrm-app/pull/650",
+"repository": {
+"nameWithOwner": "pdovhomilja/nextcrm-app",
+"stargazerCount": 760,
+"isPrivate": false,
+"owner": {
+"login": "pdovhomilja"
+}
+}
+},
+{
+"number": 7457,
+"title": "Let a simulation say how many times the bot must make a call",
+"url": "https://github.com/pipecat-ai/pipecat/pull/7457",
+"repository": {
+"nameWithOwner": "pipecat-ai/pipecat",
+"stargazerCount": 18105,
+"isPrivate": false,
+"owner": {
+"login": "pipecat-ai"
+}
+}
+},
+{
+"number": 7458,
+"title": "Refuse a conversation file the judge can't read in full",
+"url": "https://github.com/pipecat-ai/pipecat/pull/7458",
+"repository": {
+"nameWithOwner": "pipecat-ai/pipecat",
+"stargazerCount": 18105,
+"isPrivate": false,
+"owner": {
+"login": "pipecat-ai"
+}
+}
+},
+{
+"number": 398,
+"title": "feat(invoices): optional one invoice number sequence per business",
+"url": "https://github.com/piratuks/invoice-builder/pull/398",
+"repository": {
+"nameWithOwner": "piratuks/invoice-builder",
+"stargazerCount": 1754,
+"isPrivate": false,
+"owner": {
+"login": "piratuks"
+}
+}
+},
+{
+"number": 6998,
+"title": "Don't cache periods that include today as historical",
+"url": "https://github.com/plausible/analytics/pull/6998",
+"repository": {
+"nameWithOwner": "plausible/analytics",
+"stargazerCount": 30217,
+"isPrivate": false,
+"owner": {
+"login": "plausible"
+}
+}
+},
+{
+"number": 6999,
+"title": "Add tests for duration and percentage formatters and period shifting",
+"url": "https://github.com/plausible/analytics/pull/6999",
+"repository": {
+"nameWithOwner": "plausible/analytics",
+"stargazerCount": 30217,
+"isPrivate": false,
+"owner": {
+"login": "plausible"
+}
+}
+},
+{
+"number": 6502,
+"title": "Show percentages for categories and total",
+"url": "https://github.com/portfolio-performance/portfolio/pull/6502",
+"repository": {
+"nameWithOwner": "portfolio-performance/portfolio",
+"stargazerCount": 4219,
+"isPrivate": false,
+"owner": {
+"login": "portfolio-performance"
+}
+}
+},
+{
+"number": 150399,
+"title": "fix(hogvm): give python vm date results the offset of their own date",
+"url": "https://github.com/PostHog/posthog/pull/150399",
+"repository": {
+"nameWithOwner": "PostHog/posthog",
+"stargazerCount": 41734,
+"isPrivate": false,
+"owner": {
+"login": "PostHog"
+}
+}
+},
+{
+"number": 6905,
+"title": "Order creation: Respect tax mode parameter when adding payment fees",
+"url": "https://github.com/pretix/pretix/pull/6905",
+"repository": {
+"nameWithOwner": "pretix/pretix",
+"stargazerCount": 2601,
+"isPrivate": false,
+"owner": {
+"login": "pretix"
+}
+}
+},
+{
+"number": 13158,
+"title": "fix(assertions): reject blank exact counts in word-count",
+"url": "https://github.com/promptfoo/promptfoo/pull/13158",
+"repository": {
+"nameWithOwner": "promptfoo/promptfoo",
+"stargazerCount": 28746,
+"isPrivate": false,
+"owner": {
+"login": "promptfoo"
+}
+}
+},
+{
+"number": 10324,
+"title": "fix: floor minute multiples within a repeated fall-back hour",
+"url": "https://github.com/rilldata/rill/pull/10324",
+"repository": {
+"nameWithOwner": "rilldata/rill",
+"stargazerCount": 3040,
+"isPrivate": false,
+"owner": {
+"login": "rilldata"
+}
+}
+},
+{
+"number": 10325,
+"title": "fix(ai): don't ground numbers on the IDs in tool result links",
+"url": "https://github.com/rilldata/rill/pull/10325",
+"repository": {
+"nameWithOwner": "rilldata/rill",
+"stargazerCount": 3040,
+"isPrivate": false,
+"owner": {
+"login": "rilldata"
+}
+}
+},
+{
+"number": 10326,
+"title": "fix(ai): read percentage points and basis points in the number check",
+"url": "https://github.com/rilldata/rill/pull/10326",
+"repository": {
+"nameWithOwner": "rilldata/rill",
+"stargazerCount": 3040,
+"isPrivate": false,
+"owner": {
+"login": "rilldata"
+}
+}
+},
+{
+"number": 5424,
+"title": "fix(eval): keep runs without a cost out of the learning-loop cost verdict",
+"url": "https://github.com/ruvnet/ruflo/pull/5424",
+"repository": {
+"nameWithOwner": "ruvnet/ruflo",
+"stargazerCount": 84983,
+"isPrivate": false,
+"owner": {
+"login": "ruvnet"
+}
+}
+},
+{
+"number": 1417,
+"title": "fix(tracker): classify paid mobile-app traffic as paid",
+"url": "https://github.com/rybbit-io/rybbit/pull/1417",
+"repository": {
+"nameWithOwner": "rybbit-io/rybbit",
+"stargazerCount": 13519,
+"isPrivate": false,
+"owner": {
+"login": "rybbit-io"
+}
+}
+},
+{
+"number": 1418,
+"title": "fix(client): round short durations before splitting into minutes",
+"url": "https://github.com/rybbit-io/rybbit/pull/1418",
+"repository": {
+"nameWithOwner": "rybbit-io/rybbit",
+"stargazerCount": 13519,
+"isPrivate": false,
+"owner": {
+"login": "rybbit-io"
+}
+}
+},
+{
+"number": 1419,
+"title": "fix(client): stop the forward arrow at the current week, month and year",
+"url": "https://github.com/rybbit-io/rybbit/pull/1419",
+"repository": {
+"nameWithOwner": "rybbit-io/rybbit",
+"stargazerCount": 13519,
+"isPrivate": false,
+"owner": {
+"login": "rybbit-io"
+}
+}
+},
+{
+"number": 1420,
+"title": "fix(tracker): lowercase the mobile app IDs that had capitals",
+"url": "https://github.com/rybbit-io/rybbit/pull/1420",
+"repository": {
+"nameWithOwner": "rybbit-io/rybbit",
+"stargazerCount": 13519,
+"isPrivate": false,
+"owner": {
+"login": "rybbit-io"
+}
+}
+},
+{
+"number": 166,
+"title": "fix(review): fail a review that ends without an answer",
+"url": "https://github.com/sendbird/cc-plugin-codex/pull/166",
+"repository": {
+"nameWithOwner": "sendbird/cc-plugin-codex",
+"stargazerCount": 246,
+"isPrivate": false,
+"owner": {
+"login": "sendbird"
+}
+}
+},
+{
+"number": 29,
+"title": "Compare numeric strings as numbers in database_state verifiers",
+"url": "https://github.com/ServiceNow/EnterpriseOps-Gym/pull/29",
+"repository": {
+"nameWithOwner": "ServiceNow/EnterpriseOps-Gym",
+"stargazerCount": 151,
+"isPrivate": false,
+"owner": {
+"login": "ServiceNow"
+}
+}
+},
+{
+"number": 837,
+"title": "fix(banking_knowledge): match card names regardless of case and spacing",
+"url": "https://github.com/sierra-research/tau2-bench/pull/837",
+"repository": {
+"nameWithOwner": "sierra-research/tau2-bench",
+"stargazerCount": 2679,
+"isPrivate": false,
+"owner": {
+"login": "sierra-research"
+}
+}
+},
+{
+"number": 893,
+"title": "test: gold and broken-run reward tests for airline, retail, telecom, banking",
+"url": "https://github.com/sierra-research/tau2-bench/pull/893",
+"repository": {
+"nameWithOwner": "sierra-research/tau2-bench",
+"stargazerCount": 2679,
+"isPrivate": false,
+"owner": {
+"login": "sierra-research"
+}
+}
+},
+{
+"number": 592,
+"title": "feat(portfolio): add discrete_allocation to convert weights into tradable units",
+"url": "https://github.com/skfolio/skfolio/pull/592",
+"repository": {
+"nameWithOwner": "skfolio/skfolio",
+"stargazerCount": 2807,
+"isPrivate": false,
+"owner": {
+"login": "skfolio"
+}
+}
+},
+{
+"number": 593,
+"title": "fix(metrics): support long-short portfolios in covariance diagnostics",
+"url": "https://github.com/skfolio/skfolio/pull/593",
+"repository": {
+"nameWithOwner": "skfolio/skfolio",
+"stargazerCount": 2807,
+"isPrivate": false,
+"owner": {
+"login": "skfolio"
+}
+}
+},
+{
+"number": 6371,
+"title": "fix(table_diff): name the columns that were not compared because their types differ",
+"url": "https://github.com/SQLMesh/sqlmesh/pull/6371",
+"repository": {
+"nameWithOwner": "SQLMesh/sqlmesh",
+"stargazerCount": 3395,
+"isPrivate": false,
+"owner": {
+"login": "SQLMesh"
+}
+}
+},
+{
+"number": 1725,
+"title": "Add a `funnel` chart type",
+"url": "https://github.com/sqlpage/SQLPage/pull/1725",
+"repository": {
+"nameWithOwner": "sqlpage/SQLPage",
+"stargazerCount": 2595,
+"isPrivate": false,
+"owner": {
+"login": "sqlpage"
+}
+}
+},
+{
+"number": 751,
+"title": "fix(evaluators): score an empty expected trajectory as 1.0 in exact match",
+"url": "https://github.com/strands-agents/evals/pull/751",
+"repository": {
+"nameWithOwner": "strands-agents/evals",
+"stargazerCount": 289,
+"isPrivate": false,
+"owner": {
+"login": "strands-agents"
+}
+}
+},
+{
+"number": 11008,
+"title": "Fix #10984 - Stop image fields storing the browser's fake file path",
+"url": "https://github.com/SuiteCRM/SuiteCRM/pull/11008",
+"repository": {
+"nameWithOwner": "SuiteCRM/SuiteCRM",
+"stargazerCount": 5929,
+"isPrivate": false,
+"owner": {
+"login": "SuiteCRM"
+}
+}
+},
+{
+"number": 926,
+"title": "fix(promptsecurity): report groups with no valid cases as not tested",
+"url": "https://github.com/Tencent/AI-Infra-Guard/pull/926",
+"repository": {
+"nameWithOwner": "Tencent/AI-Infra-Guard",
+"stargazerCount": 8026,
+"isPrivate": false,
+"owner": {
+"login": "Tencent"
+}
+}
+},
+{
+"number": 3191,
+"title": "fix(feedback): drop a juror's NaN or infinite score instead of failing the jury",
+"url": "https://github.com/truera/trulens/pull/3191",
+"repository": {
+"nameWithOwner": "truera/trulens",
+"stargazerCount": 3731,
+"isPrivate": false,
+"owner": {
+"login": "truera"
+}
+}
+},
+{
+"number": 158,
+"title": "Accept the Mandatory Bundles article in crmarenapro query 2 (#119)",
+"url": "https://github.com/ucbepic/DataAgentBench/pull/158",
+"repository": {
+"nameWithOwner": "ucbepic/DataAgentBench",
+"stargazerCount": 227,
+"isPrivate": false,
+"owner": {
+"login": "ucbepic"
+}
+}
+},
+{
+"number": 159,
+"title": "Run validator CI when ground truth or shared validator code changes",
+"url": "https://github.com/ucbepic/DataAgentBench/pull/159",
+"repository": {
+"nameWithOwner": "ucbepic/DataAgentBench",
+"stargazerCount": 227,
+"isPrivate": false,
+"owner": {
+"login": "ucbepic"
+}
+}
+},
+{
+"number": 161,
+"title": "Report validators that accept padded answers or a number dump",
+"url": "https://github.com/ucbepic/DataAgentBench/pull/161",
+"repository": {
+"nameWithOwner": "ucbepic/DataAgentBench",
+"stargazerCount": 227,
+"isPrivate": false,
+"owner": {
+"login": "ucbepic"
+}
+}
+},
+{
+"number": 555,
+"title": "fix(sample): count outlier samples from the furthest rows",
+"url": "https://github.com/ucbepic/docetl/pull/555",
+"repository": {
+"nameWithOwner": "ucbepic/docetl",
+"stargazerCount": 4352,
+"isPrivate": false,
+"owner": {
+"login": "ucbepic"
+}
+}
+},
+{
+"number": 4885,
+"title": "fix(filters): match \"contains\" filters literally on PostgreSQL",
+"url": "https://github.com/umami-software/umami/pull/4885",
+"repository": {
+"nameWithOwner": "umami-software/umami",
+"stargazerCount": 40991,
+"isPrivate": false,
+"owner": {
+"login": "umami-software"
+}
+}
+},
+{
+"number": 4916,
+"title": "fix(attribution): credit the last click to the latest event with a source",
+"url": "https://github.com/umami-software/umami/pull/4916",
+"repository": {
+"nameWithOwner": "umami-software/umami",
+"stargazerCount": 40991,
+"isPrivate": false,
+"owner": {
+"login": "umami-software"
+}
+}
+},
+{
+"number": 4917,
+"title": "feat(revenue): choose which metric the revenue chart shows",
+"url": "https://github.com/umami-software/umami/pull/4917",
+"repository": {
+"nameWithOwner": "umami-software/umami",
+"stargazerCount": 40991,
+"isPrivate": false,
+"owner": {
+"login": "umami-software"
+}
+}
+},
+{
+"number": 173,
+"title": "fix: show dashboard money totals per currency",
+"url": "https://github.com/venturedrake/laravel-crm/pull/173",
+"repository": {
+"nameWithOwner": "venturedrake/laravel-crm",
+"stargazerCount": 480,
+"isPrivate": false,
+"owner": {
+"login": "venturedrake"
+}
+}
+},
+{
+"number": 3233,
+"title": "fix(metrics): return NaN instead of 0 for undefined TopicAdherence ratios",
+"url": "https://github.com/vibrantlabsai/ragas/pull/3233",
+"repository": {
+"nameWithOwner": "vibrantlabsai/ragas",
+"stargazerCount": 16668,
+"isPrivate": false,
+"owner": {
+"login": "vibrantlabsai"
+}
+}
+},
+{
+"number": 6516,
+"title": "Check the assistant's answers against its tool results",
+"url": "https://github.com/we-promise/sure/pull/6516",
+"repository": {
+"nameWithOwner": "we-promise/sure",
+"stargazerCount": 19683,
+"isPrivate": false,
+"owner": {
+"login": "we-promise"
+}
+}
+},
+{
+"number": 2974,
+"title": "fix(evals): make the live-eval checks fail wrong answers and pass right ones",
+"url": "https://github.com/wealthfolio/wealthfolio/pull/2974",
+"repository": {
+"nameWithOwner": "wealthfolio/wealthfolio",
+"stargazerCount": 10051,
+"isPrivate": false,
+"owner": {
+"login": "wealthfolio"
+}
+}
+},
+{
+"number": 2975,
+"title": "feat(evals): check that every figure in a reply came from the turn",
+"url": "https://github.com/wealthfolio/wealthfolio/pull/2975",
+"repository": {
+"nameWithOwner": "wealthfolio/wealthfolio",
+"stargazerCount": 10051,
+"isPrivate": false,
+"owner": {
+"login": "wealthfolio"
+}
+}
+}
+]
+}
