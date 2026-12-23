@@ -27,6 +27,7 @@
     "NVIDIA/AutoFA": "NVIDIA AutoFA"
   },
   "merged": {
+    "howeyc/ledger#82": "A report that divided one account by another, such as expenses over income, showed the raw expenses in a month with no income, and wouldn't load at all when income netted to zero. Both cases now show 0.",
     "Canner/WrenAI#2925": "A model column that used EXTRACT, such as an order's year, was sent to Trino as date_part, a function Trino doesn't have, so the query failed. It's now written as the Trino expression with the same meaning; other databases are unchanged.",
     "google-deepmind/gbench#131": "In a custom eval dataset, a reply could pass on the gold answer's digits alone, so \"$2.5 billion\" matched \"$2.5 million\" and \"30 weeks\" matched \"30 days\". Digits are now compared only when the whole gold answer is a number.",
     "howeyc/ledger#80": "The portfolio page's day change for each section and the total divided the day's gain by purchase cost instead of yesterday's value, so a holding up 1% showed as up 5%. Both now divide by the previous close, as the stock rows do.",
