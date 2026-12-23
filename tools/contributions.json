@@ -26,7 +26,7 @@
     "agentscope-ai/OpenJudge": "OpenJudge",
     "NVIDIA/AutoFA": "NVIDIA AutoFA",
     "fatfreecrm/fat_free_crm": "Fat Free CRM", "JerBouma/FinanceToolkit": "Finance Toolkit", "AgenticDataBench/AgenticDataBench": "AgenticDataBench",
-    "Ade-Adeleke/judge-checker": "judge-checker",
+    "Ade-Adeleke/judge-checker": "judge-checker", "SeraphimSerapis/tool-eval-bench": "tool-eval-bench",
     "bruin-data/ingestr": "ingestr", "srpadmanabhuni/agentest": "agentest"
   },
   "merged": {
@@ -210,6 +210,13 @@
     "srpadmanabhuni/agentest#1264": "A safety check for AI agents treated any role containing the word \"admin\" as an admin, so a refund by a \"nonadmin\" user passed. Role names are now compared whole.",
     "comet-ml/opik#10698": "Resuming an interrupted evaluation dropped the pass or fail verdicts already saved, so in one worked example a 75% pass rate was reported as 100%. The saved verdicts are now kept.",
     "google-deepmind/gbench#144": "A new command compares two evaluation runs question by question and says whether the difference in score is larger than chance would explain.",
-    "OfinTech/ofinTech-Desk#188": "The month-end close can now read bank statements downloaded as OFX or QFX files, not only spreadsheets and CSV."
+    "OfinTech/ofinTech-Desk#188": "The month-end close can now read bank statements downloaded as OFX or QFX files, not only spreadsheets and CSV.",
+    "Ade-Adeleke/judge-checker#52": "DeepEval users can now check their AI judge against human labels they add, using a saved test run and no new AI calls. Judge errors and missing verdicts are counted apart, never as fails.",
+    "Ade-Adeleke/judge-checker#53": "MLflow users can now check their AI judge against the feedback people left on the same traces. If a person corrected the judge, the judge's original verdict is still the one checked.",
+    "SeraphimSerapis/tool-eval-bench#414": "A math test misread correct answers written in LaTeX: 70,000 could be read as 0 or 70, and marked wrong. It now reads the number as written.",
+    "ifixai-ai/iFixAi#478": "Reports now list which tests need a person's review because the AI judges disagreed or a judge's vote is missing.",
+    "FinancePy-Org/FinancePy#615": "Adds pricing for a note whose coupon builds up only on days when a stock stays within a set range, checked against a worked example.",
+    "DRYTRIX/TimeTracker#1121": "Marking payments as completed in bulk left fully paid invoices as sent, so clients could be told they were overdue. The invoice is now marked paid.",
+    "DRYTRIX/TimeTracker#1122": "The invoice list and the client portal report added euros and dollars into one total. Each currency now has its own."
   }
 }
