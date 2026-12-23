@@ -15,8 +15,8 @@ I've spent 14+ years in revenue operations, building the systems underneath reve
 | Years in revenue operations | 14+ |
 | Merged pull requests | 123 across 49 projects |
 | Open pull requests | 205 across 123 projects |
-| Stars of projects I've merged into | 481,141 |
-| Stars of all projects I've contributed to | 1,440,024 across 147 projects |
+| Stars of projects I've merged into | 481,142 |
+| Stars of all projects I've contributed to | 1,440,027 across 147 projects |
 
 <sub>From GitHub's public API, updated daily, last on December 23, 2026. Stars show each project's reach, not personal credit; a project is counted once.</sub>
 <!-- glance:end -->
@@ -112,7 +112,7 @@ These are the fourth round: 98 new scenarios, fixed before the plan-writing rule
 | **[Akaunting](https://github.com/akaunting/akaunting)** | 10.4k | A 10% discount on a 100 line was saved as 9. It's now saved as 10. [#3468](https://github.com/akaunting/akaunting/pull/3468)<br>Added the first tests of the tax summary's figures, on accrual and cash basis. [#3466](https://github.com/akaunting/akaunting/pull/3466)<br>Changing the date on a recurring invoice could create it again and email the customer twice. [#3465](https://github.com/akaunting/akaunting/pull/3465) |
 | **[Wealthfolio](https://github.com/wealthfolio/wealthfolio)** | 10.1k | Asked for a five-year return, the assistant could answer with the all-time figure. [#2973](https://github.com/wealthfolio/wealthfolio/pull/2973) |
 | **[Ghostfolio](https://github.com/ghostfolio/ghostfolio)** | 9.9k | The AI prompt left the holdings section blank for an empty portfolio and could show `-0.000%`. [#8582](https://github.com/ghostfolio/ghostfolio/pull/8582) |
-| **[Oumi](https://github.com/oumi-ai/oumi)** | 9.4k | An AI judge's unreadable yes/no reply ("Yes.", "**Yes**", blank) was scored as a "No". It's now marked unparseable instead of counted as a fail. [#2816](https://github.com/oumi-ai/oumi/pull/2816) |
+| **[Oumi](https://github.com/oumi-ai/oumi)** | 9.4k | An AI judge's unreadable yes/no reply (`Yes.`, `**Yes**`, blank) was scored as a "No". It's now marked unparseable instead of counted as a fail. [#2816](https://github.com/oumi-ai/oumi/pull/2816) |
 | **[Ever Gauzy](https://github.com/ever-co/gauzy)** | 9.0k | A client could have only one deal, so a renewal, repeat order or upsell for an existing customer couldn't be entered. Clients can now have as many deals as they need. [#12450](https://github.com/ever-co/gauzy/pull/12450) |
 | **[Dolibarr](https://github.com/Dolibarr/dolibarr)** | 8.0k | With per-customer prices, prices came back as display text like "1,500.00", which code then read as 1. An invoice for 2 hours at 1,500 came out at 2.00. Prices now come back as numbers. [#44608](https://github.com/Dolibarr/dolibarr/pull/44608)<br>Copying a proposal with updated prices kept the old price on lines entered with tax included. [#44567](https://github.com/Dolibarr/dolibarr/pull/44567)<br>Copying a proposal with updated prices turned a customer price of 1,500 into 1. [#44566](https://github.com/Dolibarr/dolibarr/pull/44566)<br>Splitting a discount in two saved 0 as both parts' amounts in the foreign currency. [#44555](https://github.com/Dolibarr/dolibarr/pull/44555)<br>A rounding setting added VAT back onto totals that shouldn't include it. [#44269](https://github.com/Dolibarr/dolibarr/pull/44269) |
 | **[OpenPanel](https://github.com/Openpanel-dev/openpanel)** | 7.4k | Durations of exactly one hour read "60m 0s" across the analytics dashboard. They now read "1h 0m". [#707](https://github.com/Openpanel-dev/openpanel/pull/707) |
