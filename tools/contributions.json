@@ -26,7 +26,8 @@
     "agentscope-ai/OpenJudge": "OpenJudge",
     "NVIDIA/AutoFA": "NVIDIA AutoFA",
     "fatfreecrm/fat_free_crm": "Fat Free CRM", "JerBouma/FinanceToolkit": "Finance Toolkit", "AgenticDataBench/AgenticDataBench": "AgenticDataBench",
-    "Ade-Adeleke/judge-checker": "judge-checker"
+    "Ade-Adeleke/judge-checker": "judge-checker",
+    "bruin-data/ingestr": "ingestr", "srpadmanabhuni/agentest": "agentest"
   },
   "merged": {
     "google-deepmind/gbench#132": "Two of the code-writing benchmarks refused to run on a Mac, because their grader relied on a Linux-only system call. The grader now skips that call on macOS, so both can run there.",
@@ -197,6 +198,18 @@
     "melgarafael/DeskcommCRM#6930": "Lost deals that reopened when the customer wrote again still counted as lost. In one worked example the suggested win rate was 43% instead of 60%.",
     "Ade-Adeleke/judge-checker#51": "Inspect users can now check their AI judge against human grades already in their logs. It uses the judge's original grade, so later corrections don't make the judge look better.",
     "JerBouma/FinanceToolkit#1045": "Added calculated billings, meaning revenue plus the change in deferred revenue, which shows what a subscription business invoiced in a period.",
-    "JerBouma/FinanceToolkit#1048": "Added cash runway: how many months a company's cash lasts at its current rate of spending."
+    "JerBouma/FinanceToolkit#1048": "Added cash runway: how many months a company's cash lasts at its current rate of spending.",
+    "bruin-data/ingestr#1551": "Net revenue couldn't be worked out from the QuickBooks data ingestr loaded, because on-the-spot sales, credits and refunds were missing. It now loads those, plus deposits, bill payments, journal entries and items.",
+    "bruin-data/ingestr#1553": "Subscriptions deleted in Chargebee stayed in the data warehouse as if still active. In a worked example, monthly recurring revenue read $500 instead of $100. Deleted records are now marked as deleted.",
+    "pigontech/inkvoice#95": "A late fee on one overdue invoice was billed again on every later invoice of the same schedule: 1,250 instead of 1,200 each month in one worked example. The fee now stays on the invoice that was paid late.",
+    "pdovhomilja/nextcrm-app#658": "Admins can now set how likely deals in each sales stage are to close. Before, deals in a newly added stage never counted in the weighted forecast.",
+    "pdovhomilja/nextcrm-app#659": "Deals now show how many days they have been in their sales stage, on the board and as a sortable column, so the ones waiting longest are easy to find.",
+    "pdovhomilja/nextcrm-app#661": "When a move on the sales board was refused, for example because the deal needed an approved quote, the board still showed it as moved. The deal now goes back to where it was.",
+    "howeyc/ledger#86": "Importing a bank's CSV file recorded amounts such as \"1,250.00\" or \"$899.99\" as zero, with no warning. Common formats are now read correctly, and if a row can't be read, nothing is imported.",
+    "wshobson/agents#937": "An example AI judge compared two answers in one order only, so a judge that always picks the first answer could make the wrong one win. It now asks in both orders and calls a tie when the verdicts disagree.",
+    "srpadmanabhuni/agentest#1264": "A safety check for AI agents treated any role containing the word \"admin\" as an admin, so a refund by a \"nonadmin\" user passed. Role names are now compared whole.",
+    "comet-ml/opik#10698": "Resuming an interrupted evaluation dropped the pass or fail verdicts already saved, so in one worked example a 75% pass rate was reported as 100%. The saved verdicts are now kept.",
+    "google-deepmind/gbench#144": "A new command compares two evaluation runs question by question and says whether the difference in score is larger than chance would explain.",
+    "OfinTech/ofinTech-Desk#188": "The month-end close can now read bank statements downloaded as OFX or QFX files, not only spreadsheets and CSV."
   }
 }
