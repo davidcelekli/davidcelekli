@@ -25,7 +25,7 @@
     "pigontech/inkvoice": "Inkvoice",
     "agentscope-ai/OpenJudge": "OpenJudge",
     "NVIDIA/AutoFA": "NVIDIA AutoFA",
-    "fatfreecrm/fat_free_crm": "Fat Free CRM", "AgenticDataBench/AgenticDataBench": "AgenticDataBench"
+    "fatfreecrm/fat_free_crm": "Fat Free CRM", "JerBouma/FinanceToolkit": "Finance Toolkit", "AgenticDataBench/AgenticDataBench": "AgenticDataBench"
   },
   "merged": {
     "google-deepmind/gbench#132": "Two of the code-writing benchmarks refused to run on a Mac, because their grader relied on a Linux-only system call. The grader now skips that call on macOS, so both can run there.",
@@ -168,6 +168,7 @@
     "melgarafael/DeskcommCRM#6912": "Moving a deal to another pipeline counted as a loss in the sales conversion rate, so one win and one real loss showed as 25% instead of 50%. Moves are now left out.",
     "espocrm/espocrm#3942": "A campaign's revenue counted only deals in the \"Closed Won\" stage and left out any other stage set up as won. It now counts every won stage, as the sales charts do.",
     "fatfreecrm/fat_free_crm#1820": "Sorting opportunities by weighted amount crashed the page, and kept crashing it because the choice was saved. Sorting now works and allows for discounts, and the sidebar shows the weighted pipeline by stage.",
-    "AgenticDataBench/AgenticDataBench#5": "Tasks an agent never finished were left out of the benchmark's average, so an incomplete run scored too high. The report now lists the missing tasks and adds an average over every task."
+    "AgenticDataBench/AgenticDataBench#5": "Tasks an agent never finished were left out of the benchmark's average, so an incomplete run scored too high. The report now lists the missing tasks and adds an average over every task.",
+    "JerBouma/FinanceToolkit#1037": "Added two measures of sales efficiency for listed companies: the magic number, or how much new revenue each dollar of sales and marketing brings in, and how many months that spending takes to earn back."
   }
 }
