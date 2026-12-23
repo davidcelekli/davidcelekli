@@ -25,7 +25,8 @@
     "pigontech/inkvoice": "Inkvoice",
     "agentscope-ai/OpenJudge": "OpenJudge",
     "NVIDIA/AutoFA": "NVIDIA AutoFA",
-    "fatfreecrm/fat_free_crm": "Fat Free CRM", "JerBouma/FinanceToolkit": "Finance Toolkit", "AgenticDataBench/AgenticDataBench": "AgenticDataBench"
+    "fatfreecrm/fat_free_crm": "Fat Free CRM", "JerBouma/FinanceToolkit": "Finance Toolkit", "AgenticDataBench/AgenticDataBench": "AgenticDataBench",
+    "Ade-Adeleke/judge-checker": "judge-checker"
   },
   "merged": {
     "google-deepmind/gbench#132": "Two of the code-writing benchmarks refused to run on a Mac, because their grader relied on a Linux-only system call. The grader now skips that call on macOS, so both can run there.",
@@ -169,6 +170,33 @@
     "espocrm/espocrm#3942": "A campaign's revenue counted only deals in the \"Closed Won\" stage and left out any other stage set up as won. It now counts every won stage, as the sales charts do.",
     "fatfreecrm/fat_free_crm#1820": "Sorting opportunities by weighted amount crashed the page, and kept crashing it because the choice was saved. Sorting now works and allows for discounts, and the sidebar shows the weighted pipeline by stage.",
     "AgenticDataBench/AgenticDataBench#5": "Tasks an agent never finished were left out of the benchmark's average, so an incomplete run scored too high. The report now lists the missing tasks and adds an average over every task.",
-    "JerBouma/FinanceToolkit#1037": "Added two measures of sales efficiency for listed companies: the magic number, or how much new revenue each dollar of sales and marketing brings in, and how many months that spending takes to earn back."
+    "JerBouma/FinanceToolkit#1037": "Added two measures of sales efficiency for listed companies: the magic number, or how much new revenue each dollar of sales and marketing brings in, and how many months that spending takes to earn back.",
+    "hidai25/eval-view#292": "An AI judge's score of \"NaN\" or 150 counted as full marks in multi-turn tests, so a failing test could pass. Scores outside 0 to 100 are now rejected.",
+    "pdovhomilja/nextcrm-app#646": "Added a table of what customers still owe, by how late it is. Each currency has its own row, and part-payments are already taken off.",
+    "pdovhomilja/nextcrm-app#650": "Deals closed automatically after 45 days of silence were reported as won. A silent 50,000 deal showed as revenue with a 100% win rate; it now counts as lost.",
+    "pdovhomilja/nextcrm-app#652": "The sales board could mark a deal as lost but not as won, so revenue and win rate left out deals people had really won. Cards now have a won button.",
+    "OfinTech/ofinTech-Desk#185": "Bank statements with separate \"Debit Amount\" and \"Credit Amount\" columns were read with payments as money in and receipts dropped. Both columns are now read correctly.",
+    "howeyc/ledger#84": "The balance and register reports crashed on very wide terminals. They now print at any width.",
+    "OfinTech/ofinTech-Desk#186": "The audit log can now be filtered by person, action and period, and exported as CSV or JSON, so an auditor can get one person's quarter as a file.",
+    "howeyc/ledger#85": "Large amounts were cut to 10 characters in the balance and register reports, so 1,234,567,890,123.00 showed as 1234567890. Columns now widen to fit the full amount.",
+    "AgenticDataBench/AgenticDataBench#6": "Added a test for seven benchmark tasks that ask for one exact list, so an answer with extra wrong names can't score full marks again.",
+    "Ade-Adeleke/judge-checker#49": "Promptfoo users can now check their AI judge against the ratings people gave, without new AI calls. Rows that can't be compared are listed, never counted.",
+    "Ade-Adeleke/judge-checker#50": "A judge's reply of \"No issues found. PASS\" was refused as unclear because of the \"No\" in the earlier sentence. It now counts as a pass, and \"not a pass\" is still refused.",
+    "FinancePy-Org/FinancePy#611": "One pricing method for American options failed with an error on ordinary deep in-the-money options. It now gives 30.00 on the worked example, the same as two other methods.",
+    "wshobson/agents#926": "Example KPI queries gave wrong numbers: retention was always 100%, acquisition cost equalled the whole month's budget, and yearly plans counted only in the month they were billed.",
+    "DRYTRIX/TimeTracker#1119": "Refunding an invoice's only payment left it marked paid with the full amount outstanding, so it never showed as overdue. It now reopens.",
+    "freescout-help-desk/freescout#5997": "Undoing a reply could copy the Cc from a colleague's draft and hide the conversation from \"Waiting for reply\". Both are fixed, along with the Drafts folder and message count.",
+    "wshobson/agents#927": "Example evaluation code could report a good result that was bad or never measured: it passed missing scores and always named an A/B winner, even at p = 0.97. It no longer does.",
+    "melgarafael/DeskcommCRM#6916": "The Google Ads results counted a deal twice after it moved to another pipeline, once as lost. In one worked example the win rate showed 25% instead of 33.3%.",
+    "pigontech/inkvoice#94": "Splitting a quote into instalments rounded the unit price first, so a 60.00 quote split in half became invoices of 36.00 and 24.00 with too much tax. They now come to 30.00 each.",
+    "DRYTRIX/TimeTracker#1120": "Editing or removing a payment on an overpaid invoice moved it from paid back to sent, and it could then show as overdue with nothing owed. It now stays paid.",
+    "pdovhomilja/nextcrm-app#655": "The sales report now shows the open pipeline by expected close month, with amounts weighted by stage and overdue deals on their own line.",
+    "moov-io/ach#2115": "International payment batches without a closing record were dropped from the file with no error; one worked example lost $1,000.00. The payments are now kept.",
+    "espocrm/espocrm#3944": "Deals in a stage with no probability set were treated as lost and left out of three sales charts. They now appear.",
+    "JerBouma/FinanceToolkit#1042": "When a company skipped a reporting period, \"a year ago\" reached back too far. Microsoft without 2021 showed 38.64% growth, really two years' worth. It's now left blank.",
+    "melgarafael/DeskcommCRM#6930": "Lost deals that reopened when the customer wrote again still counted as lost. In one worked example the suggested win rate was 43% instead of 60%.",
+    "Ade-Adeleke/judge-checker#51": "Inspect users can now check their AI judge against human grades already in their logs. It uses the judge's original grade, so later corrections don't make the judge look better.",
+    "JerBouma/FinanceToolkit#1045": "Added calculated billings, meaning revenue plus the change in deferred revenue, which shows what a subscription business invoiced in a period.",
+    "JerBouma/FinanceToolkit#1048": "Added cash runway: how many months a company's cash lasts at its current rate of spending."
   }
 }
