@@ -217,6 +217,8 @@
     "ifixai-ai/iFixAi#478": "Reports now list which tests need a person's review because the AI judges disagreed or a judge's vote is missing.",
     "FinancePy-Org/FinancePy#615": "Adds pricing for a note whose coupon builds up only on days when a stock stays within a set range, checked against a worked example.",
     "DRYTRIX/TimeTracker#1121": "Marking payments as completed in bulk left fully paid invoices as sent, so clients could be told they were overdue. The invoice is now marked paid.",
-    "DRYTRIX/TimeTracker#1122": "The invoice list and the client portal report added euros and dollars into one total. Each currency now has its own."
+    "DRYTRIX/TimeTracker#1122": "The invoice list and the client portal report added euros and dollars into one total. Each currency now has its own.",
+    "kittendevv/Invio#214": "The dashboard now shows how late unpaid invoices are, in 30-day steps for each currency, and which customers owe the most overdue money. Overdue invoices also have their own filter.",
+    "pdovhomilja/nextcrm-app#665": "Duplicating an old invoice copied its due date, so the new one was overdue the day it was issued. The copy now gets a due date of its own."
   }
 }
