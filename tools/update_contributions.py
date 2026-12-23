@@ -14,6 +14,7 @@ import json
 import os
 import re
 import sys
+import time
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -31,27 +32,30 @@ _repos = {}
 
 
 def call(request):
-    """Send a request to GitHub, retrying once on a timeout or server error."""
+    """Send a request to GitHub, retrying once on a timeout, a server error or the search rate limit."""
     for attempt in (1, 2):
         try:
             with urllib.request.urlopen(request, timeout=60) as reply:
                 return json.load(reply)
         except (TimeoutError, OSError) as error:  # urllib's HTTP and network errors are OSErrors
-            if attempt == 2 or getattr(error, "code", 500) < 500:
+            code = getattr(error, "code", 500)
+            if attempt == 2 or code not in (403, 429) and code < 500:
                 raise
+            time.sleep(61 if code in (403, 429) else 5)
 
 
-def headers():
+def headers(token=True):
     h = {"User-Agent": "profile-readme", "Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28"}
-    if os.environ.get("GITHUB_TOKEN"):
+    if token and os.environ.get("GITHUB_TOKEN"):
         h["Authorization"] = f"Bearer {os.environ['GITHUB_TOKEN']}"
     return h
 
 
 def rest(path):
-    """GET from GitHub's REST API. Everything read is public; the token only raises the rate limit.
-    (GraphQL search under the Actions token returned counts with no pull requests, so search goes through REST.)"""
-    return call(urllib.request.Request(API + path, headers=headers()))
+    """GET from GitHub's REST API without a token. Search under the Actions token, REST or GraphQL, returned only a
+    fraction of these public pull requests (0 of 127 merged, 47 of 210 open on 23 Dec 2026), while an anonymous
+    search returns them all. The few searches a run makes fit the anonymous limit of 10 a minute."""
+    return call(urllib.request.Request(API + path, headers=headers(token=False)))
 
 
 def graphql(query):
