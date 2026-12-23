@@ -143,6 +143,8 @@
     "OfinTech/ofinTech-Desk#179": "A single test run of each agent template could hide mistakes that only happen sometimes. The benchmark can now repeat each run and report passes out of attempts, such as 2 of 2.",
     "DRYTRIX/TimeTracker#1099": "Accepted quotes now show what was actually invoiced against them, with the difference when currencies match. Draft and cancelled invoices are left out.",
     "DRYTRIX/TimeTracker#1100": "A break-time test failed near midnight when the server's date and the app's work date differed. The tests now use fixed work dates, including a shift that crosses midnight.",
+    "DRYTRIX/TimeTracker#1113": "The dashboard's overdue banner added euros, dollars and other currencies into one amount labelled in the default currency. It now shows one total per currency.",
+    "DRYTRIX/TimeTracker#1114": "Adds a receivables aging report: what each client owes, in each currency, split by days past due, with CSV export.",
     "OfinTech/ofinTech-Desk#180": "Added a month-end payables review: the closing balance against the ledger, the largest supplier balance, unapplied payments, and possible duplicate supplier payments for an accountant to check.",
     "melgarafael/DeskcommCRM#6672": "Two AI models can both get 19 of 20 deal stages right but make opposite mistakes, such as calling a won deal lost or a lost deal won. The comparison report now shows which stages each model confuses.",
     "agentscope-ai/OpenJudge#296": "When the AI judge timed out, 17 graders scored the agent 0, the same as the worst verdict, so a network problem looked like a bad agent. They now report an error, which averages and votes skip.",
