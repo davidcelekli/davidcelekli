@@ -24,7 +24,8 @@
     "maks-sh/scikit-uplift": "scikit-uplift",
     "pigontech/inkvoice": "Inkvoice",
     "agentscope-ai/OpenJudge": "OpenJudge",
-    "NVIDIA/AutoFA": "NVIDIA AutoFA"
+    "NVIDIA/AutoFA": "NVIDIA AutoFA",
+    "fatfreecrm/fat_free_crm": "Fat Free CRM", "AgenticDataBench/AgenticDataBench": "AgenticDataBench"
   },
   "merged": {
     "google-deepmind/gbench#132": "Two of the code-writing benchmarks refused to run on a Mac, because their grader relied on a Linux-only system call. The grader now skips that call on macOS, so both can run there.",
@@ -159,6 +160,14 @@
     "dynamiq-ai/dynamiq#1240": "The fact-checking evaluator scored every answer 0 when its mode was written \"PRECISION\", and quietly used a different score for any other spelling. Only valid modes are now accepted.",
     "rhesis-ai/rhesis#3585": "Reviewers tuning a metric can now filter cases by outcome, such as rejected, errored or not yet reviewed, instead of scrolling the whole list.",
     "ZUGFeRD/mustangproject#1387": "When a German e-invoice had both payment terms text and an early-payment discount, the discount was written on the same line as the text, and importers missed it. It now starts on its own line.",
-    "moov-io/ach#2086": "The ACH command-line tool can now print a file's checked totals as JSON (entry counts and debit and credit amounts), so reconciliation jobs can use them without exporting payment records."
+    "moov-io/ach#2086": "The ACH command-line tool can now print a file's checked totals as JSON (entry counts and debit and credit amounts), so reconciliation jobs can use them without exporting payment records.",
+    "DRYTRIX/TimeTracker#1116": "A project's budget used counted billable hours but left out its costs, so a project at 110% showed as 60% with no alert. Billable costs in the budget's currency now count, and other currencies are listed beside it.",
+    "DRYTRIX/TimeTracker#1117": "Filtering time entries or unpaid hours by client missed time logged on that client's projects, so 11 unpaid hours worth 1,060 showed as 2 hours worth 160. Both kinds of entry now count.",
+    "freescout-help-desk/freescout#5996": "Undoing a forward to several people only stopped the first email, and the others still went out. Undo now cancels every one and puts all the recipients back in the draft.",
+    "melgarafael/DeskcommCRM#6911": "The suggested win rate for a stage counted only deals dragged or bulk-moved to won or lost, not those closed with the Win and Lose buttons. In one worked example it suggested 0% where the real rate was 50%.",
+    "melgarafael/DeskcommCRM#6912": "Moving a deal to another pipeline counted as a loss in the sales conversion rate, so one win and one real loss showed as 25% instead of 50%. Moves are now left out.",
+    "espocrm/espocrm#3942": "A campaign's revenue counted only deals in the \"Closed Won\" stage and left out any other stage set up as won. It now counts every won stage, as the sales charts do.",
+    "fatfreecrm/fat_free_crm#1820": "Sorting opportunities by weighted amount crashed the page, and kept crashing it because the choice was saved. Sorting now works and allows for discounts, and the sidebar shows the weighted pipeline by stage.",
+    "AgenticDataBench/AgenticDataBench#5": "Tasks an agent never finished were left out of the benchmark's average, so an incomplete run scored too high. The report now lists the missing tasks and adds an average over every task."
   }
 }
