@@ -72,7 +72,7 @@
     "melgarafael/DeskcommCRM#6471": "The forecast now shows how much of it comes from open deals whose close date has already passed.",
     "securo-finance/securo#2514": "Bank files that mark money in and out as \"Crédito\" and \"Débito\" could import all spending as income.",
     "FinancePy-Org/FinancePy#567": "Gamma for American options came out as zero at many stock prices and several times too high at others.",
-    "oumi-ai/oumi#2816": "An AI judge's unreadable yes/no reply (\"Yes.\", \"**Yes**\", blank) was scored as a \"No\". It's now marked unparseable instead of counted as a fail.",
+    "oumi-ai/oumi#2816": "An AI judge's unreadable yes/no reply (`Yes.`, `**Yes**`, blank) was scored as a \"No\". It's now marked unparseable instead of counted as a fail.",
     "Openpanel-dev/openpanel#707": "Durations of exactly one hour read \"60m 0s\" across the analytics dashboard. They now read \"1h 0m\".",
     "securo-finance/securo#2628": "The cash-flow report can now show what moving a projected payment to another date does to the first shortfall and the lowest balance, without changing any record.",
     "dgunning/edgartools#2168": "A skill A/B comparison picked its winner from the average alone, so one big win could hide four losses. It now also counts wins and losses with a sign test.",
