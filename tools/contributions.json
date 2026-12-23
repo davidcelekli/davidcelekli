@@ -10,7 +10,7 @@
     "freescout-help-desk/freescout": "FreeScout", "FinancePy-Org/FinancePy": "FinancePy", "FOSSBilling/FOSSBilling": "FOSSBilling",
     "kittendevv/Invio": "Invio", "ZUGFeRD/mustangproject": "Mustang", "monicahq/monica": "Monica", "oumi-ai/oumi": "Oumi", "Openpanel-dev/openpanel": "OpenPanel",
     "Asymptote-Labs/agent-beacon": "Agent Beacon",
-    "securo-finance/securo": "Securo", "dgunning/edgartools": "EdgarTools", "piratuks/invoice-builder": "Invoice Builder",
+    "securo-finance/securo": "Securo", "dgunning/edgartools": "EdgarTools", "piratuks/invoice-builder": "Invoice Builder", "howeyc/ledger": "Ledger",
     "dynamiq-ai/dynamiq": "Dynamiq", "rhesis-ai/rhesis": "Rhesis", "hidai25/eval-view": "EvalView",
     "NVIDIA/SkillEvaluator": "NVIDIA SkillEvaluator",
     "pdovhomilja/nextcrm-app": "NextCRM",
@@ -27,6 +27,8 @@
     "NVIDIA/AutoFA": "NVIDIA AutoFA"
   },
   "merged": {
+    "howeyc/ledger#80": "The portfolio page's day change for each section and the total divided the day's gain by purchase cost instead of yesterday's value, so a holding up 1% showed as up 5%. Both now divide by the previous close, as the stock rows do.",
+    "howeyc/ledger#81": "A leaderboard report left out the smallest account that qualified, so three expense accounts showed as two and a single account showed an empty table. The last qualifying account is now included.",
     "wshobson/agents#878": "An agent could approve its own work by creating the approval file inside the project. Approval now has to come from the user, from outside the project, and it lifts only the review rules, not the whole policy.",
     "comet-ml/opik#10558": "The TypeScript version of the AI-judge scorer accepted scores off its 0-to-10 scale, such as 15 or 100 recorded as 96% or 100%. It could also turn an unreadable reply into a blank score or reject a perfect 10. Off-scale and unreadable replies are now errors, and perfect scores count.",
     "NVIDIA/SkillEvaluator#1166": "Added an example that tests a receivables-ageing skill by running the same tasks with and without it, graded by code that checks the balances and ageing buckets.",
