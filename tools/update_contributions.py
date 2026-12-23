@@ -18,6 +18,7 @@ import time
 import urllib.parse
 import urllib.request
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 AUTHOR = "davidcelekli"
 OWN = {"davidcelekli", "rudycelekli"}  # not upstream work
@@ -230,7 +231,7 @@ def main(argv=None, today=None):
     missing = undescribed(merged, notes)
     if args.issue_body and missing:
         args.issue_body.write_text(issue_body(missing))
-    today = today or datetime.datetime.now(datetime.timezone.utc).date()
+    today = today or datetime.datetime.now(ZoneInfo("America/New_York")).date()  # the same calendar as github.io
     text = replace(README.read_text(), (START, END), section(merged, opened, notes, today))
     text = replace(text, GLANCE, glance(merged, opened, notes, today))
     README.write_text(stamp_boxes(text, {"merged": len(merged), "open": len(opened)}))
