@@ -27,6 +27,8 @@
     "NVIDIA/AutoFA": "NVIDIA AutoFA"
   },
   "merged": {
+    "google-deepmind/gbench#130": "In a custom eval dataset, a multiple-choice reply could be graded on an ordinary word: the \"a\" in \"B. Deferred revenue is a liability\" was read as answer A. The grader now reads the model's chosen letter, not articles, \"I\" or abbreviations.",
+    "howeyc/ledger#83": "Added a --change option to period balance reports that shows each balance's percentage change from the previous period. The sign follows the balance's size, so income going from 4,000 to 5,000 shows +25%.",
     "howeyc/ledger#82": "A report that divided one account by another, such as expenses over income, showed the raw expenses in a month with no income, and wouldn't load at all when income netted to zero. Both cases now show 0.",
     "Canner/WrenAI#2925": "A model column that used EXTRACT, such as an order's year, was sent to Trino as date_part, a function Trino doesn't have, so the query failed. It's now written as the Trino expression with the same meaning; other databases are unchanged.",
     "google-deepmind/gbench#131": "In a custom eval dataset, a reply could pass on the gold answer's digits alone, so \"$2.5 billion\" matched \"$2.5 million\" and \"30 weeks\" matched \"30 days\". Digits are now compared only when the whole gold answer is a number.",
