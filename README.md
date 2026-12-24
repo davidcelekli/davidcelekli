@@ -1,6 +1,6 @@
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/hero-mobile.svg">
-  <img src="./assets/hero.svg" width="100%" alt="David M. Celekli. I build the systems underneath revenue. Open-source tools for revenue operations: 22 agent skills and an end-to-end audit, 341 wiki pages with 702 source notes, 147 questions in an open metrics benchmark, MIT licence and runs on your own exports.">
+  <img src="./assets/hero.svg" width="100%" alt="David M. Celekli. I build the systems underneath revenue. Open-source tools for revenue operations: 22 agent skills and an end-to-end audit, 345 wiki pages with 702 source notes, 147 questions in an open metrics benchmark, MIT licence and runs on your own exports.">
 </picture>
 
 <p align="center"><a href="https://davidcelekli.com"><picture><source media="(max-width: 600px)" srcset="./assets/box-website-mobile.svg"><img src="./assets/box-website.svg" width="20%" alt="Website: davidcelekli.com"></picture></a><a href="https://www.linkedin.com/in/davidmcelekli"><picture><source media="(max-width: 600px)" srcset="./assets/box-linkedin-mobile.svg"><img src="./assets/box-linkedin.svg" width="20%" alt="LinkedIn"></picture></a><a href="https://davidcelekli.com/wiki/"><picture><source media="(max-width: 600px)" srcset="./assets/box-wiki-mobile.svg"><img src="./assets/box-wiki.svg" width="20%" alt="Read the RevOps wiki"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-merged-mobile.svg?v=215"><img src="./assets/box-merged.svg?v=215" width="20%" alt="Pull requests merged into other people's projects"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-open-mobile.svg?v=247"><img src="./assets/box-open.svg?v=247" width="20%" alt="Pull requests open in other people's projects"></picture></a></p>
@@ -23,7 +23,7 @@ I've spent 14+ years in revenue operations, building the systems underneath reve
 
 | What | Where |
 |:--|:--|
-| **RevOps tools** | [22 agent skills and an end-to-end audit](https://github.com/davidcelekli/davidc-revops), a [341-page wiki](https://davidcelekli.com/wiki/) with 702 source notes, and a [147-question metrics benchmark](https://github.com/davidcelekli/revops-metrics-bench-data) |
+| **RevOps tools** | [22 agent skills and an end-to-end audit](https://github.com/davidcelekli/davidc-revops), a [345-page wiki](https://davidcelekli.com/wiki/) with 702 source notes, and a [147-question metrics benchmark](https://github.com/davidcelekli/revops-metrics-bench-data) |
 | **Upstream fixes** | [The full list below](#upstream-contributions), sorted by project stars |
 | **Method** | [davidcelekli.github.io](https://davidcelekli.github.io/): how targets are picked and fixes proven, the 14 ways AI judges produced wrong scores, how the wiki, skills and evals were built, and the eval roadmap. Eval statistics use [Gradia](https://www.gradiahq.com) |
 | **Writing** | ["ZERO"](https://play.google.com/store/books/details?id=KH3KEQAAQBAJ), a free 59-page ebook, and the [zero thesis](https://github.com/davidcelekli/zero-thesis) behind it |
@@ -33,7 +33,7 @@ I've spent 14+ years in revenue operations, building the systems underneath reve
 | Project | What it gives you |
 |:--|:--|
 | **[davidc&#8209;revops](https://github.com/davidcelekli/davidc-revops)** | 22 agent skills and an end-to-end audit. They read the exports you already have and show the evidence behind each answer. MIT. |
-| **[RevOps wiki](https://davidcelekli.com/wiki/)** | 341 pages on metrics, failure modes, roles and stages, from first touch to renewal, with 702 source notes behind them. Each of the 113 metrics has a machine-readable definition the skills are tested against. |
+| **[RevOps wiki](https://davidcelekli.com/wiki/)** | 345 pages on metrics, failure modes, roles and stages, from first touch to renewal, with 702 source notes behind them. Each of the 113 metrics has a machine-readable definition the skills are tested against. |
 | **[RevOps Metrics](https://github.com/davidcelekli/revops-metrics-bench-data)** | 147 simulated questions that test whether a model can calculate NRR, pipeline coverage, win rate and four other metrics from a stated rule. |
 
 <picture>
