@@ -272,6 +272,9 @@
     "OfinTech/ofinTech-Desk#195": "Bank statements with \"DR\" or \"CR\" in a column of its own had every payment read as money in: 1,669.56 in and nothing out. The mark now sets the direction, giving 1,234.56 in and 435.00 out, and rows with a missing or contradicting mark are listed as unread.",
     "bruin-data/ingestr#1552": "Records deleted or merged in Salesforce stayed in the warehouse as if live: after a duplicate 50,000 deal was deleted, open pipeline read 120,000 instead of 70,000. Each run now also reads the Recycle Bin and marks those records as deleted.",
     "tradermonty/claude-trading-skills#1279": "A trade journal's win rate counted breakeven trades, and small losses that rounded to zero, as wins: one gain, one breakeven and one loss showed 67%. Only trades that made money now count, giving 33%.",
-    "srpadmanabhuni/agentest#1313": "Two checks for repeatable agent behavior raised a false alarm when a customer asked two different questions in one conversation. Runs now count as repeats only if the recorded question matches too, unless they share a recorded input ID."
+    "srpadmanabhuni/agentest#1313": "Two checks for repeatable agent behavior raised a false alarm when a customer asked two different questions in one conversation. Runs now count as repeats only if the recorded question matches too, unless they share a recorded input ID.",
+    "rhesis-ai/rhesis#3613": "A judge that timed out was counted as a failed test with a score of 0: with 8 passes and 2 timeouts, the pass rate read 80% and the average 4.0. Errors now stay visible but outside both figures, giving 100% and 5.0 over what was judged.",
+    "OfinTech/ofinTech-Desk#196": "Whole amounts such as \"12,500\" in an imported file were read as 12.5, a thousand times too small. The file's other numbers now decide what the comma means, and when nothing settles it the assistant says how it read the number.",
+    "pdovhomilja/nextcrm-app#678": "If the form for a recurring invoice was opened one day and saved after midnight, the date it had just promised was skipped: 18 January instead of 11 January. The invoice now keeps the date the form showed."
   }
 }
