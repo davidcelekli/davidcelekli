@@ -1,6 +1,7 @@
 {
   "years": "14+ years",
   "names": {
+    "wshobson/agents": "wshobson/agents",
     "coreyhaines31/marketingskills": "Marketing Skills", "umami-software/umami": "Umami", "actualbudget/actual": "Actual Budget",
     "comet-ml/opik": "Opik", "cube-js/cube": "Cube", "we-promise/sure": "Sure", "invoiceninja/invoiceninja": "Invoice Ninja",
     "wealthfolio/wealthfolio": "Wealthfolio", "ghostfolio/ghostfolio": "Ghostfolio", "Dolibarr/dolibarr": "Dolibarr",
@@ -225,6 +226,11 @@
     "dgunning/edgartools#2210": "An insider's trade in convertible shares was valued by the shares they convert into. In a worked example, 100 bought at $10 showed as $10,000. It now shows $1,000.",
     "dgunning/edgartools#2212": "Insider sales with no stated price were counted as sold for $0, pulling the average down. One BGC Group filing showed an average sale price of $0.75. It now shows $9.21, from the one sale that states a price.",
     "OfinTech/ofinTech-Desk#189": "The month-end close can now read bank statements in camt.053 and MT940, the formats corporate banking portals use. A statement whose lines don't add up to its closing balance is refused, with both figures shown.",
-    "Ade-Adeleke/judge-checker#55": "Projects can now show how well their AI judge agrees with people as a README badge. Its colour comes from the low end of the likely range, so a small sample doesn't look better than it is."
+    "Ade-Adeleke/judge-checker#55": "Projects can now show how well their AI judge agrees with people as a README badge. Its colour comes from the low end of the likely range, so a small sample doesn't look better than it is.",
+    "Canner/WrenAI#2927": "Nothing checked that queries built from a cube still obey column and row access rules. Two tests now do: a cube can't read a denied column, and each tenant's row filter is still added. A change that bypassed the rules fails both.",
+    "google-deepmind/gbench#137": "In a custom eval dataset, number answers were misread: \"5 percent\" failed against the same gold, \"-$1,200\" passed for 1200, and the 3 in \"Q3\" passed for 3. The grader now keeps minus signs and units and skips the digits of labels.",
+    "AgenticDataBench/AgenticDataBench#11": "The grader matched answer keys by their order in the file, so {\"Subtotal\": 90, \"Total\": 100} scored 0 against a gold total of 100, and a key named \"a\" matched anything. It now picks the closest name, whatever the order.",
+    "melgarafael/DeskcommCRM#6951": "In the conversations-and-sales report, a contact who wrote in from two sources in one period was counted twice, with their sales: R$ 2,900 sold instead of R$ 1,700. Each contact and sale now counts once, under their first source.",
+    "wshobson/agents#941": "You can now check the plugin evaluator's AI judge against human-reviewed labels: calibrate reports how often it agrees on each dimension, and score can leave out any judge score the labels don't support."
   }
 }
