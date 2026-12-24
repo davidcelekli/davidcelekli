@@ -15,8 +15,8 @@ I've spent 14+ years in revenue operations, building the systems underneath reve
 | Years in revenue operations | 14+ |
 | Merged pull requests | 237 across 64 projects |
 | Open pull requests | 239 across 149 projects |
-| Stars of projects I've merged into | 626,089 |
-| Stars of all projects I've contributed to | 1,756,886 across 175 projects |
+| Stars of projects I've merged into | 626,091 |
+| Stars of all projects I've contributed to | 1,756,888 across 175 projects |
 
 <sub>From GitHub's public API, updated daily, last on December 24, 2026. Stars show each project's reach, not personal credit; a project is counted once.</sub>
 <!-- glance:end -->
