@@ -1,6 +1,7 @@
 {
   "years": "14+ years",
   "names": {
+    "Mintplex-Labs/anything-llm": "AnythingLLM",
     "wshobson/agents": "wshobson/agents",
     "coreyhaines31/marketingskills": "Marketing Skills", "umami-software/umami": "Umami", "actualbudget/actual": "Actual Budget",
     "comet-ml/opik": "Opik", "cube-js/cube": "Cube", "we-promise/sure": "Sure", "invoiceninja/invoiceninja": "Invoice Ninja",
@@ -231,6 +232,11 @@
     "google-deepmind/gbench#137": "In a custom eval dataset, number answers were misread: \"5 percent\" failed against the same gold, \"-$1,200\" passed for 1200, and the 3 in \"Q3\" passed for 3. The grader now keeps minus signs and units and skips the digits of labels.",
     "AgenticDataBench/AgenticDataBench#11": "The grader matched answer keys by their order in the file, so {\"Subtotal\": 90, \"Total\": 100} scored 0 against a gold total of 100, and a key named \"a\" matched anything. It now picks the closest name, whatever the order.",
     "melgarafael/DeskcommCRM#6951": "In the conversations-and-sales report, a contact who wrote in from two sources in one period was counted twice, with their sales: R$ 2,900 sold instead of R$ 1,700. Each contact and sale now counts once, under their first source.",
-    "wshobson/agents#941": "You can now check the plugin evaluator's AI judge against human-reviewed labels: calibrate reports how often it agrees on each dimension, and score can leave out any judge score the labels don't support."
+    "wshobson/agents#941": "You can now check the plugin evaluator's AI judge against human-reviewed labels: calibrate reports how often it agrees on each dimension, and score can leave out any judge score the labels don't support.",
+    "we-promise/sure#6516": "The finance assistant could call the right tool and still make up an amount, swap euros for dollars or say it deleted something it never touched. A new check compares each answer with what the tools returned and lists what is wrong.",
+    "freescout-help-desk/freescout#6003": "Undoing a new conversation sent separately to three people cancelled only the first email, and the other two still went out. Undo now cancels all three and puts every recipient back in the draft.",
+    "srpadmanabhuni/agentest#1287": "An agent passed the approval check when one approval covered two payments, or when a refund approval was used for a payment. One approval now covers one successful call, for its own tool and target.",
+    "Mintplex-Labs/anything-llm#7908": "Bar, radar and treemap charts drawn by the assistant lost data when the value had its own name, such as \"deals\", and funnel charts were always empty. All of them now draw every row.",
+    "Mintplex-Labs/anything-llm#7910": "Asked about a database, the assistant could read a sale on March 1 as February 28 when the server was not on UTC. Dates from Postgres and MySQL now stay on the day that was stored."
   }
 }
