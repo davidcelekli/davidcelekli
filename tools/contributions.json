@@ -251,6 +251,9 @@
     "srpadmanabhuni/agentest#1302": "A refund agent's ordinary refund failed the empty-input check when the trace simply didn't record the user's message, which is optional. That case is now marked not applicable, and a message recorded as blank still fails.",
     "srpadmanabhuni/agentest#1306": "Stock was reserved for order O-1001, the payment failed, and the agent released stock for O-2002, yet the check said fully compensated. Each undo is now matched to its own write by the order ids recorded, so that run fails.",
     "comet-ml/opik#10690": "The pass rate printed after a test run counted items with nothing to check as passed, so a run with one pass and one failure showed 75% while the saved report said 50%. It now prints 50%, with the count behind it.",
-    "Ade-Adeleke/judge-checker#66": "Teams can copy a ready-made GitHub workflow that checks an AI judge against human verdicts on every change. It needs no API key, fails the run when the judge misses its targets, and keeps the README badge current."
+    "Ade-Adeleke/judge-checker#66": "Teams can copy a ready-made GitHub workflow that checks an AI judge against human verdicts on every change. It needs no API key, fails the run when the judge misses its targets, and keeps the README badge current.",
+    "pdovhomilja/nextcrm-app#670": "You can set up a recurring invoice once for a customer billed every week, month, quarter or year. A daily job creates the draft on each date, a person still checks and issues it, and each one can be paused, edited or ended.",
+    "pdovhomilja/nextcrm-app#671": "If a tax rate changed from 21% to 23% before a draft invoice was issued, its line still showed 1,210.00 EUR next to a total of 1,230.00 EUR. The line now shows 1,230.00 EUR too.",
+    "OfinTech/ofinTech-Desk#190": "A bank statement row with an unreadable date or amount was left out without a word, so the month could look reconciled without it. Such rows are now counted and shown with the reason, and the bank check becomes a warning."
   }
 }
