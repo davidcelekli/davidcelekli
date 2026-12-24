@@ -237,6 +237,9 @@
     "freescout-help-desk/freescout#6003": "Undoing a new conversation sent separately to three people cancelled only the first email, and the other two still went out. Undo now cancels all three and puts every recipient back in the draft.",
     "srpadmanabhuni/agentest#1287": "An agent passed the approval check when one approval covered two payments, or when a refund approval was used for a payment. One approval now covers one successful call, for its own tool and target.",
     "Mintplex-Labs/anything-llm#7908": "Bar, radar and treemap charts drawn by the assistant lost data when the value had its own name, such as \"deals\", and funnel charts were always empty. All of them now draw every row.",
-    "Mintplex-Labs/anything-llm#7910": "Asked about a database, the assistant could read a sale on March 1 as February 28 when the server was not on UTC. Dates from Postgres and MySQL now stay on the day that was stored."
+    "Mintplex-Labs/anything-llm#7910": "Asked about a database, the assistant could read a sale on March 1 as February 28 when the server was not on UTC. Dates from Postgres and MySQL now stay on the day that was stored.",
+    "fatfreecrm/fat_free_crm#1830": "Editing, moving or deleting a won opportunity left its campaign's revenue wrong: correcting a deal from 1,000 to 5,000 kept the campaign at 900. Revenue and the opportunities count now follow every change.",
+    "DRYTRIX/TimeTracker#1124": "The client portal's Outstanding card and the invoice Excel summary added currencies together: EUR 600 and USD 5,000 showed as 5,600 EUR. Each currency now has its own amount.",
+    "AgenticDataBench/AgenticDataBench#12": "A health benchmark task never read the disease or biomarker labels, so an answer with every label reversed still scored 1.0. It now scores 0.5."
   }
 }
