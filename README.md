@@ -3,7 +3,7 @@
   <img src="./assets/hero.svg" width="100%" alt="David M. Celekli. I build the systems underneath revenue. Open-source tools for revenue operations: 22 agent skills and an end-to-end audit, 345 wiki pages with 702 source notes, 147 questions in an open metrics benchmark, MIT licence and runs on your own exports.">
 </picture>
 
-<p align="center"><a href="https://davidcelekli.com"><picture><source media="(max-width: 600px)" srcset="./assets/box-website-mobile.svg"><img src="./assets/box-website.svg" width="20%" alt="Website: davidcelekli.com"></picture></a><a href="https://www.linkedin.com/in/davidmcelekli"><picture><source media="(max-width: 600px)" srcset="./assets/box-linkedin-mobile.svg"><img src="./assets/box-linkedin.svg" width="20%" alt="LinkedIn"></picture></a><a href="https://davidcelekli.com/wiki/"><picture><source media="(max-width: 600px)" srcset="./assets/box-wiki-mobile.svg"><img src="./assets/box-wiki.svg" width="20%" alt="Read the RevOps wiki"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-merged-mobile.svg?v=237"><img src="./assets/box-merged.svg?v=237" width="20%" alt="Pull requests merged into other people's projects"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-open-mobile.svg?v=238"><img src="./assets/box-open.svg?v=238" width="20%" alt="Pull requests open in other people's projects"></picture></a></p>
+<p align="center"><a href="https://davidcelekli.com"><picture><source media="(max-width: 600px)" srcset="./assets/box-website-mobile.svg"><img src="./assets/box-website.svg" width="20%" alt="Website: davidcelekli.com"></picture></a><a href="https://www.linkedin.com/in/davidmcelekli"><picture><source media="(max-width: 600px)" srcset="./assets/box-linkedin-mobile.svg"><img src="./assets/box-linkedin.svg" width="20%" alt="LinkedIn"></picture></a><a href="https://davidcelekli.com/wiki/"><picture><source media="(max-width: 600px)" srcset="./assets/box-wiki-mobile.svg"><img src="./assets/box-wiki.svg" width="20%" alt="Read the RevOps wiki"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-merged-mobile.svg?v=237"><img src="./assets/box-merged.svg?v=237" width="20%" alt="Pull requests merged into other people's projects"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-open-mobile.svg?v=239"><img src="./assets/box-open.svg?v=239" width="20%" alt="Pull requests open in other people's projects"></picture></a></p>
 
 I've spent 14+ years in revenue operations, building the systems underneath revenue: territory models, forecasting, pipeline, quote-to-cash, usage-based billing and GTM data. In the open I do three things. I publish the RevOps tools I'd want on day one of a new job. I fix the wrong numbers I find in other people's finance, CRM and analytics software. And I write about questions outside work, starting with "Zero." My career and results are on [davidcelekli.com](https://davidcelekli.com). A deeper look at my upstream contributions, repos and eval work, and how each was built and tested, is on [davidcelekli.github.io](https://davidcelekli.github.io/).
 
@@ -14,9 +14,9 @@ I've spent 14+ years in revenue operations, building the systems underneath reve
 |:--|--:|
 | Years in revenue operations | 14+ |
 | Merged pull requests | 237 across 64 projects |
-| Open pull requests | 238 across 148 projects |
-| Stars of projects I've merged into | 626,080 |
-| Stars of all projects I've contributed to | 1,756,860 across 175 projects |
+| Open pull requests | 239 across 149 projects |
+| Stars of projects I've merged into | 626,089 |
+| Stars of all projects I've contributed to | 1,756,886 across 175 projects |
 
 <sub>From GitHub's public API, updated daily, last on December 24, 2026. Stars show each project's reach, not personal credit; a project is counted once.</sub>
 <!-- glance:end -->
@@ -92,7 +92,7 @@ These are the fourth round: 98 new scenarios, fixed before the plan-writing rule
 ## Upstream contributions
 
 <!-- contributions:start -->
-**237 pull requests merged across 64 projects, and 238 open across 148 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 24, 2026.</sub>
+**237 pull requests merged across 64 projects, and 239 open across 149 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 24, 2026.</sub>
 
 ### Merged, by project stars
 
@@ -179,7 +179,7 @@ These are the fourth round: 98 new scenarios, fixed before the plan-writing rule
 | [langfuse/langfuse](https://github.com/langfuse/langfuse) | 39.0k | [2](https://github.com/langfuse/langfuse/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 
 <details>
-<summary><strong>The other 138 projects</strong></summary>
+<summary><strong>The other 139 projects</strong></summary>
 
 | Project | Stars | Open |
 |:--|--:|--:|
@@ -312,6 +312,7 @@ These are the fourth round: 98 new scenarios, fixed before the plan-writing rule
 | [pigontech/inkvoice](https://github.com/pigontech/inkvoice) | 164 | [1](https://github.com/pigontech/inkvoice/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [ServiceNow/EnterpriseOps-Gym](https://github.com/ServiceNow/EnterpriseOps-Gym) | 151 | [1](https://github.com/ServiceNow/EnterpriseOps-Gym/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [hidai25/eval-view](https://github.com/hidai25/eval-view) | 146 | [1](https://github.com/hidai25/eval-view/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
+| [OfinTech/ofinTech-Desk](https://github.com/OfinTech/ofinTech-Desk) | 115 | [1](https://github.com/OfinTech/ofinTech-Desk/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [every-app/open-crm](https://github.com/every-app/open-crm) | 87 | [1](https://github.com/every-app/open-crm/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [NEON-Rutger/B2B-revops-skills](https://github.com/NEON-Rutger/B2B-revops-skills) | 70 | [2](https://github.com/NEON-Rutger/B2B-revops-skills/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [fivetran/dbt_stripe](https://github.com/fivetran/dbt_stripe) | 66 | [1](https://github.com/fivetran/dbt_stripe/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
