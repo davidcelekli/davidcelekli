@@ -1,6 +1,7 @@
 {
   "years": "14+ years",
   "names": {
+    "yagobski/agentleak": "AgentLeak",
     "tradermonty/claude-trading-skills": "Claude Trading Skills",
     "eitchtee/WYGIWYH": "WYGIWYH",
     "bagisto/bagisto": "Bagisto",
@@ -275,6 +276,7 @@
     "srpadmanabhuni/agentest#1313": "Two checks for repeatable agent behavior raised a false alarm when a customer asked two different questions in one conversation. Runs now count as repeats only if the recorded question matches too, unless they share a recorded input ID.",
     "rhesis-ai/rhesis#3613": "A judge that timed out was counted as a failed test with a score of 0: with 8 passes and 2 timeouts, the pass rate read 80% and the average 4.0. Errors now stay visible but outside both figures, giving 100% and 5.0 over what was judged.",
     "OfinTech/ofinTech-Desk#196": "Whole amounts such as \"12,500\" in an imported file were read as 12.5, a thousand times too small. The file's other numbers now decide what the comma means, and when nothing settles it the assistant says how it read the number.",
-    "pdovhomilja/nextcrm-app#678": "If the form for a recurring invoice was opened one day and saved after midnight, the date it had just promised was skipped: 18 January instead of 11 January. The invoice now keeps the date the form showed."
+    "pdovhomilja/nextcrm-app#678": "If the form for a recurring invoice was opened one day and saved after midnight, the date it had just promised was skipped: 18 January instead of 11 January. The invoice now keeps the date the form showed.",
+    "yagobski/agentleak#168": "If the model never answered, a privacy benchmark blamed a missing detection step, and re-analysing the run lost the failure. It now says \"10 of 10 agent runs failed\", keeps that on re-analysis, and an untouched result file verifies."
   }
 }
