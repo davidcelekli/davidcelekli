@@ -1,6 +1,6 @@
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/hero-mobile.svg">
-  <img src="./assets/hero.svg" width="100%" alt="David M. Celekli. I build the systems underneath revenue. Open-source tools for revenue operations: 18 agent skills and an end-to-end audit, 288 wiki pages with 588 source notes, 147 questions in an open metrics benchmark, MIT licence and runs on your own exports.">
+  <img src="./assets/hero.svg" width="100%" alt="David M. Celekli. I build the systems underneath revenue. Open-source tools for revenue operations: 19 agent skills and an end-to-end audit, 295 wiki pages with 595 source notes, 147 questions in an open metrics benchmark, MIT licence and runs on your own exports.">
 </picture>
 
 <p align="center"><a href="https://davidcelekli.com"><picture><source media="(max-width: 600px)" srcset="./assets/box-website-mobile.svg"><img src="./assets/box-website.svg" width="20%" alt="Website: davidcelekli.com"></picture></a><a href="https://www.linkedin.com/in/davidmcelekli"><picture><source media="(max-width: 600px)" srcset="./assets/box-linkedin-mobile.svg"><img src="./assets/box-linkedin.svg" width="20%" alt="LinkedIn"></picture></a><a href="https://davidcelekli.com/wiki/"><picture><source media="(max-width: 600px)" srcset="./assets/box-wiki-mobile.svg"><img src="./assets/box-wiki.svg" width="20%" alt="Read the RevOps wiki"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-merged-mobile.svg?v=206"><img src="./assets/box-merged.svg?v=206" width="20%" alt="Pull requests merged into other people's projects"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-open-mobile.svg?v=242"><img src="./assets/box-open.svg?v=242" width="20%" alt="Pull requests open in other people's projects"></picture></a></p>
@@ -23,7 +23,7 @@ I've spent 14+ years in revenue operations, building the systems underneath reve
 
 | What | Where |
 |:--|:--|
-| **RevOps tools** | [18 agent skills and an end-to-end audit](https://github.com/davidcelekli/davidc-revops), a [288-page wiki](https://davidcelekli.com/wiki/) with 588 source notes, and a [147-question metrics benchmark](https://github.com/davidcelekli/revops-metrics-bench-data) |
+| **RevOps tools** | [19 agent skills and an end-to-end audit](https://github.com/davidcelekli/davidc-revops), a [295-page wiki](https://davidcelekli.com/wiki/) with 595 source notes, and a [147-question metrics benchmark](https://github.com/davidcelekli/revops-metrics-bench-data) |
 | **Upstream fixes** | [The full list below](#upstream-contributions), sorted by project stars |
 | **Method** | [davidcelekli.github.io](https://davidcelekli.github.io/): how targets are picked and fixes proven, the 14 ways AI judges produced wrong scores, how the wiki, skills and evals were built, and the eval roadmap. Eval statistics use [Gradia](https://www.gradiahq.com) |
 | **Writing** | ["ZERO"](https://play.google.com/store/books/details?id=KH3KEQAAQBAJ), a free 59-page ebook, and the [zero thesis](https://github.com/davidcelekli/zero-thesis) behind it |
@@ -32,22 +32,22 @@ I've spent 14+ years in revenue operations, building the systems underneath reve
 
 | Project | What it gives you |
 |:--|:--|
-| **[davidc&#8209;revops](https://github.com/davidcelekli/davidc-revops)** | 18 agent skills and an end-to-end audit. They read the exports you already have and show the evidence behind each answer. MIT. |
-| **[RevOps wiki](https://davidcelekli.com/wiki/)** | 288 pages on metrics, failure modes, roles and stages, from first touch to renewal, with 588 source notes behind them. Each of the 83 metrics has a machine-readable definition the skills are tested against. |
+| **[davidc&#8209;revops](https://github.com/davidcelekli/davidc-revops)** | 19 agent skills and an end-to-end audit. They read the exports you already have and show the evidence behind each answer. MIT. |
+| **[RevOps wiki](https://davidcelekli.com/wiki/)** | 295 pages on metrics, failure modes, roles and stages, from first touch to renewal, with 595 source notes behind them. Each of the 88 metrics has a machine-readable definition the skills are tested against. |
 | **[RevOps Metrics](https://github.com/davidcelekli/revops-metrics-bench-data)** | 147 simulated questions that test whether a model can calculate NRR, pipeline coverage, win rate and four other metrics from a stated rule. |
 
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/system-dark-mobile.svg">
-  <img src="./assets/system-dark.svg" width="100%" alt="The 18 RevOps skills grouped by revenue stage, with the complete audit running across every stage and the wiki underneath. The same list, with links, is below.">
+  <img src="./assets/system-dark.svg" width="100%" alt="The 19 RevOps skills grouped by revenue stage, with the complete audit running across every stage and the wiki underneath. The same list, with links, is below.">
 </picture>
 
 <details>
-<summary><strong>All 18 skills, with links</strong></summary>
+<summary><strong>All 19 skills, with links</strong></summary>
 
 | Revenue stage | Skills |
 |:--|:--|
 | Marketing and demand | [ICP scoring](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-icp-scoring) · [Lead lifecycle](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-lead-lifecycle) · [Marketing performance](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-marketing-performance) |
-| Sales and deal execution | [Pipeline and forecast](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-pipeline-health-forecast) · [Stage conversion](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-stage-conversion) · [Win/loss](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-win-loss) · [Call notes to CRM](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-call-notes-to-crm) |
+| Sales and deal execution | [Pipeline and forecast](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-pipeline-health-forecast) · [Stage conversion](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-stage-conversion) · [Deal inspection](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-deal-inspection) · [Win/loss](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-win-loss) · [Call notes to CRM](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-call-notes-to-crm) |
 | Contract to cash | [CPQ](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-cpq) · [Deal desk](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-deal-desk) · [Contract extract](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-contract-extract) · [Billing and collections](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-billing-collections) |
 | Delivery and customer success | [Onboarding and support](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-onboarding-support) |
 | Renewal and expansion | [Renewals](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-renewals) |
