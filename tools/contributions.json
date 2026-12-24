@@ -1,6 +1,7 @@
 {
   "years": "14+ years",
   "names": {
+    "sagarmainkar/hermes-genui": "Hermes GenUI",
     "Mintplex-Labs/anything-llm": "AnythingLLM",
     "wshobson/agents": "wshobson/agents",
     "coreyhaines31/marketingskills": "Marketing Skills", "umami-software/umami": "Umami", "actualbudget/actual": "Actual Budget",
@@ -240,6 +241,12 @@
     "Mintplex-Labs/anything-llm#7910": "Asked about a database, the assistant could read a sale on March 1 as February 28 when the server was not on UTC. Dates from Postgres and MySQL now stay on the day that was stored.",
     "fatfreecrm/fat_free_crm#1830": "Editing, moving or deleting a won opportunity left its campaign's revenue wrong: correcting a deal from 1,000 to 5,000 kept the campaign at 900. Revenue and the opportunities count now follow every change.",
     "DRYTRIX/TimeTracker#1124": "The client portal's Outstanding card and the invoice Excel summary added currencies together: EUR 600 and USD 5,000 showed as 5,600 EUR. Each currency now has its own amount.",
-    "AgenticDataBench/AgenticDataBench#12": "A health benchmark task never read the disease or biomarker labels, so an answer with every label reversed still scored 1.0. It now scores 0.5."
+    "AgenticDataBench/AgenticDataBench#12": "A health benchmark task never read the disease or biomarker labels, so an answer with every label reversed still scored 1.0. It now scores 0.5.",
+    "MigoXLab/dingo#568": "The judge-calibration command rejected the results file Dingo itself writes. Now it reads that file directly and takes the human pass or fail label from a field you name.",
+    "SeraphimSerapis/tool-eval-bench#415": "Accuracy scores were shown as bare percentages, so 14 of 20 right (70%) looked as firm as 140 of 200. Each score now shows a 95% interval: 48% to 86% for the 20-question run.",
+    "sagarmainkar/hermes-genui#149": "The evals tried each prompt once, so a block that works 3 times in 5 passed or failed by luck. Now you can run each prompt several times and see how many attempts passed and which prompts pass every time.",
+    "freescout-help-desk/freescout#6006": "If you undid a new email and changed the recipient from Anna to Bob, the conversation stayed linked to Anna and no customer was created for Bob. Now it is linked to the person it was actually sent to.",
+    "AgenticDataBench/AgenticDataBench#13": "Three tasks paired answer rows by position, so an answer with the labels swapped still scored 1.0 and a correct one in another row order scored 0. The checks now match rows by their label.",
+    "DRYTRIX/TimeTracker#1125": "The payment totals added EUR 1,000 and USD 5,000 into €6,000, and the Excel export did the same. Totals, fees and the export now show each currency on its own line."
   }
 }
