@@ -165,7 +165,8 @@ def boxes():
 
 
 def map_wide(theme, c):
-    w, h, m, gap = 1280, 520, 32, 10
+    below = 150 + 40 * max(len(skills) for *_, skills in STAGES)  # the bands start under the longest column
+    w, h, m, gap = 1280, below + 160, 32, 10
     cw = (w - 2 * m - 5 * gap) / 6
     p = [f'<rect width="{w}" height="{h}" fill="{c["bg"]}"/>']
     for i, (a, b, skills) in enumerate(STAGES):
@@ -181,11 +182,11 @@ def map_wide(theme, c):
             p.append(t)
             p.append(f'<rect x="{x:.1f}" y="{y + 13}" width="{cw:.1f}" height="1" fill="{c["rule"]}"/>')
     for k, (a, b) in enumerate([("Complete audit", "runs the skills across every stage and ranks what to fix first"), ("RevOps wiki", "297 pages and 601 source notes the skills are grounded in")]):
-        y = 350 + k * 70
+        y = below + k * 70
         p.append(f'<rect x="{m}" y="{y}" width="{w - 2 * m}" height="58" fill="{c["base"]}"/>')
         p.append(text(m + 20, y + 37, a, 22, c["baseink"], "display", 600)[0])
         p.append(text(m + 240, y + 36, b, 19, c["baseink"])[0])
-    svg(f"system-{theme}.svg", w, 350 + 140 + 20, MAP, p)
+    svg(f"system-{theme}.svg", w, h, MAP, p)
 
 
 def map_small(theme, c):
