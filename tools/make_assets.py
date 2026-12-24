@@ -65,7 +65,7 @@ def svg(name, w, h, label, parts):
 
 
 GREEN, CREAM, SOFT, RULE, OCHRE = "#14432b", "#fbfaf7", "#c9d6cc", "#3d6b52", "#e2b54a"
-RESULTS = [("22 agent skills", "and an end-to-end audit"), ("345 wiki pages", "with 702 source notes"),
+RESULTS = [("22 agent skills", "and an end-to-end audit"), ("350 wiki pages", "with 719 source notes"),
            ("147 questions", "in an open metrics benchmark"), ("MIT licence", "runs on your own exports")]
 HERO = "David M. Celekli. I build the systems underneath revenue. Open-source tools for revenue operations: " + "; ".join(f"{a} {b}" for a, b in RESULTS) + "."
 
@@ -113,7 +113,7 @@ STAGES = [("Marketing", "and demand", ["ICP scoring", "Lead lifecycle", "Marketi
           ("Operating", "system", ["CRM data audit", "Territories", "Quota and capacity", "Dashboards", "Board deck check"])]
 THEMES = {"light": dict(bg="#fbfaf7", head="#1f5a3a", headtext="#fbfaf7", ink="#1d2321", rule="#dcd8ce", soft="#4d5250", base="#e3ece5", baseink="#14432b"),
           "dark": dict(bg="#101614", head="#2a6b47", headtext="#fbfaf7", ink="#eceae3", rule="#2e3935", soft="#b3b8b1", base="#1a2b22", baseink="#d5e4d9")}
-MAP = "How the RevOps skills fit together. " + " ".join(f"{a} {b}: {', '.join(s)}." for a, b, s in STAGES) + " The complete audit runs across every stage, and 345 wiki pages with 702 source notes sit underneath."
+MAP = "How the RevOps skills fit together. " + " ".join(f"{a} {b}: {', '.join(s)}." for a, b, s in STAGES) + " The complete audit runs across every stage, and 350 wiki pages with 719 source notes sit underneath."
 
 
 # The five link boxes under the hero. Each image is a fifth of the width; the gaps are drawn inside it, so the row's
@@ -181,7 +181,7 @@ def map_wide(theme, c):
             assert tw < cw - 4, (s, tw, cw)
             p.append(t)
             p.append(f'<rect x="{x:.1f}" y="{y + 13}" width="{cw:.1f}" height="1" fill="{c["rule"]}"/>')
-    for k, (a, b) in enumerate([("Complete audit", "runs the skills across every stage and ranks what to fix first"), ("RevOps wiki", "345 pages and 702 source notes the skills are grounded in")]):
+    for k, (a, b) in enumerate([("Complete audit", "runs the skills across every stage and ranks what to fix first"), ("RevOps wiki", "350 pages and 719 source notes the skills are grounded in")]):
         y = below + k * 70
         p.append(f'<rect x="{m}" y="{y}" width="{w - 2 * m}" height="58" fill="{c["base"]}"/>')
         p.append(text(m + 20, y + 37, a, 22, c["baseink"], "display", 600)[0])
@@ -200,7 +200,7 @@ def map_small(theme, c):
             for k, s in enumerate(skills[j:j + 2]):
                 p.append(text(m + 4 + k * 336, y, s, 28, c["ink"])[0])
         y += 34
-    for a, b in [("Complete audit", "across every stage, ranks what to fix first"), ("RevOps wiki", "345 pages, 702 source notes underneath")]:
+    for a, b in [("Complete audit", "across every stage, ranks what to fix first"), ("RevOps wiki", "350 pages, 719 source notes underneath")]:
         p.append(f'<rect x="{m}" y="{y}" width="{w - 2 * m}" height="92" fill="{c["base"]}"/>')
         p.append(text(m + 18, y + 39, a, 29, c["baseink"], "display", 600)[0])
         p.append(text(m + 18, y + 73, b, 25, c["baseink"])[0])
