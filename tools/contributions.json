@@ -255,6 +255,7 @@
     "pdovhomilja/nextcrm-app#670": "You can set up a recurring invoice once for a customer billed every week, month, quarter or year. A daily job creates the draft on each date, a person still checks and issues it, and each one can be paused, edited or ended.",
     "pdovhomilja/nextcrm-app#671": "If a tax rate changed from 21% to 23% before a draft invoice was issued, its line still showed 1,210.00 EUR next to a total of 1,230.00 EUR. The line now shows 1,230.00 EUR too.",
     "OfinTech/ofinTech-Desk#190": "A bank statement row with an unreadable date or amount was left out without a word, so the month could look reconciled without it. Such rows are now counted and shown with the reason, and the bank check becomes a warning.",
-    "AgenticDataBench/AgenticDataBench#14": "One online-shop task asks for four numbers in a results file, but only one was checked there. Counting 4,024 eBay listings instead of 6,620 still scored 1.0. Two more numbers are now checked, so that answer scores 0.92."
+    "AgenticDataBench/AgenticDataBench#14": "One online-shop task asks for four numbers in a results file, but only one was checked there. Counting 4,024 eBay listings instead of 6,620 still scored 1.0. Two more numbers are now checked, so that answer scores 0.92.",
+    "SeraphimSerapis/tool-eval-bench#420": "Repeating the same 20 questions ten times made a 50% score look much more certain: 43% to 57% instead of 30% to 70%. The range now narrows only as far as the repeats add new evidence."
   }
 }
