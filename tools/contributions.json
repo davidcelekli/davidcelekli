@@ -281,6 +281,7 @@
     "dgunning/edgartools#2223": "Kraft Heinz's 2018 annual column showed its March balance sheet: assets of $120.6 billion instead of $103.5 billion at year-end. When one filing carries several balance sheets for a year, the fullest one is now used.",
     "howeyc/ledger#89": "Splitting a bill three ways in the web form could save an entry whose cents did not add up (33.33 + 33.33 - 66.67), and the whole ledger file then failed to load. Amounts are now rounded to cents before saving, and the empty account takes the rest.",
     "OfinTech/ofinTech-Desk#198": "A bank statement written with decimal commas was read wrongly: 1.234,56 became 1.23 and -45,50 became -4,550.00. The figures in the money columns now settle how the whole statement is read, and when they can't, the page says how it read them.",
-    "google-deepmind/gbench#186": "16 right of 20 and 1,600 of 2,000 both showed 80%. The run summary now adds a 95% interval, 58.40-91.93% and 78.19-81.69%, so readers can see how sure a score is. It appears only for reviewed suites of independent right-or-wrong questions."
+    "google-deepmind/gbench#186": "16 right of 20 and 1,600 of 2,000 both showed 80%. The run summary now adds a 95% interval, 58.40-91.93% and 78.19-81.69%, so readers can see how sure a score is. It appears only for reviewed suites of independent right-or-wrong questions.",
+    "pdovhomilja/nextcrm-app#680": "Prices typed with a decimal comma or a thousands separator were cut off without a warning: 1.250,00 was saved as 1.25. They are now read correctly, and an amount that can mean two things, such as 1,250, is refused with a hint on how to write it."
   }
 }
