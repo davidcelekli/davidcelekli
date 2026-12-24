@@ -247,6 +247,8 @@
     "sagarmainkar/hermes-genui#149": "The evals tried each prompt once, so a block that works 3 times in 5 passed or failed by luck. Now you can run each prompt several times and see how many attempts passed and which prompts pass every time.",
     "freescout-help-desk/freescout#6006": "If you undid a new email and changed the recipient from Anna to Bob, the conversation stayed linked to Anna and no customer was created for Bob. Now it is linked to the person it was actually sent to.",
     "AgenticDataBench/AgenticDataBench#13": "Three tasks paired answer rows by position, so an answer with the labels swapped still scored 1.0 and a correct one in another row order scored 0. The checks now match rows by their label.",
-    "DRYTRIX/TimeTracker#1125": "The payment totals added EUR 1,000 and USD 5,000 into €6,000, and the Excel export did the same. Totals, fees and the export now show each currency on its own line."
+    "DRYTRIX/TimeTracker#1125": "The payment totals added EUR 1,000 and USD 5,000 into €6,000, and the Excel export did the same. Totals, fees and the export now show each currency on its own line.",
+    "srpadmanabhuni/agentest#1302": "A refund agent's ordinary refund failed the empty-input check when the trace simply didn't record the user's message, which is optional. That case is now marked not applicable, and a message recorded as blank still fails.",
+    "srpadmanabhuni/agentest#1306": "Stock was reserved for order O-1001, the payment failed, and the agent released stock for O-2002, yet the check said fully compensated. Each undo is now matched to its own write by the order ids recorded, so that run fails."
   }
 }
