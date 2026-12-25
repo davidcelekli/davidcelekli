@@ -1,6 +1,7 @@
 {
   "years": "14+ years",
   "names": {
+    "rsheftel/pandas_market_calendars": "pandas_market_calendars",
     "huggingface/Repo2RLEnv": "Repo2RLEnv (Hugging Face)",
     "Speicherstadt/haben": "haben",
     "kLOsk/adloop": "AdLoop",
@@ -325,6 +326,8 @@
     "yagobski/agentleak#171": "A defense against data leaks can also change text that was fine, and the leak index did not show how often. It can now count this: in its first issue, one filter changed 58 of 481 clean traces, 12%, while two others changed none.",
     "eitchtee/WYGIWYH#724": "The monthly and yearly insight pages counted accounts the user had chosen not to track: with 100 spent in a tracked account and 900 in an untracked one, they showed 1,000. They now show 100, like the overview.",
     "MigoXLab/dingo#573": "When an AI judge found one of three statements supported but wrote 8 out of 10 itself, the answer passed. The score is now counted from the statements, so that answer gets 3.33 and fails. Verdicts that can't be read are an error, not a grade.",
-    "kLOsk/adloop#160": "Comparing two Google Analytics attribution models with a short row limit showed credit moving between channels that hadn't moved: +33.3 points for organic instead of +15.0. Shares now use every row, and the limit only shortens the list."
+    "kLOsk/adloop#160": "Comparing two Google Analytics attribution models with a short row limit showed credit moving between channels that hadn't moved: +33.3 points for organic instead of +15.0. Shares now use every row, and the limit only shortens the list.",
+    "rsheftel/pandas_market_calendars#579": "India's two stock exchanges had no holidays for 2027, so a trading schedule showed normal hours on days like Republic Day. The ten weekday holidays both exchanges published are now closed: 251 trading days instead of 261.",
+    "OfinTech/ofinTech-Desk#201": "An administrator can now have AI agents' old runs deleted after a set number of days, at least 30. Runs still waiting for a person, or marked to keep, stay, and so do the audit log and costs."
   }
 }
