@@ -1,6 +1,7 @@
 {
   "years": "14+ years",
   "names": {
+    "blnkfinance/blnk": "Blnk",
     "NVlabs/nanolize": "nanolize",
     "skfolio/skfolio": "skfolio",
     "elmohq/elmo": "elmo",
@@ -295,6 +296,10 @@
     "melgarafael/DeskcommCRM#7118": "The sales forecast still counted deals the team had marked as scams or spam: a real R$1,000 deal and a R$9,000 scam at a 50% stage showed R$5,000 expected. Marked deals are now left out, so it shows R$500.",
     "NVlabs/nanolize#88": "A check whose tests were all skipped, for example because there was no GPU, was reported as passed even when the code was broken. It now counts as inconclusive.",
     "tradermonty/claude-trading-skills#1283": "Older journal entries with no position size stored small gains as $0, so a trade from 0.05 to 0.054 showed a 0% win rate. The entry and exit prices now decide, giving 100%, and reports count trades left out for missing data.",
-    "rhesis-ai/rhesis#3642": "When an AI judge errored on every turn of a conversation, or found nothing to judge, its re-score cell stayed pending after the job ended. Those conversations now show as errored or not applicable, and the summary counts them."
+    "rhesis-ai/rhesis#3642": "When an AI judge errored on every turn of a conversation, or found nothing to judge, its re-score cell stayed pending after the job ended. Those conversations now show as errored or not applicable, and the summary counts them.",
+    "blnkfinance/blnk#523": "One payment split into parts could be matched to two bank rows, so a bank row with no ledger entry was reported as reconciled. Each group now matches only once per run, and the extra bank row shows as unmatched.",
+    "blnkfinance/blnk#524": "Bank reconciliation of split and grouped payments is now tested on a real database with groups worked out by hand, such as three payments of 40.00, 35.50 and 24.50 against one of 100.00, and a pair that is one cent short.",
+    "MigoXLab/dingo#570": "When the AI judge's reply couldn't be read, the record was marked as bad data: one good record and one failed check scored 50%. Failed checks are now saved as errors and counted apart, so the score is 100%.",
+    "google-deepmind/gbench#189": "A test result whose accuracy could not be calculated could still be given a 95% range, as if it were a real score. It now gets no range."
   }
 }
