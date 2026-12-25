@@ -91,6 +91,21 @@ These are the fourth round: 98 new scenarios, fixed before the plan-writing rule
 
 ## Upstream contributions
 
+### Where the fixes come from
+
+The skills and the wiki set the rules. Each skill tests rules a revenue number has to follow, and the wiki defines each metric and the ways it goes wrong. To find upstream bugs, I check open-source CRM, billing, finance and eval tools against the same rules. Where a tool breaks one, I reproduce the case on its main branch and fix it with a test.
+
+| Rule | Where it's defined | A merged fix that applies it |
+|:--|:--|:--|
+| Amounts in different currencies are never added without a rate | [billing-collections](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-billing-collections), [renewals](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-renewals) and [feedback-themes](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-feedback-themes) skills | [Invio #212](https://github.com/kittendevv/Invio/pull/212): the dashboard added euros and yen into one total |
+| A win rate says what it counts, and each deal counts once | wiki: [undefined win rate](https://github.com/davidcelekli/davidc-revops/blob/main/skills/revops-complete-audit/references/wiki/failure-modes/undefined-win-rate.md), [opportunity win rate](https://github.com/davidcelekli/davidc-revops/blob/main/skills/revops-complete-audit/references/wiki/metrics/opportunity-win-rate.md) | [DeskcommCRM #6916](https://github.com/melgarafael/DeskcommCRM/pull/6916): a deal moved to another pipeline counted twice, showing 25% instead of 33.3% |
+| A deal past its close date is flagged, not forecast as on track | [crm-data-audit](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-crm-data-audit) skill; wiki: [stale pipeline](https://github.com/davidcelekli/davidc-revops/blob/main/skills/revops-complete-audit/references/wiki/failure-modes/stale-pipeline.md) | [DeskcommCRM #6471](https://github.com/melgarafael/DeskcommCRM/pull/6471): the forecast now shows how much comes from deals whose close date has passed |
+| Overdue invoices are a figure of their own | [billing-collections](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-billing-collections) skill; wiki: [overdue invoices not chased](https://github.com/davidcelekli/davidc-revops/blob/main/skills/revops-complete-audit/references/wiki/failure-modes/overdue-invoices-not-chased.md), [days sales outstanding](https://github.com/davidcelekli/davidc-revops/blob/main/skills/revops-complete-audit/references/wiki/metrics/days-sales-outstanding.md) | [inkvoice #82](https://github.com/pigontech/inkvoice/pull/82): the cash-flow forecast dropped invoices already past due |
+| A rate carries its sample size and an interval | Wilson intervals in 10 skills | [tool-eval-bench #420](https://github.com/SeraphimSerapis/tool-eval-bench/pull/420): repeating 20 questions ten times made a 50% score look far more certain than it was |
+| An AI grader's output is checked before it's trusted | the evals and the [AI-judge failure catalogue](https://davidcelekli.github.io/#judges) | [Opik #10558](https://github.com/comet-ml/opik/pull/10558): a scorer accepted 15 on its 0-to-10 scale |
+
+One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this skill pack gave 16 false warnings, fixed in [SkillEvaluator #1158](https://github.com/NVIDIA/SkillEvaluator/pull/1158).
+
 <!-- contributions:start -->
 **263 pull requests merged across 70 projects, and 253 open across 166 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 25, 2026.</sub>
 
