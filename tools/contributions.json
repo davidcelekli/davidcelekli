@@ -1,6 +1,7 @@
 {
   "years": "14+ years",
   "names": {
+    "kLOsk/adloop": "AdLoop",
     "genspark-ai/genoffice": "GenOffice",
     "blnkfinance/blnk": "Blnk",
     "NVlabs/nanolize": "nanolize",
@@ -305,6 +306,7 @@
     "genspark-ai/genoffice#3344": "Refreshing a pivot table turned an empty cell into 0, which could change ranks and totals: with a Top 2 filter, the grand total moved from -25 to -5. Empty cells now stay blank after a refresh.",
     "genspark-ai/genoffice#3355": "Combining sheets by label counted empty cells, so 10 in one sheet and a blank in the other averaged 5. Averages now use only the cells that hold a number, giving 10, and counts skip empty cells.",
     "freescout-help-desk/freescout#6008": "Undoing a new email left its folder count at 1, and sending one separately to three people showed 1 conversation instead of 3 until the next recount. The counts are now right straight away.",
-    "SeraphimSerapis/tool-eval-bench#425": "The 95% range for a mean score over repeated runs was far too narrow: with three runs it held the true mean only about 77% of the time. It now does so about 95% of the time, and scores of 80, 84 and 85 show 76.4 to 89.6 instead of 80 to 85."
+    "SeraphimSerapis/tool-eval-bench#425": "The 95% range for a mean score over repeated runs was far too narrow: with three runs it held the true mean only about 77% of the time. It now does so about 95% of the time, and scores of 80, 84 and 85 show 76.4 to 89.6 instead of 80 to 85.",
+    "kLOsk/adloop#159": "The landing page report could show 0 conversions for a page that converted, because they were counted for the thank-you page. An ad page with 40 paid sessions and 8 conversions now shows a 20% conversion rate."
   }
 }
