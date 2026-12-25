@@ -321,6 +321,8 @@
     "pigontech/inkvoice#97": "The cash-flow forecast counted a repeating invoice in the month it is made. A 1,000 retainer made on January 20 with 30 days to pay now counts in February. Open invoices without a due date were missing and now have their own amount.",
     "DRYTRIX/TimeTracker#1127": "Setting a deal to Closed Won in the edit form left it open, so it was missing from the Won list. Saving now closes it with today's date, and moving it back to an open stage reopens it. Deals created through the API follow the same rule.",
     "pdovhomilja/nextcrm-app#689": "The report of top accounts by revenue showed a company with 1.200.000 as 1 and could leave out the largest one. It now reads each amount before choosing the top ten, and says how many accounts it had to leave out.",
-    "Speicherstadt/haben#4070": "A customer whose only invoice is dated later this year was listed as active, with no last invoice. The customer report now shows them as new, with that invoice's date."
+    "Speicherstadt/haben#4070": "A customer whose only invoice is dated later this year was listed as active, with no last invoice. The customer report now shows them as new, with that invoice's date.",
+    "yagobski/agentleak#171": "A defense against data leaks can also change text that was fine, and the leak index did not show how often. It can now count this: in its first issue, one filter changed 58 of 481 clean traces, 12%, while two others changed none.",
+    "eitchtee/WYGIWYH#724": "The monthly and yearly insight pages counted accounts the user had chosen not to track: with 100 spent in a tracked account and 900 in an untracked one, they showed 1,000. They now show 100, like the overview."
   }
 }
