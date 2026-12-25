@@ -3,7 +3,7 @@
   <img src="./assets/hero.svg" width="100%" alt="David M. Celekli. I build the systems underneath revenue. Open-source tools for revenue operations: 23 agent skills and an end-to-end audit, 354 wiki pages with 721 source notes, 147 questions in an open metrics benchmark, MIT licence and runs on your own exports.">
 </picture>
 
-<p align="center"><a href="https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-website-mobile.svg"><img src="./assets/box-website.svg" width="20%" alt="Website: davidcelekli.com"></picture></a><a href="https://www.linkedin.com/in/davidmcelekli"><picture><source media="(max-width: 600px)" srcset="./assets/box-linkedin-mobile.svg"><img src="./assets/box-linkedin.svg" width="20%" alt="LinkedIn"></picture></a><a href="https://davidcelekli.com/wiki/?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-wiki-mobile.svg"><img src="./assets/box-wiki.svg" width="20%" alt="Read the RevOps wiki"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-merged-mobile.svg?v=300"><img src="./assets/box-merged.svg?v=300" width="20%" alt="Pull requests merged into other people's projects"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-open-mobile.svg?v=257"><img src="./assets/box-open.svg?v=257" width="20%" alt="Pull requests open in other people's projects"></picture></a></p>
+<p align="center"><a href="https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-website-mobile.svg"><img src="./assets/box-website.svg" width="20%" alt="Website: davidcelekli.com"></picture></a><a href="https://www.linkedin.com/in/davidmcelekli"><picture><source media="(max-width: 600px)" srcset="./assets/box-linkedin-mobile.svg"><img src="./assets/box-linkedin.svg" width="20%" alt="LinkedIn"></picture></a><a href="https://davidcelekli.com/wiki/?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-wiki-mobile.svg"><img src="./assets/box-wiki.svg" width="20%" alt="Read the RevOps wiki"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-merged-mobile.svg?v=301"><img src="./assets/box-merged.svg?v=301" width="20%" alt="Pull requests merged into other people's projects"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-open-mobile.svg?v=256"><img src="./assets/box-open.svg?v=256" width="20%" alt="Pull requests open in other people's projects"></picture></a></p>
 
 I've spent 14+ years in revenue operations, building the systems underneath revenue: territory models, forecasting, pipeline, quote-to-cash, usage-based billing and GTM data. In the open I do three things. I publish the RevOps tools I'd want on day one of a new job. I fix the wrong numbers I find in other people's finance, CRM and analytics software. And I write about questions outside work, starting with "Zero." My career and results are on [davidcelekli.com](https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=intro). A deeper look at my upstream contributions, repos and eval work, and how each was built and tested, is on [davidcelekli.github.io](https://davidcelekli.github.io/?utm_source=github&utm_medium=profile-readme&utm_campaign=intro).
 
@@ -13,10 +13,10 @@ I've spent 14+ years in revenue operations, building the systems underneath reve
 | Measure | Value |
 |:--|--:|
 | Years in revenue operations | 14+ |
-| Merged pull requests | 300 across 76 projects |
-| Open pull requests | 257 across 172 projects |
-| Stars of projects I've merged into | 655,862 |
-| Stars of all projects I've contributed to | 1,878,182 across 198 projects |
+| Merged pull requests | 301 across 77 projects |
+| Open pull requests | 256 across 171 projects |
+| Stars of projects I've merged into | 658,148 |
+| Stars of all projects I've contributed to | 1,878,209 across 198 projects |
 
 <sub>From GitHub's public API, updated daily, last on December 25, 2026. Stars show each project's reach, not personal credit; a project is counted once.</sub>
 <!-- glance:end -->
@@ -120,7 +120,7 @@ The skills and the wiki set the rules. Each skill tests rules a revenue number h
 One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this skill pack gave 16 false warnings, fixed in [SkillEvaluator #1158](https://github.com/NVIDIA/SkillEvaluator/pull/1158).
 
 <!-- contributions:start -->
-**300 pull requests merged across 76 projects, and 257 open across 172 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 25, 2026.</sub>
+**301 pull requests merged across 77 projects, and 256 open across 171 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 25, 2026.</sub>
 
 ### Merged, by project stars
 
@@ -167,6 +167,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 | **[nanolize](https://github.com/NVlabs/nanolize)** | 3.0k | A check whose tests were all skipped, for example because there was no GPU, was reported as passed even when the code was broken. It now counts as inconclusive. [#88](https://github.com/NVlabs/nanolize/pull/88) |
 | **[skfolio](https://github.com/skfolio/skfolio)** | 2.8k | Risk-forecast checks gave a false or missing score for portfolios that hold both long and short positions. A balanced 50% long, 50% short portfolio got a loss of 48.77; it is now -6.49. [#593](https://github.com/skfolio/skfolio/pull/593) |
 | **[Laravel Cashier](https://github.com/laravel/cashier-stripe)** | 2.6k | Invoice payments stopped at Stripe's first page of 10, so an invoice paid in more instalments showed missing payments and a wrong total. Every page is now fetched. [#1902](https://github.com/laravel/cashier-stripe/pull/1902)<br>Invoices with more than 10 lines showed only the first 10 in the PDF, while the total still counted every line. They now list all of them. [#1898](https://github.com/laravel/cashier-stripe/pull/1898) |
+| **[invoice2data](https://github.com/invoice-x/invoice2data)** | 2.3k | On credit notes that print the minus sign after the amount, as SAP forms do, the sign was lost: 1.249,50- EUR was read as plus 1,249.50. With number extraction turned on, it is now read as -1,249.50, while ranges, dates and "100,-" read as before. [#839](https://github.com/invoice-x/invoice2data/pull/839) |
 | **[Agent HUD](https://github.com/jazzenchen/agent-hud-open)** | 2.0k | The Usage page undervalued AI subscriptions: a $200 plan used for $600 in its first month showed 0.2× for the year, as if the months before install were empty. It now shows ≥0.2×, leaves out relay calls and counts calls a shared plan covers. [#343](https://github.com/jazzenchen/agent-hud-open/pull/343) |
 | **[FOSSBilling](https://github.com/FOSSBilling/FOSSBilling)** | 1.8k | Dashboard graphs left out the first and last day of the chosen dates. [#4806](https://github.com/FOSSBilling/FOSSBilling/pull/4806) |
 | **[Invoice Builder](https://github.com/piratuks/invoice-builder)** | 1.8k | Invoice numbers restarted for each client, so two clients of one business could both get invoice 1. A business can now switch on one number sequence shared by all its clients. [#398](https://github.com/piratuks/invoice-builder/pull/398)<br>Unmarking a partly paid invoice as paid left it showing as paid. It now goes back to partly paid, with the balance still due. [#396](https://github.com/piratuks/invoice-builder/pull/396)<br>Added an aged receivables table that shows who owes money and how late it is. [#394](https://github.com/piratuks/invoice-builder/pull/394) |
@@ -219,7 +220,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 | [wshobson/agents](https://github.com/wshobson/agents) | 44.1k | [1](https://github.com/wshobson/agents/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 
 <details>
-<summary><strong>The other 162 projects</strong></summary>
+<summary><strong>The other 161 projects</strong></summary>
 
 | Project | Stars | Open |
 |:--|--:|--:|
@@ -306,7 +307,6 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 | [openmeterio/openmeter](https://github.com/openmeterio/openmeter) | 2.5k | [3](https://github.com/openmeterio/openmeter/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [NVIDIA-NeMo/labs-OO-Agents](https://github.com/NVIDIA-NeMo/labs-OO-Agents) | 2.5k | [1](https://github.com/NVIDIA-NeMo/labs-OO-Agents/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [elementary-data/elementary](https://github.com/elementary-data/elementary) | 2.5k | [1](https://github.com/elementary-data/elementary/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
-| [invoice-x/invoice2data](https://github.com/invoice-x/invoice2data) | 2.3k | [1](https://github.com/invoice-x/invoice2data/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [pay-rails/pay](https://github.com/pay-rails/pay) | 2.3k | [1](https://github.com/pay-rails/pay/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [InvoiceShelf/InvoiceShelf](https://github.com/InvoiceShelf/InvoiceShelf) | 2.2k | [4](https://github.com/InvoiceShelf/InvoiceShelf/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [open-mercato/open-mercato](https://github.com/open-mercato/open-mercato) | 2.1k | [1](https://github.com/open-mercato/open-mercato/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
