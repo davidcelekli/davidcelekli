@@ -312,6 +312,7 @@
     "srpadmanabhuni/agentest#1332": "Two agent test runs imported under the same name were merged into one, which could hide a false success, such as an agent saying a refund was done after it had timed out. They now stay separate, and the false claim is reported as a failure.",
     "pdovhomilja/nextcrm-app#685": "A deal's budget or expected revenue typed with a comma could be saved as another amount: 12,50 became 1,250.00. It is now saved as 12.50, and an amount that can be read two ways, such as 1,250, is refused with a message beside the field.",
     "we-promise/sure#6803": "An October report was compared with August 31 to September 30, so someone paid on the last day of each month saw income down 50% when nothing had changed. Monthly, quarterly and yearly reports are now compared with the calendar period before them.",
-    "SeraphimSerapis/tool-eval-bench#439": "A new benchmark test asks a model for the quarter's sales forecast from CRM deals, using a definition stated in the question. The right answer is $200,000; adding a deal that closes next quarter gives $245,000, and leaving out won deals gives $80,000."
+    "SeraphimSerapis/tool-eval-bench#439": "A new benchmark test asks a model for the quarter's sales forecast from CRM deals, using a definition stated in the question. The right answer is $200,000; adding a deal that closes next quarter gives $245,000, and leaving out won deals gives $80,000.",
+    "MigoXLab/dingo#572": "Checking an AI judge against human labels now shows how sure each rate is. A judge with no wrong passes in 5 cases could really be wrong up to 43.4% of the time; with none in 100 cases, up to 3.7%. Before, both just showed 0."
   }
 }
