@@ -1,6 +1,7 @@
 {
   "years": "14+ years",
   "names": {
+    "invoice-x/invoice2data": "invoice2data",
     "Panelica/pnlcs": "Panelica",
     "jazzenchen/agent-hud-open": "Agent HUD",
     "rsheftel/pandas_market_calendars": "pandas_market_calendars",
@@ -347,6 +348,7 @@
     "FinancePy-Org/FinancePy#621": "Interest-rate futures were valued by the actual days in the period, but the exchange fixes a basis point at $25 per contract. Ten contracts bought at 97.50 and settled at 97.00 showed a loss of $13,611.11; it is now the correct $12,500.",
     "tradermonty/claude-trading-skills#1292": "The weekly trading digest covered eight days, so a trade closed on the day it ran was counted in two reports. In the example, two weeks added up to $800 instead of $300. It now covers seven days, and each trade falls in one weekly report.",
     "rhesis-ai/rhesis#3663": "When 40 AI conversations were re-scored and 5 ended without a verdict, those 5 looked as if they were still waiting after the job had finished. They now show as \"no verdict\", apart from errors and from checks that did not apply.",
-    "rhesis-ai/rhesis#3669": "Architect's radar chart drew a metric with no results at 0%, which reads as \"everything failed\". It now leaves that metric off the chart and names it below as having no data. A metric that was judged and always failed still shows its real 0%."
+    "rhesis-ai/rhesis#3669": "Architect's radar chart drew a metric with no results at 0%, which reads as \"everything failed\". It now leaves that metric off the chart and names it below as having no data. A metric that was judged and always failed still shows its real 0%.",
+    "invoice-x/invoice2data#839": "On credit notes that print the minus sign after the amount, as SAP forms do, the sign was lost: 1.249,50- EUR was read as plus 1,249.50. With number extraction turned on, it is now read as -1,249.50, while ranges, dates and \"100,-\" read as before."
   }
 }
