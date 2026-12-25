@@ -35,7 +35,7 @@ I've spent 14+ years in revenue operations, building the systems underneath reve
 - **The same rules find bugs upstream.** Each rule a skill enforces, such as never adding currencies without a rate, or a rate always carrying its sample, becomes a check I run against open-source CRM, billing, finance and eval tools.
 - **Evals are experiments, not demos.** Plans are committed before any output exists, held-out sets stay unseen, judges grade blind and twice in swapped order, noise is measured before a gain is claimed, and misses stay in the write-up.
 - **Tests get tested too.** Mutation testing checks that the tests catch deliberate mistakes, fuzzing feeds the skills messy exports, and every output must come out byte-identical across runs.
-- **Next, graded work instead of graded plans.** RevOps tasks in [Harbor](https://github.com/harbor-framework/harbor)'s format, scored by code. A local pilot of twelve tasks turned out too easy: with no skills, even Claude Haiku 5.5 scored full marks, because the written rules settle everything. A harder set, with goals instead of formulas and problems nobody points to, is being built.
+- **Next, graded work instead of graded plans.** RevOps tasks in [Harbor](https://github.com/harbor-framework/harbor)'s format, scored by code. A local pilot of twelve tasks turned out too easy: with no skills, even Claude Haiku 5.5 scored full marks, because the written rules settle everything. A harder set, with goals instead of formulas and problems nobody points to, scored full marks too. So code-graded tasks where the files settle every answer don't show what skills add; the measured gain is in judgement calls.
 
 [The full method, with the numbers behind each point](https://davidcelekli.github.io/#method).
 
