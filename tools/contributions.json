@@ -303,6 +303,7 @@
     "MigoXLab/dingo#570": "When the AI judge's reply couldn't be read, the record was marked as bad data: one good record and one failed check scored 50%. Failed checks are now saved as errors and counted apart, so the score is 100%.",
     "google-deepmind/gbench#189": "A test result whose accuracy could not be calculated could still be given a 95% range, as if it were a real score. It now gets no range.",
     "genspark-ai/genoffice#3344": "Refreshing a pivot table turned an empty cell into 0, which could change ranks and totals: with a Top 2 filter, the grand total moved from -25 to -5. Empty cells now stay blank after a refresh.",
-    "genspark-ai/genoffice#3355": "Combining sheets by label counted empty cells, so 10 in one sheet and a blank in the other averaged 5. Averages now use only the cells that hold a number, giving 10, and counts skip empty cells."
+    "genspark-ai/genoffice#3355": "Combining sheets by label counted empty cells, so 10 in one sheet and a blank in the other averaged 5. Averages now use only the cells that hold a number, giving 10, and counts skip empty cells.",
+    "freescout-help-desk/freescout#6008": "Undoing a new email left its folder count at 1, and sending one separately to three people showed 1 conversation instead of 3 until the next recount. The counts are now right straight away."
   }
 }
