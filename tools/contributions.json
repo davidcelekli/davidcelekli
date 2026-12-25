@@ -339,6 +339,7 @@
     "Panelica/pnlcs#745": "The server revenue forecast counted a price on a term such as 10 months as if it were charged every month: four services worth 10.00 a month each showed 190.00. It now divides by the term's length, so the same server shows 40.00.",
     "Panelica/pnlcs#746": "Customer Retention could read 100% when every customer had left, because it only counted accounts marked active. It now shows customer and revenue churn for each of the last twelve months, from the services that actually ended.",
     "rhesis-ai/rhesis#3647": "A metric whose AI judge failed on every result was listed first with a 0% pass rate, as if every test had failed. It now shows no data and is listed last, while 0% is kept for results that were judged and failed.",
-    "wealthfolio/wealthfolio#2974": "Tests of the AI assistant could pass an agent that did nothing and fail a right answer such as 20.0 for 20. Both are fixed. The assistant's holdings total also left out everything after the first 100; 101 holdings of 10 now give 1,010."
+    "wealthfolio/wealthfolio#2974": "Tests of the AI assistant could pass an agent that did nothing and fail a right answer such as 20.0 for 20. Both are fixed. The assistant's holdings total also left out everything after the first 100; 101 holdings of 10 now give 1,010.",
+    "kittendevv/Invio#219": "A discount could only be set through the API, and the editor's live total left it out: 1,000.00 with 10% off and 19% VAT showed 1,190.00. The editor now has a Discount field, as a percentage or a fixed amount, and the total reads 1,071.00."
   }
 }
