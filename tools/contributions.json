@@ -319,6 +319,8 @@
     "Speicherstadt/haben#4025": "A new customer report shows who has stopped buying. A customer billed in January, February and March 2026 is marked as lapsed from June 16. It also shows revenue against the previous year and exports to CSV.",
     "huggingface/Repo2RLEnv#379": "A grader for AI coding tasks gave a correct fix 0 for its location when the reference patch also added 100 lines higher up, while an edit 100 lines away got 0.5. It now compares line numbers in the original file, so the correct fix gets 0.5 and the other 0.",
     "pigontech/inkvoice#97": "The cash-flow forecast counted a repeating invoice in the month it is made. A 1,000 retainer made on January 20 with 30 days to pay now counts in February. Open invoices without a due date were missing and now have their own amount.",
-    "DRYTRIX/TimeTracker#1127": "Setting a deal to Closed Won in the edit form left it open, so it was missing from the Won list. Saving now closes it with today's date, and moving it back to an open stage reopens it. Deals created through the API follow the same rule."
+    "DRYTRIX/TimeTracker#1127": "Setting a deal to Closed Won in the edit form left it open, so it was missing from the Won list. Saving now closes it with today's date, and moving it back to an open stage reopens it. Deals created through the API follow the same rule.",
+    "pdovhomilja/nextcrm-app#689": "The report of top accounts by revenue showed a company with 1.200.000 as 1 and could leave out the largest one. It now reads each amount before choosing the top ten, and says how many accounts it had to leave out.",
+    "Speicherstadt/haben#4070": "A customer whose only invoice is dated later this year was listed as active, with no last invoice. The customer report now shows them as new, with that invoice's date."
   }
 }
