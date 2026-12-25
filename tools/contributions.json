@@ -1,6 +1,7 @@
 {
   "years": "14+ years",
   "names": {
+    "Panelica/pnlcs": "Panelica",
     "jazzenchen/agent-hud-open": "Agent HUD",
     "rsheftel/pandas_market_calendars": "pandas_market_calendars",
     "huggingface/Repo2RLEnv": "Repo2RLEnv (Hugging Face)",
@@ -334,6 +335,8 @@
     "jazzenchen/agent-hud-open#343": "The Usage page undervalued AI subscriptions: a $200 plan used for $600 in its first month showed 0.2× for the year, as if the months before install were empty. It now shows ≥0.2×, leaves out relay calls and counts calls a shared plan covers.",
     "howeyc/ledger#90": "A leaderboard of income accounts was empty, because income is negative in ledger and only positive balances were ranked. Amounts are now shown as positive, so salary 5,000 and bonus 1,000 rank 100% and 20%.",
     "Speicherstadt/haben#4086": "The AI assistant can now answer customer questions from the customer report, such as how much revenue depends on the largest customer (60% of 100,000 €) or which customers have stopped buying, with a link to the same view.",
-    "dgunning/edgartools#2234": "Tyson's FY 2020 balance sheet showed June 27, 2020 figures (assets $34,323M) because an amended 10-K also carried the quarters. It now shows the October 3 year end ($34,456M); Lyft's FY 2021 is corrected the same way."
+    "dgunning/edgartools#2234": "Tyson's FY 2020 balance sheet showed June 27, 2020 figures (assets $34,323M) because an amended 10-K also carried the quarters. It now shows the October 3 year end ($34,456M); Lyft's FY 2021 is corrected the same way.",
+    "Panelica/pnlcs#745": "The server revenue forecast counted a price on a term such as 10 months as if it were charged every month: four services worth 10.00 a month each showed 190.00. It now divides by the term's length, so the same server shows 40.00.",
+    "Panelica/pnlcs#746": "Customer Retention could read 100% when every customer had left, because it only counted accounts marked active. It now shows customer and revenue churn for each of the last twelve months, from the services that actually ended."
   }
 }
