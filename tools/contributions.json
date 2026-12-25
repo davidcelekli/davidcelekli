@@ -1,6 +1,7 @@
 {
   "years": "14+ years",
   "names": {
+    "NVlabs/nanolize": "nanolize",
     "skfolio/skfolio": "skfolio",
     "elmohq/elmo": "elmo",
     "yagobski/agentleak": "AgentLeak",
@@ -290,6 +291,8 @@
     "yagobski/agentleak#170": "Repeating each test more often made an AI agent look leakier: the same agent scored 20% with one repeat and 100% with five. The comparison now warns when repeats differ and shows the per-run rate, 20% for both.",
     "elmohq/elmo#1425": "The analysis of what AI assistants search for cut accented words apart and dropped other scripts: German Selbstständige became selbstst and ndige, and most Russian words vanished. Words in those languages now stay whole.",
     "rhesis-ai/rhesis#3635": "Re-scoring past AI conversations counted a judge that timed out as a failed check, so an outage looked like poor quality. Only the turns the judge could score now count.",
-    "melgarafael/DeskcommCRM#7114": "Sending a proposal in another currency changed a deal's amount but not its label: a US$1,000 deal showed US$5,500 after a R$5,500 proposal. The deal now keeps its amount, and its timeline says why."
+    "melgarafael/DeskcommCRM#7114": "Sending a proposal in another currency changed a deal's amount but not its label: a US$1,000 deal showed US$5,500 after a R$5,500 proposal. The deal now keeps its amount, and its timeline says why.",
+    "melgarafael/DeskcommCRM#7118": "The sales forecast still counted deals the team had marked as scams or spam: a real R$1,000 deal and a R$9,000 scam at a 50% stage showed R$5,000 expected. Marked deals are now left out, so it shows R$500.",
+    "NVlabs/nanolize#88": "A check whose tests were all skipped, for example because there was no GPU, was reported as passed even when the code was broken. It now counts as inconclusive."
   }
 }
