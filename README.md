@@ -28,6 +28,17 @@ I've spent 14+ years in revenue operations, building the systems underneath reve
 | **Method** | [davidcelekli.github.io](https://davidcelekli.github.io/?utm_source=github&utm_medium=profile-readme&utm_campaign=table): how targets are picked and fixes proven, the 14 ways AI judges produced wrong scores, how the wiki, skills and evals were built, and the eval roadmap. Eval statistics use [Gradia](https://www.gradiahq.com) |
 | **Writing** | ["ZERO"](https://play.google.com/store/books/details?id=KH3KEQAAQBAJ), a free 59-page ebook, and the [zero thesis](https://github.com/davidcelekli/zero-thesis) behind it |
 
+## How I work
+
+- **Knowledge first, then procedure, then arithmetic.** The wiki holds what a metric means, how it goes wrong and who owns the fix, each claim footnoted to a source. Skills are procedures an agent follows on top of it, and plain scripts do every count. The model decides what to run; it never adds up the pipeline.
+- **The wiki makes the skills more accurate, and that's measured.** On 64 held-out cases with answer keys taken from the wiki, the skills went from 35 correct to 58 after one blind round of fixes made from the wiki and a gap report, and to 63 later.
+- **The same rules find bugs upstream.** Each rule a skill enforces, such as never adding currencies without a rate, or a rate always carrying its sample, becomes a check I run against open-source CRM, billing, finance and eval tools.
+- **Evals are experiments, not demos.** Plans are committed before any output exists, held-out sets stay unseen, judges grade blind and twice in swapped order, noise is measured before a gain is claimed, and misses stay in the write-up.
+- **Tests get tested too.** Mutation testing checks that the tests catch deliberate mistakes, fuzzing feeds the skills messy exports, and every output must come out byte-identical across runs.
+- **Next, graded work instead of graded plans.** RevOps tasks in [Harbor](https://github.com/harbor-framework/harbor)'s format, scored by code: a local pilot, not yet run.
+
+[The full method, with the numbers behind each point](https://davidcelekli.github.io/#method).
+
 ## What I build in the open
 
 | Project | What it gives you |
