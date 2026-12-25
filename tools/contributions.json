@@ -317,6 +317,8 @@
     "SeraphimSerapis/tool-eval-bench#439": "A new benchmark test asks a model for the quarter's sales forecast from CRM deals, using a definition stated in the question. The right answer is $200,000; adding a deal that closes next quarter gives $245,000, and leaving out won deals gives $80,000.",
     "MigoXLab/dingo#572": "Checking an AI judge against human labels now shows how sure each rate is. A judge with no wrong passes in 5 cases could really be wrong up to 43.4% of the time; with none in 100 cases, up to 3.7%. Before, both just showed 0.",
     "Speicherstadt/haben#4025": "A new customer report shows who has stopped buying. A customer billed in January, February and March 2026 is marked as lapsed from June 16. It also shows revenue against the previous year and exports to CSV.",
-    "huggingface/Repo2RLEnv#379": "A grader for AI coding tasks gave a correct fix 0 for its location when the reference patch also added 100 lines higher up, while an edit 100 lines away got 0.5. It now compares line numbers in the original file, so the correct fix gets 0.5 and the other 0."
+    "huggingface/Repo2RLEnv#379": "A grader for AI coding tasks gave a correct fix 0 for its location when the reference patch also added 100 lines higher up, while an edit 100 lines away got 0.5. It now compares line numbers in the original file, so the correct fix gets 0.5 and the other 0.",
+    "pigontech/inkvoice#97": "The cash-flow forecast counted a repeating invoice in the month it is made. A 1,000 retainer made on January 20 with 30 days to pay now counts in February. Open invoices without a due date were missing and now have their own amount.",
+    "DRYTRIX/TimeTracker#1127": "Setting a deal to Closed Won in the edit form left it open, so it was missing from the Won list. Saving now closes it with today's date, and moving it back to an open stage reopens it. Deals created through the API follow the same rule."
   }
 }
