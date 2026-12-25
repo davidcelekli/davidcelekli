@@ -337,6 +337,7 @@
     "Speicherstadt/haben#4086": "The AI assistant can now answer customer questions from the customer report, such as how much revenue depends on the largest customer (60% of 100,000 €) or which customers have stopped buying, with a link to the same view.",
     "dgunning/edgartools#2234": "Tyson's FY 2020 balance sheet showed June 27, 2020 figures (assets $34,323M) because an amended 10-K also carried the quarters. It now shows the October 3 year end ($34,456M); Lyft's FY 2021 is corrected the same way.",
     "Panelica/pnlcs#745": "The server revenue forecast counted a price on a term such as 10 months as if it were charged every month: four services worth 10.00 a month each showed 190.00. It now divides by the term's length, so the same server shows 40.00.",
-    "Panelica/pnlcs#746": "Customer Retention could read 100% when every customer had left, because it only counted accounts marked active. It now shows customer and revenue churn for each of the last twelve months, from the services that actually ended."
+    "Panelica/pnlcs#746": "Customer Retention could read 100% when every customer had left, because it only counted accounts marked active. It now shows customer and revenue churn for each of the last twelve months, from the services that actually ended.",
+    "rhesis-ai/rhesis#3647": "A metric whose AI judge failed on every result was listed first with a 0% pass rate, as if every test had failed. It now shows no data and is listed last, while 0% is kept for results that were judged and failed."
   }
 }
