@@ -310,6 +310,7 @@
     "kLOsk/adloop#159": "The landing page report could show 0 conversions for a page that converted, because they were counted for the thank-you page. An ad page with 40 paid sessions and 8 conversions now shows a 20% conversion rate.",
     "pdovhomilja/nextcrm-app#683": "When two payments of 400 and 600 were recorded on a 1,000 EUR invoice at the same moment, one was lost and 400 or 600 stayed due. Now both count, the invoice shows as paid, and reminders stop.",
     "srpadmanabhuni/agentest#1332": "Two agent test runs imported under the same name were merged into one, which could hide a false success, such as an agent saying a refund was done after it had timed out. They now stay separate, and the false claim is reported as a failure.",
-    "pdovhomilja/nextcrm-app#685": "A deal's budget or expected revenue typed with a comma could be saved as another amount: 12,50 became 1,250.00. It is now saved as 12.50, and an amount that can be read two ways, such as 1,250, is refused with a message beside the field."
+    "pdovhomilja/nextcrm-app#685": "A deal's budget or expected revenue typed with a comma could be saved as another amount: 12,50 became 1,250.00. It is now saved as 12.50, and an amount that can be read two ways, such as 1,250, is refused with a message beside the field.",
+    "we-promise/sure#6803": "An October report was compared with August 31 to September 30, so someone paid on the last day of each month saw income down 50% when nothing had changed. Monthly, quarterly and yearly reports are now compared with the calendar period before them."
   }
 }
