@@ -323,6 +323,8 @@
     "pdovhomilja/nextcrm-app#689": "The report of top accounts by revenue showed a company with 1.200.000 as 1 and could leave out the largest one. It now reads each amount before choosing the top ten, and says how many accounts it had to leave out.",
     "Speicherstadt/haben#4070": "A customer whose only invoice is dated later this year was listed as active, with no last invoice. The customer report now shows them as new, with that invoice's date.",
     "yagobski/agentleak#171": "A defense against data leaks can also change text that was fine, and the leak index did not show how often. It can now count this: in its first issue, one filter changed 58 of 481 clean traces, 12%, while two others changed none.",
-    "eitchtee/WYGIWYH#724": "The monthly and yearly insight pages counted accounts the user had chosen not to track: with 100 spent in a tracked account and 900 in an untracked one, they showed 1,000. They now show 100, like the overview."
+    "eitchtee/WYGIWYH#724": "The monthly and yearly insight pages counted accounts the user had chosen not to track: with 100 spent in a tracked account and 900 in an untracked one, they showed 1,000. They now show 100, like the overview.",
+    "MigoXLab/dingo#573": "When an AI judge found one of three statements supported but wrote 8 out of 10 itself, the answer passed. The score is now counted from the statements, so that answer gets 3.33 and fails. Verdicts that can't be read are an error, not a grade.",
+    "kLOsk/adloop#160": "Comparing two Google Analytics attribution models with a short row limit showed credit moving between channels that hadn't moved: +33.3 points for organic instead of +15.0. Shares now use every row, and the limit only shortens the list."
   }
 }
