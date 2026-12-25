@@ -308,6 +308,7 @@
     "freescout-help-desk/freescout#6008": "Undoing a new email left its folder count at 1, and sending one separately to three people showed 1 conversation instead of 3 until the next recount. The counts are now right straight away.",
     "SeraphimSerapis/tool-eval-bench#425": "The 95% range for a mean score over repeated runs was far too narrow: with three runs it held the true mean only about 77% of the time. It now does so about 95% of the time, and scores of 80, 84 and 85 show 76.4 to 89.6 instead of 80 to 85.",
     "kLOsk/adloop#159": "The landing page report could show 0 conversions for a page that converted, because they were counted for the thank-you page. An ad page with 40 paid sessions and 8 conversions now shows a 20% conversion rate.",
-    "pdovhomilja/nextcrm-app#683": "When two payments of 400 and 600 were recorded on a 1,000 EUR invoice at the same moment, one was lost and 400 or 600 stayed due. Now both count, the invoice shows as paid, and reminders stop."
+    "pdovhomilja/nextcrm-app#683": "When two payments of 400 and 600 were recorded on a 1,000 EUR invoice at the same moment, one was lost and 400 or 600 stayed due. Now both count, the invoice shows as paid, and reminders stop.",
+    "srpadmanabhuni/agentest#1332": "Two agent test runs imported under the same name were merged into one, which could hide a false success, such as an agent saying a refund was done after it had timed out. They now stay separate, and the false claim is reported as a failure."
   }
 }
