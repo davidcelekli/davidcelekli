@@ -342,6 +342,7 @@
     "wealthfolio/wealthfolio#2974": "Tests of the AI assistant could pass an agent that did nothing and fail a right answer such as 20.0 for 20. Both are fixed. The assistant's holdings total also left out everything after the first 100; 101 holdings of 10 now give 1,010.",
     "kittendevv/Invio#219": "A discount could only be set through the API, and the editor's live total left it out: 1,000.00 with 10% off and 19% VAT showed 1,190.00. The editor now has a Discount field, as a percentage or a fixed amount, and the total reads 1,071.00.",
     "DRYTRIX/TimeTracker#1133": "Opening a deal's edit form and saving it unchanged altered the deal: CHF 5,000 became EUR 5,000, an accepted quote was unlinked, and an admin became the owner of a colleague's deal. Fields nobody touched now stay as they were.",
-    "SeraphimSerapis/tool-eval-bench#448": "The benchmark had no case where free months hide part of a discount. A new opt-in scenario adds one: $48,000 at list, less 15% and 2 free months, is a 29.17% discount, so the approval request must go to the VP of Sales, not the manager or the CFO."
+    "SeraphimSerapis/tool-eval-bench#448": "The benchmark had no case where free months hide part of a discount. A new opt-in scenario adds one: $48,000 at list, less 15% and 2 free months, is a 29.17% discount, so the approval request must go to the VP of Sales, not the manager or the CFO.",
+    "pigontech/inkvoice#101": "With an invoice of 1,000 paid by card and a 29 fee on top, the dashboard showed net income of 1,000 while profit and loss showed 1,029. The dashboard total and its monthly trend now count card fees too, so both show 1,029."
   }
 }
