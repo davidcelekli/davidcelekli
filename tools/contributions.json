@@ -1,6 +1,7 @@
 {
   "years": "14+ years",
   "names": {
+    "jazzenchen/agent-hud-open": "Agent HUD",
     "rsheftel/pandas_market_calendars": "pandas_market_calendars",
     "huggingface/Repo2RLEnv": "Repo2RLEnv (Hugging Face)",
     "Speicherstadt/haben": "haben",
@@ -329,6 +330,10 @@
     "kLOsk/adloop#160": "Comparing two Google Analytics attribution models with a short row limit showed credit moving between channels that hadn't moved: +33.3 points for organic instead of +15.0. Shares now use every row, and the limit only shortens the list.",
     "rsheftel/pandas_market_calendars#579": "India's two stock exchanges had no holidays for 2027, so a trading schedule showed normal hours on days like Republic Day. The ten weekday holidays both exchanges published are now closed: 251 trading days instead of 261.",
     "OfinTech/ofinTech-Desk#201": "An administrator can now have AI agents' old runs deleted after a set number of days, at least 30. Runs still waiting for a person, or marked to keep, stay, and so do the audit log and costs.",
-    "DRYTRIX/TimeTracker#1130": "Deals held their outcome, dates and loss reason, but no page added them up. A new Deal Results page shows the win rate (3 won, 7 lost: 30%), the median days to win and the reasons for losses, with values kept per currency."
+    "DRYTRIX/TimeTracker#1130": "Deals held their outcome, dates and loss reason, but no page added them up. A new Deal Results page shows the win rate (3 won, 7 lost: 30%), the median days to win and the reasons for losses, with values kept per currency.",
+    "jazzenchen/agent-hud-open#343": "The Usage page undervalued AI subscriptions: a $200 plan used for $600 in its first month showed 0.2× for the year, as if the months before install were empty. It now shows ≥0.2×, leaves out relay calls and counts calls a shared plan covers.",
+    "howeyc/ledger#90": "A leaderboard of income accounts was empty, because income is negative in ledger and only positive balances were ranked. Amounts are now shown as positive, so salary 5,000 and bonus 1,000 rank 100% and 20%.",
+    "Speicherstadt/haben#4086": "The AI assistant can now answer customer questions from the customer report, such as how much revenue depends on the largest customer (60% of 100,000 €) or which customers have stopped buying, with a link to the same view.",
+    "dgunning/edgartools#2234": "Tyson's FY 2020 balance sheet showed June 27, 2020 figures (assets $34,323M) because an amended 10-K also carried the quarters. It now shows the October 3 year end ($34,456M); Lyft's FY 2021 is corrected the same way."
   }
 }
