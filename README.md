@@ -66,6 +66,8 @@ Install them in Claude Code:
 
 On 98 new simulated businesses, 90-day plans written with the skills passed 575 of 588 rubric checks, against 258 to 274 without them, and a blind judge preferred the plan with the skills in 98 of 98 pairs.
 
+On the 50 held-out cases from 15 December, rerun with Claude Opus 5.6, the skills lifted passes from 288 to 298.5 of 300. All of the gain is in naming one owner and putting first what blocks the decision, and fit to each company's profile stayed level. Three public RevOps skill packs, tested the same way and anonymised, gained +5, +3.5 and −2 checks, none above the judge's noise. [Held-out rerun](https://github.com/davidcelekli/davidc-revops/blob/main/bench/skills-ab/heldout-opus/README.md).
+
 <details>
 <summary><strong>How it was tested, and every round so far</strong></summary>
 
