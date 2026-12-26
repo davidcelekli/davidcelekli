@@ -375,6 +375,8 @@
     "akshaysharma1088/dataranger#301": "When a day's payments held a repeated row and were also loaded in cents, only the first repair was written: 100.00 stayed 10,000.00 in a file marked as fixed. Both repairs are now written, and the day is checked against its control totals first.",
     "SeraphimSerapis/tool-eval-bench#454": "Added a benchmark task for AI models: read eight invoices, work out what is still open after payments and credit notes, and remind only customers the policy covers. Three qualify; a missing, extra or repeated reminder fails.",
     "farisbasha/pacegate#33": "A team that kept 7 days of usage data could run past a hard monthly budget: at $10 a day against $100, day 20 showed $70 and nothing was blocked. The current month's usage is now always kept, so the limit applies on day 10.",
-    "Kamra-PMS/kamra-pms#1073": "Fixed who a hotel is told to chase first for overdue bills. A company whose 6,000 was all in dispute ranked first, and a bounced cheque still counted as a payment. Disputed bills no longer count as overdue, and reversed payments no longer count as paid."
+    "Kamra-PMS/kamra-pms#1073": "Fixed who a hotel is told to chase first for overdue bills. A company whose 6,000 was all in dispute ranked first, and a bounced cheque still counted as a payment. Disputed bills no longer count as overdue, and reversed payments no longer count as paid.",
+    "JerBouma/FinanceToolkit#1083": "Price forecasts came with a 95% range that nobody checked. The validation now shows how often prices stayed inside it, and a score that also counts how wide it is. In the worked example, 3 of 4 prices held: 75%, not 95%.",
+    "farisbasha/pacegate#34": "The daily cost export merged two developers with the same name into one row. With $9 spent by one Alex Kim and $5 by another, the first one's team showed $14 and the second's nothing. Each developer now has a row."
   }
 }
