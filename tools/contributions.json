@@ -350,6 +350,7 @@
     "rhesis-ai/rhesis#3663": "When 40 AI conversations were re-scored and 5 ended without a verdict, those 5 looked as if they were still waiting after the job had finished. They now show as \"no verdict\", apart from errors and from checks that did not apply.",
     "rhesis-ai/rhesis#3669": "Architect's radar chart drew a metric with no results at 0%, which reads as \"everything failed\". It now leaves that metric off the chart and names it below as having no data. A metric that was judged and always failed still shows its real 0%.",
     "invoice-x/invoice2data#839": "On credit notes that print the minus sign after the amount, as SAP forms do, the sign was lost: 1.249,50- EUR was read as plus 1,249.50. With number extraction turned on, it is now read as -1,249.50, while ranges, dates and \"100,-\" read as before.",
-    "pdovhomilja/nextcrm-app#695": "A lead can now be turned into a deal, and the conversion rate counts only leads that were. With 3 leads and 6 unrelated deals the report used to show 200%; it now shows 0%, and 33% once one of the leads is converted."
+    "pdovhomilja/nextcrm-app#695": "A lead can now be turned into a deal, and the conversion rate counts only leads that were. With 3 leads and 6 unrelated deals the report used to show 200%; it now shows 0%, and 33% once one of the leads is converted.",
+    "google-deepmind/gbench#219": "A number question can now score only the answer the model states as final. With a right answer of 30, a reply that mentions \"30 won\" but ends in \"Answer: 25%\" used to pass; with the new option it fails. A small tolerance for rounding can be set too."
   }
 }
