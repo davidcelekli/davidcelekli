@@ -1,6 +1,7 @@
 {
   "years": "14+ years",
   "names": {
+    "brekkylab/backlot": "Backlot",
     "zzet/gortex": "Gortex",
     "gouline/dbt-metabase": "dbt-metabase",
     "sendbird/cc-plugin-codex": "Sendbird cc-plugin-codex",
@@ -361,6 +362,8 @@
     "genspark-ai/genoffice#3369": "YEARFRAC with actual/actual days gave 0.9986 for the year from January 1, 2023 to January 1, 2024, so 12,000 a year came to 11,983.58. A whole year now counts as 1.",
     "gouline/dbt-metabase#415": "A SQL question in Metabase built on another question or model lost its link to the dbt models behind it, without a warning. The export now follows those references.",
     "zzet/gortex#3003": "The maintainers can now test whether Claude picks the plugin's skills when it should, and compare answers with and without the plugin. The first full run found one skill that was never called in three tries.",
-    "DRYTRIX/TimeTracker#1131": "Lost deals were grouped by reason, but no screen asked for one, so a new loss counted as \"No reason given\". The deal form now has an optional Loss Reason field that suggests reasons already used. In the example, Price goes from 2 lost deals to 3."
+    "DRYTRIX/TimeTracker#1131": "Lost deals were grouped by reason, but no screen asked for one, so a new loss counted as \"No reason given\". The deal form now has an optional Loss Reason field that suggests reasons already used. In the example, Price goes from 2 lost deals to 3.",
+    "brekkylab/backlot#2118": "A new example scores a document search on seven invented sales questions, with the same numbers on every run and no AI judge. It fails a search that returns a document its caller may not read, such as the salary bands.",
+    "MigoXLab/dingo#574": "Nine tool calls of 1 second and one of 600 got \"no outliers\", because with ten steps or fewer the check could never flag any. Such short runs now say there are too few steps to judge, instead of counting as good."
   }
 }
