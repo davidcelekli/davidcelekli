@@ -19,8 +19,8 @@ Career and results are on [davidcelekli.com](https://davidcelekli.com?utm_source
 | Years in revenue operations | 14+ |
 | Merged pull requests | 344 across 91 projects |
 | Open pull requests | 283 across 196 projects |
-| Stars of projects I've merged into | 673,880 |
-| Stars of all projects I've contributed to | 2,021,279 across 226 projects |
+| Stars of projects I've merged into | 673,885 |
+| Stars of all projects I've contributed to | 2,021,286 across 226 projects |
 
 <sub>From GitHub's public API, updated daily, last on December 26, 2026. Stars show each project's reach, not personal credit; a project is counted once.</sub>
 <!-- glance:end -->
