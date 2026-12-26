@@ -393,6 +393,7 @@
     "schmitech/orbit#511": "With Elasticsearch as the database, the AI cost page showed $0 whatever was spent. It now saves tokens and costs there too: in the example $100 in all and $40 for one user, the same as with the other databases.",
     "tradermonty/claude-trading-skills#1322": "A bet on a falling price that came good was shown as a loss: ten correct ones, each with the price down 5%, averaged -5%. The report now also gives the average return in the direction of the signal, here +5%.",
     "akshaysharma1088/dataranger#302": "When the newest day of payments never loaded, the daily check reported 0 incidents and nothing to do. In the example 500 payments worth 12,000 were missing. It now reports that day and asks a person to look.",
-    "OfinTech/ofinTech-Desk#275": "The 13-week cash forecast left out pay made every one or two weeks. With 50,000 in wages every second Friday it showed 260,000 left at the end; it now shows 40,000 short and names week 12 as the first below zero."
+    "OfinTech/ofinTech-Desk#275": "The 13-week cash forecast left out pay made every one or two weeks. With 50,000 in wages every second Friday it showed 260,000 left at the end; it now shows 40,000 short and names week 12 as the first below zero.",
+    "GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK#1072": "An AI model with no price counted as $0 on the cost page, so a total of $5.50 hid ten elevenths of the tokens. It now says \"no price set\", totals say \"1 of 2 models priced\", and the cost chart stays hidden instead of leaving that model out."
   }
 }
