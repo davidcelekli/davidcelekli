@@ -3,7 +3,7 @@
   <img src="./assets/hero.svg" width="100%" alt="David M. Celekli. I build the systems underneath revenue. Open-source tools for revenue operations: 23 agent skills and an end-to-end audit, 354 wiki pages with 721 source notes, 147 questions in an open metrics benchmark, MIT licence and runs on your own exports.">
 </picture>
 
-<p align="center"><a href="https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-website-mobile.svg"><img src="./assets/box-website.svg" width="20%" alt="Website: davidcelekli.com"></picture></a><a href="https://www.linkedin.com/in/davidmcelekli"><picture><source media="(max-width: 600px)" srcset="./assets/box-linkedin-mobile.svg"><img src="./assets/box-linkedin.svg" width="20%" alt="LinkedIn"></picture></a><a href="https://davidcelekli.com/wiki/?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-wiki-mobile.svg"><img src="./assets/box-wiki.svg" width="20%" alt="Read the RevOps wiki"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-merged-mobile.svg?v=317"><img src="./assets/box-merged.svg?v=317" width="20%" alt="Pull requests merged into other people's projects"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-open-mobile.svg?v=267"><img src="./assets/box-open.svg?v=267" width="20%" alt="Pull requests open in other people's projects"></picture></a></p>
+<p align="center"><a href="https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-website-mobile.svg"><img src="./assets/box-website.svg" width="20%" alt="Website: davidcelekli.com"></picture></a><a href="https://www.linkedin.com/in/davidmcelekli"><picture><source media="(max-width: 600px)" srcset="./assets/box-linkedin-mobile.svg"><img src="./assets/box-linkedin.svg" width="20%" alt="LinkedIn"></picture></a><a href="https://davidcelekli.com/wiki/?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-wiki-mobile.svg"><img src="./assets/box-wiki.svg" width="20%" alt="Read the RevOps wiki"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-merged-mobile.svg?v=318"><img src="./assets/box-merged.svg?v=318" width="20%" alt="Pull requests merged into other people's projects"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-open-mobile.svg?v=266"><img src="./assets/box-open.svg?v=266" width="20%" alt="Pull requests open in other people's projects"></picture></a></p>
 
 I've spent 14+ years in revenue operations, building the systems underneath revenue: territory models, forecasting, pipeline, quote-to-cash, usage-based billing and GTM data. In the open I do three things. I publish the RevOps tools I'd want on day one of a new job. I fix the wrong numbers I find in other people's finance, CRM and analytics software. And I write about questions outside work, starting with "Zero." My career and results are on [davidcelekli.com](https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=intro). A deeper look at my upstream contributions, repos and eval work, and how each was built and tested, is on [davidcelekli.github.io](https://davidcelekli.github.io/?utm_source=github&utm_medium=profile-readme&utm_campaign=intro).
 
@@ -13,10 +13,10 @@ I've spent 14+ years in revenue operations, building the systems underneath reve
 | Measure | Value |
 |:--|--:|
 | Years in revenue operations | 14+ |
-| Merged pull requests | 317 across 85 projects |
-| Open pull requests | 267 across 181 projects |
-| Stars of projects I've merged into | 663,945 |
-| Stars of all projects I've contributed to | 1,993,584 across 212 projects |
+| Merged pull requests | 318 across 86 projects |
+| Open pull requests | 266 across 180 projects |
+| Stars of projects I've merged into | 664,126 |
+| Stars of all projects I've contributed to | 1,993,621 across 212 projects |
 
 <sub>From GitHub's public API, updated daily, last on December 26, 2026. Stars show each project's reach, not personal credit; a project is counted once.</sub>
 <!-- glance:end -->
@@ -120,7 +120,7 @@ The skills and the wiki set the rules. Each skill tests rules a revenue number h
 One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this skill pack gave 16 false warnings, fixed in [SkillEvaluator #1158](https://github.com/NVIDIA/SkillEvaluator/pull/1158).
 
 <!-- contributions:start -->
-**317 pull requests merged across 85 projects, and 267 open across 181 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 26, 2026.</sub>
+**318 pull requests merged across 86 projects, and 266 open across 180 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 26, 2026.</sub>
 
 ### Merged, by project stars
 
@@ -201,6 +201,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 | **[Sendbird cc-plugin-codex](https://github.com/sendbird/cc-plugin-codex)** | 246 | When Claude ended a code review without an answer, the plugin reported it as completed with a blank page. The review now fails and its first line says why. [#166](https://github.com/sendbird/cc-plugin-codex/pull/166) |
 | **[Backlot](https://github.com/brekkylab/backlot)** | 235 | A new example scores a document search on seven invented sales questions, with the same numbers on every run and no AI judge. It fails a search that returns a document its caller may not read, such as the salary bands. [#2118](https://github.com/brekkylab/backlot/pull/2118) |
 | **[Hermes GenUI](https://github.com/sagarmainkar/hermes-genui)** | 235 | The evals tried each prompt once, so a block that works 3 times in 5 passed or failed by luck. Now you can run each prompt several times and see how many attempts passed and which prompts pass every time. [#149](https://github.com/sagarmainkar/hermes-genui/pull/149) |
+| **[Kamra PMS](https://github.com/Kamra-PMS/kamra-pms)** | 168 | Fixed who a hotel is told to chase first for overdue bills. A company whose 6,000 was all in dispute ranked first, and a bounced cheque still counted as a payment. Disputed bills no longer count as overdue, and reversed payments no longer count as paid. [#1073](https://github.com/Kamra-PMS/kamra-pms/pull/1073) |
 | **[Panelica](https://github.com/Panelica/pnlcs)** | 165 | Customer Retention could read 100% when every customer had left, because it only counted accounts marked active. It now shows customer and revenue churn for each of the last twelve months, from the services that actually ended. [#746](https://github.com/Panelica/pnlcs/pull/746)<br>The server revenue forecast counted a price on a term such as 10 months as if it were charged every month: four services worth 10.00 a month each showed 190.00. It now divides by the term's length, so the same server shows 40.00. [#745](https://github.com/Panelica/pnlcs/pull/745) |
 | **[Inkvoice](https://github.com/pigontech/inkvoice)** | 164 | With an invoice of 1,000 paid by card and a 29 fee on top, the dashboard showed net income of 1,000 while profit and loss showed 1,029. The dashboard total and its monthly trend now count card fees too, so both show 1,029. [#101](https://github.com/pigontech/inkvoice/pull/101)<br>The cash-flow forecast counted a repeating invoice in the month it is made. A 1,000 retainer made on January 20 with 30 days to pay now counts in February. Open invoices without a due date were missing and now have their own amount. [#97](https://github.com/pigontech/inkvoice/pull/97)<br>A late fee on one overdue invoice was billed again on every later invoice of the same schedule: 1,250 instead of 1,200 each month in one worked example. The fee now stays on the invoice that was paid late. [#95](https://github.com/pigontech/inkvoice/pull/95)<br>Splitting a quote into instalments rounded the unit price first, so a 60.00 quote split in half became invoices of 36.00 and 24.00 with too much tax. They now come to 30.00 each. [#94](https://github.com/pigontech/inkvoice/pull/94)<br>The cash-flow forecast dropped invoices already past due, so money owed from earlier months never appeared. It now shows overdue receivables as their own figure, kept out of the expected total. [#82](https://github.com/pigontech/inkvoice/pull/82)<br>The cash-flow forecast skipped February for invoices that recur on the 31st, though the scheduler bills them on the 28th. The forecast now matches the scheduler. [#78](https://github.com/pigontech/inkvoice/pull/78) |
 | **[EvalView](https://github.com/hidai25/eval-view)** | 146 | An AI judge's score of "NaN" or 150 counted as full marks in multi-turn tests, so a failing test could pass. Scores outside 0 to 100 are now rejected. [#292](https://github.com/hidai25/eval-view/pull/292)<br>The retry setting did nothing for agents tested over HTTP, so one temporary server error failed the test. [#290](https://github.com/hidai25/eval-view/pull/290)<br>Test runs that crashed were left out of the pass rate, so 2 passes in 10 runs showed as 100%. [#289](https://github.com/hidai25/eval-view/pull/289) |
@@ -228,7 +229,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 | [wshobson/agents](https://github.com/wshobson/agents) | 44.1k | [1](https://github.com/wshobson/agents/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 
 <details>
-<summary><strong>The other 171 projects</strong></summary>
+<summary><strong>The other 170 projects</strong></summary>
 
 | Project | Stars | Open |
 |:--|--:|--:|
@@ -357,7 +358,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 | [eitchtee/WYGIWYH](https://github.com/eitchtee/WYGIWYH) | 918 | [1](https://github.com/eitchtee/WYGIWYH/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [huggingface/Repo2RLEnv](https://github.com/huggingface/Repo2RLEnv) | 912 | [1](https://github.com/huggingface/Repo2RLEnv/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [surendrapandar/minilytics](https://github.com/surendrapandar/minilytics) | 852 | [1](https://github.com/surendrapandar/minilytics/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
-| [brexhq/CrabTrap](https://github.com/brexhq/CrabTrap) | 811 | [2](https://github.com/brexhq/CrabTrap/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
+| [brexhq/CrabTrap](https://github.com/brexhq/CrabTrap) | 812 | [2](https://github.com/brexhq/CrabTrap/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [0din-ai/ai-scanner](https://github.com/0din-ai/ai-scanner) | 691 | [1](https://github.com/0din-ai/ai-scanner/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [DjangoCRM/django-crm](https://github.com/DjangoCRM/django-crm) | 673 | [2](https://github.com/DjangoCRM/django-crm/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [blnkfinance/blnk](https://github.com/blnkfinance/blnk) | 638 | [1](https://github.com/blnkfinance/blnk/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
@@ -381,7 +382,6 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 | [autogluon/fev](https://github.com/autogluon/fev) | 203 | [1](https://github.com/autogluon/fev/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [OCA/commission](https://github.com/OCA/commission) | 174 | [1](https://github.com/OCA/commission/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [RouteWorks/RouterArena](https://github.com/RouteWorks/RouterArena) | 172 | [1](https://github.com/RouteWorks/RouterArena/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
-| [Kamra-PMS/kamra-pms](https://github.com/Kamra-PMS/kamra-pms) | 168 | [1](https://github.com/Kamra-PMS/kamra-pms/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [Panelica/pnlcs](https://github.com/Panelica/pnlcs) | 165 | [1](https://github.com/Panelica/pnlcs/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [pigontech/inkvoice](https://github.com/pigontech/inkvoice) | 164 | [1](https://github.com/pigontech/inkvoice/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [ServiceNow/EnterpriseOps-Gym](https://github.com/ServiceNow/EnterpriseOps-Gym) | 151 | [1](https://github.com/ServiceNow/EnterpriseOps-Gym/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
