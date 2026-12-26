@@ -3,7 +3,7 @@
   <img src="./assets/hero.svg" width="100%" alt="David M. Celekli. I build the systems underneath revenue. Open-source tools for revenue operations: 23 agent skills and an end-to-end audit, 354 wiki pages with 721 source notes, 147 questions in an open metrics benchmark, MIT licence and runs on your own exports.">
 </picture>
 
-<p align="center"><a href="https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-website-mobile.svg"><img src="./assets/box-website.svg" width="20%" alt="Website: davidcelekli.com"></picture></a><a href="https://www.linkedin.com/in/davidmcelekli"><picture><source media="(max-width: 600px)" srcset="./assets/box-linkedin-mobile.svg"><img src="./assets/box-linkedin.svg" width="20%" alt="LinkedIn"></picture></a><a href="https://davidcelekli.com/wiki/?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-wiki-mobile.svg"><img src="./assets/box-wiki.svg" width="20%" alt="Read the RevOps wiki"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-merged-mobile.svg?v=312"><img src="./assets/box-merged.svg?v=312" width="20%" alt="Pull requests merged into other people's projects"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-open-mobile.svg?v=263"><img src="./assets/box-open.svg?v=263" width="20%" alt="Pull requests open in other people's projects"></picture></a></p>
+<p align="center"><a href="https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-website-mobile.svg"><img src="./assets/box-website.svg" width="20%" alt="Website: davidcelekli.com"></picture></a><a href="https://www.linkedin.com/in/davidmcelekli"><picture><source media="(max-width: 600px)" srcset="./assets/box-linkedin-mobile.svg"><img src="./assets/box-linkedin.svg" width="20%" alt="LinkedIn"></picture></a><a href="https://davidcelekli.com/wiki/?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-wiki-mobile.svg"><img src="./assets/box-wiki.svg" width="20%" alt="Read the RevOps wiki"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-merged-mobile.svg?v=312"><img src="./assets/box-merged.svg?v=312" width="20%" alt="Pull requests merged into other people's projects"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-open-mobile.svg?v=267"><img src="./assets/box-open.svg?v=267" width="20%" alt="Pull requests open in other people's projects"></picture></a></p>
 
 I've spent 14+ years in revenue operations, building the systems underneath revenue: territory models, forecasting, pipeline, quote-to-cash, usage-based billing and GTM data. In the open I do three things. I publish the RevOps tools I'd want on day one of a new job. I fix the wrong numbers I find in other people's finance, CRM and analytics software. And I write about questions outside work, starting with "Zero." My career and results are on [davidcelekli.com](https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=intro). A deeper look at my upstream contributions, repos and eval work, and how each was built and tested, is on [davidcelekli.github.io](https://davidcelekli.github.io/?utm_source=github&utm_medium=profile-readme&utm_campaign=intro).
 
@@ -14,9 +14,9 @@ I've spent 14+ years in revenue operations, building the systems underneath reve
 |:--|--:|
 | Years in revenue operations | 14+ |
 | Merged pull requests | 312 across 82 projects |
-| Open pull requests | 263 across 177 projects |
-| Stars of projects I've merged into | 662,638 |
-| Stars of all projects I've contributed to | 1,993,018 across 209 projects |
+| Open pull requests | 267 across 180 projects |
+| Stars of projects I've merged into | 662,665 |
+| Stars of all projects I've contributed to | 1,993,090 across 209 projects |
 
 <sub>From GitHub's public API, updated daily, last on December 26, 2026. Stars show each project's reach, not personal credit; a project is counted once.</sub>
 <!-- glance:end -->
@@ -120,7 +120,7 @@ The skills and the wiki set the rules. Each skill tests rules a revenue number h
 One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this skill pack gave 16 false warnings, fixed in [SkillEvaluator #1158](https://github.com/NVIDIA/SkillEvaluator/pull/1158).
 
 <!-- contributions:start -->
-**312 pull requests merged across 82 projects, and 263 open across 177 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 26, 2026.</sub>
+**312 pull requests merged across 82 projects, and 267 open across 180 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 26, 2026.</sub>
 
 ### Merged, by project stars
 
@@ -180,7 +180,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 | **[haben](https://github.com/Speicherstadt/haben)** | 1.0k | The AI assistant can now answer customer questions from the customer report, such as how much revenue depends on the largest customer (60% of 100,000 €) or which customers have stopped buying, with a link to the same view. [#4086](https://github.com/Speicherstadt/haben/pull/4086)<br>A customer whose only invoice is dated later this year was listed as active, with no last invoice. The customer report now shows them as new, with that invoice's date. [#4070](https://github.com/Speicherstadt/haben/pull/4070)<br>A new customer report shows who has stopped buying. A customer billed in January, February and March 2026 is marked as lapsed from June 16. It also shows revenue against the previous year and exports to CSV. [#4025](https://github.com/Speicherstadt/haben/pull/4025) |
 | **[NVIDIA AutoFA](https://github.com/NVIDIA/AutoFA)** | 1.0k | Added tests that a fault report keeps model errors apart from grading errors, sends judge disagreements for review, and doesn't count a timed-out judge as a vote. [#73](https://github.com/NVIDIA/AutoFA/pull/73) |
 | **[pandas_market_calendars](https://github.com/rsheftel/pandas_market_calendars)** | 1.0k | India's two stock exchanges had no holidays for 2027, so a trading schedule showed normal hours on days like Republic Day. The ten weekday holidays both exchanges published are now closed: 251 trading days instead of 261. [#579](https://github.com/rsheftel/pandas_market_calendars/pull/579) |
-| **[elmo](https://github.com/elmohq/elmo)** | 957 | The analysis of what AI assistants search for cut accented words apart and dropped other scripts: German Selbstständige became selbstst and ndige, and most Russian words vanished. Words in those languages now stay whole. [#1425](https://github.com/elmohq/elmo/pull/1425) |
+| **[elmo](https://github.com/elmohq/elmo)** | 958 | The analysis of what AI assistants search for cut accented words apart and dropped other scripts: German Selbstständige became selbstst and ndige, and most Russian words vanished. Words in those languages now stay whole. [#1425](https://github.com/elmohq/elmo/pull/1425) |
 | **[WYGIWYH](https://github.com/eitchtee/WYGIWYH)** | 918 | The monthly and yearly insight pages counted accounts the user had chosen not to track: with 100 spent in a tracked account and 900 in an untracked one, they showed 1,000. They now show 100, like the overview. [#724](https://github.com/eitchtee/WYGIWYH/pull/724)<br>Grouped by tags, the total counted a transaction once for each of its tags: a 300 expense with two tags and a 50 expense came to 650. The total is now 350, the same as when grouped by category. [#721](https://github.com/eitchtee/WYGIWYH/pull/721)<br>Spending without a category was left out of the emergency fund: with 1,500 a month spent, 500 of it uncategorized, the page said the savings last 18 months. It now says 12, and an archived account no longer breaks the page. [#720](https://github.com/eitchtee/WYGIWYH/pull/720) |
 | **[Repo2RLEnv (Hugging Face)](https://github.com/huggingface/Repo2RLEnv)** | 912 | A grader for AI coding tasks gave a correct fix 0 for its location when the reference patch also added 100 lines higher up, while an edit 100 lines away got 0.5. It now compares line numbers in the original file, so the correct fix gets 0.5 and the other 0. [#379](https://github.com/huggingface/Repo2RLEnv/pull/379) |
 | **[scikit-uplift](https://github.com/maks-sh/scikit-uplift)** | 823 | Teams can compare a new rule for choosing which customers to target with the rule they already use, on the same randomized test group. The result shows the gain and how many customers the two rules treat differently. [#313](https://github.com/maks-sh/scikit-uplift/pull/313)<br>The total row's standard error was the sum of the bands' errors, so it grew with the number of bands and could make a real effect look like noise. It's now computed for the whole sample. [#303](https://github.com/maks-sh/scikit-uplift/pull/303) |
@@ -214,7 +214,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 | Project | Stars | Open |
 |:--|--:|--:|
 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 87.7k | [1](https://github.com/mvanhorn/last30days-skill/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
-| [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | 85.3k | [1](https://github.com/ruvnet/ruflo/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
+| [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | 85.3k | [2](https://github.com/ruvnet/ruflo/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [microsoft/ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) | 84.1k | [1](https://github.com/microsoft/ai-agents-for-beginners/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [openbq-org/OpenBB](https://github.com/openbq-org/OpenBB) | 77.0k | [1](https://github.com/openbq-org/OpenBB/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm) | 69.6k | [2](https://github.com/Mintplex-Labs/anything-llm/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
@@ -225,7 +225,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 | [wshobson/agents](https://github.com/wshobson/agents) | 44.1k | [1](https://github.com/wshobson/agents/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 
 <details>
-<summary><strong>The other 167 projects</strong></summary>
+<summary><strong>The other 170 projects</strong></summary>
 
 | Project | Stars | Open |
 |:--|--:|--:|
@@ -255,8 +255,9 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 | [Canner/WrenAI](https://github.com/Canner/WrenAI) | 18.6k | [1](https://github.com/Canner/WrenAI/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [google-gemini/cookbook](https://github.com/google-gemini/cookbook) | 18.3k | [1](https://github.com/google-gemini/cookbook/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [pipecat-ai/pipecat](https://github.com/pipecat-ai/pipecat) | 18.2k | [2](https://github.com/pipecat-ai/pipecat/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
-| [microsoft/data-formulator](https://github.com/microsoft/data-formulator) | 17.8k | [1](https://github.com/microsoft/data-formulator/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
+| [microsoft/data-formulator](https://github.com/microsoft/data-formulator) | 17.9k | [1](https://github.com/microsoft/data-formulator/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [vibrantlabsai/ragas](https://github.com/vibrantlabsai/ragas) | 16.7k | [1](https://github.com/vibrantlabsai/ragas/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
+| [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice) | 15.9k | [1](https://github.com/genspark-ai/genoffice/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [rybbit-io/rybbit](https://github.com/rybbit-io/rybbit) | 13.5k | [4](https://github.com/rybbit-io/rybbit/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [openreplay/openreplay](https://github.com/openreplay/openreplay) | 13.3k | [2](https://github.com/openreplay/openreplay/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [NVIDIA/personaplex](https://github.com/NVIDIA/personaplex) | 12.7k | [1](https://github.com/NVIDIA/personaplex/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
@@ -349,22 +350,24 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 | [frappe/insights](https://github.com/frappe/insights) | 1.1k | [3](https://github.com/frappe/insights/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [bird-bench/BIRD-Interact](https://github.com/bird-bench/BIRD-Interact) | 1.0k | [1](https://github.com/bird-bench/BIRD-Interact/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [NVIDIA/AutoFA](https://github.com/NVIDIA/AutoFA) | 1.0k | [1](https://github.com/NVIDIA/AutoFA/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
-| [elmohq/elmo](https://github.com/elmohq/elmo) | 957 | [1](https://github.com/elmohq/elmo/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
+| [elmohq/elmo](https://github.com/elmohq/elmo) | 958 | [1](https://github.com/elmohq/elmo/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [eitchtee/WYGIWYH](https://github.com/eitchtee/WYGIWYH) | 918 | [1](https://github.com/eitchtee/WYGIWYH/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [huggingface/Repo2RLEnv](https://github.com/huggingface/Repo2RLEnv) | 912 | [1](https://github.com/huggingface/Repo2RLEnv/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [surendrapandar/minilytics](https://github.com/surendrapandar/minilytics) | 852 | [1](https://github.com/surendrapandar/minilytics/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [brexhq/CrabTrap](https://github.com/brexhq/CrabTrap) | 811 | [2](https://github.com/brexhq/CrabTrap/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
+| [MigoXLab/dingo](https://github.com/MigoXLab/dingo) | 773 | [1](https://github.com/MigoXLab/dingo/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [0din-ai/ai-scanner](https://github.com/0din-ai/ai-scanner) | 691 | [1](https://github.com/0din-ai/ai-scanner/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [DjangoCRM/django-crm](https://github.com/DjangoCRM/django-crm) | 673 | [2](https://github.com/DjangoCRM/django-crm/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [blnkfinance/blnk](https://github.com/blnkfinance/blnk) | 638 | [1](https://github.com/blnkfinance/blnk/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [gouline/dbt-metabase](https://github.com/gouline/dbt-metabase) | 627 | [1](https://github.com/gouline/dbt-metabase/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [moov-io/ach](https://github.com/moov-io/ach) | 578 | [2](https://github.com/moov-io/ach/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
-| [kevinrivm/vocero-crm](https://github.com/kevinrivm/vocero-crm) | 543 | [1](https://github.com/kevinrivm/vocero-crm/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
+| [kevinrivm/vocero-crm](https://github.com/kevinrivm/vocero-crm) | 544 | [1](https://github.com/kevinrivm/vocero-crm/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [elementary-data/dbt-data-reliability](https://github.com/elementary-data/dbt-data-reliability) | 530 | [2](https://github.com/elementary-data/dbt-data-reliability/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
-| [NeoRazorX/facturascripts](https://github.com/NeoRazorX/facturascripts) | 516 | [1](https://github.com/NeoRazorX/facturascripts/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
+| [NeoRazorX/facturascripts](https://github.com/NeoRazorX/facturascripts) | 517 | [1](https://github.com/NeoRazorX/facturascripts/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [boringdata/boring-semantic-layer](https://github.com/boringdata/boring-semantic-layer) | 499 | [1](https://github.com/boringdata/boring-semantic-layer/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [eval-sys/mcpmark](https://github.com/eval-sys/mcpmark) | 480 | [1](https://github.com/eval-sys/mcpmark/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [venturedrake/laravel-crm](https://github.com/venturedrake/laravel-crm) | 480 | [1](https://github.com/venturedrake/laravel-crm/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
+| [SeraphimSerapis/tool-eval-bench](https://github.com/SeraphimSerapis/tool-eval-bench) | 458 | [1](https://github.com/SeraphimSerapis/tool-eval-bench/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [getlago/lago-api](https://github.com/getlago/lago-api) | 447 | [2](https://github.com/getlago/lago-api/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [zencart/zencart](https://github.com/zencart/zencart) | 431 | [1](https://github.com/zencart/zencart/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [google-deepmind/physics-IQ-benchmark](https://github.com/google-deepmind/physics-IQ-benchmark) | 404 | [1](https://github.com/google-deepmind/physics-IQ-benchmark/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
@@ -377,7 +380,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 | [OCA/commission](https://github.com/OCA/commission) | 174 | [1](https://github.com/OCA/commission/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [RouteWorks/RouterArena](https://github.com/RouteWorks/RouterArena) | 172 | [1](https://github.com/RouteWorks/RouterArena/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [Panelica/pnlcs](https://github.com/Panelica/pnlcs) | 165 | [1](https://github.com/Panelica/pnlcs/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
-| [Kamra-PMS/kamra-pms](https://github.com/Kamra-PMS/kamra-pms) | 159 | [1](https://github.com/Kamra-PMS/kamra-pms/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
+| [Kamra-PMS/kamra-pms](https://github.com/Kamra-PMS/kamra-pms) | 163 | [1](https://github.com/Kamra-PMS/kamra-pms/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [ServiceNow/EnterpriseOps-Gym](https://github.com/ServiceNow/EnterpriseOps-Gym) | 151 | [1](https://github.com/ServiceNow/EnterpriseOps-Gym/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [hidai25/eval-view](https://github.com/hidai25/eval-view) | 146 | [1](https://github.com/hidai25/eval-view/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [godatadriven/dbt-bouncer](https://github.com/godatadriven/dbt-bouncer) | 142 | [1](https://github.com/godatadriven/dbt-bouncer/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
