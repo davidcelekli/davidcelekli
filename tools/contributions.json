@@ -381,6 +381,7 @@
     "farisbasha/pacegate#35": "Added the email column to the daily cost export, as the per-request export already had. Two developers with the same name on the same team got a row each, but nobody could tell which row was whose.",
     "farisbasha/pacegate#36": "The usage-over-time data per developer added people with the same name together: $9 and $5 showed as one $14. Each developer now has their own points, marked with their ID.",
     "OfinTech/ofinTech-Desk#206": "New monthly review that says how long the cash lasts at the three-month average and at last month's rate, and why the two differ: in the sample books, 6.6 months against 2.3, because one good month hides the faster burn.",
-    "DRYTRIX/TimeTracker#1136": "Bank matching offered 500 euros paid out for rent as the payment of a customer's open 500 euro invoice, and one click marked it paid. Now only money received, in the invoice's currency, can settle an invoice."
+    "DRYTRIX/TimeTracker#1136": "Bank matching offered 500 euros paid out for rent as the payment of a customer's open 500 euro invoice, and one click marked it paid. Now only money received, in the invoice's currency, can settle an invoice.",
+    "MigoXLab/dingo#578": "When four of ten test searches failed, the report still showed zero errors and scored each failed search 0. Failed searches are now counted and listed with their reason, and the report says how many of the ten were graded."
   }
 }
