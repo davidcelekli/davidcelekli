@@ -1,6 +1,7 @@
 {
   "years": "14+ years",
   "names": {
+    "zzet/gortex": "Gortex",
     "gouline/dbt-metabase": "dbt-metabase",
     "sendbird/cc-plugin-codex": "Sendbird cc-plugin-codex",
     "GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK": "BigQuery Agent Analytics SDK",
@@ -358,6 +359,7 @@
     "GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK#1056": "Skill evolution runs kept no record of failures a skill edit can't fix. In a report with 10 failures, the 2 tool and 1 architecture failures are now saved to a file with each session, type and evidence, so they can be repaired another way.",
     "sendbird/cc-plugin-codex#166": "When Claude ended a code review without an answer, the plugin reported it as completed with a blank page. The review now fails and its first line says why.",
     "genspark-ai/genoffice#3369": "YEARFRAC with actual/actual days gave 0.9986 for the year from January 1, 2023 to January 1, 2024, so 12,000 a year came to 11,983.58. A whole year now counts as 1.",
-    "gouline/dbt-metabase#415": "A SQL question in Metabase built on another question or model lost its link to the dbt models behind it, without a warning. The export now follows those references."
+    "gouline/dbt-metabase#415": "A SQL question in Metabase built on another question or model lost its link to the dbt models behind it, without a warning. The export now follows those references.",
+    "zzet/gortex#3003": "The maintainers can now test whether Claude picks the plugin's skills when it should, and compare answers with and without the plugin. The first full run found one skill that was never called in three tries."
   }
 }
