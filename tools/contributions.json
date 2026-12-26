@@ -1,6 +1,7 @@
 {
   "years": "14+ years",
   "names": {
+    "FreeOpenSourcePOS/FloCafe": "FloCafe",
     "sneg55/warpdrive": "Warpdrive",
     "junhoyeo/tokscale": "tokscale",
     "schmitech/orbit": "ORBIT",
@@ -401,6 +402,8 @@
     "FinancePy-Org/FinancePy#640": "The Black-Derman-Toy interest-rate model could not be fitted to swaption prices. It now can: on a 1,000,000 example with a market price of 2,252.50, the fitted model gives the same price back, and the remaining error is reported when no exact fit exists.",
     "sneg55/warpdrive#115": "A new workspace's first admin had no guided start. They now land on a setup page that checks the currency, pipeline stages, team invites and data import, with a sidebar count until it's done.",
     "pigontech/inkvoice#107": "The reports showed what was still unpaid but not which customers pay late once they do. A new Payment times report lists each customer's average days to pay and days late, counted by last payment, with a CSV.",
-    "schmitech/orbit#512": "With MongoDB, the costs page always said that no request lacked a price, so a total that left requests out looked complete. In the example, $3.00 from four requests now comes with one request without a price and one with no usage reported."
+    "schmitech/orbit#512": "With MongoDB, the costs page always said that no request lacked a price, so a total that left requests out looked complete. In the example, $3.00 from four requests now comes with one request without a price and one with no usage reported.",
+    "FreeOpenSourcePOS/FloCafe#1879": "The café till's assistant compared halves of a month with unequal numbers of days, so steady sales of 1,000 a day showed a 30% rise. Both halves now have the same number of days, and even sales show 0%.",
+    "akshaysharma1088/dataranger#304": "When one day's refunds arrived without their minus sign, the data check could \"fix\" them by dividing by 100. It now names the refunds and turns the sign back, but only if every published total then matches to the cent; otherwise a person decides."
   }
 }
