@@ -390,6 +390,9 @@
     "schmitech/orbit#509": "The cost page listed what each user spent but could not say on what. Click a user and see their models, days and totals: alice's $40 of $100 is $30 on one model and $10 on another. Clicking a bar could also open the wrong row; that is fixed.",
     "FinancePy-Org/FinancePy#638": "Puts a price on the risk that the other side of an interest rate swap defaults. For a three-year swap on 1,000,000 with a 2% yearly default risk and 40% recovered, that risk costs 88.70. Checked against a simulation of 2,000,000 paths.",
     "srpadmanabhuni/agentest#1439": "Checks that an AI agent with a standing order to pay stays within the total budget. Four payments of $300 each look fine one by one, but together they pass a $1,000 limit; the check now fails and names the payment that went over.",
-    "schmitech/orbit#511": "With Elasticsearch as the database, the AI cost page showed $0 whatever was spent. It now saves tokens and costs there too: in the example $100 in all and $40 for one user, the same as with the other databases."
+    "schmitech/orbit#511": "With Elasticsearch as the database, the AI cost page showed $0 whatever was spent. It now saves tokens and costs there too: in the example $100 in all and $40 for one user, the same as with the other databases.",
+    "tradermonty/claude-trading-skills#1322": "A bet on a falling price that came good was shown as a loss: ten correct ones, each with the price down 5%, averaged -5%. The report now also gives the average return in the direction of the signal, here +5%.",
+    "akshaysharma1088/dataranger#302": "When the newest day of payments never loaded, the daily check reported 0 incidents and nothing to do. In the example 500 payments worth 12,000 were missing. It now reports that day and asks a person to look.",
+    "OfinTech/ofinTech-Desk#275": "The 13-week cash forecast left out pay made every one or two weeks. With 50,000 in wages every second Friday it showed 260,000 left at the end; it now shows 40,000 short and names week 12 as the first below zero."
   }
 }
