@@ -364,6 +364,7 @@
     "zzet/gortex#3003": "The maintainers can now test whether Claude picks the plugin's skills when it should, and compare answers with and without the plugin. The first full run found one skill that was never called in three tries.",
     "DRYTRIX/TimeTracker#1131": "Lost deals were grouped by reason, but no screen asked for one, so a new loss counted as \"No reason given\". The deal form now has an optional Loss Reason field that suggests reasons already used. In the example, Price goes from 2 lost deals to 3.",
     "brekkylab/backlot#2118": "A new example scores a document search on seven invented sales questions, with the same numbers on every run and no AI judge. It fails a search that returns a document its caller may not read, such as the salary bands.",
-    "MigoXLab/dingo#574": "Nine tool calls of 1 second and one of 600 got \"no outliers\", because with ten steps or fewer the check could never flag any. Such short runs now say there are too few steps to judge, instead of counting as good."
+    "MigoXLab/dingo#574": "Nine tool calls of 1 second and one of 600 got \"no outliers\", because with ten steps or fewer the check could never flag any. Such short runs now say there are too few steps to judge, instead of counting as good.",
+    "JerBouma/FinanceToolkit#1079": "A forecast check reported an average error of 4.5 with nothing to compare it to. It now also shows the error of assuming the last price simply holds. In that example it was 1.0, so the model was 4.5 times worse than no model."
   }
 }
