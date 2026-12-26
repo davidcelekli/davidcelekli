@@ -400,6 +400,7 @@
     "junhoyeo/tokscale#1863": "Above 272,000 input tokens OpenAI charges a higher rate for the whole request, but two newer models stayed at the short rate. A request with 300,000 input tokens showed $0.35 instead of $0.66. Both models are now priced at the long rate.",
     "FinancePy-Org/FinancePy#640": "The Black-Derman-Toy interest-rate model could not be fitted to swaption prices. It now can: on a 1,000,000 example with a market price of 2,252.50, the fitted model gives the same price back, and the remaining error is reported when no exact fit exists.",
     "sneg55/warpdrive#115": "A new workspace's first admin had no guided start. They now land on a setup page that checks the currency, pipeline stages, team invites and data import, with a sidebar count until it's done.",
-    "pigontech/inkvoice#107": "The reports showed what was still unpaid but not which customers pay late once they do. A new Payment times report lists each customer's average days to pay and days late, counted by last payment, with a CSV."
+    "pigontech/inkvoice#107": "The reports showed what was still unpaid but not which customers pay late once they do. A new Payment times report lists each customer's average days to pay and days late, counted by last payment, with a CSV.",
+    "schmitech/orbit#512": "With MongoDB, the costs page always said that no request lacked a price, so a total that left requests out looked complete. In the example, $3.00 from four requests now comes with one request without a price and one with no usage reported."
   }
 }
