@@ -360,6 +360,7 @@
     "sendbird/cc-plugin-codex#166": "When Claude ended a code review without an answer, the plugin reported it as completed with a blank page. The review now fails and its first line says why.",
     "genspark-ai/genoffice#3369": "YEARFRAC with actual/actual days gave 0.9986 for the year from January 1, 2023 to January 1, 2024, so 12,000 a year came to 11,983.58. A whole year now counts as 1.",
     "gouline/dbt-metabase#415": "A SQL question in Metabase built on another question or model lost its link to the dbt models behind it, without a warning. The export now follows those references.",
-    "zzet/gortex#3003": "The maintainers can now test whether Claude picks the plugin's skills when it should, and compare answers with and without the plugin. The first full run found one skill that was never called in three tries."
+    "zzet/gortex#3003": "The maintainers can now test whether Claude picks the plugin's skills when it should, and compare answers with and without the plugin. The first full run found one skill that was never called in three tries.",
+    "DRYTRIX/TimeTracker#1131": "Lost deals were grouped by reason, but no screen asked for one, so a new loss counted as \"No reason given\". The deal form now has an optional Loss Reason field that suggests reasons already used. In the example, Price goes from 2 lost deals to 3."
   }
 }
