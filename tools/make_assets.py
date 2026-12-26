@@ -208,6 +208,45 @@ def map_small(theme, c):
     svg(f"system-{theme}-mobile.svg", w, y + 20, MAP, [f'<rect width="{w}" height="{y + 20}" fill="{c["bg"]}"/>'] + p)
 
 
+# The four project cards, in light and dark, wide and narrow. One accent rule draws in once when the image loads;
+# with reduced motion it is simply there. Text is outlines, so the alt text carries the words for screen readers and crawlers.
+CARDS = [("skills", "Agent skills", ["23 agent skills and a complete audit", "Read your exports, show the evidence"], "MIT", "#b5542f"),
+         ("wiki", "RevOps wiki", ["354 wiki pages, 721 source notes", "Definitions an agent can be held to"], "Sourced", "#1f5a3a"),
+         ("tools", "Live tools", ["3 MCP servers with 42 read-only tools", "Calculators, demos, an Ask box"], "Live", "#2f6f9f"),
+         ("evals", "Evals", ["147 questions in a metrics benchmark", "Plans committed before any result"], "Open", "#8a6d1f")]
+CARD_THEMES = {"light": dict(bg="#fbfaf7", ink="#1d2321", soft="#4d5250", rule="#dcd8ce"),
+               "dark": dict(bg="#151b19", ink="#eceae3", soft="#b3b8b1", rule="#2e3935")}
+CARD_STYLE = ("<style>.draw{transform-box:fill-box;transform-origin:left;animation:draw .9s cubic-bezier(.23,1,.32,1) .15s both}"
+              "@keyframes draw{from{transform:scaleX(0)}}"
+              "@media (prefers-reduced-motion:reduce){.draw{animation:none}}</style>")
+
+
+def card(key, title, lines, tag, accent, theme, c, small):
+    w, h = (600, 300)
+    p = [CARD_STYLE, f'<rect x="1" y="1" width="{w - 2}" height="{h - 2}" rx="6" fill="{c["bg"]}" stroke="{c["rule"]}" stroke-width="2"/>']
+    p.append(f'<rect class="draw" x="36" y="40" width="{w - 72}" height="5" fill="{accent}"/>')
+    if small:
+        p.append(text(36, 150, title, 66, c["ink"], "display", 600, track=-0.02)[0])
+        p.append(text(36, 230, lines[0].split(",")[0].split(" and ")[0].split(" with ")[0], 36, c["soft"])[0])
+    else:
+        p.append(text(36, 120, title, 46, c["ink"], "display", 600, track=-0.015)[0])
+        t, tw = text(w - 36, 118, tag, 20, accent if theme == "light" else c["ink"], weight=600, anchor="end")
+        p.append(t)
+        for i, line in enumerate(lines):
+            t, lw = text(36, 196 + i * 44, line, 25, c["ink"] if i == 0 else c["soft"])
+            assert lw < w - 72, (line, lw)
+            p.append(t)
+    label = f"{title}: {lines[0]}. {lines[1]}."
+    svg(f"card-{key}-{theme}{'-mobile' if small else ''}.svg", w, h, label, p)
+
+
+def cards():
+    for key, title, lines, tag, accent in CARDS:
+        for theme, c in CARD_THEMES.items():
+            for small in (False, True):
+                card(key, title, lines, tag, accent, theme, c, small)
+
+
 OUT.mkdir(exist_ok=True)
 hero_wide()
 hero_small()
@@ -215,3 +254,4 @@ boxes()
 for name, colours in THEMES.items():
     map_wide(name, colours)
     map_small(name, colours)
+cards()

@@ -1,4 +1,4 @@
-"""Rewrite the contributions section and the numbers table of README.md, and the two count boxes under the hero, from GitHub's own data.
+"""Rewrite the contributions section and the numbers table of README.md, the full list in CONTRIBUTIONS.md, and the two count boxes under the hero, from GitHub's own data.
 
 GITHUB_TOKEN=... python3 tools/update_contributions.py [--issue-body FILE]
 
@@ -24,8 +24,11 @@ AUTHOR = "davidcelekli"
 OWN = {"davidcelekli", "rudycelekli"}  # not upstream work
 PAPERWORK = {"espocrm/cla"}  # a licence sign-up
 TOP_OPEN = 10
+TOP = 10  # merged projects shown on the README; the rest are in CONTRIBUTIONS.md
 ROOT = Path(__file__).resolve().parent.parent
 README = ROOT / "README.md"
+CONTRIBUTIONS = ROOT / "CONTRIBUTIONS.md"
+THEMES_URL = "https://davidcelekli.github.io/#upstream"
 START, END = "<!-- contributions:start -->", "<!-- contributions:end -->"
 GLANCE = ("<!-- glance:start -->", "<!-- glance:end -->")
 API = "https://api.github.com"
@@ -140,24 +143,49 @@ def open_rows(rows):
     return out
 
 
-def section(merged, opened, notes, today):
-    m, o = by_project(merged), by_project(opened)
-    out = [f"**{count(len(merged), 'pull request')} merged across {count(len(m), 'project')}, and {len(opened)} open across "
-           f"{count(len(o), 'project')}.** Most fix a wrong result at its cause; the rest add tests, features or reference "
-           f"material a project was missing. <sub>Counts and stars update daily from GitHub, last on {today:%B} {today.day}, {today.year}.</sub>",
-           "", "### Merged, by project stars", "", "| Project | Stars | What was wrong, or missing |", "|:--|--:|:--|"]
+def merged_rows(m, notes):
+    out = ["| Project | Stars | What was wrong, or missing |", "|:--|--:|:--|"]
     for repo, prs in m:
         name = repo["nameWithOwner"]
-        lines = []
-        for p in prs:
-            number = p["number"]
-            what = notes["merged"].get(f"{name}#{number}") or plain(p["title"])
-            lines.append(f"{what} [#{number}]({p['url']})")
+        lines = [f"{describe(p, notes)} [#{p['number']}]({p['url']})" for p in prs]
         out.append(f"| **[{notes['names'].get(name, name)}](https://github.com/{name})** | {stars(repo['stargazerCount'])} | {'<br>'.join(lines)} |")
-    out += ["", "### Open for review, by project stars", "", *open_rows(o[:TOP_OPEN])]
-    if len(o) > TOP_OPEN:
-        out += ["", "<details>", f"<summary><strong>The other {count(len(o) - TOP_OPEN, 'project')}</strong></summary>", "", *open_rows(o[TOP_OPEN:]), "", "</details>"]
+    return out
+
+
+def describe(pr, notes):
+    return notes["merged"].get(f"{pr['repository']['nameWithOwner']}#{pr['number']}") or plain(pr["title"])
+
+
+def totals(merged, opened, m, o, today):
+    return (f"**{count(len(merged), 'pull request')} merged across {count(len(m), 'project')}, and {len(opened)} open across "
+            f"{count(len(o), 'project')}.** Most fix a wrong result at its cause; the rest add tests, features or reference "
+            f"material a project was missing. <sub>Counts and stars update daily from GitHub, last on {today:%B} {today.day}, {today.year}.</sub>")
+
+
+def section(merged, opened, notes, today):
+    """The README block: totals, the ten most-starred projects with a merge, and links to the full list."""
+    m, o = by_project(merged), by_project(opened)
+    out = [totals(merged, opened, m, o, today), "", f"### The {min(TOP, len(m))} most-starred projects with a merged fix", "",
+           "| Project | The newest fix |", "|:--|:--|"]
+    for repo, prs in m[:TOP]:
+        name = repo["nameWithOwner"]
+        out.append(f"| **[{notes['names'].get(name, name)}](https://github.com/{name})**<br><sub>{stars(repo['stargazerCount'])} stars · "
+                   f"{len(prs)} merged</sub> | {describe(prs[0], notes)} [#{prs[0]['number']}]({prs[0]['url']}) |")
+    out += ["", f"**[Every merged fix, one line each]({CONTRIBUTIONS.name})** ({count(len(m), 'project')}, by stars) · "
+            f"[The same fixes by theme]({THEMES_URL}) · [The six rules they apply](#where-the-fixes-come-from)",
+            "", "<details>", f"<summary><strong>Open for review: the {min(TOP_OPEN, len(o))} most-starred of {count(len(o), 'project')}</strong></summary>",
+            "", *open_rows(o[:TOP_OPEN]), "", f"The rest are in [{CONTRIBUTIONS.name}]({CONTRIBUTIONS.name}#open-for-review).", "", "</details>"]
     return "\n".join(out)
+
+
+def contributions_page(merged, opened, notes, today):
+    """CONTRIBUTIONS.md: every merged pull request with its description, and every project with one open."""
+    m, o = by_project(merged), by_project(opened)
+    return "\n".join(["# Upstream contributions", "", "<!-- Written by tools/update_contributions.py every day. Edit tools/contributions.json instead. -->", "",
+                      totals(merged, opened, m, o, today), "",
+                      f"Back to [the profile](README.md) · [The same fixes grouped by theme]({THEMES_URL})", "",
+                      "## Merged, by project stars", "", *merged_rows(m, notes), "",
+                      "## Open for review", "", *open_rows(o), ""])
 
 
 def glance(merged, opened, notes, today):
@@ -235,6 +263,7 @@ def main(argv=None, today=None):
     text = replace(README.read_text(), (START, END), section(merged, opened, notes, today))
     text = replace(text, GLANCE, glance(merged, opened, notes, today))
     README.write_text(stamp_boxes(text, {"merged": len(merged), "open": len(opened)}))
+    CONTRIBUTIONS.write_text(contributions_page(merged, opened, notes, today))
     draw_counts({"merged": len(merged), "open": len(opened)})
     for pr in missing:
         print(f"no description yet for {key(pr)}: {pr['title']}")

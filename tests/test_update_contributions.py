@@ -45,8 +45,8 @@ class Profile(unittest.TestCase):
         shutil.copytree(FIXTURES / "tools", self.dir / "tools")
         (self.dir / "assets").mkdir()
         shutil.copy(FIXTURES / "README-before.md", self.dir / "README.md")
-        self.saved = {k: getattr(u, k) for k in ("ROOT", "README", "rest", "graphql")}
-        u.ROOT, u.README = self.dir, self.dir / "README.md"
+        self.saved = {k: getattr(u, k) for k in ("ROOT", "README", "CONTRIBUTIONS", "rest", "graphql")}
+        u.ROOT, u.README, u.CONTRIBUTIONS = self.dir, self.dir / "README.md", self.dir / "CONTRIBUTIONS.md"
         self.found = json.loads((FIXTURES / "search-2026-12-22.json").read_text())
         u.rest, u.graphql = search_from(self.found)
         u._repos.clear()
@@ -59,9 +59,13 @@ class Profile(unittest.TestCase):
     def readme(self):
         return u.README.read_text()
 
+    def full_list(self):
+        return u.CONTRIBUTIONS.read_text()
+
     def test_the_fixture_gives_the_expected_readme_and_boxes(self):
         u.main([], today=DAY)
         self.assertEqual(self.readme(), (FIXTURES / "README-after.md").read_text())
+        self.assertEqual(self.full_list(), (FIXTURES / "CONTRIBUTIONS-after.md").read_text())
         for box in ("box-merged.svg", "box-merged-mobile.svg", "box-open.svg", "box-open-mobile.svg"):
             self.assertEqual((self.dir / "assets" / box).read_text(), (FIXTURES / "boxes" / box).read_text(), box)
 
@@ -81,8 +85,19 @@ class Profile(unittest.TestCase):
         u.main(["--issue-body", str(body)], today=DAY)
         name = new["repository"]["nameWithOwner"]
         self.assertIn(f"[{name}#{new['number']}]({new['url']}) {new['title']}", body.read_text())
-        self.assertIn(f"{u.plain(new['title'])} [#{new['number']}]({new['url']})", self.readme())
+        self.assertIn(f"{u.plain(new['title'])} [#{new['number']}]({new['url']})", self.full_list())
         self.assertIn("124 pull requests merged", self.readme())
+        self.assertIn("124 pull requests merged", self.full_list())
+
+    def test_the_readme_shows_ten_merged_projects_and_links_the_rest(self):
+        u.main([], today=DAY)
+        block = self.readme().split(u.START)[1].split(u.END)[0]
+        merged_table = block.split("most-starred projects with a merged fix")[1].split("\n\n")[1]
+        self.assertEqual(len(merged_table.splitlines()), 2 + u.TOP)
+        self.assertIn("](CONTRIBUTIONS.md)", block)
+        projects = {r["repository"]["nameWithOwner"] for r in self.found["merged"]}
+        for name in projects:
+            self.assertIn(f"(https://github.com/{name})", self.full_list())
 
     def test_no_issue_when_every_merge_is_described(self):
         body = self.dir / "issue.md"
@@ -94,6 +109,7 @@ class Profile(unittest.TestCase):
         with self.assertRaises(SystemExit):
             u.main([], today=DAY)
         self.assertEqual(self.readme(), (FIXTURES / "README-before.md").read_text())
+        self.assertFalse(u.CONTRIBUTIONS.exists())
 
 if __name__ == "__main__":
     unittest.main()
