@@ -15,8 +15,8 @@ I've spent 14+ years in revenue operations, building the systems underneath reve
 | Years in revenue operations | 14+ |
 | Merged pull requests | 308 across 81 projects |
 | Open pull requests | 257 across 171 projects |
-| Stars of projects I've merged into | 662,277 |
-| Stars of all projects I've contributed to | 1,936,461 across 203 projects |
+| Stars of projects I've merged into | 662,288 |
+| Stars of all projects I've contributed to | 1,936,500 across 203 projects |
 
 <sub>From GitHub's public API, updated daily, last on December 25, 2026. Stars show each project's reach, not personal credit; a project is counted once.</sub>
 <!-- glance:end -->
@@ -371,7 +371,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 | [OCA/commission](https://github.com/OCA/commission) | 174 | [1](https://github.com/OCA/commission/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [Panelica/pnlcs](https://github.com/Panelica/pnlcs) | 165 | [1](https://github.com/Panelica/pnlcs/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [ServiceNow/EnterpriseOps-Gym](https://github.com/ServiceNow/EnterpriseOps-Gym) | 151 | [1](https://github.com/ServiceNow/EnterpriseOps-Gym/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
-| [Kamra-PMS/kamra-pms](https://github.com/Kamra-PMS/kamra-pms) | 147 | [1](https://github.com/Kamra-PMS/kamra-pms/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
+| [Kamra-PMS/kamra-pms](https://github.com/Kamra-PMS/kamra-pms) | 148 | [1](https://github.com/Kamra-PMS/kamra-pms/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [hidai25/eval-view](https://github.com/hidai25/eval-view) | 146 | [1](https://github.com/hidai25/eval-view/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [godatadriven/dbt-bouncer](https://github.com/godatadriven/dbt-bouncer) | 142 | [1](https://github.com/godatadriven/dbt-bouncer/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [microsoft/cat-agent-skills](https://github.com/microsoft/cat-agent-skills) | 135 | [1](https://github.com/microsoft/cat-agent-skills/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
