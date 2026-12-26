@@ -3,7 +3,7 @@
   <img src="./assets/hero.svg" width="100%" alt="David M. Celekli. I build the systems underneath revenue. Open-source tools for revenue operations: 23 agent skills and an end-to-end audit, 354 wiki pages with 721 source notes, 147 questions in an open metrics benchmark, MIT licence and runs on your own exports.">
 </picture>
 
-<p align="center"><a href="https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-website-mobile.svg"><img src="./assets/box-website.svg" width="20%" alt="Website: davidcelekli.com"></picture></a><a href="https://www.linkedin.com/in/davidmcelekli"><picture><source media="(max-width: 600px)" srcset="./assets/box-linkedin-mobile.svg"><img src="./assets/box-linkedin.svg" width="20%" alt="LinkedIn"></picture></a><a href="https://davidcelekli.com/wiki/?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-wiki-mobile.svg"><img src="./assets/box-wiki.svg" width="20%" alt="Read the RevOps wiki"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-merged-mobile.svg?v=312"><img src="./assets/box-merged.svg?v=312" width="20%" alt="Pull requests merged into other people's projects"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-open-mobile.svg?v=268"><img src="./assets/box-open.svg?v=268" width="20%" alt="Pull requests open in other people's projects"></picture></a></p>
+<p align="center"><a href="https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-website-mobile.svg"><img src="./assets/box-website.svg" width="20%" alt="Website: davidcelekli.com"></picture></a><a href="https://www.linkedin.com/in/davidmcelekli"><picture><source media="(max-width: 600px)" srcset="./assets/box-linkedin-mobile.svg"><img src="./assets/box-linkedin.svg" width="20%" alt="LinkedIn"></picture></a><a href="https://davidcelekli.com/wiki/?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-wiki-mobile.svg"><img src="./assets/box-wiki.svg" width="20%" alt="Read the RevOps wiki"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-merged-mobile.svg?v=312"><img src="./assets/box-merged.svg?v=312" width="20%" alt="Pull requests merged into other people's projects"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-open-mobile.svg?v=270"><img src="./assets/box-open.svg?v=270" width="20%" alt="Pull requests open in other people's projects"></picture></a></p>
 
 I've spent 14+ years in revenue operations, building the systems underneath revenue: territory models, forecasting, pipeline, quote-to-cash, usage-based billing and GTM data. In the open I do three things. I publish the RevOps tools I'd want on day one of a new job. I fix the wrong numbers I find in other people's finance, CRM and analytics software. And I write about questions outside work, starting with "Zero." My career and results are on [davidcelekli.com](https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=intro). A deeper look at my upstream contributions, repos and eval work, and how each was built and tested, is on [davidcelekli.github.io](https://davidcelekli.github.io/?utm_source=github&utm_medium=profile-readme&utm_campaign=intro).
 
@@ -14,9 +14,9 @@ I've spent 14+ years in revenue operations, building the systems underneath reve
 |:--|--:|
 | Years in revenue operations | 14+ |
 | Merged pull requests | 312 across 82 projects |
-| Open pull requests | 268 across 181 projects |
-| Stars of projects I've merged into | 662,678 |
-| Stars of all projects I've contributed to | 1,993,320 across 210 projects |
+| Open pull requests | 270 across 183 projects |
+| Stars of projects I've merged into | 662,687 |
+| Stars of all projects I've contributed to | 1,993,404 across 211 projects |
 
 <sub>From GitHub's public API, updated daily, last on December 26, 2026. Stars show each project's reach, not personal credit; a project is counted once.</sub>
 <!-- glance:end -->
@@ -120,7 +120,7 @@ The skills and the wiki set the rules. Each skill tests rules a revenue number h
 One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this skill pack gave 16 false warnings, fixed in [SkillEvaluator #1158](https://github.com/NVIDIA/SkillEvaluator/pull/1158).
 
 <!-- contributions:start -->
-**312 pull requests merged across 82 projects, and 268 open across 181 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 26, 2026.</sub>
+**312 pull requests merged across 82 projects, and 270 open across 183 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 26, 2026.</sub>
 
 ### Merged, by project stars
 
@@ -225,7 +225,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 | [wshobson/agents](https://github.com/wshobson/agents) | 44.1k | [1](https://github.com/wshobson/agents/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 
 <details>
-<summary><strong>The other 171 projects</strong></summary>
+<summary><strong>The other 173 projects</strong></summary>
 
 | Project | Stars | Open |
 |:--|--:|--:|
@@ -381,6 +381,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 | [OCA/commission](https://github.com/OCA/commission) | 174 | [1](https://github.com/OCA/commission/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [RouteWorks/RouterArena](https://github.com/RouteWorks/RouterArena) | 172 | [1](https://github.com/RouteWorks/RouterArena/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [Panelica/pnlcs](https://github.com/Panelica/pnlcs) | 165 | [1](https://github.com/Panelica/pnlcs/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
+| [pigontech/inkvoice](https://github.com/pigontech/inkvoice) | 164 | [1](https://github.com/pigontech/inkvoice/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [Kamra-PMS/kamra-pms](https://github.com/Kamra-PMS/kamra-pms) | 163 | [1](https://github.com/Kamra-PMS/kamra-pms/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [ServiceNow/EnterpriseOps-Gym](https://github.com/ServiceNow/EnterpriseOps-Gym) | 151 | [1](https://github.com/ServiceNow/EnterpriseOps-Gym/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [hidai25/eval-view](https://github.com/hidai25/eval-view) | 146 | [1](https://github.com/hidai25/eval-view/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
@@ -392,6 +393,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 | [every-app/open-crm](https://github.com/every-app/open-crm) | 87 | [1](https://github.com/every-app/open-crm/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [tombadilo-bombadilo/budgero](https://github.com/tombadilo-bombadilo/budgero) | 77 | [1](https://github.com/tombadilo-bombadilo/budgero/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [NEON-Rutger/B2B-revops-skills](https://github.com/NEON-Rutger/B2B-revops-skills) | 70 | [2](https://github.com/NEON-Rutger/B2B-revops-skills/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
+| [akshaysharma1088/dataranger](https://github.com/akshaysharma1088/dataranger) | 69 | [1](https://github.com/akshaysharma1088/dataranger/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [PostHog/posthog-python](https://github.com/PostHog/posthog-python) | 67 | [1](https://github.com/PostHog/posthog-python/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [fivetran/dbt_stripe](https://github.com/fivetran/dbt_stripe) | 66 | [1](https://github.com/fivetran/dbt_stripe/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [every-app/open-analytics](https://github.com/every-app/open-analytics) | 59 | [1](https://github.com/every-app/open-analytics/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
