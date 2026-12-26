@@ -1,6 +1,7 @@
 {
   "years": "14+ years",
   "names": {
+    "farisbasha/pacegate": "Pacegate",
     "frappe/insights": "Frappe Insights",
     "akshaysharma1088/dataranger": "DataRanger",
     "brekkylab/backlot": "Backlot",
@@ -370,6 +371,8 @@
     "JerBouma/FinanceToolkit#1079": "A forecast check reported an average error of 4.5 with nothing to compare it to. It now also shows the error of assuming the last price simply holds. In that example it was 1.0, so the model was 4.5 times worse than no model.",
     "MigoXLab/dingo#575": "An AI judge that wrote \"false\" in quotes was read as \"true\", so two irrelevant sources scored 10 out of 10 and passed. That now scores 0 and fails. A reply that can't be read is an error on that record; before, it could end the whole run.",
     "frappe/insights#1680": "In a chart that folds its smaller series into \"Others\", averages, minimums, maximums and distinct counts for that group were wrong: an average of 36 showed as 104. They are now worked out from the original rows instead of from each series' result.",
-    "akshaysharma1088/dataranger#301": "When a day's payments held a repeated row and were also loaded in cents, only the first repair was written: 100.00 stayed 10,000.00 in a file marked as fixed. Both repairs are now written, and the day is checked against its control totals first."
+    "akshaysharma1088/dataranger#301": "When a day's payments held a repeated row and were also loaded in cents, only the first repair was written: 100.00 stayed 10,000.00 in a file marked as fixed. Both repairs are now written, and the day is checked against its control totals first.",
+    "SeraphimSerapis/tool-eval-bench#454": "Added a benchmark task for AI models: read eight invoices, work out what is still open after payments and credit notes, and remind only customers the policy covers. Three qualify; a missing, extra or repeated reminder fails.",
+    "farisbasha/pacegate#33": "A team that kept 7 days of usage data could run past a hard monthly budget: at $10 a day against $100, day 20 showed $70 and nothing was blocked. The current month's usage is now always kept, so the limit applies on day 10."
   }
 }
