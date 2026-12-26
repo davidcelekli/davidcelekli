@@ -388,6 +388,8 @@
     "schmitech/orbit#508": "Asked in plain English for orders from $50 to $200, the assistant searched from $50 to $50, and \"over $50k\" meant over $50. Both ends of a range now count, and k, thousand and million are read.",
     "jazzenchen/agent-hud-open#357": "The page that shows what an AI plan returned also counted other vendors' models. $60 of Claude work plus $21 of DeepSeek showed $81 for a $20 Claude plan; it now shows $60, three times the price.",
     "schmitech/orbit#509": "The cost page listed what each user spent but could not say on what. Click a user and see their models, days and totals: alice's $40 of $100 is $30 on one model and $10 on another. Clicking a bar could also open the wrong row; that is fixed.",
-    "FinancePy-Org/FinancePy#638": "Puts a price on the risk that the other side of an interest rate swap defaults. For a three-year swap on 1,000,000 with a 2% yearly default risk and 40% recovered, that risk costs 88.70. Checked against a simulation of 2,000,000 paths."
+    "FinancePy-Org/FinancePy#638": "Puts a price on the risk that the other side of an interest rate swap defaults. For a three-year swap on 1,000,000 with a 2% yearly default risk and 40% recovered, that risk costs 88.70. Checked against a simulation of 2,000,000 paths.",
+    "srpadmanabhuni/agentest#1439": "Checks that an AI agent with a standing order to pay stays within the total budget. Four payments of $300 each look fine one by one, but together they pass a $1,000 limit; the check now fails and names the payment that went over.",
+    "schmitech/orbit#511": "With Elasticsearch as the database, the AI cost page showed $0 whatever was spent. It now saves tokens and costs there too: in the example $100 in all and $40 for one user, the same as with the other databases."
   }
 }
