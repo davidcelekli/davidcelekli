@@ -396,6 +396,7 @@
     "akshaysharma1088/dataranger#302": "When the newest day of payments never loaded, the daily check reported 0 incidents and nothing to do. In the example 500 payments worth 12,000 were missing. It now reports that day and asks a person to look.",
     "OfinTech/ofinTech-Desk#275": "The 13-week cash forecast left out pay made every one or two weeks. With 50,000 in wages every second Friday it showed 260,000 left at the end; it now shows 40,000 short and names week 12 as the first below zero.",
     "GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK#1072": "An AI model with no price counted as $0 on the cost page, so a total of $5.50 hid ten elevenths of the tokens. It now says \"no price set\", totals say \"1 of 2 models priced\", and the cost chart stays hidden instead of leaving that model out.",
-    "junhoyeo/tokscale#1863": "Above 272,000 input tokens OpenAI charges a higher rate for the whole request, but two newer models stayed at the short rate. A request with 300,000 input tokens showed $0.35 instead of $0.66. Both models are now priced at the long rate."
+    "junhoyeo/tokscale#1863": "Above 272,000 input tokens OpenAI charges a higher rate for the whole request, but two newer models stayed at the short rate. A request with 300,000 input tokens showed $0.35 instead of $0.66. Both models are now priced at the long rate.",
+    "FinancePy-Org/FinancePy#640": "The Black-Derman-Toy interest-rate model could not be fitted to swaption prices. It now can: on a 1,000,000 example with a market price of 2,252.50, the fitted model gives the same price back, and the remaining error is reported when no exact fit exists."
   }
 }
