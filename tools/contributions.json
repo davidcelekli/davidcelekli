@@ -1,6 +1,7 @@
 {
   "years": "14+ years",
   "names": {
+    "GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK": "BigQuery Agent Analytics SDK",
     "invoice-x/invoice2data": "invoice2data",
     "Panelica/pnlcs": "Panelica",
     "jazzenchen/agent-hud-open": "Agent HUD",
@@ -351,6 +352,7 @@
     "rhesis-ai/rhesis#3669": "Architect's radar chart drew a metric with no results at 0%, which reads as \"everything failed\". It now leaves that metric off the chart and names it below as having no data. A metric that was judged and always failed still shows its real 0%.",
     "invoice-x/invoice2data#839": "On credit notes that print the minus sign after the amount, as SAP forms do, the sign was lost: 1.249,50- EUR was read as plus 1,249.50. With number extraction turned on, it is now read as -1,249.50, while ranges, dates and \"100,-\" read as before.",
     "pdovhomilja/nextcrm-app#695": "A lead can now be turned into a deal, and the conversion rate counts only leads that were. With 3 leads and 6 unrelated deals the report used to show 200%; it now shows 0%, and 33% once one of the leads is converted.",
-    "google-deepmind/gbench#219": "A number question can now score only the answer the model states as final. With a right answer of 30, a reply that mentions \"30 won\" but ends in \"Answer: 25%\" used to pass; with the new option it fails. A small tolerance for rounding can be set too."
+    "google-deepmind/gbench#219": "A number question can now score only the answer the model states as final. With a right answer of 30, a reply that mentions \"30 won\" but ends in \"Answer: 25%\" used to pass; with the new option it fails. A small tolerance for rounding can be set too.",
+    "GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK#1056": "Skill evolution runs kept no record of failures a skill edit can't fix. In a report with 10 failures, the 2 tool and 1 architecture failures are now saved to a file with each session, type and evidence, so they can be repaired another way."
   }
 }
