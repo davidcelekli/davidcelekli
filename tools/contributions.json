@@ -434,6 +434,8 @@
     "SeraphimSerapis/tool-eval-bench#466": "A new test for AI agents: cancel the contracts whose notice deadline falls within the next 14 days. Going by the renewal date alone picks one that can no longer be cancelled. A missing, extra or repeated notice fails.",
     "farisbasha/pacegate#37": "Claude Opus 5.6 and Sonnet 5.6 were missing from the price table, so they counted at the highest rates. A $7 daily budget blocked Opus 5.6 at a counted $7.50, though the real cost was $1.60. Both now have their own prices.",
     "GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK#1103": "Saving 500 AI agent diagnoses at once could send 12.5 MB, over BigQuery's 10 MB limit per request. Large saves are now split. One tool failure judged in two ways also no longer becomes two separate issues.",
-    "DRYTRIX/TimeTracker#1147": "The Estimates vs Actuals report counted only time logged on tasks. A project estimated at 100 hours, with 60 on tasks and 70 logged directly on the project, showed as 40 under. It now shows as 30 over."
+    "DRYTRIX/TimeTracker#1147": "The Estimates vs Actuals report counted only time logged on tasks. A project estimated at 100 hours, with 60 on tasks and 70 logged directly on the project, showed as 40 under. It now shows as 30 over.",
+    "sneg55/warpdrive#117": "Moving several deals to a stage at once left no line in their history, so the stats page counted 20 days in Proposal and none in Qualified for a deal that spent 10 in each. Each bulk move is now recorded like a single one.",
+    "sneg55/warpdrive#118": "A deal created in a late stage dropped out of that stage's count in the sales funnel once it was moved back. In a ten-deal example the funnel showed 2 deals reaching Negotiation instead of 4. It now counts the stage a deal started in."
   }
 }
