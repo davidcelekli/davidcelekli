@@ -468,6 +468,9 @@
     "SeraphimSerapis/tool-eval-bench#476": "New test for AI agents: work out a sales commission when a cancelled deal earns nothing and the rate rises above quota. The right answer is $11,500, and each common misreading of the plan gives a different amount and fails.",
     "GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK#1112": "New record of every AI agent session that was checked, including the ones without problems, so you can see how many sessions were looked at. Two runs of 30 sessions that share 15 now show as 45 sessions, each with its newest result.",
     "tombadilo-bombadilo/budgero#234": "A credit card you had paid too much was counted as debt. With $1,000 in checking and $50 credit on a card, net worth showed as $950. It now shows $1,050, in the account list and the charts too.",
-    "splitrb/split#781": "An A/B testing mode meant to send more visitors to the better version hardly did so. With 5% against 10% conversion, 80% of simulated choices went to the better one; now nearly all do, because it counts conversions, not visitors."
+    "splitrb/split#781": "An A/B testing mode meant to send more visitors to the better version hardly did so. With 5% against 10% conversion, 80% of simulated choices went to the better one; now nearly all do, because it counts conversions, not visitors.",
+    "schmitech/orbit#513": "Teams running AI assistants can set spending budgets and see how much is used. With $610 spent of a $500 monthly budget, it reports 122% and which warning levels were passed, and says \"at least\" when some requests have no price.",
+    "GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK#1113": "New script that checks how well automatic grouping of failed AI agent sessions matches a person's grouping of the same sessions. It counts the pairs both put together and reports precision and recall.",
+    "tradermonty/claude-trading-skills#1346": "A trading backtest could earn its whole gain in one year and still pass the check for that. An optional setting now leaves out each calendar year in turn: in the example, the lead falls from 16.74% to 0% without 2020, and a warning appears."
   }
 }
