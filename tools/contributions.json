@@ -1,6 +1,7 @@
 {
   "years": "14+ years",
   "names": {
+    "tombadilo-bombadilo/budgero": "Budgero",
     "xiufengsun/TokenTracker": "TokenTracker",
     "nikhilb2/simple-invoicing-free-gst-billing-software": "Simple Invoicing",
     "Jwuthri/Tracely-ai": "Tracely",
@@ -428,6 +429,8 @@
     "huggingface/Repo2RLEnv#381": "Files with spaces or accents in their names were missing when a patch was scored, so a wrong or skipped one cost nothing: a patch that fixed the wrong file scored 0.875. Those names are now read, and it scores 0.715.",
     "FreeOpenSourcePOS/FloCafe#1883": "The dashboard's busiest day was the weekday with the most orders in total, so a Friday that came up five times at 50 a day beat a Thursday with 60. Weekdays are now compared by orders per finished day.",
     "we-promise/sure#6872": "A Monobank card linked today with 12,000 on it showed 12,000 two years ago and then a jump. The opening balance is now worked back from the imported payments, so the chart starts where the history starts, with 14,000.",
-    "MigoXLab/dingo#581": "After changing an AI judge, you can now test whether it agrees with people more often or just got lucky. Both judges are compared on the same labelled cases, with the fixed and broken cases listed and an exact test for chance."
+    "MigoXLab/dingo#581": "After changing an AI judge, you can now test whether it agrees with people more often or just got lucky. Both judges are compared on the same labelled cases, with the fixed and broken cases listed and an exact test for chance.",
+    "tombadilo-bombadilo/budgero#231": "On the last days of a month, a debt payment plan could skip February, list March twice and show the payoff a month too late. Each month now appears once, and 13 payments from 31 January 2027 end in February 2028, not March.",
+    "SeraphimSerapis/tool-eval-bench#466": "A new test for AI agents: cancel the contracts whose notice deadline falls within the next 14 days. Going by the renewal date alone picks one that can no longer be cancelled. A missing, extra or repeated notice fails."
   }
 }
