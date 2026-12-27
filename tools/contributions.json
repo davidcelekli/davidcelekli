@@ -1,6 +1,7 @@
 {
   "years": "14+ years",
   "names": {
+    "AlexZeitler/zugpferd": "Zugpferd",
     "apache/devlake": "Apache DevLake",
     "tombadilo-bombadilo/budgero": "Budgero",
     "xiufengsun/TokenTracker": "TokenTracker",
@@ -457,6 +458,8 @@
     "Dolibarr/dolibarr#44893": "On the margin tab of a customer or product, a discount added to the margin instead of lowering it. A sale of 100 with a cost of 60 and a discount of 20 showed a margin of 60; it now shows 20.",
     "howeyc/ledger#95": "Clicking Expenses:Car on the accounts page also listed Expenses:Car Insurance, so 850 of entries appeared under a balance of 250. The page now lists only the account and its sub-accounts.",
     "eitchtee/WYGIWYH#728": "With exchange rates entered in both directions, the converter used today's rate (1 EUR = $1.17) while the list below it showed one from a year ago ($1.25). The list now uses the closest rate too.",
-    "Ade-Adeleke/judge-checker#82": "The noise level that bias is compared with grew with the number of repeat runs, from 10% with two runs to 19% with five, so real bias could pass as noise. It now measures the change between two runs."
+    "Ade-Adeleke/judge-checker#82": "The noise level that bias is compared with grew with the number of repeat runs, from 10% with two runs to 19% with five, so real bias could pass as noise. It now measures the change between two runs.",
+    "AlexZeitler/zugpferd#70": "A discount or surcharge on an invoice line was dropped when an e-invoice was read and could not be written, so 10 pieces at 100.00 with 10% off no longer matched their 900.00 line total. Both are now read and written.",
+    "akshaysharma1088/dataranger#310": "When a day is short of its source but under the alert limit, the summary only said it was left alone. It now also says how much is missing, for example 10 rows and 1,000.00."
   }
 }
