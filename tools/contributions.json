@@ -1,6 +1,7 @@
 {
   "years": "14+ years",
   "names": {
+    "xiufengsun/TokenTracker": "TokenTracker",
     "nikhilb2/simple-invoicing-free-gst-billing-software": "Simple Invoicing",
     "Jwuthri/Tracely-ai": "Tracely",
     "FreeOpenSourcePOS/FloCafe": "FloCafe",
@@ -415,6 +416,9 @@
     "Jwuthri/Tracely-ai#170": "A failed AI judge call counted as an answer that had not failed, so an outage could hide real failures: 5 errors, 2 fails and 3 passes read as 20% and no alert went out. Now it reads 40% and alerts, and an outage no longer closes an open incident.",
     "GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK#1086": "Failures that keep happening can now be saved under issue IDs that don't change, with first and last seen dates and a session count. A call that failed in three sessions, one of them recorded twice, shows as one issue with 3 sessions.",
     "OfinTech/ofinTech-Desk#284": "The receivables and payables pages now show what changed since the month before: each customer's opening balance, invoiced, settled and closing amounts, and which invoices moved to an older age group, such as a 500.00 one from 0–30 to 31–60 days.",
-    "OfinTech/ofinTech-Desk#285": "A company that owed 200,000 more than it owned got a debt-to-equity ratio of -1.0, which counted as \"good\" and scored 90. The ratio now has no value, the card says why, and negative equity lowers the health score to 70."
+    "OfinTech/ofinTech-Desk#285": "A company that owed 200,000 more than it owned got a debt-to-equity ratio of -1.0, which counted as \"good\" and scored 90. The ratio now has no value, the card says why, and negative equity lowers the health score to 70.",
+    "xiufengsun/TokenTracker#1364": "\"Quality per dollar\" counted saved drafts (Git stashes) and merges as accepted work. A $10 session with one real commit and one stash showed 3 results at $3.33 each. It now shows 1 result at $10.",
+    "srpadmanabhuni/agentest#1462": "New optional check for AI agents that pay: a payment may only go to a payee the customer's mandate allows. In the sample, paying \"Other Shop\" when only \"Merchant Choice\" is allowed fails and names both the payment and the payee.",
+    "FreeOpenSourcePOS/FloCafe#1882": "The dashboard's \"Top categories\" counted voided and refunded items twice instead of leaving them out. With 3 burgers sold and 2 voided it said 7 sold; it now says 3."
   }
 }
