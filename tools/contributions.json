@@ -424,6 +424,8 @@
     "DRYTRIX/TimeTracker#1138": "Bank statement uploads silently dropped lines dated 14.03.2026 or written 1'250.00, and read \"1,500\" as 1.50. Common bank formats, semicolon files and money out in brackets are now read, and unreadable lines are listed.",
     "pigontech/inkvoice#136": "You can now see what became of your quotes: a report by issue date counts open, won, rejected and expired quotes per currency, with win rates by count and by value, and a CSV.",
     "srpadmanabhuni/agentest#1480": "An opt-in check now fails an AI agent's payment outside its mandate's amount range or currency: with 10 to 100.50 USD allowed, 80 USD passes and 150 USD fails.",
-    "akshaysharma1088/dataranger#309": "10, 20, 30 and 40 were loaded twice, but because the control totals left the amount blank, the check reported no problem. A blank or infinite total now counts as no proof, and the day goes to a person."
+    "akshaysharma1088/dataranger#309": "10, 20, 30 and 40 were loaded twice, but because the control totals left the amount blank, the check reported no problem. A blank or infinite total now counts as no proof, and the day goes to a person.",
+    "huggingface/Repo2RLEnv#381": "Files with spaces or accents in their names were missing when a patch was scored, so a wrong or skipped one cost nothing: a patch that fixed the wrong file scored 0.875. Those names are now read, and it scores 0.715.",
+    "FreeOpenSourcePOS/FloCafe#1883": "The dashboard's busiest day was the weekday with the most orders in total, so a Friday that came up five times at 50 a day beat a Thursday with 60. Weekdays are now compared by orders per finished day."
   }
 }
