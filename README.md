@@ -184,4 +184,4 @@ The rest are in [CONTRIBUTIONS.md](CONTRIBUTIONS.md#open-for-review).
 
 ## Get in touch
 
-Found a wrong number in one of these tools, or want a skill for something they don't cover? [Open an issue](https://github.com/davidcelekli/davidc-revops/issues) or a pull request. For anything else, write through [davidcelekli.com](https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=contact) or on [LinkedIn](https://www.linkedin.com/in/davidmcelekli).
+Found a wrong number in one of these tools, or want a skill for something they don't cover? [Open an issue](https://github.com/davidcelekli/davidc-revops/issues) or a pull request. For anything else, write through [the contact form](https://davidcelekli.com/contact?utm_source=github&utm_medium=profile-readme&utm_campaign=contact) or on [LinkedIn](https://www.linkedin.com/in/davidmcelekli).
