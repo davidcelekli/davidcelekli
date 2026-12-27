@@ -1,6 +1,7 @@
 {
   "years": "14+ years",
   "names": {
+    "nikhilb2/simple-invoicing-free-gst-billing-software": "Simple Invoicing",
     "Jwuthri/Tracely-ai": "Tracely",
     "FreeOpenSourcePOS/FloCafe": "FloCafe",
     "sneg55/warpdrive": "Warpdrive",
@@ -408,6 +409,8 @@
     "akshaysharma1088/dataranger#304": "When one day's refunds arrived without their minus sign, the data check could \"fix\" them by dividing by 100. It now names the refunds and turns the sign back, but only if every published total then matches to the cent; otherwise a person decides.",
     "Jwuthri/Tracely-ai#167": "When a column had been graded by two AI judge models, all its tokens were priced at one model's rate, so a month that cost $60.08 showed as $1.58. Each model's tokens are now priced at that model's own rate.",
     "OfinTech/ofinTech-Desk#282": "A test set shows how many errors a model finds as the independent reviewer of finance files, and how often it flags a correct one: 21 invented files, each paired with a copy holding one planted error. Failed reviews are not scored.",
-    "akshaysharma1088/dataranger#308": "On a day totalling 950 billion, a sale that was a cent too high could pass as fixed automatically. The rounding allowance now stays below a cent, amounts are added exactly, and totals too large to show a cent reliably go to a person."
+    "akshaysharma1088/dataranger#308": "On a day totalling 950 billion, a sale that was a cent too high could pass as fixed automatically. The rounding allowance now stays below a cent, amounts are added exactly, and totals too large to show a cent reliably go to a person.",
+    "nikhilb2/simple-invoicing-free-gst-billing-software#1940": "A shop owner can now see which supplier bills are still to pay, how much and how late. Three bills of ₹40,000, ₹25,000 and ₹10,000 show as ₹75,000 to pay, ₹65,000 of it late; before, the page only showed what customers owe.",
+    "sneg55/warpdrive#116": "A sales team can now change the owner of several deals at once from the deal list. When a salesperson left with 40 open deals, someone had to open each one. Deals the user may not reassign are skipped, and a message says so."
   }
 }
