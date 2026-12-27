@@ -438,6 +438,7 @@
     "sneg55/warpdrive#117": "Moving several deals to a stage at once left no line in their history, so the stats page counted 20 days in Proposal and none in Qualified for a deal that spent 10 in each. Each bulk move is now recorded like a single one.",
     "sneg55/warpdrive#118": "A deal created in a late stage dropped out of that stage's count in the sales funnel once it was moved back. In a ten-deal example the funnel showed 2 deals reaching Negotiation instead of 4. It now counts the stage a deal started in.",
     "nikhilb2/simple-invoicing-free-gst-billing-software#1942": "India's tax withholding on rent has a limit of ₹50,000 a month, but each bill was checked on its own. Two bills of ₹30,000 in June gave no suggestion. The month's bills are now added up, and ₹3,000 is suggested on the second.",
-    "SeraphimSerapis/tool-eval-bench#469": "New benchmark task: an $80 return, less a 15% restocking fee and a $25 refund already paid, leaves $43 due. An AI agent fails if it refunds any other amount, pays twice, or says it refunded when it did not."
+    "SeraphimSerapis/tool-eval-bench#469": "New benchmark task: an $80 return, less a 15% restocking fee and a $25 refund already paid, leaves $43 due. An AI agent fails if it refunds any other amount, pays twice, or says it refunded when it did not.",
+    "howeyc/ledger#94": "The web portfolio page showed every crypto holding as a total loss, because the price service it used was switched off. Prices now load from its successor, and a holding without a price shows a dash and is left out of the gains."
   }
 }
