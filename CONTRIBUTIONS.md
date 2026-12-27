@@ -2,7 +2,7 @@
 
 <!-- Written by tools/update_contributions.py every day. Edit tools/contributions.json instead. -->
 
-**346 pull requests merged across 91 projects, and 283 open across 196 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 26, 2026.</sub>
+**346 pull requests merged across 91 projects, and 284 open across 197 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 26, 2026.</sub>
 
 Back to [the profile](README.md) · [The same fixes grouped by theme](https://davidcelekli.github.io/#upstream)
 
@@ -264,6 +264,7 @@ Back to [the profile](README.md) · [The same fixes grouped by theme](https://da
 | [zencart/zencart](https://github.com/zencart/zencart) | 431 | [1](https://github.com/zencart/zencart/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [google-deepmind/physics-IQ-benchmark](https://github.com/google-deepmind/physics-IQ-benchmark) | 404 | [1](https://github.com/google-deepmind/physics-IQ-benchmark/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [schmitech/orbit](https://github.com/schmitech/orbit) | 381 | [1](https://github.com/schmitech/orbit/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
+| [google-deepmind/gbench](https://github.com/google-deepmind/gbench) | 360 | [1](https://github.com/google-deepmind/gbench/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [kLOsk/adloop](https://github.com/kLOsk/adloop) | 321 | [1](https://github.com/kLOsk/adloop/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [strands-agents/evals](https://github.com/strands-agents/evals) | 294 | [1](https://github.com/strands-agents/evals/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [langfuse/langfuse-docs](https://github.com/langfuse/langfuse-docs) | 271 | [1](https://github.com/langfuse/langfuse-docs/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
