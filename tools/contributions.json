@@ -1,6 +1,7 @@
 {
   "years": "14+ years",
   "names": {
+    "apache/devlake": "Apache DevLake",
     "tombadilo-bombadilo/budgero": "Budgero",
     "xiufengsun/TokenTracker": "TokenTracker",
     "nikhilb2/simple-invoicing-free-gst-billing-software": "Simple Invoicing",
@@ -439,6 +440,11 @@
     "sneg55/warpdrive#118": "A deal created in a late stage dropped out of that stage's count in the sales funnel once it was moved back. In a ten-deal example the funnel showed 2 deals reaching Negotiation instead of 4. It now counts the stage a deal started in.",
     "nikhilb2/simple-invoicing-free-gst-billing-software#1942": "India's tax withholding on rent has a limit of ₹50,000 a month, but each bill was checked on its own. Two bills of ₹30,000 in June gave no suggestion. The month's bills are now added up, and ₹3,000 is suggested on the second.",
     "SeraphimSerapis/tool-eval-bench#469": "New benchmark task: an $80 return, less a 15% restocking fee and a $25 refund already paid, leaves $43 due. An AI agent fails if it refunds any other amount, pays twice, or says it refunded when it did not.",
-    "howeyc/ledger#94": "The web portfolio page showed every crypto holding as a total loss, because the price service it used was switched off. Prices now load from its successor, and a holding without a price shows a dash and is left out of the gains."
+    "howeyc/ledger#94": "The web portfolio page showed every crypto holding as a total loss, because the price service it used was switched off. Prices now load from its successor, and a holding without a price shows a dash and is left out of the gains.",
+    "apache/devlake#9556": "The \"Unlinked PRs\" panels showed the share of pull requests that are linked to an issue, so a month with no links at all showed 0% in green. They now show the unlinked share.",
+    "apache/devlake#9557": "Eight monthly panels in the Engineering Overview also counted the 1st of the next month, so that day was counted in two months. Each month now ends on its last day.",
+    "Speicherstadt/haben#4198": "A software subscription is set up at 49.00 €, but the supplier takes 59.00 €. The bank page and the overview now point this out and offer the new amount for future bills. Before, the old 49.00 € bill was suggested for the payment.",
+    "Dolibarr/dolibarr#44881": "In the margin reports, a product in two of the chosen categories was counted twice: a sale of 1,000 with a margin of 400 showed 2,000 and 800. Each sale now counts once.",
+    "sneg55/warpdrive#119": "If the connection dropped while moving or archiving several deals at once, nothing told you. You now see that the change could not be confirmed and to check the record before trying again."
   }
 }
