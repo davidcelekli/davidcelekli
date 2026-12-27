@@ -2,7 +2,7 @@
 
 <!-- Written by tools/update_contributions.py every day. Edit tools/contributions.json instead. -->
 
-**348 pull requests merged across 92 projects, and 283 open across 196 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 26, 2026.</sub>
+**348 pull requests merged across 92 projects, and 286 open across 196 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 26, 2026.</sub>
 
 Back to [the profile](README.md) · [The same fixes grouped by theme](https://davidcelekli.github.io/#upstream)
 
@@ -108,7 +108,7 @@ Back to [the profile](README.md) · [The same fixes grouped by theme](https://da
 | Project | Stars | Open |
 |:--|--:|--:|
 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 87.9k | [1](https://github.com/mvanhorn/last30days-skill/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
-| [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | 85.3k | [2](https://github.com/ruvnet/ruflo/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
+| [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | 85.4k | [2](https://github.com/ruvnet/ruflo/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [microsoft/ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) | 84.2k | [1](https://github.com/microsoft/ai-agents-for-beginners/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [openbq-org/OpenBB](https://github.com/openbq-org/OpenBB) | 77.0k | [1](https://github.com/openbq-org/OpenBB/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm) | 69.7k | [2](https://github.com/Mintplex-Labs/anything-llm/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
@@ -122,14 +122,14 @@ Back to [the profile](README.md) · [The same fixes grouped by theme](https://da
 | [umami-software/umami](https://github.com/umami-software/umami) | 41.1k | [4](https://github.com/umami-software/umami/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [langfuse/langfuse](https://github.com/langfuse/langfuse) | 39.1k | [2](https://github.com/langfuse/langfuse/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) | 37.0k | [2](https://github.com/AgriciDaniel/claude-seo/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
-| [getzep/graphiti](https://github.com/getzep/graphiti) | 33.9k | [1](https://github.com/getzep/graphiti/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
+| [getzep/graphiti](https://github.com/getzep/graphiti) | 34.0k | [1](https://github.com/getzep/graphiti/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) | 31.7k | [1](https://github.com/alirezarezvani/claude-skills/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [actualbudget/actual](https://github.com/actualbudget/actual) | 31.1k | [1](https://github.com/actualbudget/actual/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) | 30.8k | [1](https://github.com/NVIDIA/SkillSpector/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [plausible/analytics](https://github.com/plausible/analytics) | 30.2k | [2](https://github.com/plausible/analytics/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [getredash/redash](https://github.com/getredash/redash) | 28.9k | [3](https://github.com/getredash/redash/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [promptfoo/promptfoo](https://github.com/promptfoo/promptfoo) | 28.9k | [1](https://github.com/promptfoo/promptfoo/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
-| [bagisto/bagisto](https://github.com/bagisto/bagisto) | 28.7k | [1](https://github.com/bagisto/bagisto/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
+| [bagisto/bagisto](https://github.com/bagisto/bagisto) | 28.7k | [2](https://github.com/bagisto/bagisto/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [recharts/recharts](https://github.com/recharts/recharts) | 28.0k | [1](https://github.com/recharts/recharts/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [krayin/laravel-crm](https://github.com/krayin/laravel-crm) | 24.4k | [3](https://github.com/krayin/laravel-crm/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [airbytehq/airbyte](https://github.com/airbytehq/airbyte) | 22.6k | [2](https://github.com/airbytehq/airbyte/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
@@ -189,7 +189,7 @@ Back to [the profile](README.md) · [The same fixes grouped by theme](https://da
 | [HiEventsDev/Hi.Events](https://github.com/HiEventsDev/Hi.Events) | 4.2k | [1](https://github.com/HiEventsDev/Hi.Events/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [portfolio-performance/portfolio](https://github.com/portfolio-performance/portfolio) | 4.2k | [1](https://github.com/portfolio-performance/portfolio/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [frappe/crm](https://github.com/frappe/crm) | 4.2k | [3](https://github.com/frappe/crm/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
-| [bruin-data/ingestr](https://github.com/bruin-data/ingestr) | 4.1k | [1](https://github.com/bruin-data/ingestr/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
+| [bruin-data/ingestr](https://github.com/bruin-data/ingestr) | 4.1k | [2](https://github.com/bruin-data/ingestr/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [espocrm/espocrm](https://github.com/espocrm/espocrm) | 3.8k | [1](https://github.com/espocrm/espocrm/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [truera/trulens](https://github.com/truera/trulens) | 3.7k | [1](https://github.com/truera/trulens/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [fatfreecrm/fat_free_crm](https://github.com/fatfreecrm/fat_free_crm) | 3.6k | [1](https://github.com/fatfreecrm/fat_free_crm/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
@@ -286,7 +286,7 @@ Back to [the profile](README.md) · [The same fixes grouped by theme](https://da
 | [microsoft/cat-agent-skills](https://github.com/microsoft/cat-agent-skills) | 135 | [1](https://github.com/microsoft/cat-agent-skills/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [srpadmanabhuni/agentest](https://github.com/srpadmanabhuni/agentest) | 129 | [1](https://github.com/srpadmanabhuni/agentest/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [GoogleCloudPlatform/evalbench](https://github.com/GoogleCloudPlatform/evalbench) | 116 | [1](https://github.com/GoogleCloudPlatform/evalbench/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
-| [OfinTech/ofinTech-Desk](https://github.com/OfinTech/ofinTech-Desk) | 115 | [1](https://github.com/OfinTech/ofinTech-Desk/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
+| [OfinTech/ofinTech-Desk](https://github.com/OfinTech/ofinTech-Desk) | 115 | [2](https://github.com/OfinTech/ofinTech-Desk/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [NVIDIA/cloudai](https://github.com/NVIDIA/cloudai) | 105 | [1](https://github.com/NVIDIA/cloudai/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [microsoft/scope](https://github.com/microsoft/scope) | 99 | [1](https://github.com/microsoft/scope/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [every-app/open-crm](https://github.com/every-app/open-crm) | 87 | [1](https://github.com/every-app/open-crm/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
