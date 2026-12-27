@@ -406,6 +406,8 @@
     "schmitech/orbit#512": "With MongoDB, the costs page always said that no request lacked a price, so a total that left requests out looked complete. In the example, $3.00 from four requests now comes with one request without a price and one with no usage reported.",
     "FreeOpenSourcePOS/FloCafe#1879": "The café till's assistant compared halves of a month with unequal numbers of days, so steady sales of 1,000 a day showed a 30% rise. Both halves now have the same number of days, and even sales show 0%.",
     "akshaysharma1088/dataranger#304": "When one day's refunds arrived without their minus sign, the data check could \"fix\" them by dividing by 100. It now names the refunds and turns the sign back, but only if every published total then matches to the cent; otherwise a person decides.",
-    "Jwuthri/Tracely-ai#167": "When a column had been graded by two AI judge models, all its tokens were priced at one model's rate, so a month that cost $60.08 showed as $1.58. Each model's tokens are now priced at that model's own rate."
+    "Jwuthri/Tracely-ai#167": "When a column had been graded by two AI judge models, all its tokens were priced at one model's rate, so a month that cost $60.08 showed as $1.58. Each model's tokens are now priced at that model's own rate.",
+    "OfinTech/ofinTech-Desk#282": "A test set shows how many errors a model finds as the independent reviewer of finance files, and how often it flags a correct one: 21 invented files, each paired with a copy holding one planted error. Failed reviews are not scored.",
+    "akshaysharma1088/dataranger#308": "On a day totalling 950 billion, a sale that was a cent too high could pass as fixed automatically. The rounding allowance now stays below a cent, amounts are added exactly, and totals too large to show a cent reliably go to a person."
   }
 }
