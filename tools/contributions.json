@@ -452,6 +452,8 @@
     "tradermonty/claude-trading-skills#1327": "When results are reviewed in bulk, a signal without a clear LONG or SHORT direction was judged anyway: 20 correct short calls were recorded as severe misses. Such signals are now skipped with a warning.",
     "OfinTech/ofinTech-Desk#288": "The month-end close now spreads costs paid in advance. For an insurance invoice of 1,200 covering a year, it proposes 100 a month for a person to approve. If the dates are missing, it asks for them.",
     "OfinTech/ofinTech-Desk#289": "If a new upload changes a month that is already closed, the close now lists the entries and their effect on revenue, profit and cash. Before, nothing pointed it out. The closed figures stay as they were.",
-    "MigoXLab/dingo#585": "A perfect answer could get 0 out of 10 for relevance when the AI judge wrote its mark as text, \"0\" instead of 0. It now gets 10, and a judge reply that cannot be read counts as an error, not as a bad answer."
+    "MigoXLab/dingo#585": "A perfect answer could get 0 out of 10 for relevance when the AI judge wrote its mark as text, \"0\" instead of 0. It now gets 10, and a judge reply that cannot be read counts as an error, not as a bad answer.",
+    "invoice-x/invoice2data#843": "A template drafted from an invoice with a total of 121,00 read that same invoice as 12,100. The draft now records that the comma is the decimal sign, so the total is read as 121.00.",
+    "Dolibarr/dolibarr#44893": "On the margin tab of a customer or product, a discount added to the margin instead of lowering it. A sale of 100 with a cost of 60 and a discount of 20 showed a margin of 60; it now shows 20."
   }
 }
