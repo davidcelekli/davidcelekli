@@ -462,6 +462,8 @@
     "AlexZeitler/zugpferd#70": "A discount or surcharge on an invoice line was dropped when an e-invoice was read and could not be written, so 10 pieces at 100.00 with 10% off no longer matched their 900.00 line total. Both are now read and written.",
     "akshaysharma1088/dataranger#310": "When a day is short of its source but under the alert limit, the summary only said it was left alone. It now also says how much is missing, for example 10 rows and 1,000.00.",
     "eitchtee/WYGIWYH#730": "An investment without a price yet counted as worthless once converted to another currency: a fund just bought for $2,000 showed as a loss of R$10,000. It now counts at its cost until it has a price.",
-    "howeyc/ledger#98": "The Car tab of a web report also listed Car Insurance, so its entries came to 850 below a chart that said 250. Each tab now lists only its own account and the accounts below it."
+    "howeyc/ledger#98": "The Car tab of a web report also listed Car Insurance, so its entries came to 850 below a chart that said 250. Each tab now lists only its own account and the accounts below it.",
+    "FinancePy-Org/FinancePy#642": "Options on interest rate swaps were mispriced when the rate curve started before the valuation date. In one example with rising rates, an option worth 9,246 was priced at 0. The price now counts from the valuation date.",
+    "SeraphimSerapis/tool-eval-bench#476": "New test for AI agents: work out a sales commission when a cancelled deal earns nothing and the rate rises above quota. The right answer is $11,500, and each common misreading of the plan gives a different amount and fails."
   }
 }
