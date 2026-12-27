@@ -445,6 +445,9 @@
     "apache/devlake#9557": "Eight monthly panels in the Engineering Overview also counted the 1st of the next month, so that day was counted in two months. Each month now ends on its last day.",
     "Speicherstadt/haben#4198": "A software subscription is set up at 49.00 €, but the supplier takes 59.00 €. The bank page and the overview now point this out and offer the new amount for future bills. Before, the old 49.00 € bill was suggested for the payment.",
     "Dolibarr/dolibarr#44881": "In the margin reports, a product in two of the chosen categories was counted twice: a sale of 1,000 with a margin of 400 showed 2,000 and 800. Each sale now counts once.",
-    "sneg55/warpdrive#119": "If the connection dropped while moving or archiving several deals at once, nothing told you. You now see that the change could not be confirmed and to check the record before trying again."
+    "sneg55/warpdrive#119": "If the connection dropped while moving or archiving several deals at once, nothing told you. You now see that the change could not be confirmed and to check the record before trying again.",
+    "apache/devlake#9558": "The issue response rate left out issues nobody had answered. With 10 issues, 3 answered in time, 1 late and 6 never, it showed 75%. It now shows 30%.",
+    "apache/devlake#9559": "On PostgreSQL, the \"Last Month\" panels covered a rolling month ending yesterday instead of the previous calendar month, so they disagreed with MySQL on the same data. Both now show the calendar month.",
+    "farisbasha/pacegate#38": "After an admin raised a used-up $100 budget to $200, a developer could reach the new limit and be blocked without anyone being told. The new limit now gives its own warning and its own stop alert."
   }
 }
