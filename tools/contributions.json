@@ -479,6 +479,7 @@
     "farisbasha/pacegate#39": "A hard AI budget of $1,000 blocked work at $999.50, because the percentage was rounded up to 100 before the check. It now stops at $1,000, and warnings start at their exact line too.",
     "nikhilb2/simple-invoicing-free-gst-billing-software#1954": "With no email account set up, \"Send reminders to all\" showed a green message saying reminders went to 0 customers. It now says none were sent, gives the reason and links to the email setup.",
     "OfinTech/ofinTech-Desk#300": "Month-end close can now build a fixed-asset register from the ledger, work out each month's depreciation and set it against what was charged. In the example, September should have been 1,500 and nothing was charged. Differences are shown, never posted.",
-    "Jwuthri/Tracely-ai#172": "The cost alert averaged in traces where a model call had no recorded cost, so an agent whose answer step started reporting its $0.10 showed a 500% rise when nothing got dearer. Now only traces with every call priced are averaged."
+    "Jwuthri/Tracely-ai#172": "The cost alert averaged in traces where a model call had no recorded cost, so an agent whose answer step started reporting its $0.10 showed a 500% rise when nothing got dearer. Now only traces with every call priced are averaged.",
+    "OfinTech/ofinTech-Desk#309": "A workflow step that finished in under half a millisecond was logged as 0 ms, and the run's timeline read that 0 as unknown, so the step showed no duration. It now shows 0 ms."
   }
 }
