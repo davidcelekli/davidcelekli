@@ -1,6 +1,8 @@
 {
   "years": "14+ years",
   "names": {
+    "PostHog/posthog-python": "PostHog Python SDK",
+    "apelabs-dev/hermes-finance": "Hermes Finance",
     "igerber/diff-diff": "diff-diff",
     "awslabs/stickler": "Stickler",
     "getlago/lago-cli": "Lago CLI",
@@ -552,6 +554,8 @@
     "tombadilo-bombadilo/budgero#235": "The wealth report counted months before the first transaction as zero, so an account opened in October with $10,000 seemed to have grown $10,000 since January, with a forecast. It now starts with the first month that has data.",
     "nikhilb2/simple-invoicing-free-gst-billing-software#1966": "The totals sent with the list of unpaid invoices counted part-paid ones in full: 10,000 with 7,000 paid plus 5,000 unpaid showed 15,000 due. They now add up what is still open, 8,000, as the ageing summary does.",
     "igerber/diff-diff#1260": "With a covariate that duplicates treated-times-post, the data can't tell which column carries the effect, yet the estimators still showed an effect of 2.0. Difference-in-differences now returns NaN with a warning saying why, and two-way fixed effects refuses.",
-    "davidjurgens/potato#216": "When an AI judge checked only 2 of 5 requirements and found both met, the example scored 1.0 and earned a full reward, and the cache repeated it. A reply with too few or too many verdicts is now left ungraded and asked again."
+    "davidjurgens/potato#216": "When an AI judge checked only 2 of 5 requirements and found both met, the example scored 1.0 and earned a full reward, and the cache repeated it. A reply with too few or too many verdicts is now left ungraded and asked again.",
+    "PostHog/posthog-python#1447": "OpenAI Agents calls that filled the prompt cache dropped their cache-write tokens, so a call with 8,000 of them looked cheaper than it was: $0.0455 instead of $0.0555. Those tokens are now reported, as the plain OpenAI wrapper already did.",
+    "apelabs-dev/hermes-finance#84": "Rent of $2,000 due on a Saturday but posted on Monday dropped out of the budget on Sunday: Left to spend jumped from $100 to $2,100 for a day. A bill now stays counted until it is charged or its month ends, and a late charge settles it."
   }
 }
