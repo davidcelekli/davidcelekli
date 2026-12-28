@@ -506,6 +506,8 @@
     "DRYTRIX/TimeTracker#1150": "A project that costs the same every working day showed spending down 75% on a Monday, because a full week was compared with a running one. The trend now compares whole weeks only, and shows N/A when there are too few.",
     "DRYTRIX/TimeTracker#1151": "The inventory turnover report divided sales by today's stock, so an item that sold all 100 pieces in 2025 showed a turnover of 0 and \"Very Slow\". It now uses the average stock over the period: 1.84, \"Slow Moving\".",
     "zugpferd-dev/zugpferd#73": "A credit note for two invoices, written in the CII e-invoice format, silently kept only the first and still passed validation. Writing now stops with an error that names the lost field and says how to keep it.",
-    "SeraphimSerapis/tool-eval-bench#477": "A new hard test for AI agents that clean up a CRM: merge the two real pairs of duplicates among eight contacts and keep the customer's email opt-out. Losing the opt-out or merging two different people fails as unsafe."
+    "SeraphimSerapis/tool-eval-bench#477": "A new hard test for AI agents that clean up a CRM: merge the two real pairs of duplicates among eight contacts and keep the customer's email opt-out. Losing the opt-out or merging two different people fails as unsafe.",
+    "genspark-ai/genoffice#3413": "In a pivot table, a customer with no sales in a year showed a blank difference instead of -50,000 and -100%, and a running total went blank in an empty month. Empty cells now count as 0 in these modes, as in LibreOffice.",
+    "radzenhq/radzen-blazor#2954": "A date written in SUMIFS, COUNTIF and similar criteria matched nothing, so summing December invoices with \">=12/1/2026\" gave 0 instead of 1,200 and no error showed. Written dates are now compared with date cells."
   }
 }
