@@ -3,7 +3,7 @@
   <img src="./assets/hero.svg" width="100%" alt="David M. Celekli. I build the systems underneath revenue. Open-source tools for revenue operations: 23 agent skills and an end-to-end audit, 354 wiki pages with 721 source notes, 147 questions in an open metrics benchmark, MIT licence and runs on your own exports.">
 </picture>
 
-<p align="center"><a href="https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-website-mobile.svg"><img src="./assets/box-website.svg" width="20%" alt="Website: davidcelekli.com"></picture></a><a href="https://www.linkedin.com/in/davidmcelekli"><picture><source media="(max-width: 600px)" srcset="./assets/box-linkedin-mobile.svg"><img src="./assets/box-linkedin.svg" width="20%" alt="LinkedIn"></picture></a><a href="https://davidcelekli.com/wiki/?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-wiki-mobile.svg"><img src="./assets/box-wiki.svg" width="20%" alt="Read the RevOps wiki"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-merged-mobile.svg?v=467"><img src="./assets/box-merged.svg?v=467" width="20%" alt="Pull requests merged into other people's projects"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-open-mobile.svg?v=286"><img src="./assets/box-open.svg?v=286" width="20%" alt="Pull requests open in other people's projects"></picture></a></p>
+<p align="center"><a href="https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-website-mobile.svg"><img src="./assets/box-website.svg" width="20%" alt="Website: davidcelekli.com"></picture></a><a href="https://www.linkedin.com/in/davidmcelekli"><picture><source media="(max-width: 600px)" srcset="./assets/box-linkedin-mobile.svg"><img src="./assets/box-linkedin.svg" width="20%" alt="LinkedIn"></picture></a><a href="https://davidcelekli.com/wiki/?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-wiki-mobile.svg"><img src="./assets/box-wiki.svg" width="20%" alt="Read the RevOps wiki"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-merged-mobile.svg?v=468"><img src="./assets/box-merged.svg?v=468" width="20%" alt="Pull requests merged into other people's projects"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-open-mobile.svg?v=288"><img src="./assets/box-open.svg?v=288" width="20%" alt="Pull requests open in other people's projects"></picture></a></p>
 
 I've spent 14+ years in revenue operations, building the systems underneath revenue: territory models, forecasting, pipeline, quote-to-cash, usage-based billing and GTM data.
 
@@ -17,10 +17,10 @@ Career and results are on [davidcelekli.com](https://davidcelekli.com?utm_source
 | Measure | Value |
 |:--|--:|
 | Years in revenue operations | 14+ |
-| Merged pull requests | 467 across 110 projects |
-| Open pull requests | 286 across 193 projects |
-| Stars of projects I've merged into | 729,757 |
-| Stars of all projects I've contributed to | 2,083,660 across 249 projects |
+| Merged pull requests | 468 across 110 projects |
+| Open pull requests | 288 across 195 projects |
+| Stars of projects I've merged into | 729,807 |
+| Stars of all projects I've contributed to | 2,083,791 across 249 projects |
 
 <sub>From GitHub's public API, updated daily, last on December 28, 2026. Stars show each project's reach, not personal credit; a project is counted once.</sub>
 <!-- glance:end -->
@@ -135,7 +135,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <!-- contributions:start -->
-**467 pull requests merged across 110 projects, and 286 open across 193 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 28, 2026.</sub>
+**468 pull requests merged across 110 projects, and 288 open across 195 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 28, 2026.</sub>
 
 ### The 10 most-starred projects with a merged fix
 
@@ -153,7 +153,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 | **[Opik](https://github.com/comet-ml/opik)**<br><sub>23.7k stars · 7 merged</sub> | Resuming an interrupted evaluation dropped the pass or fail verdicts already saved, so in one worked example a 75% pass rate was reported as 100%. The saved verdicts are now kept. [#10698](https://github.com/comet-ml/opik/pull/10698) |
 
 <details>
-<summary><strong>All 467 merged pull requests, by project stars</strong> (110 projects)</summary>
+<summary><strong>All 468 merged pull requests, by project stars</strong> (110 projects)</summary>
 
 <details>
 <summary><strong>AnythingLLM</strong> · 69.7k stars · 2 merged</summary>
@@ -309,7 +309,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>Claude Trading Skills</strong> · 11.3k stars · 7 merged</summary>
+<summary><strong>Claude Trading Skills</strong> · 11.4k stars · 7 merged</summary>
 
 [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills)
 
@@ -1047,7 +1047,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>Moov ACH</strong> · 579 stars · 6 merged</summary>
+<summary><strong>Moov ACH</strong> · 578 stars · 6 merged</summary>
 
 [moov-io/ach](https://github.com/moov-io/ach)
 
@@ -1125,7 +1125,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>OpenTerminalUI</strong> · 428 stars · 5 merged</summary>
+<summary><strong>OpenTerminalUI</strong> · 429 stars · 5 merged</summary>
 
 [Hitheshkaranth/OpenTerminalUI](https://github.com/Hitheshkaranth/OpenTerminalUI)
 
@@ -1422,10 +1422,11 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>Simple Invoicing</strong> · 69 stars · 4 merged</summary>
+<summary><strong>Simple Invoicing</strong> · 69 stars · 5 merged</summary>
 
 [nikhilb2/simple-invoicing-free-gst-billing-software](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software)
 
+- The totals sent with the list of unpaid invoices counted part-paid ones in full: 10,000 with 7,000 paid plus 5,000 unpaid showed 15,000 due. They now add up what is still open, 8,000, as the ageing summary does. [#1966](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/pull/1966)
 - When no payment reminder went out, the reply still read "Due reminders sent to 0 ledgers". It now says that none were needed, or that none were sent. [#1955](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/pull/1955)
 - With no email account set up, "Send reminders to all" showed a green message saying reminders went to 0 customers. It now says none were sent, gives the reason and links to the email setup. [#1954](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/pull/1954)
 - India's tax withholding on rent has a limit of ₹50,000 a month, but each bill was checked on its own. Two bills of ₹30,000 in June gave no suggestion. The month's bills are now added up, and ₹3,000 is suggested on the second. [#1942](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/pull/1942)
@@ -1505,7 +1506,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>All 286 open pull requests, by project stars</strong> (193 projects)</summary>
+<summary><strong>All 288 open pull requests, by project stars</strong> (195 projects)</summary>
 
 <details>
 <summary><strong>mvanhorn/last30days-skill</strong> · 88.4k stars · 1 open</summary>
@@ -1646,7 +1647,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>AgriciDaniel/claude-seo</strong> · 37.1k stars · 2 open</summary>
+<summary><strong>AgriciDaniel/claude-seo</strong> · 37.2k stars · 2 open</summary>
 
 [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo)
 
@@ -1883,6 +1884,15 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 [vibrantlabsai/ragas](https://github.com/vibrantlabsai/ragas)
 
 - fix(metrics): return NaN instead of 0 for undefined TopicAdherence ratios [#3233](https://github.com/vibrantlabsai/ragas/pull/3233)
+
+</details>
+
+<details>
+<summary><strong>GenOffice</strong> · 16.1k stars · 1 open</summary>
+
+[genspark-ai/genoffice](https://github.com/genspark-ai/genoffice)
+
+- feat(sheets): sort GROUPBY and PIVOTBY by their totals [#3471](https://github.com/genspark-ai/genoffice/pull/3471)
 
 </details>
 
@@ -2626,7 +2636,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>Auriti-Labs/geo-optimizer-skill</strong> · 1.5k stars · 1 open</summary>
+<summary><strong>Auriti-Labs/geo-optimizer-skill</strong> · 1.6k stars · 1 open</summary>
 
 [Auriti-Labs/geo-optimizer-skill](https://github.com/Auriti-Labs/geo-optimizer-skill)
 
@@ -2896,7 +2906,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>Moov ACH</strong> · 579 stars · 2 open</summary>
+<summary><strong>Moov ACH</strong> · 578 stars · 2 open</summary>
 
 [moov-io/ach](https://github.com/moov-io/ach)
 
@@ -2961,6 +2971,15 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
+<summary><strong>potato</strong> · 462 stars · 1 open</summary>
+
+[davidjurgens/potato](https://github.com/davidjurgens/potato)
+
+- fix(evaluators): leave agent_as_judge ungraded when requirements are skipped [#216](https://github.com/davidjurgens/potato/pull/216)
+
+</details>
+
+<details>
 <summary><strong>getlago/lago-api</strong> · 447 stars · 2 open</summary>
 
 [getlago/lago-api](https://github.com/getlago/lago-api)
@@ -2980,7 +2999,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>OpenTerminalUI</strong> · 428 stars · 1 open</summary>
+<summary><strong>OpenTerminalUI</strong> · 429 stars · 1 open</summary>
 
 [Hitheshkaranth/OpenTerminalUI](https://github.com/Hitheshkaranth/OpenTerminalUI)
 
@@ -3100,7 +3119,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>bonguynvan/tradecanvas</strong> · 180 stars · 1 open</summary>
+<summary><strong>bonguynvan/tradecanvas</strong> · 181 stars · 1 open</summary>
 
 [bonguynvan/tradecanvas](https://github.com/bonguynvan/tradecanvas)
 
@@ -3255,15 +3274,6 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>Simple Invoicing</strong> · 69 stars · 1 open</summary>
-
-[nikhilb2/simple-invoicing-free-gst-billing-software](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software)
-
-- fix(backend): total only what is still open in the dues list [#1966](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/pull/1966)
-
-</details>
-
-<details>
 <summary><strong>PostHog/posthog-python</strong> · 67 stars · 1 open</summary>
 
 [PostHog/posthog-python](https://github.com/PostHog/posthog-python)
@@ -3287,6 +3297,15 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 [every-app/open-analytics](https://github.com/every-app/open-analytics)
 
 - Compare report periods from MCP [#7](https://github.com/every-app/open-analytics/pull/7)
+
+</details>
+
+<details>
+<summary><strong>Stickler</strong> · 58 stars · 1 open</summary>
+
+[awslabs/stickler](https://github.com/awslabs/stickler)
+
+- fix: read "Rs. 1,250.00" as 1250.00 in NumericComparator [#888](https://github.com/awslabs/stickler/pull/888)
 
 </details>
 
