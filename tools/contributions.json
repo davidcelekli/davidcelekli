@@ -548,6 +548,7 @@
     "zugpferd-dev/zugpferd#84": "An e-invoice whose payment account was not an IBAN, as in the official KoSIT test file, was read with no account and could not be written back. Both forms are now read, and an account is written as an IBAN only when it has an IBAN's form.",
     "NVIDIA/AutoFA#83": "Errors that an agent's tool returned as structured data were missing from the failure statistics: a mail tool that failed in three runs showed no error at all. They are now read, and a clean exit no longer counts as an error.",
     "awslabs/stickler#871": "When scoring data read from documents, a credit note total written $(1,250.00) counted as plus 1,250, so a model that lost the minus got full marks. It now counts as negative, and the model that kept the minus gets them.",
-    "tombadilo-bombadilo/budgero#235": "The wealth report counted months before the first transaction as zero, so an account opened in October with $10,000 seemed to have grown $10,000 since January, with a forecast. It now starts with the first month that has data."
+    "tombadilo-bombadilo/budgero#235": "The wealth report counted months before the first transaction as zero, so an account opened in October with $10,000 seemed to have grown $10,000 since January, with a forecast. It now starts with the first month that has data.",
+    "nikhilb2/simple-invoicing-free-gst-billing-software#1966": "The totals sent with the list of unpaid invoices counted part-paid ones in full: 10,000 with 7,000 paid plus 5,000 unpaid showed 15,000 due. They now add up what is still open, 8,000, as the ageing summary does."
   }
 }
