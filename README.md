@@ -3,7 +3,7 @@
   <img src="./assets/hero.svg" width="100%" alt="David M. Celekli. I build the systems underneath revenue. Open-source tools for revenue operations: 23 agent skills and an end-to-end audit, 354 wiki pages with 721 source notes, 147 questions in an open metrics benchmark, MIT licence and runs on your own exports.">
 </picture>
 
-<p align="center"><a href="https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-website-mobile.svg"><img src="./assets/box-website.svg" width="20%" alt="Website: davidcelekli.com"></picture></a><a href="https://www.linkedin.com/in/davidmcelekli"><picture><source media="(max-width: 600px)" srcset="./assets/box-linkedin-mobile.svg"><img src="./assets/box-linkedin.svg" width="20%" alt="LinkedIn"></picture></a><a href="https://davidcelekli.com/wiki/?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-wiki-mobile.svg"><img src="./assets/box-wiki.svg" width="20%" alt="Read the RevOps wiki"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-merged-mobile.svg?v=432"><img src="./assets/box-merged.svg?v=432" width="20%" alt="Pull requests merged into other people's projects"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-open-mobile.svg?v=294"><img src="./assets/box-open.svg?v=294" width="20%" alt="Pull requests open in other people's projects"></picture></a></p>
+<p align="center"><a href="https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-website-mobile.svg"><img src="./assets/box-website.svg" width="20%" alt="Website: davidcelekli.com"></picture></a><a href="https://www.linkedin.com/in/davidmcelekli"><picture><source media="(max-width: 600px)" srcset="./assets/box-linkedin-mobile.svg"><img src="./assets/box-linkedin.svg" width="20%" alt="LinkedIn"></picture></a><a href="https://davidcelekli.com/wiki/?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-wiki-mobile.svg"><img src="./assets/box-wiki.svg" width="20%" alt="Read the RevOps wiki"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-merged-mobile.svg?v=434"><img src="./assets/box-merged.svg?v=434" width="20%" alt="Pull requests merged into other people's projects"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-open-mobile.svg?v=292"><img src="./assets/box-open.svg?v=292" width="20%" alt="Pull requests open in other people's projects"></picture></a></p>
 
 I've spent 14+ years in revenue operations, building the systems underneath revenue: territory models, forecasting, pipeline, quote-to-cash, usage-based billing and GTM data.
 
@@ -17,10 +17,10 @@ Career and results are on [davidcelekli.com](https://davidcelekli.com?utm_source
 | Measure | Value |
 |:--|--:|
 | Years in revenue operations | 14+ |
-| Merged pull requests | 432 across 103 projects |
-| Open pull requests | 294 across 200 projects |
-| Stars of projects I've merged into | 690,456 |
-| Stars of all projects I've contributed to | 2,054,985 across 241 projects |
+| Merged pull requests | 434 across 103 projects |
+| Open pull requests | 292 across 198 projects |
+| Stars of projects I've merged into | 690,470 |
+| Stars of all projects I've contributed to | 2,055,012 across 241 projects |
 
 <sub>From GitHub's public API, updated daily, last on December 28, 2026. Stars show each project's reach, not personal credit; a project is counted once.</sub>
 <!-- glance:end -->
@@ -135,7 +135,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <!-- contributions:start -->
-**432 pull requests merged across 103 projects, and 294 open across 200 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 28, 2026.</sub>
+**434 pull requests merged across 103 projects, and 292 open across 198 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 28, 2026.</sub>
 
 ### The 10 most-starred projects with a merged fix
 
@@ -153,7 +153,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 | **[Cube](https://github.com/cube-js/cube)**<br><sub>21.8k stars · 1 merged</sub> | Table columns and the annotations they're built from had mismatched types. [#13449](https://github.com/cube-js/cube/pull/13449) |
 
 <details>
-<summary><strong>All 432 merged pull requests, by project stars</strong> (103 projects)</summary>
+<summary><strong>All 434 merged pull requests, by project stars</strong> (103 projects)</summary>
 
 <details>
 <summary><strong>AnythingLLM</strong> · 69.7k stars · 2 merged</summary>
@@ -288,10 +288,11 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>GenOffice</strong> · 16.1k stars · 3 merged</summary>
+<summary><strong>GenOffice</strong> · 16.1k stars · 4 merged</summary>
 
 [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice)
 
+- In a pivot table, a customer with no sales in a year showed a blank difference instead of -50,000 and -100%, and a running total went blank in an empty month. Empty cells now count as 0 in these modes, as in LibreOffice. [#3413](https://github.com/genspark-ai/genoffice/pull/3413)
 - YEARFRAC with actual/actual days gave 0.9986 for the year from January 1, 2023 to January 1, 2024, so 12,000 a year came to 11,983.58. A whole year now counts as 1. [#3369](https://github.com/genspark-ai/genoffice/pull/3369)
 - Combining sheets by label counted empty cells, so 10 in one sheet and a blank in the other averaged 5. Averages now use only the cells that hold a number, giving 10, and counts skip empty cells. [#3355](https://github.com/genspark-ai/genoffice/pull/3355)
 - Refreshing a pivot table turned an empty cell into 0, which could change ranks and totals: with a Top 2 filter, the grand total moved from -25 to -5. Empty cells now stay blank after a refresh. [#3344](https://github.com/genspark-ai/genoffice/pull/3344)
@@ -523,10 +524,11 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>Radzen Blazor</strong> · 4.4k stars · 1 merged</summary>
+<summary><strong>Radzen Blazor</strong> · 4.4k stars · 2 merged</summary>
 
 [radzenhq/radzen-blazor](https://github.com/radzenhq/radzen-blazor)
 
+- A date written in SUMIFS, COUNTIF and similar criteria matched nothing, so summing December invoices with ">=12/1/2026" gave 0 instead of 1,200 and no error showed. Written dates are now compared with date cells. [#2954](https://github.com/radzenhq/radzen-blazor/pull/2954)
 - Spreadsheet rounding changed amounts that were already exact: ROUNDDOWN(4.35, 2) gave 4.34, as did thousands of other cent amounts. ROUND, ROUNDUP, ROUNDDOWN and TRUNC now work on decimal digits. [#2942](https://github.com/radzenhq/radzen-blazor/pull/2942)
 
 </details>
@@ -1414,7 +1416,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>All 294 open pull requests, by project stars</strong> (200 projects)</summary>
+<summary><strong>All 292 open pull requests, by project stars</strong> (198 projects)</summary>
 
 <details>
 <summary><strong>mvanhorn/last30days-skill</strong> · 88.2k stars · 1 open</summary>
@@ -1797,15 +1799,6 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>GenOffice</strong> · 16.1k stars · 1 open</summary>
-
-[genspark-ai/genoffice](https://github.com/genspark-ai/genoffice)
-
-- fix(xlsx-gateway): read empty pivot cells as 0 in difference and running total [#3413](https://github.com/genspark-ai/genoffice/pull/3413)
-
-</details>
-
-<details>
 <summary><strong>rybbit-io/rybbit</strong> · 13.5k stars · 4 open</summary>
 
 [rybbit-io/rybbit](https://github.com/rybbit-io/rybbit)
@@ -2180,15 +2173,6 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 [nyllon-software/SignuDoc](https://github.com/nyllon-software/SignuDoc)
 
 - feat(reports): add a Signing report page with completion rate and time to complete [#359](https://github.com/nyllon-software/SignuDoc/pull/359)
-
-</details>
-
-<details>
-<summary><strong>Radzen Blazor</strong> · 4.4k stars · 1 open</summary>
-
-[radzenhq/radzen-blazor](https://github.com/radzenhq/radzen-blazor)
-
-- Spreadsheet: read written dates in SUMIFS, COUNTIF and similar criteria [#2954](https://github.com/radzenhq/radzen-blazor/pull/2954)
 
 </details>
 
