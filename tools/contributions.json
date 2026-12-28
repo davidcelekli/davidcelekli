@@ -523,6 +523,7 @@
     "Hitheshkaranth/OpenTerminalUI#12": "Analytics for a named portfolio failed to load at all. They now load, and return, daily profit, drawdown and dividends add up: 10 shares bought at 100 and now at 110 show a 0.1% return on 100,000.",
     "revive-adserver/revive-adserver#1869": "Approving one conversion after a price change recalculated the whole hour: a banner with 52 in revenue showed 60, and a monthly campaign's share for that hour dropped to 0. Now only the changed conversion updates revenue.",
     "bruin-data/ingestr#1610": "When HubSpot didn't say which companies or contacts a deal belongs to, the import still ended with success and overwrote the links already saved, all 3 of 3 deals in the test. Now it fails with the reason and the saved links stay.",
-    "stigmer/stigmer#4197": "Turning an agent's answer into a test kept only a check of its final message, so an agent that merely claimed to have written the report could pass. The test now also checks that each file the answer wrote exists."
+    "stigmer/stigmer#4197": "Turning an agent's answer into a test kept only a check of its final message, so an agent that merely claimed to have written the report could pass. The test now also checks that each file the answer wrote exists.",
+    "sneg55/warpdrive#120": "Merging two duplicate organizations kept only one record's details, so a domain, revenue or custom field that only the other had was lost. The kept record now takes over what it is missing and combines the labels; its own values stay."
   }
 }
