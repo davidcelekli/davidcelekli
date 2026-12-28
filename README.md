@@ -3,7 +3,7 @@
   <img src="./assets/hero.svg" width="100%" alt="David M. Celekli. I build the systems underneath revenue. Open-source tools for revenue operations: 23 agent skills and an end-to-end audit, 354 wiki pages with 721 source notes, 147 questions in an open metrics benchmark, MIT licence and runs on your own exports.">
 </picture>
 
-<p align="center"><a href="https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-website-mobile.svg"><img src="./assets/box-website.svg" width="20%" alt="Website: davidcelekli.com"></picture></a><a href="https://www.linkedin.com/in/davidmcelekli"><picture><source media="(max-width: 600px)" srcset="./assets/box-linkedin-mobile.svg"><img src="./assets/box-linkedin.svg" width="20%" alt="LinkedIn"></picture></a><a href="https://davidcelekli.com/wiki/?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-wiki-mobile.svg"><img src="./assets/box-wiki.svg" width="20%" alt="Read the RevOps wiki"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-merged-mobile.svg?v=468"><img src="./assets/box-merged.svg?v=468" width="20%" alt="Pull requests merged into other people's projects"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-open-mobile.svg?v=288"><img src="./assets/box-open.svg?v=288" width="20%" alt="Pull requests open in other people's projects"></picture></a></p>
+<p align="center"><a href="https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-website-mobile.svg"><img src="./assets/box-website.svg" width="20%" alt="Website: davidcelekli.com"></picture></a><a href="https://www.linkedin.com/in/davidmcelekli"><picture><source media="(max-width: 600px)" srcset="./assets/box-linkedin-mobile.svg"><img src="./assets/box-linkedin.svg" width="20%" alt="LinkedIn"></picture></a><a href="https://davidcelekli.com/wiki/?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-wiki-mobile.svg"><img src="./assets/box-wiki.svg" width="20%" alt="Read the RevOps wiki"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-merged-mobile.svg?v=470"><img src="./assets/box-merged.svg?v=470" width="20%" alt="Pull requests merged into other people's projects"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-open-mobile.svg?v=287"><img src="./assets/box-open.svg?v=287" width="20%" alt="Pull requests open in other people's projects"></picture></a></p>
 
 I've spent 14+ years in revenue operations, building the systems underneath revenue: territory models, forecasting, pipeline, quote-to-cash, usage-based billing and GTM data.
 
@@ -17,10 +17,10 @@ Career and results are on [davidcelekli.com](https://davidcelekli.com?utm_source
 | Measure | Value |
 |:--|--:|
 | Years in revenue operations | 14+ |
-| Merged pull requests | 468 across 110 projects |
-| Open pull requests | 288 across 195 projects |
-| Stars of projects I've merged into | 729,807 |
-| Stars of all projects I've contributed to | 2,083,791 across 249 projects |
+| Merged pull requests | 470 across 111 projects |
+| Open pull requests | 287 across 194 projects |
+| Stars of projects I've merged into | 730,267 |
+| Stars of all projects I've contributed to | 2,083,869 across 249 projects |
 
 <sub>From GitHub's public API, updated daily, last on December 28, 2026. Stars show each project's reach, not personal credit; a project is counted once.</sub>
 <!-- glance:end -->
@@ -135,7 +135,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <!-- contributions:start -->
-**468 pull requests merged across 110 projects, and 288 open across 195 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 28, 2026.</sub>
+**470 pull requests merged across 111 projects, and 287 open across 194 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 28, 2026.</sub>
 
 ### The 10 most-starred projects with a merged fix
 
@@ -153,7 +153,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 | **[Opik](https://github.com/comet-ml/opik)**<br><sub>23.7k stars · 7 merged</sub> | Resuming an interrupted evaluation dropped the pass or fail verdicts already saved, so in one worked example a 75% pass rate was reported as 100%. The saved verdicts are now kept. [#10698](https://github.com/comet-ml/opik/pull/10698) |
 
 <details>
-<summary><strong>All 468 merged pull requests, by project stars</strong> (110 projects)</summary>
+<summary><strong>All 470 merged pull requests, by project stars</strong> (111 projects)</summary>
 
 <details>
 <summary><strong>AnythingLLM</strong> · 69.7k stars · 2 merged</summary>
@@ -1028,7 +1028,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>Blnk</strong> · 641 stars · 2 merged</summary>
+<summary><strong>Blnk</strong> · 642 stars · 2 merged</summary>
 
 [blnkfinance/blnk](https://github.com/blnkfinance/blnk)
 
@@ -1095,10 +1095,11 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>potato</strong> · 462 stars · 3 merged</summary>
+<summary><strong>potato</strong> · 462 stars · 4 merged</summary>
 
 [davidjurgens/potato](https://github.com/davidjurgens/potato)
 
+- When an AI judge checked only 2 of 5 requirements and found both met, the example scored 1.0 and earned a full reward, and the cache repeated it. A reply with too few or too many verdicts is now left ungraded and asked again. [#216](https://github.com/davidjurgens/potato/pull/216)
 - When the judge answered in plain words instead of JSON, the evaluators took a default verdict and cached it: a red-team report of 10 attacks showed 20% success. Such replies are now left ungraded and asked again, so it shows 2 of 7 graded, 28.6%. [#213](https://github.com/davidjurgens/potato/pull/213)
 - When annotators split evenly on a multiselect item, its gold answer became empty, so a judge that picked either label was marked wrong: one that always agreed with the majority scored 80% instead of 100%. Tied items are now left out. [#212](https://github.com/davidjurgens/potato/pull/212)
 - When every call to an AI judge failed on a multiple-choice item, it was scored as if the judge had confidently chosen nothing. A judge right on all eight items it answered showed 80%. Failed items are now left out, so it shows 100%. [#210](https://github.com/davidjurgens/potato/pull/210)
@@ -1134,6 +1135,15 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 - A CSV with two rows of the same share could stop the portfolio import half way with a server error. Every row is now imported as its own holding. [#13](https://github.com/Hitheshkaranth/OpenTerminalUI/pull/13)
 - Analytics for a named portfolio failed to load at all. They now load, and return, daily profit, drawdown and dividends add up: 10 shares bought at 100 and now at 110 show a 0.1% return on 100,000. [#12](https://github.com/Hitheshkaranth/OpenTerminalUI/pull/12)
 - Portfolio risk figures weighted shares by how many were held, not by their value: 10,000 in a calm share got 91% of the weight next to 50,000 in a volatile one, and beta showed 0.60. Weighted by value, it is 1.36. [#11](https://github.com/Hitheshkaranth/OpenTerminalUI/pull/11)
+
+</details>
+
+<details>
+<summary><strong>diff-diff</strong> · 425 stars · 1 merged</summary>
+
+[igerber/diff-diff](https://github.com/igerber/diff-diff)
+
+- With a covariate that duplicates treated-times-post, the data can't tell which column carries the effect, yet the estimators still showed an effect of 2.0. Difference-in-differences now returns NaN with a warning saying why, and two-way fixed effects refuses. [#1260](https://github.com/igerber/diff-diff/pull/1260)
 
 </details>
 
@@ -1210,7 +1220,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>judge-checker</strong> · 284 stars · 11 merged</summary>
+<summary><strong>judge-checker</strong> · 285 stars · 11 merged</summary>
 
 [Ade-Adeleke/judge-checker](https://github.com/Ade-Adeleke/judge-checker)
 
@@ -1240,20 +1250,20 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
+<summary><strong>Hermes GenUI</strong> · 247 stars · 1 merged</summary>
+
+[sagarmainkar/hermes-genui](https://github.com/sagarmainkar/hermes-genui)
+
+- The evals tried each prompt once, so a block that works 3 times in 5 passed or failed by luck. Now you can run each prompt several times and see how many attempts passed and which prompts pass every time. [#149](https://github.com/sagarmainkar/hermes-genui/pull/149)
+
+</details>
+
+<details>
 <summary><strong>Sendbird cc-plugin-codex</strong> · 247 stars · 1 merged</summary>
 
 [sendbird/cc-plugin-codex](https://github.com/sendbird/cc-plugin-codex)
 
 - When Claude ended a code review without an answer, the plugin reported it as completed with a blank page. The review now fails and its first line says why. [#166](https://github.com/sendbird/cc-plugin-codex/pull/166)
-
-</details>
-
-<details>
-<summary><strong>Hermes GenUI</strong> · 246 stars · 1 merged</summary>
-
-[sagarmainkar/hermes-genui](https://github.com/sagarmainkar/hermes-genui)
-
-- The evals tried each prompt once, so a block that works 3 times in 5 passed or failed by luck. Now you can run each prompt several times and see how many attempts passed and which prompts pass every time. [#149](https://github.com/sagarmainkar/hermes-genui/pull/149)
 
 </details>
 
@@ -1506,7 +1516,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>All 288 open pull requests, by project stars</strong> (195 projects)</summary>
+<summary><strong>All 287 open pull requests, by project stars</strong> (194 projects)</summary>
 
 <details>
 <summary><strong>mvanhorn/last30days-skill</strong> · 88.4k stars · 1 open</summary>
@@ -2888,7 +2898,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>Blnk</strong> · 641 stars · 1 open</summary>
+<summary><strong>Blnk</strong> · 642 stars · 1 open</summary>
 
 [blnkfinance/blnk](https://github.com/blnkfinance/blnk)
 
@@ -2971,15 +2981,6 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>potato</strong> · 462 stars · 1 open</summary>
-
-[davidjurgens/potato](https://github.com/davidjurgens/potato)
-
-- fix(evaluators): leave agent_as_judge ungraded when requirements are skipped [#216](https://github.com/davidjurgens/potato/pull/216)
-
-</details>
-
-<details>
 <summary><strong>getlago/lago-api</strong> · 447 stars · 2 open</summary>
 
 [getlago/lago-api](https://github.com/getlago/lago-api)
@@ -3004,15 +3005,6 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 [Hitheshkaranth/OpenTerminalUI](https://github.com/Hitheshkaranth/OpenTerminalUI)
 
 - fix(portfolio): read more dividend texts and keep the fuller source [#16](https://github.com/Hitheshkaranth/OpenTerminalUI/pull/16)
-
-</details>
-
-<details>
-<summary><strong>igerber/diff-diff</strong> · 425 stars · 1 open</summary>
-
-[igerber/diff-diff](https://github.com/igerber/diff-diff)
-
-- fix(did): do not report a treatment effect that a covariate duplicates (#1241) [#1260](https://github.com/igerber/diff-diff/pull/1260)
 
 </details>
 
@@ -3071,7 +3063,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>mbzuai-oryx/LoopedWSP</strong> · 244 stars · 2 open</summary>
+<summary><strong>mbzuai-oryx/LoopedWSP</strong> · 245 stars · 2 open</summary>
 
 [mbzuai-oryx/LoopedWSP](https://github.com/mbzuai-oryx/LoopedWSP)
 
@@ -3324,6 +3316,15 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 [DarkWorldCoder/market-mirror](https://github.com/DarkWorldCoder/market-mirror)
 
 - Show one ad budget total per currency in the brief card [#1069](https://github.com/DarkWorldCoder/market-mirror/pull/1069)
+
+</details>
+
+<details>
+<summary><strong>cosmo-datamind</strong> · 17 stars · 1 open</summary>
+
+[cosmoplat-opensource/cosmo-datamind](https://github.com/cosmoplat-opensource/cosmo-datamind)
+
+- 历史 SQL 里的 IN 和 IS NULL 条件读入指标（DR-236） [#134](https://github.com/cosmoplat-opensource/cosmo-datamind/pull/134)
 
 </details>
 
