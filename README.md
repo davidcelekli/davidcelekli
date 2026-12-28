@@ -3,7 +3,7 @@
   <img src="./assets/hero.svg" width="100%" alt="David M. Celekli. I build the systems underneath revenue. Open-source tools for revenue operations: 23 agent skills and an end-to-end audit, 354 wiki pages with 721 source notes, 147 questions in an open metrics benchmark, MIT licence and runs on your own exports.">
 </picture>
 
-<p align="center"><a href="https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-website-mobile.svg"><img src="./assets/box-website.svg" width="20%" alt="Website: davidcelekli.com"></picture></a><a href="https://www.linkedin.com/in/davidmcelekli"><picture><source media="(max-width: 600px)" srcset="./assets/box-linkedin-mobile.svg"><img src="./assets/box-linkedin.svg" width="20%" alt="LinkedIn"></picture></a><a href="https://davidcelekli.com/wiki/?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-wiki-mobile.svg"><img src="./assets/box-wiki.svg" width="20%" alt="Read the RevOps wiki"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-merged-mobile.svg?v=435"><img src="./assets/box-merged.svg?v=435" width="20%" alt="Pull requests merged into other people's projects"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-open-mobile.svg?v=291"><img src="./assets/box-open.svg?v=291" width="20%" alt="Pull requests open in other people's projects"></picture></a></p>
+<p align="center"><a href="https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-website-mobile.svg"><img src="./assets/box-website.svg" width="20%" alt="Website: davidcelekli.com"></picture></a><a href="https://www.linkedin.com/in/davidmcelekli"><picture><source media="(max-width: 600px)" srcset="./assets/box-linkedin-mobile.svg"><img src="./assets/box-linkedin.svg" width="20%" alt="LinkedIn"></picture></a><a href="https://davidcelekli.com/wiki/?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-wiki-mobile.svg"><img src="./assets/box-wiki.svg" width="20%" alt="Read the RevOps wiki"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-merged-mobile.svg?v=445"><img src="./assets/box-merged.svg?v=445" width="20%" alt="Pull requests merged into other people's projects"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-open-mobile.svg?v=283"><img src="./assets/box-open.svg?v=283" width="20%" alt="Pull requests open in other people's projects"></picture></a></p>
 
 I've spent 14+ years in revenue operations, building the systems underneath revenue: territory models, forecasting, pipeline, quote-to-cash, usage-based billing and GTM data.
 
@@ -17,10 +17,10 @@ Career and results are on [davidcelekli.com](https://davidcelekli.com?utm_source
 | Measure | Value |
 |:--|--:|
 | Years in revenue operations | 14+ |
-| Merged pull requests | 435 across 103 projects |
-| Open pull requests | 291 across 197 projects |
-| Stars of projects I've merged into | 690,478 |
-| Stars of all projects I've contributed to | 2,055,031 across 241 projects |
+| Merged pull requests | 445 across 104 projects |
+| Open pull requests | 283 across 191 projects |
+| Stars of projects I've merged into | 692,428 |
+| Stars of all projects I've contributed to | 2,056,061 across 242 projects |
 
 <sub>From GitHub's public API, updated daily, last on December 28, 2026. Stars show each project's reach, not personal credit; a project is counted once.</sub>
 <!-- glance:end -->
@@ -135,14 +135,14 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <!-- contributions:start -->
-**435 pull requests merged across 103 projects, and 291 open across 197 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 28, 2026.</sub>
+**445 pull requests merged across 104 projects, and 283 open across 191 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 28, 2026.</sub>
 
 ### The 10 most-starred projects with a merged fix
 
 | Project | The newest fix |
 |:--|:--|
 | **[AnythingLLM](https://github.com/Mintplex-Labs/anything-llm)**<br><sub>69.7k stars · 2 merged</sub> | Asked about a database, the assistant could read a sale on March 1 as February 28 when the server was not on UTC. Dates from Postgres and MySQL now stay on the day that was stored. [#7910](https://github.com/Mintplex-Labs/anything-llm/pull/7910) |
-| **[Marketing Skills](https://github.com/coreyhaines31/marketingskills)**<br><sub>68.9k stars · 2 merged</sub> | Added a reference on funnel maths: planning back from a target, coverage and conversion. [#1178](https://github.com/coreyhaines31/marketingskills/pull/1178) |
+| **[Marketing Skills](https://github.com/coreyhaines31/marketingskills)**<br><sub>69.0k stars · 2 merged</sub> | Added a reference on funnel maths: planning back from a target, coverage and conversion. [#1178](https://github.com/coreyhaines31/marketingskills/pull/1178) |
 | **[iFixAi](https://github.com/ifixai-ai/iFixAi)**<br><sub>47.3k stars · 2 merged</sub> | Reports now list which tests need a person's review because the AI judges disagreed or a judge's vote is missing. [#478](https://github.com/ifixai-ai/iFixAi/pull/478) |
 | **[wshobson/agents](https://github.com/wshobson/agents)**<br><sub>44.2k stars · 7 merged</sub> | Billing examples that AI coding agents copy charged a customer twice for the same month after a declined card was retried: $200 instead of $100. A successful retry now completes that month, so nothing more is due. [#945](https://github.com/wshobson/agents/pull/945) |
 | **[Umami](https://github.com/umami-software/umami)**<br><sub>41.1k stars · 1 merged</sub> | Added the first tests for the retention and UTM reports. [#4886](https://github.com/umami-software/umami/pull/4886) |
@@ -153,7 +153,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 | **[Cube](https://github.com/cube-js/cube)**<br><sub>21.8k stars · 1 merged</sub> | Table columns and the annotations they're built from had mismatched types. [#13449](https://github.com/cube-js/cube/pull/13449) |
 
 <details>
-<summary><strong>All 435 merged pull requests, by project stars</strong> (103 projects)</summary>
+<summary><strong>All 445 merged pull requests, by project stars</strong> (104 projects)</summary>
 
 <details>
 <summary><strong>AnythingLLM</strong> · 69.7k stars · 2 merged</summary>
@@ -166,7 +166,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>Marketing Skills</strong> · 68.9k stars · 2 merged</summary>
+<summary><strong>Marketing Skills</strong> · 69.0k stars · 2 merged</summary>
 
 [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills)
 
@@ -383,10 +383,11 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>Dolibarr</strong> · 8.0k stars · 8 merged</summary>
+<summary><strong>Dolibarr</strong> · 8.0k stars · 9 merged</summary>
 
 [Dolibarr/dolibarr](https://github.com/Dolibarr/dolibarr)
 
+- Purchase turnover by product came up empty once you pressed search without choosing a category, although there were 1,815 in purchases. It now shows them, for all suppliers or one. [#44906](https://github.com/Dolibarr/dolibarr/pull/44906)
 - In three turnover reports, an amount counted twice when a customer, supplier or product was in both a category and its subcategory: a customer invoiced 1,000 showed 2,000. Each amount now counts once. [#44896](https://github.com/Dolibarr/dolibarr/pull/44896)
 - On the margin tab of a customer or product, a discount added to the margin instead of lowering it. A sale of 100 with a cost of 60 and a discount of 20 showed a margin of 60; it now shows 20. [#44893](https://github.com/Dolibarr/dolibarr/pull/44893)
 - In the margin reports, a product in two of the chosen categories was counted twice: a sale of 1,000 with a margin of 400 showed 2,000 and 800. Each sale now counts once. [#44881](https://github.com/Dolibarr/dolibarr/pull/44881)
@@ -427,7 +428,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>DeskcommCRM</strong> · 5.8k stars · 17 merged</summary>
+<summary><strong>DeskcommCRM</strong> · 5.9k stars · 17 merged</summary>
 
 [melgarafael/DeskcommCRM](https://github.com/melgarafael/DeskcommCRM)
 
@@ -543,21 +544,21 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
+<summary><strong>nanolize</strong> · 4.3k stars · 1 merged</summary>
+
+[NVlabs/nanolize](https://github.com/NVlabs/nanolize)
+
+- A check whose tests were all skipped, for example because there was no GPU, was reported as passed even when the code was broken. It now counts as inconclusive. [#88](https://github.com/NVlabs/nanolize/pull/88)
+
+</details>
+
+<details>
 <summary><strong>Portfolio Performance</strong> · 4.2k stars · 2 merged</summary>
 
 [portfolio-performance/portfolio](https://github.com/portfolio-performance/portfolio)
 
 - Added tests that run a small two-year portfolio through the performance calculations and compare each result with a value worked out by hand. [#6503](https://github.com/portfolio-performance/portfolio/pull/6503)
 - When a holding was split across categories, a number overflow made the split figures wrong: a 30,000 EUR gain showed as 2,329.88. The math now uses a wider number type. [#6501](https://github.com/portfolio-performance/portfolio/pull/6501)
-
-</details>
-
-<details>
-<summary><strong>nanolize</strong> · 4.2k stars · 1 merged</summary>
-
-[NVlabs/nanolize](https://github.com/NVlabs/nanolize)
-
-- A check whose tests were all skipped, for example because there was no GPU, was reported as passed even when the code was broken. It now counts as inconclusive. [#88](https://github.com/NVlabs/nanolize/pull/88)
 
 </details>
 
@@ -700,7 +701,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>Agent HUD</strong> · 2.1k stars · 2 merged</summary>
+<summary><strong>Agent HUD</strong> · 2.2k stars · 2 merged</summary>
 
 [jazzenchen/agent-hud-open](https://github.com/jazzenchen/agent-hud-open)
 
@@ -735,6 +736,15 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 [marmelab/atomic-crm](https://github.com/marmelab/atomic-crm)
 
 - One deal in a custom stage blanked a month of the revenue chart. [#456](https://github.com/marmelab/atomic-crm/pull/456)
+
+</details>
+
+<details>
+<summary><strong>revive-adserver/revive-adserver</strong> · 1.5k stars · 1 merged</summary>
+
+[revive-adserver/revive-adserver](https://github.com/revive-adserver/revive-adserver)
+
+- Fix #1863 Only update the revenue of the changed conversion [#1869](https://github.com/revive-adserver/revive-adserver/pull/1869)
 
 </details>
 
@@ -839,7 +849,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>elmo</strong> · 971 stars · 1 merged</summary>
+<summary><strong>elmo</strong> · 974 stars · 1 merged</summary>
 
 [elmohq/elmo](https://github.com/elmohq/elmo)
 
@@ -1078,10 +1088,11 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>OpenTerminalUI</strong> · 428 stars · 1 merged</summary>
+<summary><strong>OpenTerminalUI</strong> · 428 stars · 2 merged</summary>
 
 [Hitheshkaranth/OpenTerminalUI](https://github.com/Hitheshkaranth/OpenTerminalUI)
 
+- Analytics for a named portfolio failed to load at all. They now load, and return, daily profit, drawdown and dividends add up: 10 shares bought at 100 and now at 110 show a 0.1% return on 100,000. [#12](https://github.com/Hitheshkaranth/OpenTerminalUI/pull/12)
 - Portfolio risk figures weighted shares by how many were held, not by their value: 10,000 in a calm share got 91% of the weight next to 50,000 in a volatile one, and beta showed 0.60. Weighted by value, it is 1.36. [#11](https://github.com/Hitheshkaranth/OpenTerminalUI/pull/11)
 
 </details>
@@ -1116,7 +1127,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>ORBIT</strong> · 381 stars · 6 merged</summary>
+<summary><strong>ORBIT</strong> · 382 stars · 6 merged</summary>
 
 [schmitech/orbit](https://github.com/schmitech/orbit)
 
@@ -1147,12 +1158,33 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>AdLoop</strong> · 322 stars · 2 merged</summary>
+<summary><strong>AdLoop</strong> · 322 stars · 4 merged</summary>
 
 [kLOsk/adloop](https://github.com/kLOsk/adloop)
 
+- A landing page with 40 paid sessions and 8 conversions could be reported as getting no paid visits, because unpaid rows used up the row limit. The report now asks for paid rows only, and says when even those are cut. [#162](https://github.com/kLOsk/adloop/pull/162)
+- An assistant adding up conversions by source got 4,775 of 7,260, because the report was cut at 50 of 120 rows without a word. The report now says how many rows there are and that its sum can fall short. [#161](https://github.com/kLOsk/adloop/pull/161)
 - Comparing two Google Analytics attribution models with a short row limit showed credit moving between channels that hadn't moved: +33.3 points for organic instead of +15.0. Shares now use every row, and the limit only shortens the list. [#160](https://github.com/kLOsk/adloop/pull/160)
 - The landing page report could show 0 conversions for a page that converted, because they were counted for the thank-you page. An ad page with 40 paid sessions and 8 conversions now shows a 20% conversion rate. [#159](https://github.com/kLOsk/adloop/pull/159)
+
+</details>
+
+<details>
+<summary><strong>judge-checker</strong> · 283 stars · 11 merged</summary>
+
+[Ade-Adeleke/judge-checker](https://github.com/Ade-Adeleke/judge-checker)
+
+- A judge that wrote "2 bugs" and then "Overall: 3-4" was recorded as scoring 2. A range given as the score is now refused in more wordings, so the judge is asked again. [#90](https://github.com/Ade-Adeleke/judge-checker/pull/90)
+- A judge's score of -1 was read as 1, and a line like "2 factual errors" before "Score: 3-4" was read as a score of 2. The minus sign now counts on scales that go below zero, and a range is refused instead of guessed. [#88](https://github.com/Ade-Adeleke/judge-checker/pull/88)
+- The check for judges that favour their own model family misread hosted names, such as Claude on Bedrock. A bias of 0.15 was reported as 0.075 and passed a limit of 0.1. Hosted names now count as the right family. [#85](https://github.com/Ade-Adeleke/judge-checker/pull/85)
+- The noise level that bias is compared with grew with the number of repeat runs, from 10% with two runs to 19% with five, so real bias could pass as noise. It now measures the change between two runs. [#82](https://github.com/Ade-Adeleke/judge-checker/pull/82)
+- Teams can copy a ready-made GitHub workflow that checks an AI judge against human verdicts on every change. It needs no API key, fails the run when the judge misses its targets, and keeps the README badge current. [#66](https://github.com/Ade-Adeleke/judge-checker/pull/66)
+- Projects can now show how well their AI judge agrees with people as a README badge. Its colour comes from the low end of the likely range, so a small sample doesn't look better than it is. [#55](https://github.com/Ade-Adeleke/judge-checker/pull/55)
+- MLflow users can now check their AI judge against the feedback people left on the same traces. If a person corrected the judge, the judge's original verdict is still the one checked. [#53](https://github.com/Ade-Adeleke/judge-checker/pull/53)
+- DeepEval users can now check their AI judge against human labels they add, using a saved test run and no new AI calls. Judge errors and missing verdicts are counted apart, never as fails. [#52](https://github.com/Ade-Adeleke/judge-checker/pull/52)
+- Inspect users can now check their AI judge against human grades already in their logs. It uses the judge's original grade, so later corrections don't make the judge look better. [#51](https://github.com/Ade-Adeleke/judge-checker/pull/51)
+- A judge's reply of "No issues found. PASS" was refused as unclear because of the "No" in the earlier sentence. It now counts as a pass, and "not a pass" is still refused. [#50](https://github.com/Ade-Adeleke/judge-checker/pull/50)
+- Promptfoo users can now check their AI judge against the ratings people gave, without new AI calls. Rows that can't be compared are listed, never counted. [#49](https://github.com/Ade-Adeleke/judge-checker/pull/49)
 
 </details>
 
@@ -1177,7 +1209,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>Hermes GenUI</strong> · 242 stars · 1 merged</summary>
+<summary><strong>Hermes GenUI</strong> · 243 stars · 1 merged</summary>
 
 [sagarmainkar/hermes-genui](https://github.com/sagarmainkar/hermes-genui)
 
@@ -1186,7 +1218,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>Backlot</strong> · 236 stars · 1 merged</summary>
+<summary><strong>Backlot</strong> · 237 stars · 1 merged</summary>
 
 [brekkylab/backlot](https://github.com/brekkylab/backlot)
 
@@ -1200,24 +1232,6 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 [Kamra-PMS/kamra-pms](https://github.com/Kamra-PMS/kamra-pms)
 
 - Fixed who a hotel is told to chase first for overdue bills. A company whose 6,000 was all in dispute ranked first, and a bounced cheque still counted as a payment. Disputed bills no longer count as overdue, and reversed payments no longer count as paid. [#1073](https://github.com/Kamra-PMS/kamra-pms/pull/1073)
-
-</details>
-
-<details>
-<summary><strong>judge-checker</strong> · 180 stars · 10 merged</summary>
-
-[Ade-Adeleke/judge-checker](https://github.com/Ade-Adeleke/judge-checker)
-
-- A judge's score of -1 was read as 1, and a line like "2 factual errors" before "Score: 3-4" was read as a score of 2. The minus sign now counts on scales that go below zero, and a range is refused instead of guessed. [#88](https://github.com/Ade-Adeleke/judge-checker/pull/88)
-- The check for judges that favour their own model family misread hosted names, such as Claude on Bedrock. A bias of 0.15 was reported as 0.075 and passed a limit of 0.1. Hosted names now count as the right family. [#85](https://github.com/Ade-Adeleke/judge-checker/pull/85)
-- The noise level that bias is compared with grew with the number of repeat runs, from 10% with two runs to 19% with five, so real bias could pass as noise. It now measures the change between two runs. [#82](https://github.com/Ade-Adeleke/judge-checker/pull/82)
-- Teams can copy a ready-made GitHub workflow that checks an AI judge against human verdicts on every change. It needs no API key, fails the run when the judge misses its targets, and keeps the README badge current. [#66](https://github.com/Ade-Adeleke/judge-checker/pull/66)
-- Projects can now show how well their AI judge agrees with people as a README badge. Its colour comes from the low end of the likely range, so a small sample doesn't look better than it is. [#55](https://github.com/Ade-Adeleke/judge-checker/pull/55)
-- MLflow users can now check their AI judge against the feedback people left on the same traces. If a person corrected the judge, the judge's original verdict is still the one checked. [#53](https://github.com/Ade-Adeleke/judge-checker/pull/53)
-- DeepEval users can now check their AI judge against human labels they add, using a saved test run and no new AI calls. Judge errors and missing verdicts are counted apart, never as fails. [#52](https://github.com/Ade-Adeleke/judge-checker/pull/52)
-- Inspect users can now check their AI judge against human grades already in their logs. It uses the judge's original grade, so later corrections don't make the judge look better. [#51](https://github.com/Ade-Adeleke/judge-checker/pull/51)
-- A judge's reply of "No issues found. PASS" was refused as unclear because of the "No" in the earlier sentence. It now counts as a pass, and "not a pass" is still refused. [#50](https://github.com/Ade-Adeleke/judge-checker/pull/50)
-- Promptfoo users can now check their AI judge against the ratings people gave, without new AI calls. Rows that can't be compared are listed, never counted. [#49](https://github.com/Ade-Adeleke/judge-checker/pull/49)
 
 </details>
 
@@ -1259,7 +1273,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>agentest</strong> · 134 stars · 9 merged</summary>
+<summary><strong>agentest</strong> · 135 stars · 9 merged</summary>
 
 [srpadmanabhuni/agentest](https://github.com/srpadmanabhuni/agentest)
 
@@ -1316,10 +1330,11 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>BigQuery Agent Analytics SDK</strong> · 85 stars · 7 merged</summary>
+<summary><strong>BigQuery Agent Analytics SDK</strong> · 85 stars · 8 merged</summary>
 
 [GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK](https://github.com/GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK)
 
+- A spreadsheet can drop the last comma of a row whose group is blank, and the error message didn't say so. It now names the missing comma, so the file is quick to repair. [#1139](https://github.com/GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK/pull/1139)
 - Comparing two groupings of agent failures, 9,999 matches out of 10,000 showed as 100.0%, and a row with a missing cell could be misread without warning. It now shows >99.9%, and refuses the row. [#1129](https://github.com/GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK/pull/1129)
 - New script that checks how well automatic grouping of failed AI agent sessions matches a person's grouping of the same sessions. It counts the pairs both put together and reports precision and recall. [#1113](https://github.com/GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK/pull/1113)
 - New record of every AI agent session that was checked, including the ones without problems, so you can see how many sessions were looked at. Two runs of 30 sessions that share 15 now show as 45 sessions, each with its newest result. [#1112](https://github.com/GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK/pull/1112)
@@ -1341,10 +1356,11 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>DataRanger</strong> · 70 stars · 6 merged</summary>
+<summary><strong>DataRanger</strong> · 70 stars · 7 merged</summary>
 
 [akshaysharma1088/dataranger](https://github.com/akshaysharma1088/dataranger)
 
+- A day whose sales fell short of the source's totals was also flagged for duplicate rows when some amounts were just blank. The report now says how many rows have no amount, such as 4 of 16. [#312](https://github.com/akshaysharma1088/dataranger/pull/312)
 - When a day is short of its source but under the alert limit, the summary only said it was left alone. It now also says how much is missing, for example 10 rows and 1,000.00. [#310](https://github.com/akshaysharma1088/dataranger/pull/310)
 - 10, 20, 30 and 40 were loaded twice, but because the control totals left the amount blank, the check reported no problem. A blank or infinite total now counts as no proof, and the day goes to a person. [#309](https://github.com/akshaysharma1088/dataranger/pull/309)
 - On a day totalling 950 billion, a sale that was a cent too high could pass as fixed automatically. The rounding allowance now stays below a cent, amounts are added exactly, and totals too large to show a cent reliably go to a person. [#308](https://github.com/akshaysharma1088/dataranger/pull/308)
@@ -1355,10 +1371,11 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>Simple Invoicing</strong> · 69 stars · 3 merged</summary>
+<summary><strong>Simple Invoicing</strong> · 69 stars · 4 merged</summary>
 
 [nikhilb2/simple-invoicing-free-gst-billing-software](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software)
 
+- When no payment reminder went out, the reply still read "Due reminders sent to 0 ledgers". It now says that none were needed, or that none were sent. [#1955](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/pull/1955)
 - With no email account set up, "Send reminders to all" showed a green message saying reminders went to 0 customers. It now says none were sent, gives the reason and links to the email setup. [#1954](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/pull/1954)
 - India's tax withholding on rent has a limit of ₹50,000 a month, but each bill was checked on its own. Two bills of ₹30,000 in June gave no suggestion. The month's bills are now added up, and ₹3,000 is suggested on the second. [#1942](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/pull/1942)
 - A shop owner can now see which supplier bills are still to pay, how much and how late. Three bills of ₹40,000, ₹25,000 and ₹10,000 show as ₹75,000 to pay, ₹65,000 of it late; before, the page only showed what customers owe. [#1940](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/pull/1940)
@@ -1406,10 +1423,11 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>cosmo-datamind</strong> · 17 stars · 1 merged</summary>
+<summary><strong>cosmo-datamind</strong> · 17 stars · 2 merged</summary>
 
 [cosmoplat-opensource/cosmo-datamind](https://github.com/cosmoplat-opensource/cosmo-datamind)
 
+- A metric learned from a query for paid orders only (60 of 100) could lose that condition and answer with the full 100. It now stays separate and isn't used for answers until a person confirms it. [#122](https://github.com/cosmoplat-opensource/cosmo-datamind/pull/122)
 - An evaluation where one version fixed two questions and broke two others just said +0.0. It now names the questions that got better and worse, and gives no comparison when more than 5% of a version's runs are missing. [#117](https://github.com/cosmoplat-opensource/cosmo-datamind/pull/117)
 
 </details>
@@ -1417,10 +1435,10 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>All 291 open pull requests, by project stars</strong> (197 projects)</summary>
+<summary><strong>All 283 open pull requests, by project stars</strong> (191 projects)</summary>
 
 <details>
-<summary><strong>mvanhorn/last30days-skill</strong> · 88.2k stars · 1 open</summary>
+<summary><strong>mvanhorn/last30days-skill</strong> · 88.3k stars · 1 open</summary>
 
 [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)
 
@@ -1439,7 +1457,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>microsoft/ai-agents-for-beginners</strong> · 84.2k stars · 1 open</summary>
+<summary><strong>microsoft/ai-agents-for-beginners</strong> · 84.3k stars · 1 open</summary>
 
 [microsoft/ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners)
 
@@ -1467,7 +1485,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>Marketing Skills</strong> · 68.9k stars · 4 open</summary>
+<summary><strong>Marketing Skills</strong> · 69.0k stars · 4 open</summary>
 
 [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills)
 
@@ -1518,7 +1536,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>AlexsJones/llmfit</strong> · 42.0k stars · 1 open</summary>
+<summary><strong>AlexsJones/llmfit</strong> · 42.1k stars · 1 open</summary>
 
 [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit)
 
@@ -1614,6 +1632,15 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
+<summary><strong>promptfoo/promptfoo</strong> · 28.9k stars · 1 open</summary>
+
+[promptfoo/promptfoo](https://github.com/promptfoo/promptfoo)
+
+- fix(assertions): reject blank exact counts in word-count [#13158](https://github.com/promptfoo/promptfoo/pull/13158)
+
+</details>
+
+<details>
 <summary><strong>getredash/redash</strong> · 28.9k stars · 3 open</summary>
 
 [getredash/redash](https://github.com/getredash/redash)
@@ -1621,15 +1648,6 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 - Add a row count selector to alerts [#7964](https://github.com/getredash/redash/pull/7964)
 - Fix max and min alerts showing the first row's value in notifications [#7963](https://github.com/getredash/redash/pull/7963)
 - Return unknown when a non-numeric alert value is compared with &lt;, &lt;=, > or >= [#7962](https://github.com/getredash/redash/pull/7962)
-
-</details>
-
-<details>
-<summary><strong>promptfoo/promptfoo</strong> · 28.9k stars · 1 open</summary>
-
-[promptfoo/promptfoo](https://github.com/promptfoo/promptfoo)
-
-- fix(assertions): reject blank exact counts in word-count [#13158](https://github.com/promptfoo/promptfoo/pull/13158)
 
 </details>
 
@@ -1985,11 +2003,10 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>Dolibarr</strong> · 8.0k stars · 2 open</summary>
+<summary><strong>Dolibarr</strong> · 8.0k stars · 1 open</summary>
 
 [Dolibarr/dolibarr](https://github.com/Dolibarr/dolibarr)
 
-- FIX Purchases by product are empty when no category is chosen [#44906](https://github.com/Dolibarr/dolibarr/pull/44906)
 - NEW Show linked billing totals on signed proposals [#44631](https://github.com/Dolibarr/dolibarr/pull/44631)
 
 </details>
@@ -2081,7 +2098,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>DeskcommCRM</strong> · 5.8k stars · 1 open</summary>
+<summary><strong>DeskcommCRM</strong> · 5.9k stars · 1 open</summary>
 
 [melgarafael/DeskcommCRM](https://github.com/melgarafael/DeskcommCRM)
 
@@ -2567,15 +2584,6 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>revive-adserver/revive-adserver</strong> · 1.5k stars · 1 open</summary>
-
-[revive-adserver/revive-adserver](https://github.com/revive-adserver/revive-adserver)
-
-- Fix #1863 Only update the revenue of the changed conversion [#1869](https://github.com/revive-adserver/revive-adserver/pull/1869)
-
-</details>
-
-<details>
 <summary><strong>toolkit-for-ynab/toolkit-for-ynab</strong> · 1.5k stars · 1 open</summary>
 
 [toolkit-for-ynab/toolkit-for-ynab](https://github.com/toolkit-for-ynab/toolkit-for-ynab)
@@ -2707,7 +2715,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>elmo</strong> · 971 stars · 1 open</summary>
+<summary><strong>elmo</strong> · 974 stars · 1 open</summary>
 
 [elmohq/elmo](https://github.com/elmohq/elmo)
 
@@ -2753,7 +2761,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>0din-ai/ai-scanner</strong> · 691 stars · 1 open</summary>
+<summary><strong>0din-ai/ai-scanner</strong> · 693 stars · 1 open</summary>
 
 [0din-ai/ai-scanner](https://github.com/0din-ai/ai-scanner)
 
@@ -2772,7 +2780,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>microsoft/finops-toolkit</strong> · 642 stars · 1 open</summary>
+<summary><strong>microsoft/finops-toolkit</strong> · 643 stars · 1 open</summary>
 
 [microsoft/finops-toolkit](https://github.com/microsoft/finops-toolkit)
 
@@ -2892,15 +2900,6 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>OpenTerminalUI</strong> · 428 stars · 1 open</summary>
-
-[Hitheshkaranth/OpenTerminalUI](https://github.com/Hitheshkaranth/OpenTerminalUI)
-
-- fix(portfolio): make named portfolio analytics load and add up [#12](https://github.com/Hitheshkaranth/OpenTerminalUI/pull/12)
-
-</details>
-
-<details>
 <summary><strong>igerber/diff-diff</strong> · 423 stars · 1 open</summary>
 
 [igerber/diff-diff](https://github.com/igerber/diff-diff)
@@ -2910,7 +2909,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>google-deepmind/physics-IQ-benchmark</strong> · 405 stars · 1 open</summary>
+<summary><strong>google-deepmind/physics-IQ-benchmark</strong> · 406 stars · 1 open</summary>
 
 [google-deepmind/physics-IQ-benchmark](https://github.com/google-deepmind/physics-IQ-benchmark)
 
@@ -2928,16 +2927,6 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>AdLoop</strong> · 322 stars · 2 open</summary>
-
-[kLOsk/adloop](https://github.com/kLOsk/adloop)
-
-- landing_page_analysis: ask GA4 for paid rows only, and say when rows are cut [#162](https://github.com/kLOsk/adloop/pull/162)
-- run_ga4_attribution: say when one model's report is cut at the limit [#161](https://github.com/kLOsk/adloop/pull/161)
-
-</details>
-
-<details>
 <summary><strong>strands-agents/evals</strong> · 295 stars · 1 open</summary>
 
 [strands-agents/evals](https://github.com/strands-agents/evals)
@@ -2947,7 +2936,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>langfuse/langfuse-docs</strong> · 272 stars · 1 open</summary>
+<summary><strong>langfuse/langfuse-docs</strong> · 273 stars · 1 open</summary>
 
 [langfuse/langfuse-docs](https://github.com/langfuse/langfuse-docs)
 
@@ -2961,6 +2950,16 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 [microsoft/BCQuality](https://github.com/microsoft/BCQuality)
 
 - knowledge(subscription-billing): contract invoices are priced from the billing line's Unit Price, not its Amount [#330](https://github.com/microsoft/BCQuality/pull/330)
+
+</details>
+
+<details>
+<summary><strong>mbzuai-oryx/LoopedWSP</strong> · 241 stars · 2 open</summary>
+
+[mbzuai-oryx/LoopedWSP](https://github.com/mbzuai-oryx/LoopedWSP)
+
+- Add grade.py: check Sudoku, SATLIB and size-limited maze answers [#22](https://github.com/mbzuai-oryx/LoopedWSP/pull/22)
+- Add evaluate.py: score the networks on new random problems, against one loop [#21](https://github.com/mbzuai-oryx/LoopedWSP/pull/21)
 
 </details>
 
@@ -3003,15 +3002,6 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>judge-checker</strong> · 180 stars · 1 open</summary>
-
-[Ade-Adeleke/judge-checker](https://github.com/Ade-Adeleke/judge-checker)
-
-- fix: refuse a range given as the score in other words [#90](https://github.com/Ade-Adeleke/judge-checker/pull/90)
-
-</details>
-
-<details>
 <summary><strong>OCA/commission</strong> · 174 stars · 1 open</summary>
 
 [OCA/commission](https://github.com/OCA/commission)
@@ -3040,7 +3030,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>stigmer/stigmer</strong> · 158 stars · 1 open</summary>
+<summary><strong>stigmer/stigmer</strong> · 159 stars · 1 open</summary>
 
 [stigmer/stigmer](https://github.com/stigmer/stigmer)
 
@@ -3076,7 +3066,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>apelabs-dev/hermes-finance</strong> · 140 stars · 1 open</summary>
+<summary><strong>apelabs-dev/hermes-finance</strong> · 141 stars · 1 open</summary>
 
 [apelabs-dev/hermes-finance](https://github.com/apelabs-dev/hermes-finance)
 
@@ -3139,11 +3129,10 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>BigQuery Agent Analytics SDK</strong> · 85 stars · 2 open</summary>
+<summary><strong>BigQuery Agent Analytics SDK</strong> · 85 stars · 1 open</summary>
 
 [GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK](https://github.com/GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK)
 
-- fix(scripts): name a missing trailing comma in compare_groups [#1139](https://github.com/GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK/pull/1139)
 - feat(issue_store): rank issues by business result [#1138](https://github.com/GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK/pull/1138)
 
 </details>
@@ -3158,30 +3147,12 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>DataRanger</strong> · 70 stars · 1 open</summary>
-
-[akshaysharma1088/dataranger](https://github.com/akshaysharma1088/dataranger)
-
-- feat(patrol): name the rows without an amount on a day that misses its totals [#312](https://github.com/akshaysharma1088/dataranger/pull/312)
-
-</details>
-
-<details>
 <summary><strong>NEON-Rutger/B2B-revops-skills</strong> · 70 stars · 2 open</summary>
 
 [NEON-Rutger/B2B-revops-skills](https://github.com/NEON-Rutger/B2B-revops-skills)
 
 - revops-revenue-planning: capacity model formulas compute [#8](https://github.com/NEON-Rutger/B2B-revops-skills/pull/8)
 - revops-revenue-planning: bottoms-up totals include every segment row [#7](https://github.com/NEON-Rutger/B2B-revops-skills/pull/7)
-
-</details>
-
-<details>
-<summary><strong>Simple Invoicing</strong> · 69 stars · 1 open</summary>
-
-[nikhilb2/simple-invoicing-free-gst-billing-software](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software)
-
-- fix(backend): do not say reminders were sent to 0 ledgers [#1955](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/pull/1955)
 
 </details>
 
@@ -3236,15 +3207,6 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 [DarkWorldCoder/market-mirror](https://github.com/DarkWorldCoder/market-mirror)
 
 - Show one ad budget total per currency in the brief card [#1069](https://github.com/DarkWorldCoder/market-mirror/pull/1069)
-
-</details>
-
-<details>
-<summary><strong>cosmo-datamind</strong> · 17 stars · 1 open</summary>
-
-[cosmoplat-opensource/cosmo-datamind](https://github.com/cosmoplat-opensource/cosmo-datamind)
-
-- 筛选条件未能读入的指标单独成项，人工确认前不参与问数（DR-233） [#122](https://github.com/cosmoplat-opensource/cosmo-datamind/pull/122)
 
 </details>
 
