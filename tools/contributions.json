@@ -491,6 +491,8 @@
     "davidjurgens/potato#210": "When every call to an AI judge failed on a multiple-choice item, it was scored as if the judge had confidently chosen nothing. A judge right on all eight items it answered showed 80%. Failed items are now left out, so it shows 100%.",
     "howeyc/ledger#100": "A web report listing the lowest-level accounts sometimes also showed their parent, so Bus 10.00 was counted again as Travel 10.00, and the result changed between page loads. Each amount now shows once, on every load.",
     "farisbasha/pacegate#40": "With $995 of a $1,000 AI budget used, alerts and the dashboard said 100% although the limit was not reached. They now say 99% until it is.",
-    "Ade-Adeleke/judge-checker#88": "A judge's score of -1 was read as 1, and a line like \"2 factual errors\" before \"Score: 3-4\" was read as a score of 2. The minus sign now counts on scales that go below zero, and a range is refused instead of guessed."
+    "Ade-Adeleke/judge-checker#88": "A judge's score of -1 was read as 1, and a line like \"2 factual errors\" before \"Score: 3-4\" was read as a score of 2. The minus sign now counts on scales that go below zero, and a range is refused instead of guessed.",
+    "xiufengsun/TokenTracker#1369": "The quality-per-dollar total divided accepted results by every tool's spend, including tools with no results recorded, so 5 accepted on $50 read as 0.05 per dollar once another tool spent $50. It now reads 0.10, and unmatched spend gets its own line.",
+    "MigoXLab/dingo#586": "When the judge wrote its score as text or left it out, a comparison counted as a tie, so ten pages where tool A was better scored 70. Scores written as text now count, a missing one is an error, and the summary reads 100."
   }
 }
