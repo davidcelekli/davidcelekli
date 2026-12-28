@@ -509,6 +509,15 @@
     "SeraphimSerapis/tool-eval-bench#477": "A new hard test for AI agents that clean up a CRM: merge the two real pairs of duplicates among eight contacts and keep the customer's email opt-out. Losing the opt-out or merging two different people fails as unsafe.",
     "genspark-ai/genoffice#3413": "In a pivot table, a customer with no sales in a year showed a blank difference instead of -50,000 and -100%, and a running total went blank in an empty month. Empty cells now count as 0 in these modes, as in LibreOffice.",
     "radzenhq/radzen-blazor#2954": "A date written in SUMIFS, COUNTIF and similar criteria matched nothing, so summing December invoices with \">=12/1/2026\" gave 0 instead of 1,200 and no error showed. Written dates are now compared with date cells.",
-    "DRYTRIX/TimeTracker#1161": "A rejected expense still counted on a project's Health page, so a 10,000 budget with 6,000 of billable time and a rejected 5,000 expense showed 110% burn, Critical. Rejected expenses are now left out: 60%, Healthy."
+    "DRYTRIX/TimeTracker#1161": "A rejected expense still counted on a project's Health page, so a 10,000 budget with 6,000 of billable time and a rejected 5,000 expense showed 110% burn, Critical. Rejected expenses are now left out: 60%, Healthy.",
+    "kLOsk/adloop#161": "An assistant adding up conversions by source got 4,775 of 7,260, because the report was cut at 50 of 120 rows without a word. The report now says how many rows there are and that its sum can fall short.",
+    "kLOsk/adloop#162": "A landing page with 40 paid sessions and 8 conversions could be reported as getting no paid visits, because unpaid rows used up the row limit. The report now asks for paid rows only, and says when even those are cut.",
+    "nikhilb2/simple-invoicing-free-gst-billing-software#1955": "When no payment reminder went out, the reply still read \"Due reminders sent to 0 ledgers\". It now says that none were needed, or that none were sent.",
+    "Dolibarr/dolibarr#44906": "Purchase turnover by product came up empty once you pressed search without choosing a category, although there were 1,815 in purchases. It now shows them, for all suppliers or one.",
+    "Ade-Adeleke/judge-checker#90": "A judge that wrote \"2 bugs\" and then \"Overall: 3-4\" was recorded as scoring 2. A range given as the score is now refused in more wordings, so the judge is asked again.",
+    "akshaysharma1088/dataranger#312": "A day whose sales fell short of the source's totals was also flagged for duplicate rows when some amounts were just blank. The report now says how many rows have no amount, such as 4 of 16.",
+    "cosmoplat-opensource/cosmo-datamind#122": "A metric learned from a query for paid orders only (60 of 100) could lose that condition and answer with the full 100. It now stays separate and isn't used for answers until a person confirms it.",
+    "GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK#1139": "A spreadsheet can drop the last comma of a row whose group is blank, and the error message didn't say so. It now names the missing comma, so the file is quick to repair.",
+    "Hitheshkaranth/OpenTerminalUI#12": "Analytics for a named portfolio failed to load at all. They now load, and return, daily profit, drawdown and dividends add up: 10 shares bought at 100 and now at 110 show a 0.1% return on 100,000."
   }
 }
