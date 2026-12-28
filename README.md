@@ -3,7 +3,7 @@
   <img src="./assets/hero.svg" width="100%" alt="David M. Celekli. I build the systems underneath revenue. Open-source tools for revenue operations: 23 agent skills and an end-to-end audit, 354 wiki pages with 721 source notes, 147 questions in an open metrics benchmark, MIT licence and runs on your own exports.">
 </picture>
 
-<p align="center"><a href="https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-website-mobile.svg"><img src="./assets/box-website.svg" width="20%" alt="Website: davidcelekli.com"></picture></a><a href="https://www.linkedin.com/in/davidmcelekli"><picture><source media="(max-width: 600px)" srcset="./assets/box-linkedin-mobile.svg"><img src="./assets/box-linkedin.svg" width="20%" alt="LinkedIn"></picture></a><a href="https://davidcelekli.com/wiki/?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-wiki-mobile.svg"><img src="./assets/box-wiki.svg" width="20%" alt="Read the RevOps wiki"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-merged-mobile.svg?v=415"><img src="./assets/box-merged.svg?v=415" width="20%" alt="Pull requests merged into other people's projects"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-open-mobile.svg?v=293"><img src="./assets/box-open.svg?v=293" width="20%" alt="Pull requests open in other people's projects"></picture></a></p>
+<p align="center"><a href="https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-website-mobile.svg"><img src="./assets/box-website.svg" width="20%" alt="Website: davidcelekli.com"></picture></a><a href="https://www.linkedin.com/in/davidmcelekli"><picture><source media="(max-width: 600px)" srcset="./assets/box-linkedin-mobile.svg"><img src="./assets/box-linkedin.svg" width="20%" alt="LinkedIn"></picture></a><a href="https://davidcelekli.com/wiki/?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-wiki-mobile.svg"><img src="./assets/box-wiki.svg" width="20%" alt="Read the RevOps wiki"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-merged-mobile.svg?v=420"><img src="./assets/box-merged.svg?v=420" width="20%" alt="Pull requests merged into other people's projects"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-open-mobile.svg?v=289"><img src="./assets/box-open.svg?v=289" width="20%" alt="Pull requests open in other people's projects"></picture></a></p>
 
 I've spent 14+ years in revenue operations, building the systems underneath revenue: territory models, forecasting, pipeline, quote-to-cash, usage-based billing and GTM data.
 
@@ -17,10 +17,10 @@ Career and results are on [davidcelekli.com](https://davidcelekli.com?utm_source
 | Measure | Value |
 |:--|--:|
 | Years in revenue operations | 14+ |
-| Merged pull requests | 415 across 98 projects |
-| Open pull requests | 293 across 199 projects |
-| Stars of projects I've merged into | 683,609 |
-| Stars of all projects I've contributed to | 2,053,029 across 239 projects |
+| Merged pull requests | 420 across 100 projects |
+| Open pull requests | 289 across 195 projects |
+| Stars of projects I've merged into | 684,199 |
+| Stars of all projects I've contributed to | 2,053,275 across 239 projects |
 
 <sub>From GitHub's public API, updated daily, last on December 27, 2026. Stars show each project's reach, not personal credit; a project is counted once.</sub>
 <!-- glance:end -->
@@ -135,14 +135,14 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <!-- contributions:start -->
-**415 pull requests merged across 98 projects, and 293 open across 199 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 27, 2026.</sub>
+**420 pull requests merged across 100 projects, and 289 open across 195 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 27, 2026.</sub>
 
 ### The 10 most-starred projects with a merged fix
 
 | Project | The newest fix |
 |:--|:--|
 | **[AnythingLLM](https://github.com/Mintplex-Labs/anything-llm)**<br><sub>69.7k stars · 2 merged</sub> | Asked about a database, the assistant could read a sale on March 1 as February 28 when the server was not on UTC. Dates from Postgres and MySQL now stay on the day that was stored. [#7910](https://github.com/Mintplex-Labs/anything-llm/pull/7910) |
-| **[Marketing Skills](https://github.com/coreyhaines31/marketingskills)**<br><sub>68.8k stars · 2 merged</sub> | Added a reference on funnel maths: planning back from a target, coverage and conversion. [#1178](https://github.com/coreyhaines31/marketingskills/pull/1178) |
+| **[Marketing Skills](https://github.com/coreyhaines31/marketingskills)**<br><sub>68.9k stars · 2 merged</sub> | Added a reference on funnel maths: planning back from a target, coverage and conversion. [#1178](https://github.com/coreyhaines31/marketingskills/pull/1178) |
 | **[iFixAi](https://github.com/ifixai-ai/iFixAi)**<br><sub>47.3k stars · 2 merged</sub> | Reports now list which tests need a person's review because the AI judges disagreed or a judge's vote is missing. [#478](https://github.com/ifixai-ai/iFixAi/pull/478) |
 | **[wshobson/agents](https://github.com/wshobson/agents)**<br><sub>44.2k stars · 7 merged</sub> | Billing examples that AI coding agents copy charged a customer twice for the same month after a declined card was retried: $200 instead of $100. A successful retry now completes that month, so nothing more is due. [#945](https://github.com/wshobson/agents/pull/945) |
 | **[Umami](https://github.com/umami-software/umami)**<br><sub>41.1k stars · 1 merged</sub> | Added the first tests for the retention and UTM reports. [#4886](https://github.com/umami-software/umami/pull/4886) |
@@ -152,10 +152,10 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 | **[Opik](https://github.com/comet-ml/opik)**<br><sub>23.7k stars · 7 merged</sub> | Resuming an interrupted evaluation dropped the pass or fail verdicts already saved, so in one worked example a 75% pass rate was reported as 100%. The saved verdicts are now kept. [#10698](https://github.com/comet-ml/opik/pull/10698) |
 | **[Cube](https://github.com/cube-js/cube)**<br><sub>21.8k stars · 1 merged</sub> | Table columns and the annotations they're built from had mismatched types. [#13449](https://github.com/cube-js/cube/pull/13449) |
 
-**[Every merged fix, one line each](CONTRIBUTIONS.md)** (98 projects, by stars) · [The same fixes by theme](https://davidcelekli.github.io/#upstream) · [The six rules they apply](#where-the-fixes-come-from)
+**[Every merged fix, one line each](CONTRIBUTIONS.md)** (100 projects, by stars) · [The same fixes by theme](https://davidcelekli.github.io/#upstream) · [The six rules they apply](#where-the-fixes-come-from)
 
 <details>
-<summary><strong>Open for review: the 10 most-starred of 199 projects</strong></summary>
+<summary><strong>Open for review: the 10 most-starred of 195 projects</strong></summary>
 
 | Project | Stars | Open |
 |:--|--:|--:|
@@ -164,9 +164,9 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 | [microsoft/ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) | 84.2k | [1](https://github.com/microsoft/ai-agents-for-beginners/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [openbq-org/OpenBB](https://github.com/openbq-org/OpenBB) | 77.1k | [1](https://github.com/openbq-org/OpenBB/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm) | 69.7k | [2](https://github.com/Mintplex-Labs/anything-llm/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
-| [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | 68.8k | [4](https://github.com/coreyhaines31/marketingskills/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
+| [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | 68.9k | [4](https://github.com/coreyhaines31/marketingskills/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [odoo/odoo](https://github.com/odoo/odoo) | 56.7k | [1](https://github.com/odoo/odoo/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
-| [metabase/metabase](https://github.com/metabase/metabase) | 51.1k | [3](https://github.com/metabase/metabase/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
+| [metabase/metabase](https://github.com/metabase/metabase) | 51.2k | [3](https://github.com/metabase/metabase/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [ifixai-ai/iFixAi](https://github.com/ifixai-ai/iFixAi) | 47.3k | [1](https://github.com/ifixai-ai/iFixAi/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [wshobson/agents](https://github.com/wshobson/agents) | 44.2k | [2](https://github.com/wshobson/agents/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 
