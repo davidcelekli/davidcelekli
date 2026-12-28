@@ -19,8 +19,8 @@ Career and results are on [davidcelekli.com](https://davidcelekli.com?utm_source
 | Years in revenue operations | 14+ |
 | Merged pull requests | 464 across 109 projects |
 | Open pull requests | 289 across 196 projects |
-| Stars of projects I've merged into | 729,660 |
-| Stars of all projects I've contributed to | 2,083,562 across 249 projects |
+| Stars of projects I've merged into | 729,663 |
+| Stars of all projects I've contributed to | 2,083,572 across 249 projects |
 
 <sub>From GitHub's public API, updated daily, last on December 28, 2026. Stars show each project's reach, not personal credit; a project is counted once.</sub>
 <!-- glance:end -->
@@ -1228,7 +1228,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>FloCafe</strong> · 256 stars · 3 merged</summary>
+<summary><strong>FloCafe</strong> · 257 stars · 3 merged</summary>
 
 [FreeOpenSourcePOS/FloCafe](https://github.com/FreeOpenSourcePOS/FloCafe)
 
