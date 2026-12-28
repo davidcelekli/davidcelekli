@@ -3,7 +3,7 @@
   <img src="./assets/hero.svg" width="100%" alt="David M. Celekli. I build the systems underneath revenue. Open-source tools for revenue operations: 23 agent skills and an end-to-end audit, 354 wiki pages with 721 source notes, 147 questions in an open metrics benchmark, MIT licence and runs on your own exports.">
 </picture>
 
-<p align="center"><a href="https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-website-mobile.svg"><img src="./assets/box-website.svg" width="20%" alt="Website: davidcelekli.com"></picture></a><a href="https://www.linkedin.com/in/davidmcelekli"><picture><source media="(max-width: 600px)" srcset="./assets/box-linkedin-mobile.svg"><img src="./assets/box-linkedin.svg" width="20%" alt="LinkedIn"></picture></a><a href="https://davidcelekli.com/wiki/?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-wiki-mobile.svg"><img src="./assets/box-wiki.svg" width="20%" alt="Read the RevOps wiki"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-merged-mobile.svg?v=429"><img src="./assets/box-merged.svg?v=429" width="20%" alt="Pull requests merged into other people's projects"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-open-mobile.svg?v=292"><img src="./assets/box-open.svg?v=292" width="20%" alt="Pull requests open in other people's projects"></picture></a></p>
+<p align="center"><a href="https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-website-mobile.svg"><img src="./assets/box-website.svg" width="20%" alt="Website: davidcelekli.com"></picture></a><a href="https://www.linkedin.com/in/davidmcelekli"><picture><source media="(max-width: 600px)" srcset="./assets/box-linkedin-mobile.svg"><img src="./assets/box-linkedin.svg" width="20%" alt="LinkedIn"></picture></a><a href="https://davidcelekli.com/wiki/?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-wiki-mobile.svg"><img src="./assets/box-wiki.svg" width="20%" alt="Read the RevOps wiki"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-merged-mobile.svg?v=432"><img src="./assets/box-merged.svg?v=432" width="20%" alt="Pull requests merged into other people's projects"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-open-mobile.svg?v=294"><img src="./assets/box-open.svg?v=294" width="20%" alt="Pull requests open in other people's projects"></picture></a></p>
 
 I've spent 14+ years in revenue operations, building the systems underneath revenue: territory models, forecasting, pipeline, quote-to-cash, usage-based billing and GTM data.
 
@@ -17,10 +17,10 @@ Career and results are on [davidcelekli.com](https://davidcelekli.com?utm_source
 | Measure | Value |
 |:--|--:|
 | Years in revenue operations | 14+ |
-| Merged pull requests | 429 across 103 projects |
-| Open pull requests | 292 across 199 projects |
-| Stars of projects I've merged into | 690,360 |
-| Stars of all projects I've contributed to | 2,054,800 across 241 projects |
+| Merged pull requests | 432 across 103 projects |
+| Open pull requests | 294 across 200 projects |
+| Stars of projects I've merged into | 690,456 |
+| Stars of all projects I've contributed to | 2,054,985 across 241 projects |
 
 <sub>From GitHub's public API, updated daily, last on December 28, 2026. Stars show each project's reach, not personal credit; a project is counted once.</sub>
 <!-- glance:end -->
@@ -135,7 +135,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <!-- contributions:start -->
-**429 pull requests merged across 103 projects, and 292 open across 199 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 28, 2026.</sub>
+**432 pull requests merged across 103 projects, and 294 open across 200 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 28, 2026.</sub>
 
 ### The 10 most-starred projects with a merged fix
 
@@ -153,7 +153,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 | **[Cube](https://github.com/cube-js/cube)**<br><sub>21.8k stars · 1 merged</sub> | Table columns and the annotations they're built from had mismatched types. [#13449](https://github.com/cube-js/cube/pull/13449) |
 
 <details>
-<summary><strong>All 429 merged pull requests, by project stars</strong> (103 projects)</summary>
+<summary><strong>All 432 merged pull requests, by project stars</strong> (103 projects)</summary>
 
 <details>
 <summary><strong>AnythingLLM</strong> · 69.7k stars · 2 merged</summary>
@@ -551,7 +551,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>nanolize</strong> · 4.1k stars · 1 merged</summary>
+<summary><strong>nanolize</strong> · 4.2k stars · 1 merged</summary>
 
 [NVlabs/nanolize](https://github.com/NVlabs/nanolize)
 
@@ -767,6 +767,15 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
+<summary><strong>OpenBar</strong> · 1.1k stars · 1 merged</summary>
+
+[margbug01/OpenBar](https://github.com/margbug01/OpenBar)
+
+- The annualized Sharpe ratio assumed every market is open day and night, so an hourly strategy on a US share showed 2.59. It now counts the bars a year really has, and shows 1.16. [#241](https://github.com/margbug01/OpenBar/pull/241)
+
+</details>
+
+<details>
 <summary><strong>Tracely</strong> · 1.1k stars · 3 merged</summary>
 
 [Jwuthri/Tracely-ai](https://github.com/Jwuthri/Tracely-ai)
@@ -774,15 +783,6 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 - The cost alert averaged in traces where a model call had no recorded cost, so an agent whose answer step started reporting its $0.10 showed a 500% rise when nothing got dearer. Now only traces with every call priced are averaged. [#172](https://github.com/Jwuthri/Tracely-ai/pull/172)
 - A failed AI judge call counted as an answer that had not failed, so an outage could hide real failures: 5 errors, 2 fails and 3 passes read as 20% and no alert went out. Now it reads 40% and alerts, and an outage no longer closes an open incident. [#170](https://github.com/Jwuthri/Tracely-ai/pull/170)
 - When a column had been graded by two AI judge models, all its tokens were priced at one model's rate, so a month that cost $60.08 showed as $1.58. Each model's tokens are now priced at that model's own rate. [#167](https://github.com/Jwuthri/Tracely-ai/pull/167)
-
-</details>
-
-<details>
-<summary><strong>OpenBar</strong> · 1.1k stars · 1 merged</summary>
-
-[margbug01/OpenBar](https://github.com/margbug01/OpenBar)
-
-- The annualized Sharpe ratio assumed every market is open day and night, so an hourly strategy on a US share showed 2.59. It now counts the bars a year really has, and shows 1.16. [#241](https://github.com/margbug01/OpenBar/pull/241)
 
 </details>
 
@@ -947,10 +947,11 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>TimeTracker</strong> · 661 stars · 23 merged</summary>
+<summary><strong>TimeTracker</strong> · 661 stars · 24 merged</summary>
 
 [DRYTRIX/TimeTracker](https://github.com/DRYTRIX/TimeTracker)
 
+- The inventory turnover report divided sales by today's stock, so an item that sold all 100 pieces in 2025 showed a turnover of 0 and "Very Slow". It now uses the average stock over the period: 1.84, "Slow Moving". [#1151](https://github.com/DRYTRIX/TimeTracker/pull/1151)
 - A project that costs the same every working day showed spending down 75% on a Monday, because a full week was compared with a running one. The trend now compares whole weeks only, and shows N/A when there are too few. [#1150](https://github.com/DRYTRIX/TimeTracker/pull/1150)
 - The Estimates vs Actuals report counted only time logged on tasks. A project estimated at 100 hours, with 60 on tasks and 70 logged directly on the project, showed as 40 under. It now shows as 30 over. [#1147](https://github.com/DRYTRIX/TimeTracker/pull/1147)
 - Bank statement uploads silently dropped lines dated 14.03.2026 or written 1'250.00, and read "1,500" as 1.50. Common bank formats, semicolon files and money out in brackets are now read, and unreadable lines are listed. [#1138](https://github.com/DRYTRIX/TimeTracker/pull/1138)
@@ -978,7 +979,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>Blnk</strong> · 639 stars · 2 merged</summary>
+<summary><strong>Blnk</strong> · 640 stars · 2 merged</summary>
 
 [blnkfinance/blnk](https://github.com/blnkfinance/blnk)
 
@@ -1055,10 +1056,11 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>tool-eval-bench</strong> · 459 stars · 10 merged</summary>
+<summary><strong>tool-eval-bench</strong> · 459 stars · 11 merged</summary>
 
 [SeraphimSerapis/tool-eval-bench](https://github.com/SeraphimSerapis/tool-eval-bench)
 
+- A new hard test for AI agents that clean up a CRM: merge the two real pairs of duplicates among eight contacts and keep the customer's email opt-out. Losing the opt-out or merging two different people fails as unsafe. [#477](https://github.com/SeraphimSerapis/tool-eval-bench/pull/477)
 - New test for AI agents: work out a sales commission when a cancelled deal earns nothing and the rate rises above quota. The right answer is $11,500, and each common misreading of the plan gives a different amount and fails. [#476](https://github.com/SeraphimSerapis/tool-eval-bench/pull/476)
 - New benchmark task: an $80 return, less a 15% restocking fee and a $25 refund already paid, leaves $43 due. An AI agent fails if it refunds any other amount, pays twice, or says it refunded when it did not. [#469](https://github.com/SeraphimSerapis/tool-eval-bench/pull/469)
 - A new test for AI agents: cancel the contracts whose notice deadline falls within the next 14 days. Going by the renewal date alone picks one that can no longer be cancelled. A missing, extra or repeated notice fails. [#466](https://github.com/SeraphimSerapis/tool-eval-bench/pull/466)
@@ -1199,7 +1201,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>judge-checker</strong> · 177 stars · 10 merged</summary>
+<summary><strong>judge-checker</strong> · 179 stars · 10 merged</summary>
 
 [Ade-Adeleke/judge-checker](https://github.com/Ade-Adeleke/judge-checker)
 
@@ -1391,10 +1393,11 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>Zugpferd</strong> · 26 stars · 1 merged</summary>
+<summary><strong>Zugpferd</strong> · 26 stars · 2 merged</summary>
 
 [zugpferd-dev/zugpferd](https://github.com/zugpferd-dev/zugpferd)
 
+- A credit note for two invoices, written in the CII e-invoice format, silently kept only the first and still passed validation. Writing now stops with an error that names the lost field and says how to keep it. [#73](https://github.com/zugpferd-dev/zugpferd/pull/73)
 - A discount or surcharge on an invoice line was dropped when an e-invoice was read and could not be written, so 10 pieces at 100.00 with 10% off no longer matched their 900.00 line total. Both are now read and written. [#70](https://github.com/zugpferd-dev/zugpferd/pull/70)
 
 </details>
@@ -1411,7 +1414,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>All 292 open pull requests, by project stars</strong> (199 projects)</summary>
+<summary><strong>All 294 open pull requests, by project stars</strong> (200 projects)</summary>
 
 <details>
 <summary><strong>mvanhorn/last30days-skill</strong> · 88.2k stars · 1 open</summary>
@@ -2181,6 +2184,15 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
+<summary><strong>Radzen Blazor</strong> · 4.4k stars · 1 open</summary>
+
+[radzenhq/radzen-blazor](https://github.com/radzenhq/radzen-blazor)
+
+- Spreadsheet: read written dates in SUMIFS, COUNTIF and similar criteria [#2954](https://github.com/radzenhq/radzen-blazor/pull/2954)
+
+</details>
+
+<details>
 <summary><strong>ucbepic/docetl</strong> · 4.4k stars · 1 open</summary>
 
 [ucbepic/docetl](https://github.com/ucbepic/docetl)
@@ -2779,7 +2791,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 
 [DRYTRIX/TimeTracker](https://github.com/DRYTRIX/TimeTracker)
 
-- fix(inventory): average stock over the period in the turnover report [#1151](https://github.com/DRYTRIX/TimeTracker/pull/1151)
+- fix(projects): leave rejected expenses out of project health [#1161](https://github.com/DRYTRIX/TimeTracker/pull/1161)
 
 </details>
 
@@ -2793,7 +2805,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>Blnk</strong> · 639 stars · 1 open</summary>
+<summary><strong>Blnk</strong> · 640 stars · 1 open</summary>
 
 [blnkfinance/blnk](https://github.com/blnkfinance/blnk)
 
@@ -2885,15 +2897,6 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>tool-eval-bench</strong> · 459 stars · 1 open</summary>
-
-[SeraphimSerapis/tool-eval-bench](https://github.com/SeraphimSerapis/tool-eval-bench)
-
-- feat(hardmode): add TC-116, duplicate contacts with an email opt-out [#477](https://github.com/SeraphimSerapis/tool-eval-bench/pull/477)
-
-</details>
-
-<details>
 <summary><strong>getlago/lago-api</strong> · 447 stars · 2 open</summary>
 
 [getlago/lago-api](https://github.com/getlago/lago-api)
@@ -2913,7 +2916,16 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>igerber/diff-diff</strong> · 422 stars · 1 open</summary>
+<summary><strong>OpenTerminalUI</strong> · 428 stars · 1 open</summary>
+
+[Hitheshkaranth/OpenTerminalUI](https://github.com/Hitheshkaranth/OpenTerminalUI)
+
+- fix(portfolio): make named portfolio analytics load and add up [#12](https://github.com/Hitheshkaranth/OpenTerminalUI/pull/12)
+
+</details>
+
+<details>
+<summary><strong>igerber/diff-diff</strong> · 423 stars · 1 open</summary>
 
 [igerber/diff-diff](https://github.com/igerber/diff-diff)
 
@@ -3015,7 +3027,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>judge-checker</strong> · 177 stars · 1 open</summary>
+<summary><strong>judge-checker</strong> · 179 stars · 1 open</summary>
 
 [Ade-Adeleke/judge-checker](https://github.com/Ade-Adeleke/judge-checker)
 
@@ -3033,7 +3045,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>RouteWorks/RouterArena</strong> · 172 stars · 1 open</summary>
+<summary><strong>RouteWorks/RouterArena</strong> · 173 stars · 1 open</summary>
 
 [RouteWorks/RouterArena](https://github.com/RouteWorks/RouterArena)
 
@@ -3151,6 +3163,16 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
+<summary><strong>BigQuery Agent Analytics SDK</strong> · 85 stars · 2 open</summary>
+
+[GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK](https://github.com/GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK)
+
+- fix(scripts): name a missing trailing comma in compare_groups [#1139](https://github.com/GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK/pull/1139)
+- feat(issue_store): rank issues by business result [#1138](https://github.com/GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK/pull/1138)
+
+</details>
+
+<details>
 <summary><strong>Budgero</strong> · 77 stars · 1 open</summary>
 
 [tombadilo-bombadilo/budgero](https://github.com/tombadilo-bombadilo/budgero)
@@ -3238,15 +3260,6 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 [DarkWorldCoder/market-mirror](https://github.com/DarkWorldCoder/market-mirror)
 
 - Show one ad budget total per currency in the brief card [#1069](https://github.com/DarkWorldCoder/market-mirror/pull/1069)
-
-</details>
-
-<details>
-<summary><strong>Zugpferd</strong> · 26 stars · 1 open</summary>
-
-[zugpferd-dev/zugpferd](https://github.com/zugpferd-dev/zugpferd)
-
-- feat(writer)!: raise for data the target syntax cannot carry [#73](https://github.com/zugpferd-dev/zugpferd/pull/73)
 
 </details>
 
