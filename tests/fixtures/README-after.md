@@ -94,540 +94,61 @@ These are the fourth round: 98 new scenarios, fixed before the plan-writing rule
 <!-- contributions:start -->
 **123 pull requests merged across 49 projects, and 205 open across 123 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 22, 2026.</sub>
 
-### The 10 most-starred projects with a merged fix
-
-| Project | The newest fix |
-|:--|:--|
-| **[Marketing Skills](https://github.com/coreyhaines31/marketingskills)**<br><sub>67.9k stars · 2 merged</sub> | Added a reference on funnel maths: planning back from a target, coverage and conversion. [#1178](https://github.com/coreyhaines31/marketingskills/pull/1178) |
-| **[iFixAi](https://github.com/ifixai-ai/iFixAi)**<br><sub>47.4k stars · 1 merged</sub> | Reports now show how far the AI judges on a panel agreed, so a split grade no longer looks like a unanimous one. [#472](https://github.com/ifixai-ai/iFixAi/pull/472) |
-| **[wshobson/agents](https://github.com/wshobson/agents)**<br><sub>44.0k stars · 2 merged</sub> | The plugin evaluator accepted a setting for several AI judges but always ran just one. `--judges N` now runs up to five and reports each score and how far they disagree. [#891](https://github.com/wshobson/agents/pull/891) |
-| **[Umami](https://github.com/umami-software/umami)**<br><sub>41.0k stars · 1 merged</sub> | Added the first tests for the retention and UTM reports. [#4886](https://github.com/umami-software/umami/pull/4886) |
-| **[Actual Budget](https://github.com/actualbudget/actual)**<br><sub>31.0k stars · 1 merged</sub> | Splitting $10.01 in half lost a cent. Percentage splits now add up to the exact total. [#9945](https://github.com/actualbudget/actual/pull/9945) |
-| **[Monica](https://github.com/monicahq/monica)**<br><sub>26.1k stars · 3 merged</sub> | Apps can now download a whole group's contact cards as one file. [#8198](https://github.com/monicahq/monica/pull/8198) |
-| **[Opik](https://github.com/comet-ml/opik)**<br><sub>23.7k stars · 5 merged</sub> | The TypeScript version of the AI-judge scorer accepted scores off its 0-to-10 scale, such as 15 or 100 recorded as 96% or 100%. It could also turn an unreadable reply into a blank score or reject a perfect 10. Off-scale and unreadable replies are now errors, and perfect scores count. [#10558](https://github.com/comet-ml/opik/pull/10558) |
-| **[Cube](https://github.com/cube-js/cube)**<br><sub>21.8k stars · 1 merged</sub> | Table columns and the annotations they're built from had mismatched types. [#13449](https://github.com/cube-js/cube/pull/13449) |
-| **[Sure](https://github.com/we-promise/sure)**<br><sub>19.7k stars · 3 merged</sub> | The AI assistant gave partial totals as whole ones when an exchange rate was missing. [#6499](https://github.com/we-promise/sure/pull/6499) |
-| **[Mautic](https://github.com/mautic/mautic)**<br><sub>11.3k stars · 1 merged</sub> | Added tests for how an email A/B test picks its winner, including ties and no opens. [#18590](https://github.com/mautic/mautic/pull/18590) |
-
-<details>
-<summary><strong>All 123 merged pull requests, by project stars</strong> (49 projects)</summary>
-
-<details>
-<summary><strong>Marketing Skills</strong> · 67.9k stars · 2 merged</summary>
-
-[coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills)
-
-- Added a reference on funnel maths: planning back from a target, coverage and conversion. [#1178](https://github.com/coreyhaines31/marketingskills/pull/1178)
-- The Performance Max ad guide had the wrong asset counts. They now match Google's. [#1177](https://github.com/coreyhaines31/marketingskills/pull/1177)
-
-</details>
-
-<details>
-<summary><strong>iFixAi</strong> · 47.4k stars · 1 merged</summary>
-
-[ifixai-ai/iFixAi](https://github.com/ifixai-ai/iFixAi)
-
-- Reports now show how far the AI judges on a panel agreed, so a split grade no longer looks like a unanimous one. [#472](https://github.com/ifixai-ai/iFixAi/pull/472)
-
-</details>
-
-<details>
-<summary><strong>wshobson/agents</strong> · 44.0k stars · 2 merged</summary>
-
-[wshobson/agents](https://github.com/wshobson/agents)
-
-- The plugin evaluator accepted a setting for several AI judges but always ran just one. `--judges N` now runs up to five and reports each score and how far they disagree. [#891](https://github.com/wshobson/agents/pull/891)
-- An agent could approve its own work by creating the approval file inside the project. Approval now has to come from the user, from outside the project, and it lifts only the review rules, not the whole policy. [#878](https://github.com/wshobson/agents/pull/878)
-
-</details>
-
-<details>
-<summary><strong>Umami</strong> · 41.0k stars · 1 merged</summary>
-
-[umami-software/umami](https://github.com/umami-software/umami)
-
-- Added the first tests for the retention and UTM reports. [#4886](https://github.com/umami-software/umami/pull/4886)
-
-</details>
-
-<details>
-<summary><strong>Actual Budget</strong> · 31.0k stars · 1 merged</summary>
-
-[actualbudget/actual](https://github.com/actualbudget/actual)
-
-- Splitting $10.01 in half lost a cent. Percentage splits now add up to the exact total. [#9945](https://github.com/actualbudget/actual/pull/9945)
-
-</details>
-
-<details>
-<summary><strong>Monica</strong> · 26.1k stars · 3 merged</summary>
-
-[monicahq/monica](https://github.com/monicahq/monica)
-
-- Apps can now download a whole group's contact cards as one file. [#8198](https://github.com/monicahq/monica/pull/8198)
-- Added tests that check reminder dates against the calendar in several time zones. [#8197](https://github.com/monicahq/monica/pull/8197)
-- Reminders set for every few years could skip a year. They now stay on schedule. [#8196](https://github.com/monicahq/monica/pull/8196)
-
-</details>
-
-<details>
-<summary><strong>Opik</strong> · 23.7k stars · 5 merged</summary>
-
-[comet-ml/opik](https://github.com/comet-ml/opik)
-
-- The TypeScript version of the AI-judge scorer accepted scores off its 0-to-10 scale, such as 15 or 100 recorded as 96% or 100%. It could also turn an unreadable reply into a blank score or reject a perfect 10. Off-scale and unreadable replies are now errors, and perfect scores count. [#10558](https://github.com/comet-ml/opik/pull/10558)
-- A perfect 10/10 answer could fail the scoring check because of a float rounding error, about 1 time in 100. It now passes. [#10537](https://github.com/comet-ml/opik/pull/10537)
-- Added a scorer that compares an experiment with an earlier run, and says whether the score really changed or just moved by chance. [#10527](https://github.com/comet-ml/opik/pull/10527)
-- Asked for a score from 0 to 10, an AI judge could reply 85 and have it recorded as 0.84. That's now an error. [#10427](https://github.com/comet-ml/opik/pull/10427)
-- With a window size of zero, an AI judge scored an empty conversation and gave no warning. [#10314](https://github.com/comet-ml/opik/pull/10314)
-
-</details>
-
-<details>
-<summary><strong>Cube</strong> · 21.8k stars · 1 merged</summary>
-
-[cube-js/cube](https://github.com/cube-js/cube)
-
-- Table columns and the annotations they're built from had mismatched types. [#13449](https://github.com/cube-js/cube/pull/13449)
-
-</details>
-
-<details>
-<summary><strong>Sure</strong> · 19.7k stars · 3 merged</summary>
-
-[we-promise/sure](https://github.com/we-promise/sure)
-
-- The AI assistant gave partial totals as whole ones when an exchange rate was missing. [#6499](https://github.com/we-promise/sure/pull/6499)
-- The assistant subtracted salary from "recurring spend". Income and spend are now reported apart. [#6407](https://github.com/we-promise/sure/pull/6407)
-- Importing `-12,50` from a European bank file booked 1,250. Decimal commas are now read correctly. [#6406](https://github.com/we-promise/sure/pull/6406)
-
-</details>
-
-<details>
-<summary><strong>Mautic</strong> · 11.3k stars · 1 merged</summary>
-
-[mautic/mautic](https://github.com/mautic/mautic)
-
-- Added tests for how an email A/B test picks its winner, including ties and no opens. [#18590](https://github.com/mautic/mautic/pull/18590)
-
-</details>
-
-<details>
-<summary><strong>Invoice Ninja</strong> · 10.8k stars · 4 merged</summary>
-
-[invoiceninja/invoiceninja](https://github.com/invoiceninja/invoiceninja)
-
-- Profit and loss converted every invoice in a currency at one invoice's exchange rate. Each now uses its own. [#13609](https://github.com/invoiceninja/invoiceninja/pull/13609)
-- Invoices not yet due looked overdue in the aged receivables detail report. They now show as not due. [#13606](https://github.com/invoiceninja/invoiceninja/pull/13606)
-- The preview of recurring expense dates drifted by a day or more in some time zones. [#13591](https://github.com/invoiceninja/invoiceninja/pull/13591)
-- Rotessa payments sent near midnight carried yesterday's date and were rejected. [#13588](https://github.com/invoiceninja/invoiceninja/pull/13588)
-
-</details>
-
-<details>
-<summary><strong>Akaunting</strong> · 10.4k stars · 3 merged</summary>
-
-[akaunting/akaunting](https://github.com/akaunting/akaunting)
-
-- A 10% discount on a 100 line was saved as 9. It's now saved as 10. [#3468](https://github.com/akaunting/akaunting/pull/3468)
-- Added the first tests of the tax summary's figures, on accrual and cash basis. [#3466](https://github.com/akaunting/akaunting/pull/3466)
-- Changing the date on a recurring invoice could create it again and email the customer twice. [#3465](https://github.com/akaunting/akaunting/pull/3465)
-
-</details>
-
-<details>
-<summary><strong>Wealthfolio</strong> · 10.1k stars · 1 merged</summary>
-
-[wealthfolio/wealthfolio](https://github.com/wealthfolio/wealthfolio)
-
-- Asked for a five-year return, the assistant could answer with the all-time figure. [#2973](https://github.com/wealthfolio/wealthfolio/pull/2973)
-
-</details>
-
-<details>
-<summary><strong>Ghostfolio</strong> · 9.9k stars · 1 merged</summary>
-
-[ghostfolio/ghostfolio](https://github.com/ghostfolio/ghostfolio)
-
-- The AI prompt left the holdings section blank for an empty portfolio and could show `-0.000%`. [#8582](https://github.com/ghostfolio/ghostfolio/pull/8582)
-
-</details>
-
-<details>
-<summary><strong>Oumi</strong> · 9.4k stars · 1 merged</summary>
-
-[oumi-ai/oumi](https://github.com/oumi-ai/oumi)
-
-- An AI judge's unreadable yes/no reply (`Yes.`, `**Yes**`, blank) was scored as a "No". It's now marked unparseable instead of counted as a fail. [#2816](https://github.com/oumi-ai/oumi/pull/2816)
-
-</details>
-
-<details>
-<summary><strong>Ever Gauzy</strong> · 9.0k stars · 1 merged</summary>
-
-[ever-co/gauzy](https://github.com/ever-co/gauzy)
-
-- A client could have only one deal, so a renewal, repeat order or upsell for an existing customer couldn't be entered. Clients can now have as many deals as they need. [#12450](https://github.com/ever-co/gauzy/pull/12450)
-
-</details>
-
-<details>
-<summary><strong>Dolibarr</strong> · 8.0k stars · 5 merged</summary>
-
-[Dolibarr/dolibarr](https://github.com/Dolibarr/dolibarr)
-
-- With per-customer prices, prices came back as display text like "1,500.00", which code then read as 1. An invoice for 2 hours at 1,500 came out at 2.00. Prices now come back as numbers. [#44608](https://github.com/Dolibarr/dolibarr/pull/44608)
-- Copying a proposal with updated prices kept the old price on lines entered with tax included. [#44567](https://github.com/Dolibarr/dolibarr/pull/44567)
-- Copying a proposal with updated prices turned a customer price of 1,500 into 1. [#44566](https://github.com/Dolibarr/dolibarr/pull/44566)
-- Splitting a discount in two saved 0 as both parts' amounts in the foreign currency. [#44555](https://github.com/Dolibarr/dolibarr/pull/44555)
-- A rounding setting added VAT back onto totals that shouldn't include it. [#44269](https://github.com/Dolibarr/dolibarr/pull/44269)
-
-</details>
-
-<details>
-<summary><strong>OpenPanel</strong> · 7.4k stars · 1 merged</summary>
-
-[Openpanel-dev/openpanel](https://github.com/Openpanel-dev/openpanel)
-
-- Durations of exactly one hour read "60m 0s" across the analytics dashboard. They now read "1h 0m". [#707](https://github.com/Openpanel-dev/openpanel/pull/707)
-
-</details>
-
-<details>
-<summary><strong>Countly</strong> · 5.9k stars · 2 merged</summary>
-
-[Countly/countly-server](https://github.com/Countly/countly-server)
-
-- A metric that drops to zero now shows a fall of 100%, instead of an infinite change on dashboards and emailed reports. [#8368](https://github.com/Countly/countly-server/pull/8368)
-- Date ranges in Australia and New Zealand were an hour off when they began or ended on a clock-change day. [#8349](https://github.com/Countly/countly-server/pull/8349)
-
-</details>
-
-<details>
-<summary><strong>DeskcommCRM</strong> · 5.8k stars · 10 merged</summary>
-
-[melgarafael/DeskcommCRM](https://github.com/melgarafael/DeskcommCRM)
-
-- Two AI models can both get 19 of 20 deal stages right but make opposite mistakes, such as calling a won deal lost or a lost deal won. The comparison report now shows which stages each model confuses. [#6672](https://github.com/melgarafael/DeskcommCRM/pull/6672)
-- The stage-suggesting AI's reply was misread: "lost, not won" was recorded as won. The first stage in the reply now counts, and a negated one is skipped. [#6643](https://github.com/melgarafael/DeskcommCRM/pull/6643)
-- Added a fixed test set for the AI that suggests a conversation's sales stage. Its accuracy no longer depends on grading by a second model. [#6640](https://github.com/melgarafael/DeskcommCRM/pull/6640)
-- The margin note now gives the reason each item is left out, such as no cost on file, a price still to be set or a different currency. Before, it always said the cost was missing. [#6628](https://github.com/melgarafael/DeskcommCRM/pull/6628)
-- Managers now see a proposal's gross margin while they build it. Items with no known cost are left out and flagged, never counted as free. [#6597](https://github.com/melgarafael/DeskcommCRM/pull/6597)
-- Extended that test set beyond retail, with clinic and real-estate conversations that use the same trigger words as an attack. [#6588](https://github.com/melgarafael/DeskcommCRM/pull/6588)
-- Added a test set that checks whether the AI that spots customers trying to manipulate the assistant can tell them from ordinary hard bargaining. [#6573](https://github.com/melgarafael/DeskcommCRM/pull/6573)
-- The forecast now shows how much of it comes from open deals whose close date has already passed. [#6471](https://github.com/melgarafael/DeskcommCRM/pull/6471)
-- The test for swapping the AI model that checks promises to customers now covers promises backed by company policy. [#6469](https://github.com/melgarafael/DeskcommCRM/pull/6469)
-- The count of recurring deals covered only the first currency. It now covers all of them. [#6360](https://github.com/melgarafael/DeskcommCRM/pull/6360)
-
-</details>
-
-<details>
-<summary><strong>NVIDIA SkillEvaluator</strong> · 5.1k stars · 4 merged</summary>
-
-[NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator)
-
-- Added an example that tests a receivables-ageing skill by running the same tasks with and without it, graded by code that checks the balances and ageing buckets. [#1166](https://github.com/NVIDIA/SkillEvaluator/pull/1166)
-- Reports rounded a score onto the threshold it had missed, such as "Scored 0.40, FAIL, below the 0.40 threshold" for 0.3958. They now add the decimals needed to show which side it falls on. [#1159](https://github.com/NVIDIA/SkillEvaluator/pull/1159)
-- The script checker counted each `elif` as one more level of nesting, so flat if/elif chains were flagged as "deeply nested". It flagged 16 false warnings on my RevOps skills, and none now. [#1158](https://github.com/NVIDIA/SkillEvaluator/pull/1158)
-- When an AI agent was scored with and without a skill on different checks, the score without it came out wrong, once as 1.4 on a 0-to-1 scale. [#1157](https://github.com/NVIDIA/SkillEvaluator/pull/1157)
-
-</details>
-
-<details>
-<summary><strong>Securo</strong> · 5.0k stars · 2 merged</summary>
-
-[securo-finance/securo](https://github.com/securo-finance/securo)
-
-- The cash-flow report can now show what moving a projected payment to another date does to the first shortfall and the lowest balance, without changing any record. [#2628](https://github.com/securo-finance/securo/pull/2628)
-- Bank files that mark money in and out as "Crédito" and "Débito" could import all spending as income. [#2514](https://github.com/securo-finance/securo/pull/2514)
-
-</details>
-
-<details>
-<summary><strong>FreeScout</strong> · 4.7k stars · 4 merged</summary>
-
-[freescout-help-desk/freescout](https://github.com/freescout-help-desk/freescout)
-
-- Added a "Waiting for reply" search that lists open conversations where the customer wrote last, oldest first. [#5972](https://github.com/freescout-help-desk/freescout/pull/5972)
-- Searching by name to change a conversation's customer still offered the customer it already had. That person is now left out of the results. [#5965](https://github.com/freescout-help-desk/freescout/pull/5965)
-- Searching by name to merge a customer listed the customer you were merging, and picking it failed. [#5964](https://github.com/freescout-help-desk/freescout/pull/5964)
-- Conversations a customer was only copied on were missing from their profile. They now have a Cc tab. [#5951](https://github.com/freescout-help-desk/freescout/pull/5951)
-
-</details>
-
-<details>
-<summary><strong>Open Source Point of Sale</strong> · 4.6k stars · 1 merged</summary>
-
-[opensourcepos/opensourcepos](https://github.com/opensourcepos/opensourcepos)
-
-- The discounts report ignored quantity: $2 off each of 3 items showed as $2, not $6. It now matches the receipts it summarises. [#4928](https://github.com/opensourcepos/opensourcepos/pull/4928)
-
-</details>
-
-<details>
-<summary><strong>Agent Beacon</strong> · 4.5k stars · 1 merged</summary>
-
-[Asymptote-Labs/agent-beacon](https://github.com/Asymptote-Labs/agent-beacon)
-
-- If an AI evaluator skipped a question, the gap was scored as zero and averaged in. The evaluation now fails instead. [#1871](https://github.com/Asymptote-Labs/agent-beacon/pull/1871)
-
-</details>
-
-<details>
-<summary><strong>Bigcapital</strong> · 4.3k stars · 1 merged</summary>
-
-[bigcapitalhq/bigcapital](https://github.com/bigcapitalhq/bigcapital)
-
-- Added tests for invoice totals, amounts due and paid status. [#1842](https://github.com/bigcapitalhq/bigcapital/pull/1842)
-
-</details>
-
-<details>
-<summary><strong>Portfolio Performance</strong> · 4.2k stars · 2 merged</summary>
-
-[portfolio-performance/portfolio](https://github.com/portfolio-performance/portfolio)
-
-- Added tests that run a small two-year portfolio through the performance calculations and compare each result with a value worked out by hand. [#6503](https://github.com/portfolio-performance/portfolio/pull/6503)
-- When a holding was split across categories, a number overflow made the split figures wrong: a 30,000 EUR gain showed as 2,329.88. The math now uses a wider number type. [#6501](https://github.com/portfolio-performance/portfolio/pull/6501)
-
-</details>
-
-<details>
-<summary><strong>EspoCRM</strong> · 3.7k stars · 2 merged</summary>
-
-[espocrm/espocrm](https://github.com/espocrm/espocrm)
-
-- Opportunity reports dropped deals closed on the last day of a date range. [#3930](https://github.com/espocrm/espocrm/pull/3930)
-- Editing a deal's name or description reset its custom win probability. [#3920](https://github.com/espocrm/espocrm/pull/3920)
-
-</details>
-
-<details>
-<summary><strong>FinancePy</strong> · 3.3k stars · 6 merged</summary>
-
-[FinancePy-Org/FinancePy](https://github.com/FinancePy-Org/FinancePy)
-
-- Bonds can now return their coupon and principal payments as data, with payment dates, so treasury tools can put them in a cash forecast without reading printed output. [#599](https://github.com/FinancePy-Org/FinancePy/pull/599)
-- Added tests that check each option's risk sensitivities against the change in its own price when the inputs are nudged, across more than 2,000 cases. [#582](https://github.com/FinancePy-Org/FinancePy/pull/582)
-- That same pricing model ignored the requested step count, so asking for more steps never made the price more accurate. Now it does. [#574](https://github.com/FinancePy-Org/FinancePy/pull/574)
-- Fixed the time-decay figure (theta) from one option pricing model. It could be off by a factor of four, or even have the wrong sign. [#572](https://github.com/FinancePy-Org/FinancePy/pull/572)
-- Gamma for American options came out as zero at many stock prices and several times too high at others. [#567](https://github.com/FinancePy-Org/FinancePy/pull/567)
-- Asset swap spreads were wrong between coupon dates. They now match a published example. [#562](https://github.com/FinancePy-Org/FinancePy/pull/562)
-
-</details>
-
-<details>
-<summary><strong>EdgarTools</strong> · 3.0k stars · 2 merged</summary>
-
-[dgunning/edgartools](https://github.com/dgunning/edgartools)
-
-- A skill A/B comparison picked its winner from the average alone, so one big win could hide four losses. It now also counts wins and losses with a sign test. [#2168](https://github.com/dgunning/edgartools/pull/2168)
-- An AI judge's unreadable reply was scored 3 out of 5 and could decide a comparison. It's now left out. [#2146](https://github.com/dgunning/edgartools/pull/2146)
-
-</details>
-
-<details>
-<summary><strong>Laravel Cashier</strong> · 2.5k stars · 2 merged</summary>
-
-[laravel/cashier-stripe](https://github.com/laravel/cashier-stripe)
-
-- Invoice payments stopped at Stripe's first page of 10, so an invoice paid in more instalments showed missing payments and a wrong total. Every page is now fetched. [#1902](https://github.com/laravel/cashier-stripe/pull/1902)
-- Invoices with more than 10 lines showed only the first 10 in the PDF, while the total still counted every line. They now list all of them. [#1898](https://github.com/laravel/cashier-stripe/pull/1898)
-
-</details>
-
-<details>
-<summary><strong>FOSSBilling</strong> · 1.8k stars · 1 merged</summary>
-
-[FOSSBilling/FOSSBilling](https://github.com/FOSSBilling/FOSSBilling)
-
-- Dashboard graphs left out the first and last day of the chosen dates. [#4806](https://github.com/FOSSBilling/FOSSBilling/pull/4806)
-
-</details>
-
-<details>
-<summary><strong>Invoice Builder</strong> · 1.8k stars · 2 merged</summary>
-
-[piratuks/invoice-builder](https://github.com/piratuks/invoice-builder)
-
-- Unmarking a partly paid invoice as paid left it showing as paid. It now goes back to partly paid, with the balance still due. [#396](https://github.com/piratuks/invoice-builder/pull/396)
-- Added an aged receivables table that shows who owes money and how late it is. [#394](https://github.com/piratuks/invoice-builder/pull/394)
-
-</details>
-
-<details>
-<summary><strong>Atomic CRM</strong> · 1.5k stars · 1 merged</summary>
-
-[marmelab/atomic-crm](https://github.com/marmelab/atomic-crm)
-
-- One deal in a custom stage blanked a month of the revenue chart. [#456](https://github.com/marmelab/atomic-crm/pull/456)
-
-</details>
-
-<details>
-<summary><strong>Invio</strong> · 1.2k stars · 1 merged</summary>
-
-[kittendevv/Invio](https://github.com/kittendevv/Invio)
-
-- The dashboard added euros and yen into one total. Each currency now has its own. [#212](https://github.com/kittendevv/Invio/pull/212)
-
-</details>
-
-<details>
-<summary><strong>OpenJudge</strong> · 1.2k stars · 2 merged</summary>
-
-[agentscope-ai/OpenJudge](https://github.com/agentscope-ai/OpenJudge)
-
-- When the AI judge timed out, 17 graders scored the agent 0, the same as the worst verdict, so a network problem looked like a bad agent. They now report an error, which averages and votes skip. [#296](https://github.com/agentscope-ai/OpenJudge/pull/296)
-- When the judge failed on one side of a comparison, the benchmark still counted the pair, as always right or always wrong. Failed pairs are now left out and counted separately. [#295](https://github.com/agentscope-ai/OpenJudge/pull/295)
-
-</details>
-
-<details>
-<summary><strong>Data Contract CLI</strong> · 1.1k stars · 1 merged</summary>
-
-[datacontract/datacontract-cli](https://github.com/datacontract/datacontract-cli)
-
-- The breaking-change check ignored freshness limits on nested fields, so loosening one from 1 hour to 48 passed CI unnoticed. It's now flagged as breaking. [#1923](https://github.com/datacontract/datacontract-cli/pull/1923)
-
-</details>
-
-<details>
-<summary><strong>Dynamiq</strong> · 1.1k stars · 3 merged</summary>
-
-[dynamiq-ai/dynamiq](https://github.com/dynamiq-ai/dynamiq)
-
-- Three answer-checking evaluators crashed when the AI judge replied "null" instead of an empty list. They now read it as empty. [#1241](https://github.com/dynamiq-ai/dynamiq/pull/1241)
-- The fact-checking evaluator scored every answer 0 when its mode was written "PRECISION", and quietly used a different score for any other spelling. Only valid modes are now accepted. [#1240](https://github.com/dynamiq-ai/dynamiq/pull/1240)
-- A text-similarity score (BLEU) checked only the first sentence of an answer. It now covers the whole answer. [#1232](https://github.com/dynamiq-ai/dynamiq/pull/1232)
-
-</details>
-
-<details>
-<summary><strong>NVIDIA AutoFA</strong> · 984 stars · 1 merged</summary>
-
-[NVIDIA/AutoFA](https://github.com/NVIDIA/AutoFA)
-
-- Added tests that a fault report keeps model errors apart from grading errors, sends judge disagreements for review, and doesn't count a timed-out judge as a vote. [#73](https://github.com/NVIDIA/AutoFA/pull/73)
-
-</details>
-
-<details>
-<summary><strong>scikit-uplift</strong> · 823 stars · 1 merged</summary>
-
-[maks-sh/scikit-uplift](https://github.com/maks-sh/scikit-uplift)
-
-- The total row's standard error was the sum of the bands' errors, so it grew with the number of bands and could make a real effect look like noise. It's now computed for the whole sample. [#303](https://github.com/maks-sh/scikit-uplift/pull/303)
-
-</details>
-
-<details>
-<summary><strong>Dingo</strong> · 772 stars · 4 merged</summary>
-
-[MigoXLab/dingo](https://github.com/MigoXLab/dingo)
-
-- Added a command that compares an AI judge's saved decisions with human labels: how often they agree, wrong passes, wrong fails, and how many cases went unscored. [#566](https://github.com/MigoXLab/dingo/pull/566)
-- The query-difficulty score copied the AI judge's own sum, even when its arithmetic was wrong. It's now worked out from the judge's three ratings using the published formula. [#565](https://github.com/MigoXLab/dingo/pull/565)
-- When the AI judge failed to answer, the record still counted as a pass in the summary score. Those records are now left out of the score. [#564](https://github.com/MigoXLab/dingo/pull/564)
-- The judge that grades agent runs passed results on scores it should have rejected, such as "NaN" or 85 out of 10. It now flags those scores as errors. [#563](https://github.com/MigoXLab/dingo/pull/563)
-
-</details>
-
-<details>
-<summary><strong>NextCRM</strong> · 760 stars · 5 merged</summary>
-
-[pdovhomilja/nextcrm-app](https://github.com/pdovhomilja/nextcrm-app)
-
-- Payment reminders went to the account's general email, even when the invoice had been sent to another address such as accounts payable. They now go where the invoice went. [#643](https://github.com/pdovhomilja/nextcrm-app/pull/643)
-- A payment reminder that timed out could be sent twice, a day apart. It's now retried within minutes in a way that can't send it twice. [#639](https://github.com/pdovhomilja/nextcrm-app/pull/639)
-- The invoice list now marks a row as overdue only when the daily overdue job would. Credit notes and invoices with nothing left to pay no longer show in red. [#636](https://github.com/pdovhomilja/nextcrm-app/pull/636)
-- Added payment reminder emails for overdue invoices, on a schedule the admin sets. They're off by default. [#635](https://github.com/pdovhomilja/nextcrm-app/pull/635)
-- Nothing ever marked unpaid invoices as overdue. A daily job now does, so reminders and revenue totals can rely on it. [#620](https://github.com/pdovhomilja/nextcrm-app/pull/620)
-
-</details>
-
-<details>
-<summary><strong>TimeTracker</strong> · 659 stars · 5 merged</summary>
-
-[DRYTRIX/TimeTracker](https://github.com/DRYTRIX/TimeTracker)
-
-- A break-time test failed near midnight when the server's date and the app's work date differed. The tests now use fixed work dates, including a shift that crosses midnight. [#1100](https://github.com/DRYTRIX/TimeTracker/pull/1100)
-- Accepted quotes now show what was actually invoiced against them, with the difference when currencies match. Draft and cancelled invoices are left out. [#1099](https://github.com/DRYTRIX/TimeTracker/pull/1099)
-- The deal forecast added dollars, euros and pounds into one number with no currency. Each currency now has its own total. [#1094](https://github.com/DRYTRIX/TimeTracker/pull/1094)
-- The AI forecast now reads a risk the model writes as a single line of text, instead of splitting it into one risk per letter. [#1088](https://github.com/DRYTRIX/TimeTracker/pull/1088)
-- Quotes past their end date now expire and the customer gets the email that says so. The acceptance rate no longer goes above 100%. [#1087](https://github.com/DRYTRIX/TimeTracker/pull/1087)
-
-</details>
-
-<details>
-<summary><strong>Moov ACH</strong> · 578 stars · 5 merged</summary>
-
-[moov-io/ach](https://github.com/moov-io/ach)
-
-- The ACH command-line tool can now print a file's checked totals as JSON (entry counts and debit and credit amounts), so reconciliation jobs can use them without exporting payment records. [#2086](https://github.com/moov-io/ach/pull/2086)
-- Reversing a file of bill payments (CIE credits) produced a file the library itself then rejected. The payment rules allow those reversals, so the library now accepts them. [#2085](https://github.com/moov-io/ach/pull/2085)
-- The command-line tool can now write a reversal of a payment file, which only the API and web app could do before. [#2058](https://github.com/moov-io/ach/pull/2058)
-- Added tests that check a payment file's control totals against sums worked out by hand. [#2057](https://github.com/moov-io/ach/pull/2057)
-- Merging payment files could quietly replace a payment's trace number, depending on which file came first. [#2056](https://github.com/moov-io/ach/pull/2056)
-
-</details>
-
-<details>
-<summary><strong>Mustang</strong> · 531 stars · 2 merged</summary>
-
-[ZUGFeRD/mustangproject](https://github.com/ZUGFeRD/mustangproject)
-
-- When a German e-invoice had both payment terms text and an early-payment discount, the discount was written on the same line as the text, and importers missed it. It now starts on its own line. [#1387](https://github.com/ZUGFeRD/mustangproject/pull/1387)
-- A discount on part of an invoice was exported as if it covered the whole amount. [#1386](https://github.com/ZUGFeRD/mustangproject/pull/1386)
-
-</details>
-
-<details>
-<summary><strong>Rhesis</strong> · 412 stars · 4 merged</summary>
-
-[rhesis-ai/rhesis](https://github.com/rhesis-ai/rhesis)
-
-- Reviewers tuning a metric can now filter cases by outcome, such as rejected, errored or not yet reviewed, instead of scrolling the whole list. [#3585](https://github.com/rhesis-ai/rhesis/pull/3585)
-- Custom metrics that grade with a category (such as "polite") always came out as a Fail. They now pass when they should. [#3554](https://github.com/rhesis-ai/rhesis/pull/3554)
-- When the AI judge returned an unusable answer, the metric was reported as a success and the result couldn't even be sent. It's now reported as an error. [#3550](https://github.com/rhesis-ai/rhesis/pull/3550)
-- One accepted case out of one showed as a green 100%. The tile now shows the margin of error and needs more evidence to turn green. [#3529](https://github.com/rhesis-ai/rhesis/pull/3529)
-
-</details>
-
-<details>
-<summary><strong>Inkvoice</strong> · 164 stars · 2 merged</summary>
-
-[pigontech/inkvoice](https://github.com/pigontech/inkvoice)
-
-- The cash-flow forecast dropped invoices already past due, so money owed from earlier months never appeared. It now shows overdue receivables as their own figure, kept out of the expected total. [#82](https://github.com/pigontech/inkvoice/pull/82)
-- The cash-flow forecast skipped February for invoices that recur on the 31st, though the scheduler bills them on the 28th. The forecast now matches the scheduler. [#78](https://github.com/pigontech/inkvoice/pull/78)
-
-</details>
-
-<details>
-<summary><strong>EvalView</strong> · 145 stars · 2 merged</summary>
-
-[hidai25/eval-view](https://github.com/hidai25/eval-view)
-
-- The retry setting did nothing for agents tested over HTTP, so one temporary server error failed the test. [#290](https://github.com/hidai25/eval-view/pull/290)
-- Test runs that crashed were left out of the pass rate, so 2 passes in 10 runs showed as 100%. [#289](https://github.com/hidai25/eval-view/pull/289)
-
-</details>
-
-<details>
-<summary><strong>ofinTech Desk</strong> · 115 stars · 5 merged</summary>
-
-[OfinTech/ofinTech-Desk](https://github.com/OfinTech/ofinTech-Desk)
-
-- Added a month-end payables review: the closing balance against the ledger, the largest supplier balance, unapplied payments, and possible duplicate supplier payments for an accountant to check. [#180](https://github.com/OfinTech/ofinTech-Desk/pull/180)
-- A single test run of each agent template could hide mistakes that only happen sometimes. The benchmark can now repeat each run and report passes out of attempts, such as 2 of 2. [#179](https://github.com/OfinTech/ofinTech-Desk/pull/179)
-- Added a collections agent that compares what customers owe month over month: days sales outstanding, debt over 60 and 90 days, and how much the five largest customers hold. [#178](https://github.com/OfinTech/ofinTech-Desk/pull/178)
-- A test meant to stop one workspace from reading another's saved memories had quietly stopped checking them, while still reporting a pass. It checks them again. [#174](https://github.com/OfinTech/ofinTech-Desk/pull/174)
-- Added an evaluation that runs each catalogue agent on sample company books and checks every figure it reports. [#157](https://github.com/OfinTech/ofinTech-Desk/pull/157)
-
-</details>
-
-</details>
+### Merged, by project stars
+
+| Project | Stars | What was wrong, or missing |
+|:--|--:|:--|
+| **[Marketing Skills](https://github.com/coreyhaines31/marketingskills)** | 67.9k | Added a reference on funnel maths: planning back from a target, coverage and conversion. [#1178](https://github.com/coreyhaines31/marketingskills/pull/1178)<br>The Performance Max ad guide had the wrong asset counts. They now match Google's. [#1177](https://github.com/coreyhaines31/marketingskills/pull/1177) |
+| **[iFixAi](https://github.com/ifixai-ai/iFixAi)** | 47.4k | Reports now show how far the AI judges on a panel agreed, so a split grade no longer looks like a unanimous one. [#472](https://github.com/ifixai-ai/iFixAi/pull/472) |
+| **[wshobson/agents](https://github.com/wshobson/agents)** | 44.0k | The plugin evaluator accepted a setting for several AI judges but always ran just one. `--judges N` now runs up to five and reports each score and how far they disagree. [#891](https://github.com/wshobson/agents/pull/891)<br>An agent could approve its own work by creating the approval file inside the project. Approval now has to come from the user, from outside the project, and it lifts only the review rules, not the whole policy. [#878](https://github.com/wshobson/agents/pull/878) |
+| **[Umami](https://github.com/umami-software/umami)** | 41.0k | Added the first tests for the retention and UTM reports. [#4886](https://github.com/umami-software/umami/pull/4886) |
+| **[Actual Budget](https://github.com/actualbudget/actual)** | 31.0k | Splitting $10.01 in half lost a cent. Percentage splits now add up to the exact total. [#9945](https://github.com/actualbudget/actual/pull/9945) |
+| **[Monica](https://github.com/monicahq/monica)** | 26.1k | Apps can now download a whole group's contact cards as one file. [#8198](https://github.com/monicahq/monica/pull/8198)<br>Added tests that check reminder dates against the calendar in several time zones. [#8197](https://github.com/monicahq/monica/pull/8197)<br>Reminders set for every few years could skip a year. They now stay on schedule. [#8196](https://github.com/monicahq/monica/pull/8196) |
+| **[Opik](https://github.com/comet-ml/opik)** | 23.7k | The TypeScript version of the AI-judge scorer accepted scores off its 0-to-10 scale, such as 15 or 100 recorded as 96% or 100%. It could also turn an unreadable reply into a blank score or reject a perfect 10. Off-scale and unreadable replies are now errors, and perfect scores count. [#10558](https://github.com/comet-ml/opik/pull/10558)<br>A perfect 10/10 answer could fail the scoring check because of a float rounding error, about 1 time in 100. It now passes. [#10537](https://github.com/comet-ml/opik/pull/10537)<br>Added a scorer that compares an experiment with an earlier run, and says whether the score really changed or just moved by chance. [#10527](https://github.com/comet-ml/opik/pull/10527)<br>Asked for a score from 0 to 10, an AI judge could reply 85 and have it recorded as 0.84. That's now an error. [#10427](https://github.com/comet-ml/opik/pull/10427)<br>With a window size of zero, an AI judge scored an empty conversation and gave no warning. [#10314](https://github.com/comet-ml/opik/pull/10314) |
+| **[Cube](https://github.com/cube-js/cube)** | 21.8k | Table columns and the annotations they're built from had mismatched types. [#13449](https://github.com/cube-js/cube/pull/13449) |
+| **[Sure](https://github.com/we-promise/sure)** | 19.7k | The AI assistant gave partial totals as whole ones when an exchange rate was missing. [#6499](https://github.com/we-promise/sure/pull/6499)<br>The assistant subtracted salary from "recurring spend". Income and spend are now reported apart. [#6407](https://github.com/we-promise/sure/pull/6407)<br>Importing `-12,50` from a European bank file booked 1,250. Decimal commas are now read correctly. [#6406](https://github.com/we-promise/sure/pull/6406) |
+| **[Mautic](https://github.com/mautic/mautic)** | 11.3k | Added tests for how an email A/B test picks its winner, including ties and no opens. [#18590](https://github.com/mautic/mautic/pull/18590) |
+| **[Invoice Ninja](https://github.com/invoiceninja/invoiceninja)** | 10.8k | Profit and loss converted every invoice in a currency at one invoice's exchange rate. Each now uses its own. [#13609](https://github.com/invoiceninja/invoiceninja/pull/13609)<br>Invoices not yet due looked overdue in the aged receivables detail report. They now show as not due. [#13606](https://github.com/invoiceninja/invoiceninja/pull/13606)<br>The preview of recurring expense dates drifted by a day or more in some time zones. [#13591](https://github.com/invoiceninja/invoiceninja/pull/13591)<br>Rotessa payments sent near midnight carried yesterday's date and were rejected. [#13588](https://github.com/invoiceninja/invoiceninja/pull/13588) |
+| **[Akaunting](https://github.com/akaunting/akaunting)** | 10.4k | A 10% discount on a 100 line was saved as 9. It's now saved as 10. [#3468](https://github.com/akaunting/akaunting/pull/3468)<br>Added the first tests of the tax summary's figures, on accrual and cash basis. [#3466](https://github.com/akaunting/akaunting/pull/3466)<br>Changing the date on a recurring invoice could create it again and email the customer twice. [#3465](https://github.com/akaunting/akaunting/pull/3465) |
+| **[Wealthfolio](https://github.com/wealthfolio/wealthfolio)** | 10.1k | Asked for a five-year return, the assistant could answer with the all-time figure. [#2973](https://github.com/wealthfolio/wealthfolio/pull/2973) |
+| **[Ghostfolio](https://github.com/ghostfolio/ghostfolio)** | 9.9k | The AI prompt left the holdings section blank for an empty portfolio and could show `-0.000%`. [#8582](https://github.com/ghostfolio/ghostfolio/pull/8582) |
+| **[Oumi](https://github.com/oumi-ai/oumi)** | 9.4k | An AI judge's unreadable yes/no reply (`Yes.`, `**Yes**`, blank) was scored as a "No". It's now marked unparseable instead of counted as a fail. [#2816](https://github.com/oumi-ai/oumi/pull/2816) |
+| **[Ever Gauzy](https://github.com/ever-co/gauzy)** | 9.0k | A client could have only one deal, so a renewal, repeat order or upsell for an existing customer couldn't be entered. Clients can now have as many deals as they need. [#12450](https://github.com/ever-co/gauzy/pull/12450) |
+| **[Dolibarr](https://github.com/Dolibarr/dolibarr)** | 8.0k | With per-customer prices, prices came back as display text like "1,500.00", which code then read as 1. An invoice for 2 hours at 1,500 came out at 2.00. Prices now come back as numbers. [#44608](https://github.com/Dolibarr/dolibarr/pull/44608)<br>Copying a proposal with updated prices kept the old price on lines entered with tax included. [#44567](https://github.com/Dolibarr/dolibarr/pull/44567)<br>Copying a proposal with updated prices turned a customer price of 1,500 into 1. [#44566](https://github.com/Dolibarr/dolibarr/pull/44566)<br>Splitting a discount in two saved 0 as both parts' amounts in the foreign currency. [#44555](https://github.com/Dolibarr/dolibarr/pull/44555)<br>A rounding setting added VAT back onto totals that shouldn't include it. [#44269](https://github.com/Dolibarr/dolibarr/pull/44269) |
+| **[OpenPanel](https://github.com/Openpanel-dev/openpanel)** | 7.4k | Durations of exactly one hour read "60m 0s" across the analytics dashboard. They now read "1h 0m". [#707](https://github.com/Openpanel-dev/openpanel/pull/707) |
+| **[Countly](https://github.com/Countly/countly-server)** | 5.9k | A metric that drops to zero now shows a fall of 100%, instead of an infinite change on dashboards and emailed reports. [#8368](https://github.com/Countly/countly-server/pull/8368)<br>Date ranges in Australia and New Zealand were an hour off when they began or ended on a clock-change day. [#8349](https://github.com/Countly/countly-server/pull/8349) |
+| **[DeskcommCRM](https://github.com/melgarafael/DeskcommCRM)** | 5.8k | Two AI models can both get 19 of 20 deal stages right but make opposite mistakes, such as calling a won deal lost or a lost deal won. The comparison report now shows which stages each model confuses. [#6672](https://github.com/melgarafael/DeskcommCRM/pull/6672)<br>The stage-suggesting AI's reply was misread: "lost, not won" was recorded as won. The first stage in the reply now counts, and a negated one is skipped. [#6643](https://github.com/melgarafael/DeskcommCRM/pull/6643)<br>Added a fixed test set for the AI that suggests a conversation's sales stage. Its accuracy no longer depends on grading by a second model. [#6640](https://github.com/melgarafael/DeskcommCRM/pull/6640)<br>The margin note now gives the reason each item is left out, such as no cost on file, a price still to be set or a different currency. Before, it always said the cost was missing. [#6628](https://github.com/melgarafael/DeskcommCRM/pull/6628)<br>Managers now see a proposal's gross margin while they build it. Items with no known cost are left out and flagged, never counted as free. [#6597](https://github.com/melgarafael/DeskcommCRM/pull/6597)<br>Extended that test set beyond retail, with clinic and real-estate conversations that use the same trigger words as an attack. [#6588](https://github.com/melgarafael/DeskcommCRM/pull/6588)<br>Added a test set that checks whether the AI that spots customers trying to manipulate the assistant can tell them from ordinary hard bargaining. [#6573](https://github.com/melgarafael/DeskcommCRM/pull/6573)<br>The forecast now shows how much of it comes from open deals whose close date has already passed. [#6471](https://github.com/melgarafael/DeskcommCRM/pull/6471)<br>The test for swapping the AI model that checks promises to customers now covers promises backed by company policy. [#6469](https://github.com/melgarafael/DeskcommCRM/pull/6469)<br>The count of recurring deals covered only the first currency. It now covers all of them. [#6360](https://github.com/melgarafael/DeskcommCRM/pull/6360) |
+| **[NVIDIA SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator)** | 5.1k | Added an example that tests a receivables-ageing skill by running the same tasks with and without it, graded by code that checks the balances and ageing buckets. [#1166](https://github.com/NVIDIA/SkillEvaluator/pull/1166)<br>Reports rounded a score onto the threshold it had missed, such as "Scored 0.40, FAIL, below the 0.40 threshold" for 0.3958. They now add the decimals needed to show which side it falls on. [#1159](https://github.com/NVIDIA/SkillEvaluator/pull/1159)<br>The script checker counted each `elif` as one more level of nesting, so flat if/elif chains were flagged as "deeply nested". It flagged 16 false warnings on my RevOps skills, and none now. [#1158](https://github.com/NVIDIA/SkillEvaluator/pull/1158)<br>When an AI agent was scored with and without a skill on different checks, the score without it came out wrong, once as 1.4 on a 0-to-1 scale. [#1157](https://github.com/NVIDIA/SkillEvaluator/pull/1157) |
+| **[Securo](https://github.com/securo-finance/securo)** | 5.0k | The cash-flow report can now show what moving a projected payment to another date does to the first shortfall and the lowest balance, without changing any record. [#2628](https://github.com/securo-finance/securo/pull/2628)<br>Bank files that mark money in and out as "Crédito" and "Débito" could import all spending as income. [#2514](https://github.com/securo-finance/securo/pull/2514) |
+| **[FreeScout](https://github.com/freescout-help-desk/freescout)** | 4.7k | Added a "Waiting for reply" search that lists open conversations where the customer wrote last, oldest first. [#5972](https://github.com/freescout-help-desk/freescout/pull/5972)<br>Searching by name to change a conversation's customer still offered the customer it already had. That person is now left out of the results. [#5965](https://github.com/freescout-help-desk/freescout/pull/5965)<br>Searching by name to merge a customer listed the customer you were merging, and picking it failed. [#5964](https://github.com/freescout-help-desk/freescout/pull/5964)<br>Conversations a customer was only copied on were missing from their profile. They now have a Cc tab. [#5951](https://github.com/freescout-help-desk/freescout/pull/5951) |
+| **[Open Source Point of Sale](https://github.com/opensourcepos/opensourcepos)** | 4.6k | The discounts report ignored quantity: $2 off each of 3 items showed as $2, not $6. It now matches the receipts it summarises. [#4928](https://github.com/opensourcepos/opensourcepos/pull/4928) |
+| **[Agent Beacon](https://github.com/Asymptote-Labs/agent-beacon)** | 4.5k | If an AI evaluator skipped a question, the gap was scored as zero and averaged in. The evaluation now fails instead. [#1871](https://github.com/Asymptote-Labs/agent-beacon/pull/1871) |
+| **[Bigcapital](https://github.com/bigcapitalhq/bigcapital)** | 4.3k | Added tests for invoice totals, amounts due and paid status. [#1842](https://github.com/bigcapitalhq/bigcapital/pull/1842) |
+| **[Portfolio Performance](https://github.com/portfolio-performance/portfolio)** | 4.2k | Added tests that run a small two-year portfolio through the performance calculations and compare each result with a value worked out by hand. [#6503](https://github.com/portfolio-performance/portfolio/pull/6503)<br>When a holding was split across categories, a number overflow made the split figures wrong: a 30,000 EUR gain showed as 2,329.88. The math now uses a wider number type. [#6501](https://github.com/portfolio-performance/portfolio/pull/6501) |
+| **[EspoCRM](https://github.com/espocrm/espocrm)** | 3.7k | Opportunity reports dropped deals closed on the last day of a date range. [#3930](https://github.com/espocrm/espocrm/pull/3930)<br>Editing a deal's name or description reset its custom win probability. [#3920](https://github.com/espocrm/espocrm/pull/3920) |
+| **[FinancePy](https://github.com/FinancePy-Org/FinancePy)** | 3.3k | Bonds can now return their coupon and principal payments as data, with payment dates, so treasury tools can put them in a cash forecast without reading printed output. [#599](https://github.com/FinancePy-Org/FinancePy/pull/599)<br>Added tests that check each option's risk sensitivities against the change in its own price when the inputs are nudged, across more than 2,000 cases. [#582](https://github.com/FinancePy-Org/FinancePy/pull/582)<br>That same pricing model ignored the requested step count, so asking for more steps never made the price more accurate. Now it does. [#574](https://github.com/FinancePy-Org/FinancePy/pull/574)<br>Fixed the time-decay figure (theta) from one option pricing model. It could be off by a factor of four, or even have the wrong sign. [#572](https://github.com/FinancePy-Org/FinancePy/pull/572)<br>Gamma for American options came out as zero at many stock prices and several times too high at others. [#567](https://github.com/FinancePy-Org/FinancePy/pull/567)<br>Asset swap spreads were wrong between coupon dates. They now match a published example. [#562](https://github.com/FinancePy-Org/FinancePy/pull/562) |
+| **[EdgarTools](https://github.com/dgunning/edgartools)** | 3.0k | A skill A/B comparison picked its winner from the average alone, so one big win could hide four losses. It now also counts wins and losses with a sign test. [#2168](https://github.com/dgunning/edgartools/pull/2168)<br>An AI judge's unreadable reply was scored 3 out of 5 and could decide a comparison. It's now left out. [#2146](https://github.com/dgunning/edgartools/pull/2146) |
+| **[Laravel Cashier](https://github.com/laravel/cashier-stripe)** | 2.5k | Invoice payments stopped at Stripe's first page of 10, so an invoice paid in more instalments showed missing payments and a wrong total. Every page is now fetched. [#1902](https://github.com/laravel/cashier-stripe/pull/1902)<br>Invoices with more than 10 lines showed only the first 10 in the PDF, while the total still counted every line. They now list all of them. [#1898](https://github.com/laravel/cashier-stripe/pull/1898) |
+| **[FOSSBilling](https://github.com/FOSSBilling/FOSSBilling)** | 1.8k | Dashboard graphs left out the first and last day of the chosen dates. [#4806](https://github.com/FOSSBilling/FOSSBilling/pull/4806) |
+| **[Invoice Builder](https://github.com/piratuks/invoice-builder)** | 1.8k | Unmarking a partly paid invoice as paid left it showing as paid. It now goes back to partly paid, with the balance still due. [#396](https://github.com/piratuks/invoice-builder/pull/396)<br>Added an aged receivables table that shows who owes money and how late it is. [#394](https://github.com/piratuks/invoice-builder/pull/394) |
+| **[Atomic CRM](https://github.com/marmelab/atomic-crm)** | 1.5k | One deal in a custom stage blanked a month of the revenue chart. [#456](https://github.com/marmelab/atomic-crm/pull/456) |
+| **[Invio](https://github.com/kittendevv/Invio)** | 1.2k | The dashboard added euros and yen into one total. Each currency now has its own. [#212](https://github.com/kittendevv/Invio/pull/212) |
+| **[OpenJudge](https://github.com/agentscope-ai/OpenJudge)** | 1.2k | When the AI judge timed out, 17 graders scored the agent 0, the same as the worst verdict, so a network problem looked like a bad agent. They now report an error, which averages and votes skip. [#296](https://github.com/agentscope-ai/OpenJudge/pull/296)<br>When the judge failed on one side of a comparison, the benchmark still counted the pair, as always right or always wrong. Failed pairs are now left out and counted separately. [#295](https://github.com/agentscope-ai/OpenJudge/pull/295) |
+| **[Data Contract CLI](https://github.com/datacontract/datacontract-cli)** | 1.1k | The breaking-change check ignored freshness limits on nested fields, so loosening one from 1 hour to 48 passed CI unnoticed. It's now flagged as breaking. [#1923](https://github.com/datacontract/datacontract-cli/pull/1923) |
+| **[Dynamiq](https://github.com/dynamiq-ai/dynamiq)** | 1.1k | Three answer-checking evaluators crashed when the AI judge replied "null" instead of an empty list. They now read it as empty. [#1241](https://github.com/dynamiq-ai/dynamiq/pull/1241)<br>The fact-checking evaluator scored every answer 0 when its mode was written "PRECISION", and quietly used a different score for any other spelling. Only valid modes are now accepted. [#1240](https://github.com/dynamiq-ai/dynamiq/pull/1240)<br>A text-similarity score (BLEU) checked only the first sentence of an answer. It now covers the whole answer. [#1232](https://github.com/dynamiq-ai/dynamiq/pull/1232) |
+| **[NVIDIA AutoFA](https://github.com/NVIDIA/AutoFA)** | 984 | Added tests that a fault report keeps model errors apart from grading errors, sends judge disagreements for review, and doesn't count a timed-out judge as a vote. [#73](https://github.com/NVIDIA/AutoFA/pull/73) |
+| **[scikit-uplift](https://github.com/maks-sh/scikit-uplift)** | 823 | The total row's standard error was the sum of the bands' errors, so it grew with the number of bands and could make a real effect look like noise. It's now computed for the whole sample. [#303](https://github.com/maks-sh/scikit-uplift/pull/303) |
+| **[Dingo](https://github.com/MigoXLab/dingo)** | 772 | Added a command that compares an AI judge's saved decisions with human labels: how often they agree, wrong passes, wrong fails, and how many cases went unscored. [#566](https://github.com/MigoXLab/dingo/pull/566)<br>The query-difficulty score copied the AI judge's own sum, even when its arithmetic was wrong. It's now worked out from the judge's three ratings using the published formula. [#565](https://github.com/MigoXLab/dingo/pull/565)<br>When the AI judge failed to answer, the record still counted as a pass in the summary score. Those records are now left out of the score. [#564](https://github.com/MigoXLab/dingo/pull/564)<br>The judge that grades agent runs passed results on scores it should have rejected, such as "NaN" or 85 out of 10. It now flags those scores as errors. [#563](https://github.com/MigoXLab/dingo/pull/563) |
+| **[NextCRM](https://github.com/pdovhomilja/nextcrm-app)** | 760 | Payment reminders went to the account's general email, even when the invoice had been sent to another address such as accounts payable. They now go where the invoice went. [#643](https://github.com/pdovhomilja/nextcrm-app/pull/643)<br>A payment reminder that timed out could be sent twice, a day apart. It's now retried within minutes in a way that can't send it twice. [#639](https://github.com/pdovhomilja/nextcrm-app/pull/639)<br>The invoice list now marks a row as overdue only when the daily overdue job would. Credit notes and invoices with nothing left to pay no longer show in red. [#636](https://github.com/pdovhomilja/nextcrm-app/pull/636)<br>Added payment reminder emails for overdue invoices, on a schedule the admin sets. They're off by default. [#635](https://github.com/pdovhomilja/nextcrm-app/pull/635)<br>Nothing ever marked unpaid invoices as overdue. A daily job now does, so reminders and revenue totals can rely on it. [#620](https://github.com/pdovhomilja/nextcrm-app/pull/620) |
+| **[TimeTracker](https://github.com/DRYTRIX/TimeTracker)** | 659 | A break-time test failed near midnight when the server's date and the app's work date differed. The tests now use fixed work dates, including a shift that crosses midnight. [#1100](https://github.com/DRYTRIX/TimeTracker/pull/1100)<br>Accepted quotes now show what was actually invoiced against them, with the difference when currencies match. Draft and cancelled invoices are left out. [#1099](https://github.com/DRYTRIX/TimeTracker/pull/1099)<br>The deal forecast added dollars, euros and pounds into one number with no currency. Each currency now has its own total. [#1094](https://github.com/DRYTRIX/TimeTracker/pull/1094)<br>The AI forecast now reads a risk the model writes as a single line of text, instead of splitting it into one risk per letter. [#1088](https://github.com/DRYTRIX/TimeTracker/pull/1088)<br>Quotes past their end date now expire and the customer gets the email that says so. The acceptance rate no longer goes above 100%. [#1087](https://github.com/DRYTRIX/TimeTracker/pull/1087) |
+| **[Moov ACH](https://github.com/moov-io/ach)** | 578 | The ACH command-line tool can now print a file's checked totals as JSON (entry counts and debit and credit amounts), so reconciliation jobs can use them without exporting payment records. [#2086](https://github.com/moov-io/ach/pull/2086)<br>Reversing a file of bill payments (CIE credits) produced a file the library itself then rejected. The payment rules allow those reversals, so the library now accepts them. [#2085](https://github.com/moov-io/ach/pull/2085)<br>The command-line tool can now write a reversal of a payment file, which only the API and web app could do before. [#2058](https://github.com/moov-io/ach/pull/2058)<br>Added tests that check a payment file's control totals against sums worked out by hand. [#2057](https://github.com/moov-io/ach/pull/2057)<br>Merging payment files could quietly replace a payment's trace number, depending on which file came first. [#2056](https://github.com/moov-io/ach/pull/2056) |
+| **[Mustang](https://github.com/ZUGFeRD/mustangproject)** | 531 | When a German e-invoice had both payment terms text and an early-payment discount, the discount was written on the same line as the text, and importers missed it. It now starts on its own line. [#1387](https://github.com/ZUGFeRD/mustangproject/pull/1387)<br>A discount on part of an invoice was exported as if it covered the whole amount. [#1386](https://github.com/ZUGFeRD/mustangproject/pull/1386) |
+| **[Rhesis](https://github.com/rhesis-ai/rhesis)** | 412 | Reviewers tuning a metric can now filter cases by outcome, such as rejected, errored or not yet reviewed, instead of scrolling the whole list. [#3585](https://github.com/rhesis-ai/rhesis/pull/3585)<br>Custom metrics that grade with a category (such as "polite") always came out as a Fail. They now pass when they should. [#3554](https://github.com/rhesis-ai/rhesis/pull/3554)<br>When the AI judge returned an unusable answer, the metric was reported as a success and the result couldn't even be sent. It's now reported as an error. [#3550](https://github.com/rhesis-ai/rhesis/pull/3550)<br>One accepted case out of one showed as a green 100%. The tile now shows the margin of error and needs more evidence to turn green. [#3529](https://github.com/rhesis-ai/rhesis/pull/3529) |
+| **[Inkvoice](https://github.com/pigontech/inkvoice)** | 164 | The cash-flow forecast dropped invoices already past due, so money owed from earlier months never appeared. It now shows overdue receivables as their own figure, kept out of the expected total. [#82](https://github.com/pigontech/inkvoice/pull/82)<br>The cash-flow forecast skipped February for invoices that recur on the 31st, though the scheduler bills them on the 28th. The forecast now matches the scheduler. [#78](https://github.com/pigontech/inkvoice/pull/78) |
+| **[EvalView](https://github.com/hidai25/eval-view)** | 145 | The retry setting did nothing for agents tested over HTTP, so one temporary server error failed the test. [#290](https://github.com/hidai25/eval-view/pull/290)<br>Test runs that crashed were left out of the pass rate, so 2 passes in 10 runs showed as 100%. [#289](https://github.com/hidai25/eval-view/pull/289) |
+| **[ofinTech Desk](https://github.com/OfinTech/ofinTech-Desk)** | 115 | Added a month-end payables review: the closing balance against the ledger, the largest supplier balance, unapplied payments, and possible duplicate supplier payments for an accountant to check. [#180](https://github.com/OfinTech/ofinTech-Desk/pull/180)<br>A single test run of each agent template could hide mistakes that only happen sometimes. The benchmark can now repeat each run and report passes out of attempts, such as 2 of 2. [#179](https://github.com/OfinTech/ofinTech-Desk/pull/179)<br>Added a collections agent that compares what customers owe month over month: days sales outstanding, debt over 60 and 90 days, and how much the five largest customers hold. [#178](https://github.com/OfinTech/ofinTech-Desk/pull/178)<br>A test meant to stop one workspace from reading another's saved memories had quietly stopped checking them, while still reporting a pass. It checks them again. [#174](https://github.com/OfinTech/ofinTech-Desk/pull/174)<br>Added an evaluation that runs each catalogue agent on sample company books and checks every figure it reports. [#157](https://github.com/OfinTech/ofinTech-Desk/pull/157) |
+
+### Open for review, by project stars
 
 <details>
 <summary><strong>All 205 open pull requests, by project stars</strong> (123 projects)</summary>

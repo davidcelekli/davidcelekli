@@ -24,7 +24,6 @@ from zoneinfo import ZoneInfo
 AUTHOR = "davidcelekli"
 OWN = {"davidcelekli", "rudycelekli"}  # not upstream work
 PAPERWORK = {"espocrm/cla"}  # a licence sign-up
-TOP = 10  # merged projects shown on the README; the rest are in CONTRIBUTIONS.md
 ROOT = Path(__file__).resolve().parent.parent
 README = ROOT / "README.md"
 CONTRIBUTIONS = ROOT / "CONTRIBUTIONS.md"
@@ -176,22 +175,15 @@ def folded(rows, notes, verb, text):
 
 
 def section(merged, opened, notes, today):
-    """The README block: totals, the ten most-starred projects with a merge, then every project folded by stars, merged and open."""
+    """The README block: totals, every merged project by stars with what each fix did, then every open project folded by stars."""
     m, o = by_project(merged), by_project(opened)
-    out = [totals(merged, opened, m, o, today), "", f"### The {min(TOP, len(m))} most-starred projects with a merged fix", "",
-           "| Project | The newest fix |", "|:--|:--|"]
-    for repo, prs in m[:TOP]:
-        name = repo["nameWithOwner"]
-        out.append(f"| **[{notes['names'].get(name, name)}](https://github.com/{name})**<br><sub>{stars(repo['stargazerCount'])} stars · "
-                   f"{len(prs)} merged</sub> | {describe(prs[0], notes)} [#{prs[0]['number']}]({prs[0]['url']}) |")
-    out += ["", "<details>", f"<summary><strong>All {count(len(merged), 'merged pull request')}, by project stars</strong> "
-            f"({count(len(m), 'project')})</summary>", "",
-            *folded(m, notes, "merged", lambda p: describe(p, notes)), "</details>",
-            "", "<details>", f"<summary><strong>All {count(len(opened), 'open pull request')}, by project stars</strong> "
-            f"({count(len(o), 'project')})</summary>", "",
-            *folded(o, notes, "open", lambda p: plain(p["title"])), "</details>",
-            "", f"[Every merged fix in one table]({CONTRIBUTIONS.name}) · "
-            f"[The same fixes by theme]({THEMES_URL}) · [The six rules they apply](#where-the-fixes-come-from)"]
+    out = [totals(merged, opened, m, o, today), "", "### Merged, by project stars", "", *merged_rows(m, notes),
+           "", "### Open for review, by project stars", "",
+           "<details>", f"<summary><strong>All {count(len(opened), 'open pull request')}, by project stars</strong> "
+           f"({count(len(o), 'project')})</summary>", "",
+           *folded(o, notes, "open", lambda p: plain(p["title"])), "</details>",
+           "", f"[Every merged fix in one table]({CONTRIBUTIONS.name}) · "
+           f"[The same fixes by theme]({THEMES_URL}) · [The six rules they apply](#where-the-fixes-come-from)"]
     return "\n".join(out)
 
 
