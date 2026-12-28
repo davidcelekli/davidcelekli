@@ -1,6 +1,9 @@
 {
   "years": "14+ years",
   "names": {
+    "Hitheshkaranth/OpenTerminalUI": "OpenTerminalUI",
+    "margbug01/OpenBar": "OpenBar",
+    "radzenhq/radzen-blazor": "Radzen Blazor",
     "cosmoplat-opensource/cosmo-datamind": "cosmo-datamind",
     "davidjurgens/potato": "potato",
     "ahaan-shah/opentern": "Opentern",
@@ -496,6 +499,10 @@
     "MigoXLab/dingo#586": "When the judge wrote its score as text or left it out, a comparison counted as a tie, so ten pages where tool A was better scored 70. Scores written as text now count, a missing one is an error, and the summary reads 100.",
     "davidjurgens/potato#212": "When annotators split evenly on a multiselect item, its gold answer became empty, so a judge that picked either label was marked wrong: one that always agreed with the majority scored 80% instead of 100%. Tied items are now left out.",
     "GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK#1129": "Comparing two groupings of agent failures, 9,999 matches out of 10,000 showed as 100.0%, and a row with a missing cell could be misread without warning. It now shows >99.9%, and refuses the row.",
-    "MigoXLab/dingo#587": "When an AI judge left out its score, six judges read that as 0: a possibly AI-written document was reported as clean, and good text was marked bad. A reply without a score is now an error and stays out of the results."
+    "MigoXLab/dingo#587": "When an AI judge left out its score, six judges read that as 0: a possibly AI-written document was reported as clean, and good text was marked bad. A reply without a score is now an error and stays out of the results.",
+    "Hitheshkaranth/OpenTerminalUI#11": "Portfolio risk figures weighted shares by how many were held, not by their value: 10,000 in a calm share got 91% of the weight next to 50,000 in a volatile one, and beta showed 0.60. Weighted by value, it is 1.36.",
+    "margbug01/OpenBar#241": "The annualized Sharpe ratio assumed every market is open day and night, so an hourly strategy on a US share showed 2.59. It now counts the bars a year really has, and shows 1.16.",
+    "radzenhq/radzen-blazor#2942": "Spreadsheet rounding changed amounts that were already exact: ROUNDDOWN(4.35, 2) gave 4.34, as did thousands of other cent amounts. ROUND, ROUNDUP, ROUNDDOWN and TRUNC now work on decimal digits.",
+    "DRYTRIX/TimeTracker#1150": "A project that costs the same every working day showed spending down 75% on a Monday, because a full week was compared with a running one. The trend now compares whole weeks only, and shows N/A when there are too few."
   }
 }
