@@ -1,6 +1,7 @@
 {
   "years": "14+ years",
   "names": {
+    "getlago/lago-cli": "Lago CLI",
     "plausible/analytics": "Plausible Analytics",
     "pay-rails/pay": "Pay",
     "ucbepic/docetl": "DocETL",
@@ -536,6 +537,10 @@
     "Hitheshkaranth/OpenTerminalUI#13": "A CSV with two rows of the same share could stop the portfolio import half way with a server error. Every row is now imported as its own holding.",
     "Hitheshkaranth/OpenTerminalUI#14": "Buying a second share made the portfolio line jump from 100% to 200% although no price had moved. New purchases no longer count as gains in the benchmark comparison.",
     "eitchtee/WYGIWYH#734": "A holding without a price raised the chart's Invested line but not its Value line, so a gain looked like a loss of R$ 9,500. Such holdings are now left out of both lines.",
-    "plausible/analytics#6999": "The visit durations, percentages and period arrows on the dashboard had no tests of their own. They now do, down to a 0.05% rate not showing as 0% and December 31 stepping back to November 30."
+    "plausible/analytics#6999": "The visit durations, percentages and period arrows on the dashboard had no tests of their own. They now do, down to a 0.05% rate not showing as 0% and December 31 stepping back to November 30.",
+    "getlago/lago-cli#57": "A fixture could set up a billing scenario but never fail when the invoice it produced had the wrong currency or amount. Steps can now state the expected fields, compared exactly even for cents above 2^53, and a mismatch stops the run naming both values.",
+    "tradermonty/claude-trading-skills#1352": "Is three months of paper trading enough? A new skill works out the sample before the test starts: a 0.5% edge with 4% scatter needs 398 independent trades, 40 weeks at ten a week. Without the inputs or enough history it says so instead of guessing.",
+    "pay-rails/pay#1360": "A customer who canceled on Paddle Billing and changed their mind before access ended got an error when resuming. Resume now removes the scheduled cancellation, as it already did on Stripe, Braintree and Lemon Squeezy; a trial set to pause stays a trial.",
+    "Hitheshkaranth/OpenTerminalUI#15": "With 100 shares and a dividend of 20 per share announced, the tracker said no upcoming dividends and the income calendar showed 0. It now shows 2,000 in both, without adding it twice to the yearly total or once per data source."
   }
 }
