@@ -1,6 +1,7 @@
 {
   "years": "14+ years",
   "names": {
+    "plausible/analytics": "Plausible Analytics",
     "pay-rails/pay": "Pay",
     "ucbepic/docetl": "DocETL",
     "stigmer/stigmer": "Stigmer",
@@ -534,6 +535,7 @@
     "radzenhq/radzen-blazor#2957": "In a filtered table, the Count total included hidden rows (5 when only 2 were visible) and the standard deviation and variance totals showed an error. All three are now right for the visible rows.",
     "Hitheshkaranth/OpenTerminalUI#13": "A CSV with two rows of the same share could stop the portfolio import half way with a server error. Every row is now imported as its own holding.",
     "Hitheshkaranth/OpenTerminalUI#14": "Buying a second share made the portfolio line jump from 100% to 200% although no price had moved. New purchases no longer count as gains in the benchmark comparison.",
-    "eitchtee/WYGIWYH#734": "A holding without a price raised the chart's Invested line but not its Value line, so a gain looked like a loss of R$ 9,500. Such holdings are now left out of both lines."
+    "eitchtee/WYGIWYH#734": "A holding without a price raised the chart's Invested line but not its Value line, so a gain looked like a loss of R$ 9,500. Such holdings are now left out of both lines.",
+    "plausible/analytics#6999": "The visit durations, percentages and period arrows on the dashboard had no tests of their own. They now do, down to a 0.05% rate not showing as 0% and December 31 stepping back to November 30."
   }
 }
