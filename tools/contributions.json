@@ -1,6 +1,7 @@
 {
   "years": "14+ years",
   "names": {
+    "awslabs/stickler": "Stickler",
     "getlago/lago-cli": "Lago CLI",
     "plausible/analytics": "Plausible Analytics",
     "pay-rails/pay": "Pay",
@@ -544,6 +545,9 @@
     "Hitheshkaranth/OpenTerminalUI#15": "With 100 shares and a dividend of 20 per share announced, the tracker said no upcoming dividends and the income calendar showed 0. It now shows 2,000 in both, without adding it twice to the yearly total or once per data source.",
     "melgarafael/DeskcommCRM#7119": "A deal the team had marked as not commercial, such as a scam, still got a \"follow up?\" suggestion after it went quiet, and accepting it scheduled outreach to that contact. Marked deals now get none, and marking one closes a suggestion already showing.",
     "davidjurgens/potato#213": "When the judge answered in plain words instead of JSON, the evaluators took a default verdict and cached it: a red-team report of 10 attacks showed 20% success. Such replies are now left ungraded and asked again, so it shows 2 of 7 graded, 28.6%.",
-    "zugpferd-dev/zugpferd#84": "An e-invoice whose payment account was not an IBAN, as in the official KoSIT test file, was read with no account and could not be written back. Both forms are now read, and an account is written as an IBAN only when it has an IBAN's form."
+    "zugpferd-dev/zugpferd#84": "An e-invoice whose payment account was not an IBAN, as in the official KoSIT test file, was read with no account and could not be written back. Both forms are now read, and an account is written as an IBAN only when it has an IBAN's form.",
+    "NVIDIA/AutoFA#83": "Errors that an agent's tool returned as structured data were missing from the failure statistics: a mail tool that failed in three runs showed no error at all. They are now read, and a clean exit no longer counts as an error.",
+    "awslabs/stickler#871": "When scoring data read from documents, a credit note total written $(1,250.00) counted as plus 1,250, so a model that lost the minus got full marks. It now counts as negative, and the model that kept the minus gets them.",
+    "tombadilo-bombadilo/budgero#235": "The wealth report counted months before the first transaction as zero, so an account opened in October with $10,000 seemed to have grown $10,000 since January, with a forecast. It now starts with the first month that has data."
   }
 }
