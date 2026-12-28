@@ -1,6 +1,7 @@
 {
   "years": "14+ years",
   "names": {
+    "bennycode/trading-signals": "trading-signals",
     "rybbit-io/rybbit": "Rybbit",
     "PostHog/posthog-python": "PostHog Python SDK",
     "apelabs-dev/hermes-finance": "Hermes Finance",
@@ -561,6 +562,11 @@
     "rybbit-io/rybbit#1420": "Visits tagged with some app IDs were counted in the wrong marketing channel: com.google.Gmail landed in Organic Search. Five such apps are now recognised, four as Email and Telegraph as Organic Social.",
     "Panelica/pnlcs#757": "A fully refunded sale with a credit note came off the sales tax report twice: $100 plus $20 tax, refunded in full, showed -$20 of tax. It now comes to $0, and the sale stays in the month it was paid.",
     "Panelica/pnlcs#767": "The invoice aging report put invoices that were not due yet among the late ones: 1,000 due in two weeks and 200 late looked like 1,200 late. Invoices not yet due now have their own group.",
-    "awslabs/stickler#888": "An invoice total written \"Rs. 1,250.00\" scored 0 even when the AI returned exactly the same text, because the dot in \"Rs.\" was read as a decimal point. It is now read as 1,250."
+    "awslabs/stickler#888": "An invoice total written \"Rs. 1,250.00\" scored 0 even when the AI returned exactly the same text, because the dot in \"Rs.\" was read as a decimal point. It is now read as 1,250.",
+    "rybbit-io/rybbit#1417": "A paid campaign tagged with an app ID, such as com.facebook.katana with medium cpc, was counted as Organic Social, while the same campaign tagged facebook was Paid Social. Paid app traffic now lands in the matching paid channel.",
+    "rybbit-io/rybbit#1418": "A visit of 119.6 seconds showed as \"1m 60s\", and 59.6 seconds as \"60s\". Durations are now rounded before they are split into minutes and seconds, so those read \"2m\" and \"1m\".",
+    "rybbit-io/rybbit#1419": "In week, month and year views, the forward arrow stayed on in the current period and opened next week, month or year, which has no data. It now stops at the current period, as the day view already did, in the site's time zone.",
+    "bruin-data/ingestr#1603": "Stripe invoices with many lines were loaded with only the first few: an invoice of 1,000.00 with 25 lines arrived with 10 lines adding to 400.00. The remaining lines are now fetched, and if that fails the load fails instead of writing a partial invoice.",
+    "bennycode/trading-signals#1603": "A backtest could lose money and still show a 100% win rate: buying at 100 and selling at 100.40 with 0.25% fees lost 1.01 but counted as a win. The win rate and streaks now count fees, so that trade is a loss."
   }
 }
