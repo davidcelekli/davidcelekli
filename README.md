@@ -3,7 +3,7 @@
   <img src="./assets/hero.svg" width="100%" alt="David M. Celekli. I build the systems underneath revenue. Open-source tools for revenue operations: 23 agent skills and an end-to-end audit, 354 wiki pages with 721 source notes, 147 questions in an open metrics benchmark, MIT licence and runs on your own exports.">
 </picture>
 
-<p align="center"><a href="https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-website-mobile.svg"><img src="./assets/box-website.svg" width="20%" alt="Website: davidcelekli.com"></picture></a><a href="https://www.linkedin.com/in/davidmcelekli"><picture><source media="(max-width: 600px)" srcset="./assets/box-linkedin-mobile.svg"><img src="./assets/box-linkedin.svg" width="20%" alt="LinkedIn"></picture></a><a href="https://davidcelekli.com/wiki/?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-wiki-mobile.svg"><img src="./assets/box-wiki.svg" width="20%" alt="Read the RevOps wiki"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-merged-mobile.svg?v=445"><img src="./assets/box-merged.svg?v=445" width="20%" alt="Pull requests merged into other people's projects"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-open-mobile.svg?v=283"><img src="./assets/box-open.svg?v=283" width="20%" alt="Pull requests open in other people's projects"></picture></a></p>
+<p align="center"><a href="https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-website-mobile.svg"><img src="./assets/box-website.svg" width="20%" alt="Website: davidcelekli.com"></picture></a><a href="https://www.linkedin.com/in/davidmcelekli"><picture><source media="(max-width: 600px)" srcset="./assets/box-linkedin-mobile.svg"><img src="./assets/box-linkedin.svg" width="20%" alt="LinkedIn"></picture></a><a href="https://davidcelekli.com/wiki/?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-wiki-mobile.svg"><img src="./assets/box-wiki.svg" width="20%" alt="Read the RevOps wiki"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-merged-mobile.svg?v=448"><img src="./assets/box-merged.svg?v=448" width="20%" alt="Pull requests merged into other people's projects"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-open-mobile.svg?v=285"><img src="./assets/box-open.svg?v=285" width="20%" alt="Pull requests open in other people's projects"></picture></a></p>
 
 I've spent 14+ years in revenue operations, building the systems underneath revenue: territory models, forecasting, pipeline, quote-to-cash, usage-based billing and GTM data.
 
@@ -17,10 +17,10 @@ Career and results are on [davidcelekli.com](https://davidcelekli.com?utm_source
 | Measure | Value |
 |:--|--:|
 | Years in revenue operations | 14+ |
-| Merged pull requests | 445 across 104 projects |
-| Open pull requests | 283 across 191 projects |
-| Stars of projects I've merged into | 692,431 |
-| Stars of all projects I've contributed to | 2,056,070 across 242 projects |
+| Merged pull requests | 448 across 105 projects |
+| Open pull requests | 285 across 194 projects |
+| Stars of projects I've merged into | 692,626 |
+| Stars of all projects I've contributed to | 2,064,552 across 245 projects |
 
 <sub>From GitHub's public API, updated daily, last on December 28, 2026. Stars show each project's reach, not personal credit; a project is counted once.</sub>
 <!-- glance:end -->
@@ -135,7 +135,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <!-- contributions:start -->
-**445 pull requests merged across 104 projects, and 283 open across 191 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 28, 2026.</sub>
+**448 pull requests merged across 105 projects, and 285 open across 194 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 28, 2026.</sub>
 
 ### The 10 most-starred projects with a merged fix
 
@@ -153,7 +153,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 | **[Cube](https://github.com/cube-js/cube)**<br><sub>21.8k stars · 1 merged</sub> | Table columns and the annotations they're built from had mismatched types. [#13449](https://github.com/cube-js/cube/pull/13449) |
 
 <details>
-<summary><strong>All 445 merged pull requests, by project stars</strong> (104 projects)</summary>
+<summary><strong>All 448 merged pull requests, by project stars</strong> (105 projects)</summary>
 
 <details>
 <summary><strong>AnythingLLM</strong> · 69.7k stars · 2 merged</summary>
@@ -563,10 +563,11 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>ingestr</strong> · 4.1k stars · 3 merged</summary>
+<summary><strong>ingestr</strong> · 4.1k stars · 4 merged</summary>
 
 [bruin-data/ingestr](https://github.com/bruin-data/ingestr)
 
+- When HubSpot didn't say which companies or contacts a deal belongs to, the import still ended with success and overwrote the links already saved, all 3 of 3 deals in the test. Now it fails with the reason and the saved links stay. [#1610](https://github.com/bruin-data/ingestr/pull/1610)
 - Subscriptions deleted in Chargebee stayed in the data warehouse as if still active. In a worked example, monthly recurring revenue read $500 instead of $100. Deleted records are now marked as deleted. [#1553](https://github.com/bruin-data/ingestr/pull/1553)
 - Records deleted or merged in Salesforce stayed in the warehouse as if live: after a duplicate 50,000 deal was deleted, open pipeline read 120,000 instead of 70,000. Each run now also reads the Recycle Bin and marks those records as deleted. [#1552](https://github.com/bruin-data/ingestr/pull/1552)
 - Net revenue couldn't be worked out from the QuickBooks data ingestr loaded, because on-the-spot sales, credits and refunds were missing. It now loads those, plus deposits, bill payments, journal entries and items. [#1551](https://github.com/bruin-data/ingestr/pull/1551)
@@ -882,10 +883,11 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>Warpdrive</strong> · 887 stars · 5 merged</summary>
+<summary><strong>Warpdrive</strong> · 887 stars · 6 merged</summary>
 
 [sneg55/warpdrive](https://github.com/sneg55/warpdrive)
 
+- fix(contacts): keep the merged record's details when the survivor has none [#120](https://github.com/sneg55/warpdrive/pull/120)
 - If the connection dropped while moving or archiving several deals at once, nothing told you. You now see that the change could not be confirmed and to check the record before trying again. [#119](https://github.com/sneg55/warpdrive/pull/119)
 - A deal created in a late stage dropped out of that stage's count in the sales funnel once it was moved back. In a ten-deal example the funnel showed 2 deals reaching Negotiation instead of 4. It now counts the stage a deal started in. [#118](https://github.com/sneg55/warpdrive/pull/118)
 - Moving several deals to a stage at once left no line in their history, so the stats page counted 20 days in Proposal and none in Qualified for a deal that spent 10 in each. Each bulk move is now recorded like a single one. [#117](https://github.com/sneg55/warpdrive/pull/117)
@@ -1170,7 +1172,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>judge-checker</strong> · 283 stars · 11 merged</summary>
+<summary><strong>judge-checker</strong> · 284 stars · 11 merged</summary>
 
 [Ade-Adeleke/judge-checker](https://github.com/Ade-Adeleke/judge-checker)
 
@@ -1258,6 +1260,15 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 - Splitting a quote into instalments rounded the unit price first, so a 60.00 quote split in half became invoices of 36.00 and 24.00 with too much tax. They now come to 30.00 each. [#94](https://github.com/pigontech/inkvoice/pull/94)
 - The cash-flow forecast dropped invoices already past due, so money owed from earlier months never appeared. It now shows overdue receivables as their own figure, kept out of the expected total. [#82](https://github.com/pigontech/inkvoice/pull/82)
 - The cash-flow forecast skipped February for invoices that recur on the 31st, though the scheduler bills them on the 28th. The forecast now matches the scheduler. [#78](https://github.com/pigontech/inkvoice/pull/78)
+
+</details>
+
+<details>
+<summary><strong>Stigmer</strong> · 161 stars · 1 merged</summary>
+
+[stigmer/stigmer](https://github.com/stigmer/stigmer)
+
+- Turning an agent's answer into a test kept only a check of its final message, so an agent that merely claimed to have written the report could pass. The test now also checks that each file the answer wrote exists. [#4197](https://github.com/stigmer/stigmer/pull/4197)
 
 </details>
 
@@ -1435,7 +1446,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>All 283 open pull requests, by project stars</strong> (191 projects)</summary>
+<summary><strong>All 285 open pull requests, by project stars</strong> (194 projects)</summary>
 
 <details>
 <summary><strong>mvanhorn/last30days-skill</strong> · 88.3k stars · 1 open</summary>
@@ -2050,6 +2061,15 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
+<summary><strong>GoogleChrome/lighthouse-ci</strong> · 7.2k stars · 1 open</summary>
+
+[GoogleChrome/lighthouse-ci](https://github.com/GoogleChrome/lighthouse-ci)
+
+- fix(utils): fail maxLength assertions when the audit crashed [#1247](https://github.com/GoogleChrome/lighthouse-ci/pull/1247)
+
+</details>
+
+<details>
 <summary><strong>open-multi-agent/open-multi-agent</strong> · 7.2k stars · 1 open</summary>
 
 [open-multi-agent/open-multi-agent](https://github.com/open-multi-agent/open-multi-agent)
@@ -2195,6 +2215,15 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
+<summary><strong>Radzen Blazor</strong> · 4.4k stars · 1 open</summary>
+
+[radzenhq/radzen-blazor](https://github.com/radzenhq/radzen-blazor)
+
+- Spreadsheet: count visible rows and show StdDev and Var in table totals [#2957](https://github.com/radzenhq/radzen-blazor/pull/2957)
+
+</details>
+
+<details>
 <summary><strong>ucbepic/docetl</strong> · 4.4k stars · 1 open</summary>
 
 [ucbepic/docetl](https://github.com/ucbepic/docetl)
@@ -2242,11 +2271,10 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>ingestr</strong> · 4.1k stars · 2 open</summary>
+<summary><strong>ingestr</strong> · 4.1k stars · 1 open</summary>
 
 [bruin-data/ingestr](https://github.com/bruin-data/ingestr)
 
-- fix(hubspot): fail the load when associations cannot be fetched [#1610](https://github.com/bruin-data/ingestr/pull/1610)
 - fix(stripe): load every line of an invoice [#1603](https://github.com/bruin-data/ingestr/pull/1603)
 
 </details>
@@ -2658,6 +2686,15 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
+<summary><strong>OpenBar</strong> · 1.1k stars · 1 open</summary>
+
+[margbug01/OpenBar](https://github.com/margbug01/OpenBar)
+
+- fix(trading): count the closes of a one-way account in the live report [#250](https://github.com/margbug01/OpenBar/pull/250)
+
+</details>
+
+<details>
 <summary><strong>braintrustdata/autoevals</strong> · 1.1k stars · 2 open</summary>
 
 [braintrustdata/autoevals](https://github.com/braintrustdata/autoevals)
@@ -2715,6 +2752,15 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
+<summary><strong>bennycode/trading-signals</strong> · 1.0k stars · 1 open</summary>
+
+[bennycode/trading-signals](https://github.com/bennycode/trading-signals)
+
+- fix(trading-strategies): count fees in the win rate and streaks [#1603](https://github.com/bennycode/trading-signals/pull/1603)
+
+</details>
+
+<details>
 <summary><strong>elmo</strong> · 974 stars · 1 open</summary>
 
 [elmohq/elmo](https://github.com/elmohq/elmo)
@@ -2729,15 +2775,6 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 [OpenMage/magento-lts](https://github.com/OpenMage/magento-lts)
 
 - fix: Year dashboard charts skip months and show figures under the wrong month [#6011](https://github.com/OpenMage/magento-lts/pull/6011)
-
-</details>
-
-<details>
-<summary><strong>Warpdrive</strong> · 887 stars · 1 open</summary>
-
-[sneg55/warpdrive](https://github.com/sneg55/warpdrive)
-
-- fix(contacts): keep the merged record's details when the survivor has none [#120](https://github.com/sneg55/warpdrive/pull/120)
 
 </details>
 
@@ -3002,6 +3039,15 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
+<summary><strong>bonguynvan/tradecanvas</strong> · 180 stars · 1 open</summary>
+
+[bonguynvan/tradecanvas](https://github.com/bonguynvan/tradecanvas)
+
+- fix(analytics): count a closed trade after its commission [#649](https://github.com/bonguynvan/tradecanvas/pull/649)
+
+</details>
+
+<details>
 <summary><strong>OCA/commission</strong> · 174 stars · 1 open</summary>
 
 [OCA/commission](https://github.com/OCA/commission)
@@ -3026,15 +3072,6 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 
 - fix(reports): keep invoices not due yet apart in Aging Invoices [#767](https://github.com/Panelica/pnlcs/pull/767)
 - fix(reports): take a refund with a credit note off the sales reports once [#757](https://github.com/Panelica/pnlcs/pull/757)
-
-</details>
-
-<details>
-<summary><strong>stigmer/stigmer</strong> · 159 stars · 1 open</summary>
-
-[stigmer/stigmer](https://github.com/stigmer/stigmer)
-
-- fix(backend/stigmer-server): a test made from an answer that wrote a file checks the file [#4197](https://github.com/stigmer/stigmer/pull/4197)
 
 </details>
 
