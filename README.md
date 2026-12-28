@@ -3,7 +3,7 @@
   <img src="./assets/hero.svg" width="100%" alt="David M. Celekli. I build the systems underneath revenue. Open-source tools for revenue operations: 23 agent skills and an end-to-end audit, 354 wiki pages with 721 source notes, 147 questions in an open metrics benchmark, MIT licence and runs on your own exports.">
 </picture>
 
-<p align="center"><a href="https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-website-mobile.svg"><img src="./assets/box-website.svg" width="20%" alt="Website: davidcelekli.com"></picture></a><a href="https://www.linkedin.com/in/davidmcelekli"><picture><source media="(max-width: 600px)" srcset="./assets/box-linkedin-mobile.svg"><img src="./assets/box-linkedin.svg" width="20%" alt="LinkedIn"></picture></a><a href="https://davidcelekli.com/wiki/?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-wiki-mobile.svg"><img src="./assets/box-wiki.svg" width="20%" alt="Read the RevOps wiki"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-merged-mobile.svg?v=425"><img src="./assets/box-merged.svg?v=425" width="20%" alt="Pull requests merged into other people's projects"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-open-mobile.svg?v=294"><img src="./assets/box-open.svg?v=294" width="20%" alt="Pull requests open in other people's projects"></picture></a></p>
+<p align="center"><a href="https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-website-mobile.svg"><img src="./assets/box-website.svg" width="20%" alt="Website: davidcelekli.com"></picture></a><a href="https://www.linkedin.com/in/davidmcelekli"><picture><source media="(max-width: 600px)" srcset="./assets/box-linkedin-mobile.svg"><img src="./assets/box-linkedin.svg" width="20%" alt="LinkedIn"></picture></a><a href="https://davidcelekli.com/wiki/?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-wiki-mobile.svg"><img src="./assets/box-wiki.svg" width="20%" alt="Read the RevOps wiki"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-merged-mobile.svg?v=429"><img src="./assets/box-merged.svg?v=429" width="20%" alt="Pull requests merged into other people's projects"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-open-mobile.svg?v=292"><img src="./assets/box-open.svg?v=292" width="20%" alt="Pull requests open in other people's projects"></picture></a></p>
 
 I've spent 14+ years in revenue operations, building the systems underneath revenue: territory models, forecasting, pipeline, quote-to-cash, usage-based billing and GTM data.
 
@@ -17,12 +17,12 @@ Career and results are on [davidcelekli.com](https://davidcelekli.com?utm_source
 | Measure | Value |
 |:--|--:|
 | Years in revenue operations | 14+ |
-| Merged pull requests | 425 across 100 projects |
-| Open pull requests | 294 across 200 projects |
-| Stars of projects I've merged into | 684,388 |
-| Stars of all projects I've contributed to | 2,054,746 across 241 projects |
+| Merged pull requests | 429 across 103 projects |
+| Open pull requests | 292 across 199 projects |
+| Stars of projects I've merged into | 690,360 |
+| Stars of all projects I've contributed to | 2,054,800 across 241 projects |
 
-<sub>From GitHub's public API, updated daily, last on December 27, 2026. Stars show each project's reach, not personal credit; a project is counted once.</sub>
+<sub>From GitHub's public API, updated daily, last on December 28, 2026. Stars show each project's reach, not personal credit; a project is counted once.</sub>
 <!-- glance:end -->
 
 ## How it fits together
@@ -135,7 +135,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <!-- contributions:start -->
-**425 pull requests merged across 100 projects, and 294 open across 200 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 27, 2026.</sub>
+**429 pull requests merged across 103 projects, and 292 open across 199 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 28, 2026.</sub>
 
 ### The 10 most-starred projects with a merged fix
 
@@ -153,7 +153,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 | **[Cube](https://github.com/cube-js/cube)**<br><sub>21.8k stars · 1 merged</sub> | Table columns and the annotations they're built from had mismatched types. [#13449](https://github.com/cube-js/cube/pull/13449) |
 
 <details>
-<summary><strong>All 425 merged pull requests, by project stars</strong> (100 projects)</summary>
+<summary><strong>All 429 merged pull requests, by project stars</strong> (103 projects)</summary>
 
 <details>
 <summary><strong>AnythingLLM</strong> · 69.7k stars · 2 merged</summary>
@@ -523,6 +523,15 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
+<summary><strong>Radzen Blazor</strong> · 4.4k stars · 1 merged</summary>
+
+[radzenhq/radzen-blazor](https://github.com/radzenhq/radzen-blazor)
+
+- Spreadsheet rounding changed amounts that were already exact: ROUNDDOWN(4.35, 2) gave 4.34, as did thousands of other cent amounts. ROUND, ROUNDUP, ROUNDDOWN and TRUNC now work on decimal digits. [#2942](https://github.com/radzenhq/radzen-blazor/pull/2942)
+
+</details>
+
+<details>
 <summary><strong>Bigcapital</strong> · 4.4k stars · 1 merged</summary>
 
 [bigcapitalhq/bigcapital](https://github.com/bigcapitalhq/bigcapital)
@@ -769,6 +778,15 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
+<summary><strong>OpenBar</strong> · 1.1k stars · 1 merged</summary>
+
+[margbug01/OpenBar](https://github.com/margbug01/OpenBar)
+
+- The annualized Sharpe ratio assumed every market is open day and night, so an hourly strategy on a US share showed 2.59. It now counts the bars a year really has, and shows 1.16. [#241](https://github.com/margbug01/OpenBar/pull/241)
+
+</details>
+
+<details>
 <summary><strong>Dynamiq</strong> · 1.1k stars · 3 merged</summary>
 
 [dynamiq-ai/dynamiq](https://github.com/dynamiq-ai/dynamiq)
@@ -929,10 +947,11 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>TimeTracker</strong> · 661 stars · 22 merged</summary>
+<summary><strong>TimeTracker</strong> · 661 stars · 23 merged</summary>
 
 [DRYTRIX/TimeTracker](https://github.com/DRYTRIX/TimeTracker)
 
+- A project that costs the same every working day showed spending down 75% on a Monday, because a full week was compared with a running one. The trend now compares whole weeks only, and shows N/A when there are too few. [#1150](https://github.com/DRYTRIX/TimeTracker/pull/1150)
 - The Estimates vs Actuals report counted only time logged on tasks. A project estimated at 100 hours, with 60 on tasks and 70 logged directly on the project, showed as 40 under. It now shows as 30 over. [#1147](https://github.com/DRYTRIX/TimeTracker/pull/1147)
 - Bank statement uploads silently dropped lines dated 14.03.2026 or written 1'250.00, and read "1,500" as 1.50. Common bank formats, semicolon files and money out in brackets are now read, and unreadable lines are listed. [#1138](https://github.com/DRYTRIX/TimeTracker/pull/1138)
 - Bank matching offered 500 euros paid out for rent as the payment of a customer's open 500 euro invoice, and one click marked it paid. Now only money received, in the invoice's currency, can settle an invoice. [#1136](https://github.com/DRYTRIX/TimeTracker/pull/1136)
@@ -1050,6 +1069,15 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 - Repeating the same 20 questions ten times made a 50% score look much more certain: 43% to 57% instead of 30% to 70%. The range now narrows only as far as the repeats add new evidence. [#420](https://github.com/SeraphimSerapis/tool-eval-bench/pull/420)
 - Accuracy scores were shown as bare percentages, so 14 of 20 right (70%) looked as firm as 140 of 200. Each score now shows a 95% interval: 48% to 86% for the 20-question run. [#415](https://github.com/SeraphimSerapis/tool-eval-bench/pull/415)
 - A math test misread correct answers written in LaTeX: 70,000 could be read as 0 or 70, and marked wrong. It now reads the number as written. [#414](https://github.com/SeraphimSerapis/tool-eval-bench/pull/414)
+
+</details>
+
+<details>
+<summary><strong>OpenTerminalUI</strong> · 428 stars · 1 merged</summary>
+
+[Hitheshkaranth/OpenTerminalUI](https://github.com/Hitheshkaranth/OpenTerminalUI)
+
+- Portfolio risk figures weighted shares by how many were held, not by their value: 10,000 in a calm share got 91% of the weight next to 50,000 in a volatile one, and beta showed 0.60. Weighted by value, it is 1.36. [#11](https://github.com/Hitheshkaranth/OpenTerminalUI/pull/11)
 
 </details>
 
@@ -1372,7 +1400,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>cosmo-datamind</strong> · 18 stars · 1 merged</summary>
+<summary><strong>cosmo-datamind</strong> · 17 stars · 1 merged</summary>
 
 [cosmoplat-opensource/cosmo-datamind](https://github.com/cosmoplat-opensource/cosmo-datamind)
 
@@ -1383,7 +1411,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>All 294 open pull requests, by project stars</strong> (200 projects)</summary>
+<summary><strong>All 292 open pull requests, by project stars</strong> (199 projects)</summary>
 
 <details>
 <summary><strong>mvanhorn/last30days-skill</strong> · 88.2k stars · 1 open</summary>
@@ -1815,6 +1843,15 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
+<summary><strong>Claude Trading Skills</strong> · 11.3k stars · 1 open</summary>
+
+[tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills)
+
+- feat(forward-test-designer): plan the sample, looks and stop rules before a forward test [#1352](https://github.com/tradermonty/claude-trading-skills/pull/1352)
+
+</details>
+
+<details>
 <summary><strong>Mautic</strong> · 11.3k stars · 2 open</summary>
 
 [mautic/mautic](https://github.com/mautic/mautic)
@@ -2140,15 +2177,6 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 [nyllon-software/SignuDoc](https://github.com/nyllon-software/SignuDoc)
 
 - feat(reports): add a Signing report page with completion rate and time to complete [#359](https://github.com/nyllon-software/SignuDoc/pull/359)
-
-</details>
-
-<details>
-<summary><strong>radzenhq/radzen-blazor</strong> · 4.4k stars · 1 open</summary>
-
-[radzenhq/radzen-blazor](https://github.com/radzenhq/radzen-blazor)
-
-- Spreadsheet: round on decimal digits in ROUND, ROUNDUP, ROUNDDOWN and TRUNC [#2942](https://github.com/radzenhq/radzen-blazor/pull/2942)
 
 </details>
 
@@ -2625,15 +2653,6 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>margbug01/OpenBar</strong> · 1.1k stars · 1 open</summary>
-
-[margbug01/OpenBar](https://github.com/margbug01/OpenBar)
-
-- fix(strategy): annualize the Sharpe ratio with the bars a year really has [#241](https://github.com/margbug01/OpenBar/pull/241)
-
-</details>
-
-<details>
 <summary><strong>braintrustdata/autoevals</strong> · 1.1k stars · 2 open</summary>
 
 [braintrustdata/autoevals](https://github.com/braintrustdata/autoevals)
@@ -2756,12 +2775,11 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>TimeTracker</strong> · 661 stars · 2 open</summary>
+<summary><strong>TimeTracker</strong> · 661 stars · 1 open</summary>
 
 [DRYTRIX/TimeTracker](https://github.com/DRYTRIX/TimeTracker)
 
 - fix(inventory): average stock over the period in the turnover report [#1151](https://github.com/DRYTRIX/TimeTracker/pull/1151)
-- fix(budget): compare whole weeks in the cost trend [#1150](https://github.com/DRYTRIX/TimeTracker/pull/1150)
 
 </details>
 
@@ -2858,6 +2876,15 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
+<summary><strong>potato</strong> · 462 stars · 1 open</summary>
+
+[davidjurgens/potato](https://github.com/davidjurgens/potato)
+
+- fix(evaluators): leave a judge reply without a readable verdict ungraded [#213](https://github.com/davidjurgens/potato/pull/213)
+
+</details>
+
+<details>
 <summary><strong>tool-eval-bench</strong> · 459 stars · 1 open</summary>
 
 [SeraphimSerapis/tool-eval-bench](https://github.com/SeraphimSerapis/tool-eval-bench)
@@ -2882,15 +2909,6 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 [zencart/zencart](https://github.com/zencart/zencart)
 
 - Sales report graphs: daily view stops with a TypeError when the week contains a clock change [#8230](https://github.com/zencart/zencart/pull/8230)
-
-</details>
-
-<details>
-<summary><strong>Hitheshkaranth/OpenTerminalUI</strong> · 428 stars · 1 open</summary>
-
-[Hitheshkaranth/OpenTerminalUI](https://github.com/Hitheshkaranth/OpenTerminalUI)
-
-- fix(portfolio): weigh risk metrics by holding value, not share count [#11](https://github.com/Hitheshkaranth/OpenTerminalUI/pull/11)
 
 </details>
 
@@ -3233,7 +3251,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>cosmo-datamind</strong> · 18 stars · 1 open</summary>
+<summary><strong>cosmo-datamind</strong> · 17 stars · 1 open</summary>
 
 [cosmoplat-opensource/cosmo-datamind](https://github.com/cosmoplat-opensource/cosmo-datamind)
 
