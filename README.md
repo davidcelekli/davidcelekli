@@ -3,7 +3,7 @@
   <img src="./assets/hero.svg" width="100%" alt="David M. Celekli. I build the systems underneath revenue. Open-source tools for revenue operations: 23 agent skills and an end-to-end audit, 354 wiki pages with 721 source notes, 147 questions in an open metrics benchmark, MIT licence and runs on your own exports.">
 </picture>
 
-<p align="center"><a href="https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-website-mobile.svg"><img src="./assets/box-website.svg" width="20%" alt="Website: davidcelekli.com"></picture></a><a href="https://www.linkedin.com/in/davidmcelekli"><picture><source media="(max-width: 600px)" srcset="./assets/box-linkedin-mobile.svg"><img src="./assets/box-linkedin.svg" width="20%" alt="LinkedIn"></picture></a><a href="https://davidcelekli.com/wiki/?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-wiki-mobile.svg"><img src="./assets/box-wiki.svg" width="20%" alt="Read the RevOps wiki"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-merged-mobile.svg?v=470"><img src="./assets/box-merged.svg?v=470" width="20%" alt="Pull requests merged into other people's projects"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-open-mobile.svg?v=287"><img src="./assets/box-open.svg?v=287" width="20%" alt="Pull requests open in other people's projects"></picture></a></p>
+<p align="center"><a href="https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-website-mobile.svg"><img src="./assets/box-website.svg" width="20%" alt="Website: davidcelekli.com"></picture></a><a href="https://www.linkedin.com/in/davidmcelekli"><picture><source media="(max-width: 600px)" srcset="./assets/box-linkedin-mobile.svg"><img src="./assets/box-linkedin.svg" width="20%" alt="LinkedIn"></picture></a><a href="https://davidcelekli.com/wiki/?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-wiki-mobile.svg"><img src="./assets/box-wiki.svg" width="20%" alt="Read the RevOps wiki"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-merged-mobile.svg?v=472"><img src="./assets/box-merged.svg?v=472" width="20%" alt="Pull requests merged into other people's projects"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-open-mobile.svg?v=288"><img src="./assets/box-open.svg?v=288" width="20%" alt="Pull requests open in other people's projects"></picture></a></p>
 
 I've spent 14+ years in revenue operations, building the systems underneath revenue: territory models, forecasting, pipeline, quote-to-cash, usage-based billing and GTM data.
 
@@ -17,10 +17,10 @@ Career and results are on [davidcelekli.com](https://davidcelekli.com?utm_source
 | Measure | Value |
 |:--|--:|
 | Years in revenue operations | 14+ |
-| Merged pull requests | 470 across 111 projects |
-| Open pull requests | 287 across 194 projects |
-| Stars of projects I've merged into | 730,267 |
-| Stars of all projects I've contributed to | 2,083,869 across 249 projects |
+| Merged pull requests | 472 across 113 projects |
+| Open pull requests | 288 across 193 projects |
+| Stars of projects I've merged into | 730,518 |
+| Stars of all projects I've contributed to | 2,083,991 across 249 projects |
 
 <sub>From GitHub's public API, updated daily, last on December 28, 2026. Stars show each project's reach, not personal credit; a project is counted once.</sub>
 <!-- glance:end -->
@@ -135,7 +135,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <!-- contributions:start -->
-**470 pull requests merged across 111 projects, and 287 open across 194 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 28, 2026.</sub>
+**472 pull requests merged across 113 projects, and 288 open across 193 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 28, 2026.</sub>
 
 ### The 10 most-starred projects with a merged fix
 
@@ -153,7 +153,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 | **[Opik](https://github.com/comet-ml/opik)**<br><sub>23.7k stars · 7 merged</sub> | Resuming an interrupted evaluation dropped the pass or fail verdicts already saved, so in one worked example a 75% pass rate was reported as 100%. The saved verdicts are now kept. [#10698](https://github.com/comet-ml/opik/pull/10698) |
 
 <details>
-<summary><strong>All 470 merged pull requests, by project stars</strong> (111 projects)</summary>
+<summary><strong>All 472 merged pull requests, by project stars</strong> (113 projects)</summary>
 
 <details>
 <summary><strong>AnythingLLM</strong> · 69.7k stars · 2 merged</summary>
@@ -1332,6 +1332,15 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
+<summary><strong>Hermes Finance</strong> · 141 stars · 1 merged</summary>
+
+[apelabs-dev/hermes-finance](https://github.com/apelabs-dev/hermes-finance)
+
+- Rent of $2,000 due on a Saturday but posted on Monday dropped out of the budget on Sunday: Left to spend jumped from $100 to $2,100 for a day. A bill now stays counted until it is charged or its month ends, and a late charge settles it. [#84](https://github.com/apelabs-dev/hermes-finance/pull/84)
+
+</details>
+
+<details>
 <summary><strong>agentest</strong> · 136 stars · 9 merged</summary>
 
 [srpadmanabhuni/agentest](https://github.com/srpadmanabhuni/agentest)
@@ -1417,7 +1426,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>DataRanger</strong> · 70 stars · 7 merged</summary>
+<summary><strong>DataRanger</strong> · 72 stars · 7 merged</summary>
 
 [akshaysharma1088/dataranger](https://github.com/akshaysharma1088/dataranger)
 
@@ -1441,6 +1450,15 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 - With no email account set up, "Send reminders to all" showed a green message saying reminders went to 0 customers. It now says none were sent, gives the reason and links to the email setup. [#1954](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/pull/1954)
 - India's tax withholding on rent has a limit of ₹50,000 a month, but each bill was checked on its own. Two bills of ₹30,000 in June gave no suggestion. The month's bills are now added up, and ₹3,000 is suggested on the second. [#1942](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/pull/1942)
 - A shop owner can now see which supplier bills are still to pay, how much and how late. Three bills of ₹40,000, ₹25,000 and ₹10,000 show as ₹75,000 to pay, ₹65,000 of it late; before, the page only showed what customers owe. [#1940](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/pull/1940)
+
+</details>
+
+<details>
+<summary><strong>PostHog Python SDK</strong> · 67 stars · 1 merged</summary>
+
+[PostHog/posthog-python](https://github.com/PostHog/posthog-python)
+
+- OpenAI Agents calls that filled the prompt cache dropped their cache-write tokens, so a call with 8,000 of them looked cheaper than it was: $0.0455 instead of $0.0555. Those tokens are now reported, as the plain OpenAI wrapper already did. [#1447](https://github.com/PostHog/posthog-python/pull/1447)
 
 </details>
 
@@ -1516,7 +1534,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>All 287 open pull requests, by project stars</strong> (194 projects)</summary>
+<summary><strong>All 288 open pull requests, by project stars</strong> (193 projects)</summary>
 
 <details>
 <summary><strong>mvanhorn/last30days-skill</strong> · 88.4k stars · 1 open</summary>
@@ -2796,6 +2814,16 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
+<summary><strong>NVIDIA AutoFA</strong> · 1.0k stars · 2 open</summary>
+
+[NVIDIA/AutoFA](https://github.com/NVIDIA/AutoFA)
+
+- fix(data): leave unparsed trajectories out of the corpus step means [#105](https://github.com/NVIDIA/AutoFA/pull/105)
+- fix(efficiency): leave rollouts without a transcript out of turns and tool calls [#104](https://github.com/NVIDIA/AutoFA/pull/104)
+
+</details>
+
+<details>
 <summary><strong>bird-bench/BIRD-Interact</strong> · 1.0k stars · 1 open</summary>
 
 [bird-bench/BIRD-Interact](https://github.com/bird-bench/BIRD-Interact)
@@ -2935,7 +2963,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>elementary-data/dbt-data-reliability</strong> · 530 stars · 2 open</summary>
+<summary><strong>elementary-data/dbt-data-reliability</strong> · 531 stars · 2 open</summary>
 
 [elementary-data/dbt-data-reliability](https://github.com/elementary-data/dbt-data-reliability)
 
@@ -3018,10 +3046,11 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>Google DeepMind gbench</strong> · 362 stars · 1 open</summary>
+<summary><strong>Google DeepMind gbench</strong> · 362 stars · 2 open</summary>
 
 [google-deepmind/gbench](https://github.com/google-deepmind/gbench)
 
+- fix(evals): read the result of a calculated answer in amc_aime [#281](https://github.com/google-deepmind/gbench/pull/281)
 - fix(evals): let officeqa_pro search by file name and say when results are cut [#239](https://github.com/google-deepmind/gbench/pull/239)
 
 </details>
@@ -3111,7 +3140,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>bonguynvan/tradecanvas</strong> · 181 stars · 1 open</summary>
+<summary><strong>bonguynvan/tradecanvas</strong> · 182 stars · 1 open</summary>
 
 [bonguynvan/tradecanvas](https://github.com/bonguynvan/tradecanvas)
 
@@ -3171,15 +3200,6 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 [godatadriven/dbt-bouncer](https://github.com/godatadriven/dbt-bouncer)
 
 - fix: count a generic test only for the model it is defined on in `check_model_test_coverage` (MO044) [#1269](https://github.com/godatadriven/dbt-bouncer/pull/1269)
-
-</details>
-
-<details>
-<summary><strong>apelabs-dev/hermes-finance</strong> · 141 stars · 1 open</summary>
-
-[apelabs-dev/hermes-finance](https://github.com/apelabs-dev/hermes-finance)
-
-- fix(budgets): keep a late bill in Left to spend until it's charged [#84](https://github.com/apelabs-dev/hermes-finance/pull/84)
 
 </details>
 
@@ -3262,15 +3282,6 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 
 - revops-revenue-planning: capacity model formulas compute [#8](https://github.com/NEON-Rutger/B2B-revops-skills/pull/8)
 - revops-revenue-planning: bottoms-up totals include every segment row [#7](https://github.com/NEON-Rutger/B2B-revops-skills/pull/7)
-
-</details>
-
-<details>
-<summary><strong>PostHog/posthog-python</strong> · 67 stars · 1 open</summary>
-
-[PostHog/posthog-python](https://github.com/PostHog/posthog-python)
-
-- fix(ai): report OpenAI Agents cache write tokens [#1447](https://github.com/PostHog/posthog-python/pull/1447)
 
 </details>
 
