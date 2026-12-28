@@ -494,6 +494,8 @@
     "Ade-Adeleke/judge-checker#88": "A judge's score of -1 was read as 1, and a line like \"2 factual errors\" before \"Score: 3-4\" was read as a score of 2. The minus sign now counts on scales that go below zero, and a range is refused instead of guessed.",
     "xiufengsun/TokenTracker#1369": "The quality-per-dollar total divided accepted results by every tool's spend, including tools with no results recorded, so 5 accepted on $50 read as 0.05 per dollar once another tool spent $50. It now reads 0.10, and unmatched spend gets its own line.",
     "MigoXLab/dingo#586": "When the judge wrote its score as text or left it out, a comparison counted as a tie, so ten pages where tool A was better scored 70. Scores written as text now count, a missing one is an error, and the summary reads 100.",
-    "davidjurgens/potato#212": "When annotators split evenly on a multiselect item, its gold answer became empty, so a judge that picked either label was marked wrong: one that always agreed with the majority scored 80% instead of 100%. Tied items are now left out."
+    "davidjurgens/potato#212": "When annotators split evenly on a multiselect item, its gold answer became empty, so a judge that picked either label was marked wrong: one that always agreed with the majority scored 80% instead of 100%. Tied items are now left out.",
+    "GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK#1129": "Comparing two groupings of agent failures, 9,999 matches out of 10,000 showed as 100.0%, and a row with a missing cell could be misread without warning. It now shows >99.9%, and refuses the row.",
+    "MigoXLab/dingo#587": "When an AI judge left out its score, six judges read that as 0: a possibly AI-written document was reported as clean, and good text was marked bad. A reply without a score is now an error and stays out of the results."
   }
 }
