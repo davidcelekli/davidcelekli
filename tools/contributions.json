@@ -1,6 +1,7 @@
 {
   "years": "14+ years",
   "names": {
+    "pay-rails/pay": "Pay",
     "ucbepic/docetl": "DocETL",
     "stigmer/stigmer": "Stigmer",
     "revive-adserver/revive-adserver": "Revive Adserver",
@@ -528,6 +529,11 @@
     "sneg55/warpdrive#120": "Merging two duplicate organizations kept only one record's details, so a domain, revenue or custom field that only the other had was lost. The kept record now takes over what it is missing and combines the labels; its own values stay.",
     "OfinTech/ofinTech-Desk#315": "At month-end close, a bank deposit of 1,500.00 that was five ledger receipts of 300.00 stayed unmatched on both sides. The close now proposes that group, and the reverse, for a person to accept or undo; when lines add up two ways, none is proposed.",
     "margbug01/OpenBar#250": "On a one-way exchange account, the live trading report left out positions closed with the Close button: two trades that made 150 showed as one that made 200. Closes now count, so the profit, win rate and drawdown use both trades.",
-    "ucbepic/docetl#555": "Asked to keep the 20 rows furthest from the center out of 1,000, the outlier sample returned 979, everything but the nearest. It now ranks rows by distance and returns exactly the 20 furthest."
+    "ucbepic/docetl#555": "Asked to keep the 20 rows furthest from the center out of 1,000, the outlier sample returned 979, everything but the nearest. It now ranks rows by distance and returns exactly the 20 furthest.",
+    "pay-rails/pay#1357": "Changing the seats or plan of a Paddle subscription silently removed its add-ons: 5 seats at $30 plus a $10 add-on billed $150, not $160. Add-ons are now kept.",
+    "radzenhq/radzen-blazor#2957": "In a filtered table, the Count total included hidden rows (5 when only 2 were visible) and the standard deviation and variance totals showed an error. All three are now right for the visible rows.",
+    "Hitheshkaranth/OpenTerminalUI#13": "A CSV with two rows of the same share could stop the portfolio import half way with a server error. Every row is now imported as its own holding.",
+    "Hitheshkaranth/OpenTerminalUI#14": "Buying a second share made the portfolio line jump from 100% to 200% although no price had moved. New purchases no longer count as gains in the benchmark comparison.",
+    "eitchtee/WYGIWYH#734": "A holding without a price raised the chart's Invested line but not its Value line, so a gain looked like a loss of R$ 9,500. Such holdings are now left out of both lines."
   }
 }
