@@ -3,7 +3,7 @@
   <img src="./assets/hero.svg" width="100%" alt="David M. Celekli. I build the systems underneath revenue. Open-source tools for revenue operations: 23 agent skills and an end-to-end audit, 354 wiki pages with 721 source notes, 147 questions in an open metrics benchmark, MIT licence and runs on your own exports.">
 </picture>
 
-<p align="center"><a href="https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-website-mobile.svg"><img src="./assets/box-website.svg" width="20%" alt="Website: davidcelekli.com"></picture></a><a href="https://www.linkedin.com/in/davidmcelekli"><picture><source media="(max-width: 600px)" srcset="./assets/box-linkedin-mobile.svg"><img src="./assets/box-linkedin.svg" width="20%" alt="LinkedIn"></picture></a><a href="https://davidcelekli.com/wiki/?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-wiki-mobile.svg"><img src="./assets/box-wiki.svg" width="20%" alt="Read the RevOps wiki"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-merged-mobile.svg?v=472"><img src="./assets/box-merged.svg?v=472" width="20%" alt="Pull requests merged into other people's projects"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-open-mobile.svg?v=288"><img src="./assets/box-open.svg?v=288" width="20%" alt="Pull requests open in other people's projects"></picture></a></p>
+<p align="center"><a href="https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-website-mobile.svg"><img src="./assets/box-website.svg" width="20%" alt="Website: davidcelekli.com"></picture></a><a href="https://www.linkedin.com/in/davidmcelekli"><picture><source media="(max-width: 600px)" srcset="./assets/box-linkedin-mobile.svg"><img src="./assets/box-linkedin.svg" width="20%" alt="LinkedIn"></picture></a><a href="https://davidcelekli.com/wiki/?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-wiki-mobile.svg"><img src="./assets/box-wiki.svg" width="20%" alt="Read the RevOps wiki"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-merged-mobile.svg?v=475"><img src="./assets/box-merged.svg?v=475" width="20%" alt="Pull requests merged into other people's projects"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-open-mobile.svg?v=286"><img src="./assets/box-open.svg?v=286" width="20%" alt="Pull requests open in other people's projects"></picture></a></p>
 
 I've spent 14+ years in revenue operations, building the systems underneath revenue: territory models, forecasting, pipeline, quote-to-cash, usage-based billing and GTM data.
 
@@ -17,10 +17,10 @@ Career and results are on [davidcelekli.com](https://davidcelekli.com?utm_source
 | Measure | Value |
 |:--|--:|
 | Years in revenue operations | 14+ |
-| Merged pull requests | 472 across 113 projects |
-| Open pull requests | 288 across 193 projects |
-| Stars of projects I've merged into | 730,518 |
-| Stars of all projects I've contributed to | 2,083,991 across 249 projects |
+| Merged pull requests | 475 across 114 projects |
+| Open pull requests | 286 across 192 projects |
+| Stars of projects I've merged into | 744,064 |
+| Stars of all projects I've contributed to | 2,084,024 across 249 projects |
 
 <sub>From GitHub's public API, updated daily, last on December 28, 2026. Stars show each project's reach, not personal credit; a project is counted once.</sub>
 <!-- glance:end -->
@@ -135,7 +135,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <!-- contributions:start -->
-**472 pull requests merged across 113 projects, and 288 open across 193 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 28, 2026.</sub>
+**475 pull requests merged across 114 projects, and 286 open across 192 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 28, 2026.</sub>
 
 ### The 10 most-starred projects with a merged fix
 
@@ -153,7 +153,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 | **[Opik](https://github.com/comet-ml/opik)**<br><sub>23.7k stars · 7 merged</sub> | Resuming an interrupted evaluation dropped the pass or fail verdicts already saved, so in one worked example a 75% pass rate was reported as 100%. The saved verdicts are now kept. [#10698](https://github.com/comet-ml/opik/pull/10698) |
 
 <details>
-<summary><strong>All 472 merged pull requests, by project stars</strong> (113 projects)</summary>
+<summary><strong>All 475 merged pull requests, by project stars</strong> (114 projects)</summary>
 
 <details>
 <summary><strong>AnythingLLM</strong> · 69.7k stars · 2 merged</summary>
@@ -305,6 +305,15 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 - YEARFRAC with actual/actual days gave 0.9986 for the year from January 1, 2023 to January 1, 2024, so 12,000 a year came to 11,983.58. A whole year now counts as 1. [#3369](https://github.com/genspark-ai/genoffice/pull/3369)
 - Combining sheets by label counted empty cells, so 10 in one sheet and a blank in the other averaged 5. Averages now use only the cells that hold a number, giving 10, and counts skip empty cells. [#3355](https://github.com/genspark-ai/genoffice/pull/3355)
 - Refreshing a pivot table turned an empty cell into 0, which could change ranks and totals: with a Top 2 filter, the grand total moved from -25 to -5. Empty cells now stay blank after a refresh. [#3344](https://github.com/genspark-ai/genoffice/pull/3344)
+
+</details>
+
+<details>
+<summary><strong>Rybbit</strong> · 13.5k stars · 1 merged</summary>
+
+[rybbit-io/rybbit](https://github.com/rybbit-io/rybbit)
+
+- Visits tagged with some app IDs were counted in the wrong marketing channel: com.google.Gmail landed in Organic Search. Five such apps are now recognised, four as Email and Telegraph as Organic Social. [#1420](https://github.com/rybbit-io/rybbit/pull/1420)
 
 </details>
 
@@ -941,7 +950,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>Dingo</strong> · 773 stars · 16 merged</summary>
+<summary><strong>Dingo</strong> · 774 stars · 16 merged</summary>
 
 [MigoXLab/dingo](https://github.com/MigoXLab/dingo)
 
@@ -1220,7 +1229,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>judge-checker</strong> · 285 stars · 11 merged</summary>
+<summary><strong>judge-checker</strong> · 286 stars · 11 merged</summary>
 
 [Ade-Adeleke/judge-checker](https://github.com/Ade-Adeleke/judge-checker)
 
@@ -1286,10 +1295,12 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>Panelica</strong> · 166 stars · 2 merged</summary>
+<summary><strong>Panelica</strong> · 166 stars · 4 merged</summary>
 
 [Panelica/pnlcs](https://github.com/Panelica/pnlcs)
 
+- fix(reports): keep invoices not due yet apart in Aging Invoices [#767](https://github.com/Panelica/pnlcs/pull/767)
+- fix(reports): take a refund with a credit note off the sales reports once [#757](https://github.com/Panelica/pnlcs/pull/757)
 - Customer Retention could read 100% when every customer had left, because it only counted accounts marked active. It now shows customer and revenue churn for each of the last twelve months, from the services that actually ended. [#746](https://github.com/Panelica/pnlcs/pull/746)
 - The server revenue forecast counted a price on a term such as 10 months as if it were charged every month: four services worth 10.00 a month each showed 190.00. It now divides by the term's length, so the same server shows 40.00. [#745](https://github.com/Panelica/pnlcs/pull/745)
 
@@ -1534,7 +1545,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>All 288 open pull requests, by project stars</strong> (193 projects)</summary>
+<summary><strong>All 286 open pull requests, by project stars</strong> (192 projects)</summary>
 
 <details>
 <summary><strong>mvanhorn/last30days-skill</strong> · 88.4k stars · 1 open</summary>
@@ -1934,11 +1945,10 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>rybbit-io/rybbit</strong> · 13.5k stars · 4 open</summary>
+<summary><strong>Rybbit</strong> · 13.5k stars · 3 open</summary>
 
 [rybbit-io/rybbit](https://github.com/rybbit-io/rybbit)
 
-- fix(tracker): lowercase the mobile app IDs that had capitals [#1420](https://github.com/rybbit-io/rybbit/pull/1420)
 - fix(client): stop the forward arrow at the current week, month and year [#1419](https://github.com/rybbit-io/rybbit/pull/1419)
 - fix(client): round short durations before splitting into minutes [#1418](https://github.com/rybbit-io/rybbit/pull/1418)
 - fix(tracker): classify paid mobile-app traffic as paid [#1417](https://github.com/rybbit-io/rybbit/pull/1417)
@@ -3046,10 +3056,11 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>Google DeepMind gbench</strong> · 362 stars · 2 open</summary>
+<summary><strong>Google DeepMind gbench</strong> · 362 stars · 3 open</summary>
 
 [google-deepmind/gbench](https://github.com/google-deepmind/gbench)
 
+- feat(evals): add revops_metrics, ten revenue metrics with traps and missing figures [#282](https://github.com/google-deepmind/gbench/pull/282)
 - fix(evals): read the result of a calculated answer in amc_aime [#281](https://github.com/google-deepmind/gbench/pull/281)
 - fix(evals): let officeqa_pro search by file name and say when results are cut [#239](https://github.com/google-deepmind/gbench/pull/239)
 
@@ -3163,16 +3174,6 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 [RouteWorks/RouterArena](https://github.com/RouteWorks/RouterArena)
 
 - Fix math scoring of answers wrapped in extra braces or \\text{} [#325](https://github.com/RouteWorks/RouterArena/pull/325)
-
-</details>
-
-<details>
-<summary><strong>Panelica</strong> · 166 stars · 2 open</summary>
-
-[Panelica/pnlcs](https://github.com/Panelica/pnlcs)
-
-- fix(reports): keep invoices not due yet apart in Aging Invoices [#767](https://github.com/Panelica/pnlcs/pull/767)
-- fix(reports): take a refund with a credit note off the sales reports once [#757](https://github.com/Panelica/pnlcs/pull/757)
 
 </details>
 
