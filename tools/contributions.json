@@ -1,6 +1,7 @@
 {
   "years": "14+ years",
   "names": {
+    "ucbepic/docetl": "DocETL",
     "stigmer/stigmer": "Stigmer",
     "revive-adserver/revive-adserver": "Revive Adserver",
     "Hitheshkaranth/OpenTerminalUI": "OpenTerminalUI",
@@ -525,6 +526,8 @@
     "bruin-data/ingestr#1610": "When HubSpot didn't say which companies or contacts a deal belongs to, the import still ended with success and overwrote the links already saved, all 3 of 3 deals in the test. Now it fails with the reason and the saved links stay.",
     "stigmer/stigmer#4197": "Turning an agent's answer into a test kept only a check of its final message, so an agent that merely claimed to have written the report could pass. The test now also checks that each file the answer wrote exists.",
     "sneg55/warpdrive#120": "Merging two duplicate organizations kept only one record's details, so a domain, revenue or custom field that only the other had was lost. The kept record now takes over what it is missing and combines the labels; its own values stay.",
-    "OfinTech/ofinTech-Desk#315": "At month-end close, a bank deposit of 1,500.00 that was five ledger receipts of 300.00 stayed unmatched on both sides. The close now proposes that group, and the reverse, for a person to accept or undo; when lines add up two ways, none is proposed."
+    "OfinTech/ofinTech-Desk#315": "At month-end close, a bank deposit of 1,500.00 that was five ledger receipts of 300.00 stayed unmatched on both sides. The close now proposes that group, and the reverse, for a person to accept or undo; when lines add up two ways, none is proposed.",
+    "margbug01/OpenBar#250": "On a one-way exchange account, the live trading report left out positions closed with the Close button: two trades that made 150 showed as one that made 200. Closes now count, so the profit, win rate and drawdown use both trades.",
+    "ucbepic/docetl#555": "Asked to keep the 20 rows furthest from the center out of 1,000, the outlier sample returned 979, everything but the nearest. It now ranks rows by distance and returns exactly the 20 furthest."
   }
 }
