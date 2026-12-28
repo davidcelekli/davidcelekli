@@ -3,7 +3,7 @@
   <img src="./assets/hero.svg" width="100%" alt="David M. Celekli. I build the systems underneath revenue. Open-source tools for revenue operations: 23 agent skills and an end-to-end audit, 354 wiki pages with 721 source notes, 147 questions in an open metrics benchmark, MIT licence and runs on your own exports.">
 </picture>
 
-<p align="center"><a href="https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-website-mobile.svg"><img src="./assets/box-website.svg" width="20%" alt="Website: davidcelekli.com"></picture></a><a href="https://www.linkedin.com/in/davidmcelekli"><picture><source media="(max-width: 600px)" srcset="./assets/box-linkedin-mobile.svg"><img src="./assets/box-linkedin.svg" width="20%" alt="LinkedIn"></picture></a><a href="https://davidcelekli.com/wiki/?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-wiki-mobile.svg"><img src="./assets/box-wiki.svg" width="20%" alt="Read the RevOps wiki"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-merged-mobile.svg?v=462"><img src="./assets/box-merged.svg?v=462" width="20%" alt="Pull requests merged into other people's projects"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-open-mobile.svg?v=289"><img src="./assets/box-open.svg?v=289" width="20%" alt="Pull requests open in other people's projects"></picture></a></p>
+<p align="center"><a href="https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-website-mobile.svg"><img src="./assets/box-website.svg" width="20%" alt="Website: davidcelekli.com"></picture></a><a href="https://www.linkedin.com/in/davidmcelekli"><picture><source media="(max-width: 600px)" srcset="./assets/box-linkedin-mobile.svg"><img src="./assets/box-linkedin.svg" width="20%" alt="LinkedIn"></picture></a><a href="https://davidcelekli.com/wiki/?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-wiki-mobile.svg"><img src="./assets/box-wiki.svg" width="20%" alt="Read the RevOps wiki"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-merged-mobile.svg?v=464"><img src="./assets/box-merged.svg?v=464" width="20%" alt="Pull requests merged into other people's projects"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-open-mobile.svg?v=289"><img src="./assets/box-open.svg?v=289" width="20%" alt="Pull requests open in other people's projects"></picture></a></p>
 
 I've spent 14+ years in revenue operations, building the systems underneath revenue: territory models, forecasting, pipeline, quote-to-cash, usage-based billing and GTM data.
 
@@ -17,10 +17,10 @@ Career and results are on [davidcelekli.com](https://davidcelekli.com?utm_source
 | Measure | Value |
 |:--|--:|
 | Years in revenue operations | 14+ |
-| Merged pull requests | 462 across 109 projects |
+| Merged pull requests | 464 across 109 projects |
 | Open pull requests | 289 across 196 projects |
-| Stars of projects I've merged into | 729,653 |
-| Stars of all projects I've contributed to | 2,083,542 across 249 projects |
+| Stars of projects I've merged into | 729,660 |
+| Stars of all projects I've contributed to | 2,083,562 across 249 projects |
 
 <sub>From GitHub's public API, updated daily, last on December 28, 2026. Stars show each project's reach, not personal credit; a project is counted once.</sub>
 <!-- glance:end -->
@@ -135,7 +135,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <!-- contributions:start -->
-**462 pull requests merged across 109 projects, and 289 open across 196 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 28, 2026.</sub>
+**464 pull requests merged across 109 projects, and 289 open across 196 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 28, 2026.</sub>
 
 ### The 10 most-starred projects with a merged fix
 
@@ -153,7 +153,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 | **[Opik](https://github.com/comet-ml/opik)**<br><sub>23.7k stars · 7 merged</sub> | Resuming an interrupted evaluation dropped the pass or fail verdicts already saved, so in one worked example a 75% pass rate was reported as 100%. The saved verdicts are now kept. [#10698](https://github.com/comet-ml/opik/pull/10698) |
 
 <details>
-<summary><strong>All 462 merged pull requests, by project stars</strong> (109 projects)</summary>
+<summary><strong>All 464 merged pull requests, by project stars</strong> (109 projects)</summary>
 
 <details>
 <summary><strong>AnythingLLM</strong> · 69.7k stars · 2 merged</summary>
@@ -438,10 +438,11 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>DeskcommCRM</strong> · 5.9k stars · 17 merged</summary>
+<summary><strong>DeskcommCRM</strong> · 5.9k stars · 18 merged</summary>
 
 [melgarafael/DeskcommCRM](https://github.com/melgarafael/DeskcommCRM)
 
+- A deal the team had marked as not commercial, such as a scam, still got a "follow up?" suggestion after it went quiet, and accepting it scheduled outreach to that contact. Marked deals now get none, and marking one closes a suggestion already showing. [#7119](https://github.com/melgarafael/DeskcommCRM/pull/7119)
 - The sales forecast still counted deals the team had marked as scams or spam: a real R$1,000 deal and a R$9,000 scam at a 50% stage showed R$5,000 expected. Marked deals are now left out, so it shows R$500. [#7118](https://github.com/melgarafael/DeskcommCRM/pull/7118)
 - Sending a proposal in another currency changed a deal's amount but not its label: a US$1,000 deal showed US$5,500 after a R$5,500 proposal. The deal now keeps its amount, and its timeline says why. [#7114](https://github.com/melgarafael/DeskcommCRM/pull/7114)
 - In the conversations-and-sales report, a contact who wrote in from two sources in one period was counted twice, with their sales: R$ 2,900 sold instead of R$ 1,700. Each contact and sale now counts once, under their first source. [#6951](https://github.com/melgarafael/DeskcommCRM/pull/6951)
@@ -1093,10 +1094,11 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>potato</strong> · 462 stars · 2 merged</summary>
+<summary><strong>potato</strong> · 462 stars · 3 merged</summary>
 
 [davidjurgens/potato](https://github.com/davidjurgens/potato)
 
+- When the judge answered in plain words instead of JSON, the evaluators took a default verdict and cached it: a red-team report of 10 attacks showed 20% success. Such replies are now left ungraded and asked again, so it shows 2 of 7 graded, 28.6%. [#213](https://github.com/davidjurgens/potato/pull/213)
 - When annotators split evenly on a multiselect item, its gold answer became empty, so a judge that picked either label was marked wrong: one that always agreed with the majority scored 80% instead of 100%. Tied items are now left out. [#212](https://github.com/davidjurgens/potato/pull/212)
 - When every call to an AI judge failed on a multiple-choice item, it was scored as if the judge had confidently chosen nothing. A judge right on all eight items it answered showed 80%. Failed items are now left out, so it shows 100%. [#210](https://github.com/davidjurgens/potato/pull/210)
 
@@ -1464,7 +1466,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 
 [zugpferd-dev/zugpferd](https://github.com/zugpferd-dev/zugpferd)
 
-- fix(cii): read and write payment accounts that are no IBAN [#84](https://github.com/zugpferd-dev/zugpferd/pull/84)
+- An e-invoice whose payment account was not an IBAN, as in the official KoSIT test file, was read with no account and could not be written back. Both forms are now read, and an account is written as an IBAN only when it has an IBAN's form. [#84](https://github.com/zugpferd-dev/zugpferd/pull/84)
 - A credit note for two invoices, written in the CII e-invoice format, silently kept only the first and still passed validation. Writing now stops with an error that names the lost field and says how to keep it. [#73](https://github.com/zugpferd-dev/zugpferd/pull/73)
 - A discount or surcharge on an invoice line was dropped when an e-invoice was read and could not be written, so 10 pieces at 100.00 with 10% off no longer matched their 900.00 line total. Both are now read and written. [#70](https://github.com/zugpferd-dev/zugpferd/pull/70)
 
@@ -2161,15 +2163,6 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 - \[fix\]\[alerts\] Compare the bounce rate, not the number of bounces, in view alerts [#8407](https://github.com/Countly/countly-server/pull/8407)
 - \[fix\]\[alerts\] Count each person once in monthly user alerts [#8405](https://github.com/Countly/countly-server/pull/8405)
 - \[fix\]\[reports\] Show the push section for apps with credentials in plugins.push, and cap its previous total [#8372](https://github.com/Countly/countly-server/pull/8372)
-
-</details>
-
-<details>
-<summary><strong>DeskcommCRM</strong> · 5.9k stars · 1 open</summary>
-
-[melgarafael/DeskcommCRM](https://github.com/melgarafael/DeskcommCRM)
-
-- fix(leads): negócio não comercial não recebe sugestão de retomar [#7119](https://github.com/melgarafael/DeskcommCRM/pull/7119)
 
 </details>
 
@@ -2966,15 +2959,6 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>potato</strong> · 462 stars · 1 open</summary>
-
-[davidjurgens/potato](https://github.com/davidjurgens/potato)
-
-- fix(evaluators): leave a judge reply without a readable verdict ungraded [#213](https://github.com/davidjurgens/potato/pull/213)
-
-</details>
-
-<details>
 <summary><strong>getlago/lago-api</strong> · 447 stars · 2 open</summary>
 
 [getlago/lago-api](https://github.com/getlago/lago-api)
@@ -2990,6 +2974,15 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 [zencart/zencart](https://github.com/zencart/zencart)
 
 - Sales report graphs: daily view stops with a TypeError when the week contains a clock change [#8230](https://github.com/zencart/zencart/pull/8230)
+
+</details>
+
+<details>
+<summary><strong>OpenTerminalUI</strong> · 428 stars · 1 open</summary>
+
+[Hitheshkaranth/OpenTerminalUI](https://github.com/Hitheshkaranth/OpenTerminalUI)
+
+- fix(portfolio): read more dividend texts and keep the fuller source [#16](https://github.com/Hitheshkaranth/OpenTerminalUI/pull/16)
 
 </details>
 
@@ -3201,6 +3194,15 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 [GoogleCloudPlatform/evalbench](https://github.com/GoogleCloudPlatform/evalbench)
 
 - fix(scorers): score 0 in recall_match when a query failed [#844](https://github.com/GoogleCloudPlatform/evalbench/pull/844)
+
+</details>
+
+<details>
+<summary><strong>ofinTech Desk</strong> · 115 stars · 1 open</summary>
+
+[OfinTech/ofinTech-Desk](https://github.com/OfinTech/ofinTech-Desk)
+
+- Agent Studio: estimate a month's cost from an agent's tests [#322](https://github.com/OfinTech/ofinTech-Desk/pull/322)
 
 </details>
 
