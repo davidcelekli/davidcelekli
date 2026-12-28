@@ -3,7 +3,7 @@
   <img src="./assets/hero.svg" width="100%" alt="David M. Celekli. I build the systems underneath revenue. Open-source tools for revenue operations: 23 agent skills and an end-to-end audit, 354 wiki pages with 721 source notes, 147 questions in an open metrics benchmark, MIT licence and runs on your own exports.">
 </picture>
 
-<p align="center"><a href="https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-website-mobile.svg"><img src="./assets/box-website.svg" width="20%" alt="Website: davidcelekli.com"></picture></a><a href="https://www.linkedin.com/in/davidmcelekli"><picture><source media="(max-width: 600px)" srcset="./assets/box-linkedin-mobile.svg"><img src="./assets/box-linkedin.svg" width="20%" alt="LinkedIn"></picture></a><a href="https://davidcelekli.com/wiki/?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-wiki-mobile.svg"><img src="./assets/box-wiki.svg" width="20%" alt="Read the RevOps wiki"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-merged-mobile.svg?v=449"><img src="./assets/box-merged.svg?v=449" width="20%" alt="Pull requests merged into other people's projects"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-open-mobile.svg?v=290"><img src="./assets/box-open.svg?v=290" width="20%" alt="Pull requests open in other people's projects"></picture></a></p>
+<p align="center"><a href="https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-website-mobile.svg"><img src="./assets/box-website.svg" width="20%" alt="Website: davidcelekli.com"></picture></a><a href="https://www.linkedin.com/in/davidmcelekli"><picture><source media="(max-width: 600px)" srcset="./assets/box-linkedin-mobile.svg"><img src="./assets/box-linkedin.svg" width="20%" alt="LinkedIn"></picture></a><a href="https://davidcelekli.com/wiki/?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-wiki-mobile.svg"><img src="./assets/box-wiki.svg" width="20%" alt="Read the RevOps wiki"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-merged-mobile.svg?v=451"><img src="./assets/box-merged.svg?v=451" width="20%" alt="Pull requests merged into other people's projects"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-open-mobile.svg?v=291"><img src="./assets/box-open.svg?v=291" width="20%" alt="Pull requests open in other people's projects"></picture></a></p>
 
 I've spent 14+ years in revenue operations, building the systems underneath revenue: territory models, forecasting, pipeline, quote-to-cash, usage-based billing and GTM data.
 
@@ -17,10 +17,10 @@ Career and results are on [davidcelekli.com](https://davidcelekli.com?utm_source
 | Measure | Value |
 |:--|--:|
 | Years in revenue operations | 14+ |
-| Merged pull requests | 449 across 105 projects |
-| Open pull requests | 290 across 196 projects |
-| Stars of projects I've merged into | 692,660 |
-| Stars of all projects I've contributed to | 2,064,621 across 245 projects |
+| Merged pull requests | 451 across 106 projects |
+| Open pull requests | 291 across 197 projects |
+| Stars of projects I've merged into | 697,052 |
+| Stars of all projects I've contributed to | 2,065,773 across 246 projects |
 
 <sub>From GitHub's public API, updated daily, last on December 28, 2026. Stars show each project's reach, not personal credit; a project is counted once.</sub>
 <!-- glance:end -->
@@ -135,7 +135,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <!-- contributions:start -->
-**449 pull requests merged across 105 projects, and 290 open across 196 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 28, 2026.</sub>
+**451 pull requests merged across 106 projects, and 291 open across 197 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 28, 2026.</sub>
 
 ### The 10 most-starred projects with a merged fix
 
@@ -153,7 +153,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 | **[Cube](https://github.com/cube-js/cube)**<br><sub>21.8k stars · 1 merged</sub> | Table columns and the annotations they're built from had mismatched types. [#13449](https://github.com/cube-js/cube/pull/13449) |
 
 <details>
-<summary><strong>All 449 merged pull requests, by project stars</strong> (105 projects)</summary>
+<summary><strong>All 451 merged pull requests, by project stars</strong> (106 projects)</summary>
 
 <details>
 <summary><strong>AnythingLLM</strong> · 69.7k stars · 2 merged</summary>
@@ -535,6 +535,15 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
+<summary><strong>DocETL</strong> · 4.4k stars · 1 merged</summary>
+
+[ucbepic/docetl](https://github.com/ucbepic/docetl)
+
+- Asked to keep the 20 rows furthest from the center out of 1,000, the outlier sample returned 979, everything but the nearest. It now ranks rows by distance and returns exactly the 20 furthest. [#555](https://github.com/ucbepic/docetl/pull/555)
+
+</details>
+
+<details>
 <summary><strong>Bigcapital</strong> · 4.4k stars · 1 merged</summary>
 
 [bigcapitalhq/bigcapital](https://github.com/bigcapitalhq/bigcapital)
@@ -771,10 +780,11 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>OpenBar</strong> · 1.1k stars · 1 merged</summary>
+<summary><strong>OpenBar</strong> · 1.1k stars · 2 merged</summary>
 
 [margbug01/OpenBar](https://github.com/margbug01/OpenBar)
 
+- On a one-way exchange account, the live trading report left out positions closed with the Close button: two trades that made 150 showed as one that made 200. Closes now count, so the profit, win rate and drawdown use both trades. [#250](https://github.com/margbug01/OpenBar/pull/250)
 - The annualized Sharpe ratio assumed every market is open day and night, so an hourly strategy on a US share showed 2.59. It now counts the bars a year really has, and shows 1.16. [#241](https://github.com/margbug01/OpenBar/pull/241)
 
 </details>
@@ -1211,7 +1221,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>Hermes GenUI</strong> · 243 stars · 1 merged</summary>
+<summary><strong>Hermes GenUI</strong> · 244 stars · 1 merged</summary>
 
 [sagarmainkar/hermes-genui](https://github.com/sagarmainkar/hermes-genui)
 
@@ -1447,7 +1457,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>All 290 open pull requests, by project stars</strong> (196 projects)</summary>
+<summary><strong>All 291 open pull requests, by project stars</strong> (197 projects)</summary>
 
 <details>
 <summary><strong>mvanhorn/last30days-skill</strong> · 88.3k stars · 1 open</summary>
@@ -2227,15 +2237,6 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>ucbepic/docetl</strong> · 4.4k stars · 1 open</summary>
-
-[ucbepic/docetl](https://github.com/ucbepic/docetl)
-
-- fix(sample): count outlier samples from the furthest rows [#555](https://github.com/ucbepic/docetl/pull/555)
-
-</details>
-
-<details>
 <summary><strong>Bigcapital</strong> · 4.4k stars · 1 open</summary>
 
 [bigcapitalhq/bigcapital](https://github.com/bigcapitalhq/bigcapital)
@@ -2587,7 +2588,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>Auriti-Labs/geo-optimizer-skill</strong> · 1.5k stars · 1 open</summary>
+<summary><strong>Auriti-Labs/geo-optimizer-skill</strong> · 1.6k stars · 1 open</summary>
 
 [Auriti-Labs/geo-optimizer-skill](https://github.com/Auriti-Labs/geo-optimizer-skill)
 
@@ -2680,15 +2681,6 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>OpenBar</strong> · 1.1k stars · 1 open</summary>
-
-[margbug01/OpenBar](https://github.com/margbug01/OpenBar)
-
-- fix(trading): count the closes of a one-way account in the live report [#250](https://github.com/margbug01/OpenBar/pull/250)
-
-</details>
-
-<details>
 <summary><strong>Data Contract CLI</strong> · 1.1k stars · 1 open</summary>
 
 [datacontract/datacontract-cli](https://github.com/datacontract/datacontract-cli)
@@ -2723,6 +2715,15 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 
 - fix(evaluations): check that the judge's reply is a JSON object in LLMEvaluator [#1266](https://github.com/dynamiq-ai/dynamiq/pull/1266)
 - fix(evaluations): read the signature of a PythonEvaluator metric with Python's parser [#1265](https://github.com/dynamiq-ai/dynamiq/pull/1265)
+
+</details>
+
+<details>
+<summary><strong>PreferredAI/cornac</strong> · 1.1k stars · 1 open</summary>
+
+[PreferredAI/cornac](https://github.com/PreferredAI/cornac)
+
+- Fix exploration results in next-basket evaluation [#807](https://github.com/PreferredAI/cornac/pull/807)
 
 </details>
 
@@ -2782,6 +2783,15 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
+<summary><strong>Warpdrive</strong> · 887 stars · 1 open</summary>
+
+[sneg55/warpdrive](https://github.com/sneg55/warpdrive)
+
+- fix(deals): keep the merged deal's details when the kept one has none [#121](https://github.com/sneg55/warpdrive/pull/121)
+
+</details>
+
+<details>
 <summary><strong>surendrapandar/minilytics</strong> · 851 stars · 1 open</summary>
 
 [surendrapandar/minilytics](https://github.com/surendrapandar/minilytics)
@@ -2816,6 +2826,15 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 
 - Fix three figures in the analytics reports [#587](https://github.com/DjangoCRM/django-crm/pull/587)
 - Fix percentages in the analytics reports on PostgreSQL and SQLite [#586](https://github.com/DjangoCRM/django-crm/pull/586)
+
+</details>
+
+<details>
+<summary><strong>TimeTracker</strong> · 661 stars · 1 open</summary>
+
+[DRYTRIX/TimeTracker](https://github.com/DRYTRIX/TimeTracker)
+
+- fix(reports): use the previous month in every monthly scheduled report [#1168](https://github.com/DRYTRIX/TimeTracker/pull/1168)
 
 </details>
 
@@ -2950,7 +2969,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>igerber/diff-diff</strong> · 423 stars · 1 open</summary>
+<summary><strong>igerber/diff-diff</strong> · 424 stars · 1 open</summary>
 
 [igerber/diff-diff](https://github.com/igerber/diff-diff)
 
