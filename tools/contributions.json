@@ -1,6 +1,7 @@
 {
   "years": "14+ years",
   "names": {
+    "revive-adserver/revive-adserver": "Revive Adserver",
     "Hitheshkaranth/OpenTerminalUI": "OpenTerminalUI",
     "margbug01/OpenBar": "OpenBar",
     "radzenhq/radzen-blazor": "Radzen Blazor",
@@ -518,6 +519,7 @@
     "akshaysharma1088/dataranger#312": "A day whose sales fell short of the source's totals was also flagged for duplicate rows when some amounts were just blank. The report now says how many rows have no amount, such as 4 of 16.",
     "cosmoplat-opensource/cosmo-datamind#122": "A metric learned from a query for paid orders only (60 of 100) could lose that condition and answer with the full 100. It now stays separate and isn't used for answers until a person confirms it.",
     "GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK#1139": "A spreadsheet can drop the last comma of a row whose group is blank, and the error message didn't say so. It now names the missing comma, so the file is quick to repair.",
-    "Hitheshkaranth/OpenTerminalUI#12": "Analytics for a named portfolio failed to load at all. They now load, and return, daily profit, drawdown and dividends add up: 10 shares bought at 100 and now at 110 show a 0.1% return on 100,000."
+    "Hitheshkaranth/OpenTerminalUI#12": "Analytics for a named portfolio failed to load at all. They now load, and return, daily profit, drawdown and dividends add up: 10 shares bought at 100 and now at 110 show a 0.1% return on 100,000.",
+    "revive-adserver/revive-adserver#1869": "Approving one conversion after a price change recalculated the whole hour: a banner with 52 in revenue showed 60, and a monthly campaign's share for that hour dropped to 0. Now only the changed conversion updates revenue."
   }
 }
