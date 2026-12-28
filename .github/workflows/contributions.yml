@@ -37,9 +37,9 @@ jobs:
             gh issue close "$number" --comment "Every merged pull request has a description."
           fi
       - run: |
-          git add CONTRIBUTIONS.md
-          git diff --quiet HEAD -- README.md CONTRIBUTIONS.md assets && exit 0
+          git add CONTRIBUTIONS.md stats.json
+          git diff --quiet HEAD -- README.md CONTRIBUTIONS.md stats.json assets && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Update contributions" README.md CONTRIBUTIONS.md assets
+          git commit -m "Update contributions" README.md CONTRIBUTIONS.md stats.json assets
           git push

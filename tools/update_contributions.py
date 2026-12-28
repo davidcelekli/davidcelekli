@@ -28,6 +28,7 @@ TOP = 10  # merged projects shown on the README; the rest are in CONTRIBUTIONS.m
 ROOT = Path(__file__).resolve().parent.parent
 README = ROOT / "README.md"
 CONTRIBUTIONS = ROOT / "CONTRIBUTIONS.md"
+STATS = ROOT / "stats.json"  # the same counts for machines: davidcelekli.com reads it live
 THEMES_URL = "https://davidcelekli.github.io/#upstream"
 START, END = "<!-- contributions:start -->", "<!-- contributions:end -->"
 GLANCE = ("<!-- glance:start -->", "<!-- glance:end -->")
@@ -218,6 +219,15 @@ def glance(merged, opened, notes, today):
                       "Stars show each project's reach, not personal credit; a project is counted once.</sub>"])
 
 
+def stats(merged, opened, today):
+    """stats.json: the counts and star reach the README shows, for sites and agents to read without parsing Markdown."""
+    m, o = by_project(merged), by_project(opened)
+    reach = {r["nameWithOwner"]: r["stargazerCount"] for r, _ in m + o}
+    return {"merged": len(merged), "mergedProjects": len(m), "open": len(opened), "openProjects": len(o),
+            "starsMerged": sum(r["stargazerCount"] for r, _ in m), "starsAll": sum(reach.values()),
+            "projectsAll": len(reach), "updated": today.isoformat()}
+
+
 def replace(text, markers, new):
     start, end = markers
     if text.count(start) != 1 or text.count(end) != 1 or text.index(start) > text.index(end):
@@ -281,6 +291,7 @@ def main(argv=None, today=None):
     README.write_text(stamp_boxes(text, {"merged": len(merged), "open": len(opened)}))
     CONTRIBUTIONS.write_text(contributions_page(merged, opened, notes, today))
     draw_counts({"merged": len(merged), "open": len(opened)})
+    STATS.write_text(json.dumps(stats(merged, opened, today), indent=1) + "\n")
     for pr in missing:
         print(f"no description yet for {key(pr)}: {pr['title']}")
     print(f"{len(merged)} merged, {len(opened)} open")

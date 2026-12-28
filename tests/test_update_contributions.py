@@ -45,8 +45,8 @@ class Profile(unittest.TestCase):
         shutil.copytree(FIXTURES / "tools", self.dir / "tools")
         (self.dir / "assets").mkdir()
         shutil.copy(FIXTURES / "README-before.md", self.dir / "README.md")
-        self.saved = {k: getattr(u, k) for k in ("ROOT", "README", "CONTRIBUTIONS", "rest", "graphql")}
-        u.ROOT, u.README, u.CONTRIBUTIONS = self.dir, self.dir / "README.md", self.dir / "CONTRIBUTIONS.md"
+        self.saved = {k: getattr(u, k) for k in ("ROOT", "README", "CONTRIBUTIONS", "STATS", "rest", "graphql")}
+        u.ROOT, u.README, u.CONTRIBUTIONS, u.STATS = self.dir, self.dir / "README.md", self.dir / "CONTRIBUTIONS.md", self.dir / "stats.json"
         self.found = json.loads((FIXTURES / "search-2026-12-22.json").read_text())
         u.rest, u.graphql = search_from(self.found)
         u._repos.clear()
@@ -118,6 +118,18 @@ class Profile(unittest.TestCase):
                     text = u.describe(p, notes) if state == "merged" else u.plain(p["title"])
                     self.assertIn(f"- {text} [#{p['number']}]({p['url']})", part)
 
+    def test_stats_json_gives_the_same_counts_and_star_reach_as_the_readme(self):
+        u.main([], today=DAY)
+        stats = json.loads((self.dir / "stats.json").read_text())
+        m = u.by_project([dict(n) for n in self.found["merged"]])
+        o = u.by_project([dict(n) for n in self.found["open"]])
+        reach = {r["nameWithOwner"]: r["stargazerCount"] for r, _ in m + o}
+        self.assertEqual(stats, {"merged": len(self.found["merged"]), "mergedProjects": len(m),
+                                 "open": len(self.found["open"]), "openProjects": len(o),
+                                 "starsMerged": sum(r["stargazerCount"] for r, _ in m),
+                                 "starsAll": sum(reach.values()), "projectsAll": len(reach), "updated": "2026-12-22"})
+        self.assertIn(f"| Stars of projects I've merged into | {stats['starsMerged']:,} |", self.readme())
+
     def test_no_issue_when_every_merge_is_described(self):
         body = self.dir / "issue.md"
         u.main(["--issue-body", str(body)], today=DAY)
@@ -129,6 +141,7 @@ class Profile(unittest.TestCase):
             u.main([], today=DAY)
         self.assertEqual(self.readme(), (FIXTURES / "README-before.md").read_text())
         self.assertFalse(u.CONTRIBUTIONS.exists())
+        self.assertFalse((self.dir / "stats.json").exists())
 
 if __name__ == "__main__":
     unittest.main()
