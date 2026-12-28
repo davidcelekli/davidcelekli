@@ -3,7 +3,7 @@
   <img src="./assets/hero.svg" width="100%" alt="David M. Celekli. I build the systems underneath revenue. Open-source tools for revenue operations: 23 agent skills and an end-to-end audit, 354 wiki pages with 721 source notes, 147 questions in an open metrics benchmark, MIT licence and runs on your own exports.">
 </picture>
 
-<p align="center"><a href="https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-website-mobile.svg"><img src="./assets/box-website.svg" width="20%" alt="Website: davidcelekli.com"></picture></a><a href="https://www.linkedin.com/in/davidmcelekli"><picture><source media="(max-width: 600px)" srcset="./assets/box-linkedin-mobile.svg"><img src="./assets/box-linkedin.svg" width="20%" alt="LinkedIn"></picture></a><a href="https://davidcelekli.com/wiki/?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-wiki-mobile.svg"><img src="./assets/box-wiki.svg" width="20%" alt="Read the RevOps wiki"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-merged-mobile.svg?v=464"><img src="./assets/box-merged.svg?v=464" width="20%" alt="Pull requests merged into other people's projects"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-open-mobile.svg?v=289"><img src="./assets/box-open.svg?v=289" width="20%" alt="Pull requests open in other people's projects"></picture></a></p>
+<p align="center"><a href="https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-website-mobile.svg"><img src="./assets/box-website.svg" width="20%" alt="Website: davidcelekli.com"></picture></a><a href="https://www.linkedin.com/in/davidmcelekli"><picture><source media="(max-width: 600px)" srcset="./assets/box-linkedin-mobile.svg"><img src="./assets/box-linkedin.svg" width="20%" alt="LinkedIn"></picture></a><a href="https://davidcelekli.com/wiki/?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-wiki-mobile.svg"><img src="./assets/box-wiki.svg" width="20%" alt="Read the RevOps wiki"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-merged-mobile.svg?v=467"><img src="./assets/box-merged.svg?v=467" width="20%" alt="Pull requests merged into other people's projects"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-open-mobile.svg?v=286"><img src="./assets/box-open.svg?v=286" width="20%" alt="Pull requests open in other people's projects"></picture></a></p>
 
 I've spent 14+ years in revenue operations, building the systems underneath revenue: territory models, forecasting, pipeline, quote-to-cash, usage-based billing and GTM data.
 
@@ -17,10 +17,10 @@ Career and results are on [davidcelekli.com](https://davidcelekli.com?utm_source
 | Measure | Value |
 |:--|--:|
 | Years in revenue operations | 14+ |
-| Merged pull requests | 464 across 109 projects |
-| Open pull requests | 289 across 196 projects |
-| Stars of projects I've merged into | 729,663 |
-| Stars of all projects I've contributed to | 2,083,572 across 249 projects |
+| Merged pull requests | 467 across 110 projects |
+| Open pull requests | 286 across 193 projects |
+| Stars of projects I've merged into | 729,752 |
+| Stars of all projects I've contributed to | 2,083,650 across 249 projects |
 
 <sub>From GitHub's public API, updated daily, last on December 28, 2026. Stars show each project's reach, not personal credit; a project is counted once.</sub>
 <!-- glance:end -->
@@ -135,7 +135,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <!-- contributions:start -->
-**464 pull requests merged across 109 projects, and 289 open across 196 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 28, 2026.</sub>
+**467 pull requests merged across 110 projects, and 286 open across 193 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 28, 2026.</sub>
 
 ### The 10 most-starred projects with a merged fix
 
@@ -153,7 +153,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 | **[Opik](https://github.com/comet-ml/opik)**<br><sub>23.7k stars · 7 merged</sub> | Resuming an interrupted evaluation dropped the pass or fail verdicts already saved, so in one worked example a 75% pass rate was reported as 100%. The saved verdicts are now kept. [#10698](https://github.com/comet-ml/opik/pull/10698) |
 
 <details>
-<summary><strong>All 464 merged pull requests, by project stars</strong> (109 projects)</summary>
+<summary><strong>All 467 merged pull requests, by project stars</strong> (110 projects)</summary>
 
 <details>
 <summary><strong>AnythingLLM</strong> · 69.7k stars · 2 merged</summary>
@@ -864,10 +864,11 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>NVIDIA AutoFA</strong> · 1.0k stars · 1 merged</summary>
+<summary><strong>NVIDIA AutoFA</strong> · 1.0k stars · 2 merged</summary>
 
 [NVIDIA/AutoFA](https://github.com/NVIDIA/AutoFA)
 
+- Errors that an agent's tool returned as structured data were missing from the failure statistics: a mail tool that failed in three runs showed no error at all. They are now read, and a clean exit no longer counts as an error. [#83](https://github.com/NVIDIA/AutoFA/pull/83)
 - Added tests that a fault report keeps model errors apart from grading errors, sends judge disagreements for review, and doesn't count a timed-out judge as a vote. [#73](https://github.com/NVIDIA/AutoFA/pull/73)
 
 </details>
@@ -1395,10 +1396,11 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>Budgero</strong> · 77 stars · 2 merged</summary>
+<summary><strong>Budgero</strong> · 77 stars · 3 merged</summary>
 
 [tombadilo-bombadilo/budgero](https://github.com/tombadilo-bombadilo/budgero)
 
+- The wealth report counted months before the first transaction as zero, so an account opened in October with $10,000 seemed to have grown $10,000 since January, with a forecast. It now starts with the first month that has data. [#235](https://github.com/tombadilo-bombadilo/budgero/pull/235)
 - A credit card you had paid too much was counted as debt. With $1,000 in checking and $50 credit on a card, net worth showed as $950. It now shows $1,050, in the account list and the charts too. [#234](https://github.com/tombadilo-bombadilo/budgero/pull/234)
 - On the last days of a month, a debt payment plan could skip February, list March twice and show the payoff a month too late. Each month now appears once, and 13 payments from 31 January 2027 end in February 2028, not March. [#231](https://github.com/tombadilo-bombadilo/budgero/pull/231)
 
@@ -1428,6 +1430,15 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 - With no email account set up, "Send reminders to all" showed a green message saying reminders went to 0 customers. It now says none were sent, gives the reason and links to the email setup. [#1954](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/pull/1954)
 - India's tax withholding on rent has a limit of ₹50,000 a month, but each bill was checked on its own. Two bills of ₹30,000 in June gave no suggestion. The month's bills are now added up, and ₹3,000 is suggested on the second. [#1942](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/pull/1942)
 - A shop owner can now see which supplier bills are still to pay, how much and how late. Three bills of ₹40,000, ₹25,000 and ₹10,000 show as ₹75,000 to pay, ₹65,000 of it late; before, the page only showed what customers owe. [#1940](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/pull/1940)
+
+</details>
+
+<details>
+<summary><strong>Stickler</strong> · 58 stars · 1 merged</summary>
+
+[awslabs/stickler](https://github.com/awslabs/stickler)
+
+- When scoring data read from documents, a credit note total written $(1,250.00) counted as plus 1,250, so a model that lost the minus got full marks. It now counts as negative, and the model that kept the minus gets them. [#871](https://github.com/awslabs/stickler/pull/871)
 
 </details>
 
@@ -1494,7 +1505,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>All 289 open pull requests, by project stars</strong> (196 projects)</summary>
+<summary><strong>All 286 open pull requests, by project stars</strong> (193 projects)</summary>
 
 <details>
 <summary><strong>mvanhorn/last30days-skill</strong> · 88.4k stars · 1 open</summary>
@@ -1672,7 +1683,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>NVIDIA/SkillSpector</strong> · 30.9k stars · 1 open</summary>
+<summary><strong>NVIDIA/SkillSpector</strong> · 31.0k stars · 1 open</summary>
 
 [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector)
 
@@ -2615,7 +2626,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>Auriti-Labs/geo-optimizer-skill</strong> · 1.6k stars · 1 open</summary>
+<summary><strong>Auriti-Labs/geo-optimizer-skill</strong> · 1.5k stars · 1 open</summary>
 
 [Auriti-Labs/geo-optimizer-skill](https://github.com/Auriti-Labs/geo-optimizer-skill)
 
@@ -2761,15 +2772,6 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 
 - feat(dashboard): reset every filter from the header [#1682](https://github.com/frappe/insights/pull/1682)
 - test(query): pin hand-computed results of query operations [#1681](https://github.com/frappe/insights/pull/1681)
-
-</details>
-
-<details>
-<summary><strong>NVIDIA AutoFA</strong> · 1.0k stars · 1 open</summary>
-
-[NVIDIA/AutoFA](https://github.com/NVIDIA/AutoFA)
-
-- fix(data): read errors from structured tool results in corpus stats [#83](https://github.com/NVIDIA/AutoFA/pull/83)
 
 </details>
 
@@ -2932,7 +2934,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>boringdata/boring-semantic-layer</strong> · 499 stars · 1 open</summary>
+<summary><strong>boringdata/boring-semantic-layer</strong> · 500 stars · 1 open</summary>
 
 [boringdata/boring-semantic-layer](https://github.com/boringdata/boring-semantic-layer)
 
@@ -3050,7 +3052,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>mbzuai-oryx/LoopedWSP</strong> · 243 stars · 2 open</summary>
+<summary><strong>mbzuai-oryx/LoopedWSP</strong> · 244 stars · 2 open</summary>
 
 [mbzuai-oryx/LoopedWSP](https://github.com/mbzuai-oryx/LoopedWSP)
 
@@ -3243,15 +3245,6 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>Budgero</strong> · 77 stars · 1 open</summary>
-
-[tombadilo-bombadilo/budgero](https://github.com/tombadilo-bombadilo/budgero)
-
-- fix(reports): start the net worth trend with the first month that has data [#235](https://github.com/tombadilo-bombadilo/budgero/pull/235)
-
-</details>
-
-<details>
 <summary><strong>NEON-Rutger/B2B-revops-skills</strong> · 70 stars · 2 open</summary>
 
 [NEON-Rutger/B2B-revops-skills](https://github.com/NEON-Rutger/B2B-revops-skills)
@@ -3294,15 +3287,6 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 [every-app/open-analytics](https://github.com/every-app/open-analytics)
 
 - Compare report periods from MCP [#7](https://github.com/every-app/open-analytics/pull/7)
-
-</details>
-
-<details>
-<summary><strong>awslabs/stickler</strong> · 58 stars · 1 open</summary>
-
-[awslabs/stickler](https://github.com/awslabs/stickler)
-
-- fix: read "$(1,250.00)" as negative in NumericComparator [#871](https://github.com/awslabs/stickler/pull/871)
 
 </details>
 
