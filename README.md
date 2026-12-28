@@ -3,7 +3,7 @@
   <img src="./assets/hero.svg" width="100%" alt="David M. Celekli. I build the systems underneath revenue. Open-source tools for revenue operations: 23 agent skills and an end-to-end audit, 354 wiki pages with 721 source notes, 147 questions in an open metrics benchmark, MIT licence and runs on your own exports.">
 </picture>
 
-<p align="center"><a href="https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-website-mobile.svg"><img src="./assets/box-website.svg" width="20%" alt="Website: davidcelekli.com"></picture></a><a href="https://www.linkedin.com/in/davidmcelekli"><picture><source media="(max-width: 600px)" srcset="./assets/box-linkedin-mobile.svg"><img src="./assets/box-linkedin.svg" width="20%" alt="LinkedIn"></picture></a><a href="https://davidcelekli.com/wiki/?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-wiki-mobile.svg"><img src="./assets/box-wiki.svg" width="20%" alt="Read the RevOps wiki"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-merged-mobile.svg?v=451"><img src="./assets/box-merged.svg?v=451" width="20%" alt="Pull requests merged into other people's projects"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-open-mobile.svg?v=291"><img src="./assets/box-open.svg?v=291" width="20%" alt="Pull requests open in other people's projects"></picture></a></p>
+<p align="center"><a href="https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-website-mobile.svg"><img src="./assets/box-website.svg" width="20%" alt="Website: davidcelekli.com"></picture></a><a href="https://www.linkedin.com/in/davidmcelekli"><picture><source media="(max-width: 600px)" srcset="./assets/box-linkedin-mobile.svg"><img src="./assets/box-linkedin.svg" width="20%" alt="LinkedIn"></picture></a><a href="https://davidcelekli.com/wiki/?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-wiki-mobile.svg"><img src="./assets/box-wiki.svg" width="20%" alt="Read the RevOps wiki"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-merged-mobile.svg?v=457"><img src="./assets/box-merged.svg?v=457" width="20%" alt="Pull requests merged into other people's projects"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-open-mobile.svg?v=288"><img src="./assets/box-open.svg?v=288" width="20%" alt="Pull requests open in other people's projects"></picture></a></p>
 
 I've spent 14+ years in revenue operations, building the systems underneath revenue: territory models, forecasting, pipeline, quote-to-cash, usage-based billing and GTM data.
 
@@ -17,10 +17,10 @@ Career and results are on [davidcelekli.com](https://davidcelekli.com?utm_source
 | Measure | Value |
 |:--|--:|
 | Years in revenue operations | 14+ |
-| Merged pull requests | 451 across 106 projects |
-| Open pull requests | 291 across 197 projects |
-| Stars of projects I've merged into | 697,052 |
-| Stars of all projects I've contributed to | 2,065,773 across 246 projects |
+| Merged pull requests | 457 across 108 projects |
+| Open pull requests | 288 across 195 projects |
+| Stars of projects I've merged into | 729,599 |
+| Stars of all projects I've contributed to | 2,079,466 across 247 projects |
 
 <sub>From GitHub's public API, updated daily, last on December 28, 2026. Stars show each project's reach, not personal credit; a project is counted once.</sub>
 <!-- glance:end -->
@@ -135,7 +135,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <!-- contributions:start -->
-**451 pull requests merged across 106 projects, and 291 open across 197 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 28, 2026.</sub>
+**457 pull requests merged across 108 projects, and 288 open across 195 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 28, 2026.</sub>
 
 ### The 10 most-starred projects with a merged fix
 
@@ -147,13 +147,13 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 | **[wshobson/agents](https://github.com/wshobson/agents)**<br><sub>44.2k stars · 7 merged</sub> | Billing examples that AI coding agents copy charged a customer twice for the same month after a declined card was retried: $200 instead of $100. A successful retry now completes that month, so nothing more is due. [#945](https://github.com/wshobson/agents/pull/945) |
 | **[Umami](https://github.com/umami-software/umami)**<br><sub>41.1k stars · 1 merged</sub> | Added the first tests for the retention and UTM reports. [#4886](https://github.com/umami-software/umami/pull/4886) |
 | **[Actual Budget](https://github.com/actualbudget/actual)**<br><sub>31.1k stars · 1 merged</sub> | Splitting $10.01 in half lost a cent. Percentage splits now add up to the exact total. [#9945](https://github.com/actualbudget/actual/pull/9945) |
+| **[plausible/analytics](https://github.com/plausible/analytics)**<br><sub>30.2k stars · 1 merged</sub> | Add tests for duration and percentage formatters and period shifting [#6999](https://github.com/plausible/analytics/pull/6999) |
 | **[Bagisto](https://github.com/bagisto/bagisto)**<br><sub>28.7k stars · 2 merged</sub> | The purchase funnel counted all guests who left without giving an email as one visitor, so the purchase rate looked too high: 33.3% instead of 20% in the test case. Each of those carts now counts as its own visitor. [#11727](https://github.com/bagisto/bagisto/pull/11727) |
 | **[Monica](https://github.com/monicahq/monica)**<br><sub>26.2k stars · 3 merged</sub> | Apps can now download a whole group's contact cards as one file. [#8198](https://github.com/monicahq/monica/pull/8198) |
 | **[Opik](https://github.com/comet-ml/opik)**<br><sub>23.7k stars · 7 merged</sub> | Resuming an interrupted evaluation dropped the pass or fail verdicts already saved, so in one worked example a 75% pass rate was reported as 100%. The saved verdicts are now kept. [#10698](https://github.com/comet-ml/opik/pull/10698) |
-| **[Cube](https://github.com/cube-js/cube)**<br><sub>21.8k stars · 1 merged</sub> | Table columns and the annotations they're built from had mismatched types. [#13449](https://github.com/cube-js/cube/pull/13449) |
 
 <details>
-<summary><strong>All 451 merged pull requests, by project stars</strong> (106 projects)</summary>
+<summary><strong>All 457 merged pull requests, by project stars</strong> (108 projects)</summary>
 
 <details>
 <summary><strong>AnythingLLM</strong> · 69.7k stars · 2 merged</summary>
@@ -215,6 +215,15 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 [actualbudget/actual](https://github.com/actualbudget/actual)
 
 - Splitting $10.01 in half lost a cent. Percentage splits now add up to the exact total. [#9945](https://github.com/actualbudget/actual/pull/9945)
+
+</details>
+
+<details>
+<summary><strong>plausible/analytics</strong> · 30.2k stars · 1 merged</summary>
+
+[plausible/analytics](https://github.com/plausible/analytics)
+
+- Add tests for duration and percentage formatters and period shifting [#6999](https://github.com/plausible/analytics/pull/6999)
 
 </details>
 
@@ -525,10 +534,11 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>Radzen Blazor</strong> · 4.4k stars · 2 merged</summary>
+<summary><strong>Radzen Blazor</strong> · 4.4k stars · 3 merged</summary>
 
 [radzenhq/radzen-blazor](https://github.com/radzenhq/radzen-blazor)
 
+- In a filtered table, the Count total included hidden rows (5 when only 2 were visible) and the standard deviation and variance totals showed an error. All three are now right for the visible rows. [#2957](https://github.com/radzenhq/radzen-blazor/pull/2957)
 - A date written in SUMIFS, COUNTIF and similar criteria matched nothing, so summing December invoices with ">=12/1/2026" gave 0 instead of 1,200 and no error showed. Written dates are now compared with date cells. [#2954](https://github.com/radzenhq/radzen-blazor/pull/2954)
 - Spreadsheet rounding changed amounts that were already exact: ROUNDDOWN(4.35, 2) gave 4.34, as did thousands of other cent amounts. ROUND, ROUNDUP, ROUNDDOWN and TRUNC now work on decimal digits. [#2942](https://github.com/radzenhq/radzen-blazor/pull/2942)
 
@@ -711,6 +721,15 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
+<summary><strong>Pay</strong> · 2.3k stars · 1 merged</summary>
+
+[pay-rails/pay](https://github.com/pay-rails/pay)
+
+- Changing the seats or plan of a Paddle subscription silently removed its add-ons: 5 seats at $30 plus a $10 add-on billed $150, not $160. Add-ons are now kept. [#1357](https://github.com/pay-rails/pay/pull/1357)
+
+</details>
+
+<details>
 <summary><strong>Agent HUD</strong> · 2.2k stars · 2 merged</summary>
 
 [jazzenchen/agent-hud-open](https://github.com/jazzenchen/agent-hud-open)
@@ -869,10 +888,11 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>WYGIWYH</strong> · 918 stars · 6 merged</summary>
+<summary><strong>WYGIWYH</strong> · 918 stars · 7 merged</summary>
 
 [eitchtee/WYGIWYH](https://github.com/eitchtee/WYGIWYH)
 
+- A holding without a price raised the chart's Invested line but not its Value line, so a gain looked like a loss of R$ 9,500. Such holdings are now left out of both lines. [#734](https://github.com/eitchtee/WYGIWYH/pull/734)
 - An investment without a price yet counted as worthless once converted to another currency: a fund just bought for $2,000 showed as a loss of R$10,000. It now counts at its cost until it has a price. [#730](https://github.com/eitchtee/WYGIWYH/pull/730)
 - With exchange rates entered in both directions, the converter used today's rate (1 EUR = $1.17) while the list below it showed one from a year ago ($1.25). The list now uses the closest rate too. [#728](https://github.com/eitchtee/WYGIWYH/pull/728)
 - With no exchange rate, the dollar-cost averaging page valued 0.1 BTC bought for $5,000 at $0.00 and showed a $5,000 loss (-100%). Value and profit now show "-" until there is a rate. [#726](https://github.com/eitchtee/WYGIWYH/pull/726)
@@ -1004,7 +1024,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>Blnk</strong> · 640 stars · 2 merged</summary>
+<summary><strong>Blnk</strong> · 641 stars · 2 merged</summary>
 
 [blnkfinance/blnk](https://github.com/blnkfinance/blnk)
 
@@ -1100,10 +1120,12 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>OpenTerminalUI</strong> · 428 stars · 2 merged</summary>
+<summary><strong>OpenTerminalUI</strong> · 428 stars · 4 merged</summary>
 
 [Hitheshkaranth/OpenTerminalUI](https://github.com/Hitheshkaranth/OpenTerminalUI)
 
+- Buying a second share made the portfolio line jump from 100% to 200% although no price had moved. New purchases no longer count as gains in the benchmark comparison. [#14](https://github.com/Hitheshkaranth/OpenTerminalUI/pull/14)
+- A CSV with two rows of the same share could stop the portfolio import half way with a server error. Every row is now imported as its own holding. [#13](https://github.com/Hitheshkaranth/OpenTerminalUI/pull/13)
 - Analytics for a named portfolio failed to load at all. They now load, and return, daily profit, drawdown and dividends add up: 10 shares bought at 100 and now at 110 show a 0.1% return on 100,000. [#12](https://github.com/Hitheshkaranth/OpenTerminalUI/pull/12)
 - Portfolio risk figures weighted shares by how many were held, not by their value: 10,000 in a calm share got 91% of the weight next to 50,000 in a volatile one, and beta showed 0.60. Weighted by value, it is 1.36. [#11](https://github.com/Hitheshkaranth/OpenTerminalUI/pull/11)
 
@@ -1139,7 +1161,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>ORBIT</strong> · 382 stars · 6 merged</summary>
+<summary><strong>ORBIT</strong> · 383 stars · 6 merged</summary>
 
 [schmitech/orbit](https://github.com/schmitech/orbit)
 
@@ -1182,7 +1204,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>judge-checker</strong> · 284 stars · 11 merged</summary>
+<summary><strong>judge-checker</strong> · 283 stars · 11 merged</summary>
 
 [Ade-Adeleke/judge-checker](https://github.com/Ade-Adeleke/judge-checker)
 
@@ -1221,7 +1243,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>Hermes GenUI</strong> · 244 stars · 1 merged</summary>
+<summary><strong>Hermes GenUI</strong> · 246 stars · 1 merged</summary>
 
 [sagarmainkar/hermes-genui](https://github.com/sagarmainkar/hermes-genui)
 
@@ -1311,7 +1333,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>Opentern</strong> · 118 stars · 1 merged</summary>
+<summary><strong>Opentern</strong> · 119 stars · 1 merged</summary>
 
 [ahaan-shah/opentern](https://github.com/ahaan-shah/opentern)
 
@@ -1457,7 +1479,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>All 291 open pull requests, by project stars</strong> (197 projects)</summary>
+<summary><strong>All 288 open pull requests, by project stars</strong> (195 projects)</summary>
 
 <details>
 <summary><strong>mvanhorn/last30days-skill</strong> · 88.3k stars · 1 open</summary>
@@ -1644,11 +1666,10 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>plausible/analytics</strong> · 30.2k stars · 2 open</summary>
+<summary><strong>plausible/analytics</strong> · 30.2k stars · 1 open</summary>
 
 [plausible/analytics](https://github.com/plausible/analytics)
 
-- Add tests for duration and percentage formatters and period shifting [#6999](https://github.com/plausible/analytics/pull/6999)
 - Don't cache periods that include today as historical [#6998](https://github.com/plausible/analytics/pull/6998)
 
 </details>
@@ -1836,6 +1857,15 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 [vibrantlabsai/ragas](https://github.com/vibrantlabsai/ragas)
 
 - fix(metrics): return NaN instead of 0 for undefined TopicAdherence ratios [#3233](https://github.com/vibrantlabsai/ragas/pull/3233)
+
+</details>
+
+<details>
+<summary><strong>NVIDIA/garak</strong> · 13.6k stars · 1 open</summary>
+
+[NVIDIA/garak](https://github.com/NVIDIA/garak)
+
+- fix(report): show N/A, not DC-5, for uncalibrated detectors [#2799](https://github.com/NVIDIA/garak/pull/2799)
 
 </details>
 
@@ -2228,15 +2258,6 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>Radzen Blazor</strong> · 4.4k stars · 1 open</summary>
-
-[radzenhq/radzen-blazor](https://github.com/radzenhq/radzen-blazor)
-
-- Spreadsheet: count visible rows and show StdDev and Var in table totals [#2957](https://github.com/radzenhq/radzen-blazor/pull/2957)
-
-</details>
-
-<details>
 <summary><strong>Bigcapital</strong> · 4.4k stars · 1 open</summary>
 
 [bigcapitalhq/bigcapital](https://github.com/bigcapitalhq/bigcapital)
@@ -2451,15 +2472,6 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 [invoice-x/invoice2data](https://github.com/invoice-x/invoice2data)
 
 - fix(template_builder): keep apostrophe groups in drafted amounts [#849](https://github.com/invoice-x/invoice2data/pull/849)
-
-</details>
-
-<details>
-<summary><strong>pay-rails/pay</strong> · 2.3k stars · 1 open</summary>
-
-[pay-rails/pay](https://github.com/pay-rails/pay)
-
-- Keep add-ons when changing the quantity or plan of a Paddle Billing subscription [#1357](https://github.com/pay-rails/pay/pull/1357)
 
 </details>
 
@@ -2830,10 +2842,11 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>TimeTracker</strong> · 661 stars · 1 open</summary>
+<summary><strong>TimeTracker</strong> · 661 stars · 2 open</summary>
 
 [DRYTRIX/TimeTracker](https://github.com/DRYTRIX/TimeTracker)
 
+- fix(reports): run custom cron schedules at the times entered [#1169](https://github.com/DRYTRIX/TimeTracker/pull/1169)
 - fix(reports): use the previous month in every monthly scheduled report [#1168](https://github.com/DRYTRIX/TimeTracker/pull/1168)
 
 </details>
@@ -2848,7 +2861,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>Blnk</strong> · 640 stars · 1 open</summary>
+<summary><strong>Blnk</strong> · 641 stars · 1 open</summary>
 
 [blnkfinance/blnk](https://github.com/blnkfinance/blnk)
 
@@ -2959,16 +2972,6 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>OpenTerminalUI</strong> · 428 stars · 2 open</summary>
-
-[Hitheshkaranth/OpenTerminalUI](https://github.com/Hitheshkaranth/OpenTerminalUI)
-
-- fix(portfolio): keep purchases out of the benchmark overlay's gains [#14](https://github.com/Hitheshkaranth/OpenTerminalUI/pull/14)
-- fix(portfolio): import several CSV rows of one symbol [#13](https://github.com/Hitheshkaranth/OpenTerminalUI/pull/13)
-
-</details>
-
-<details>
 <summary><strong>igerber/diff-diff</strong> · 424 stars · 1 open</summary>
 
 [igerber/diff-diff](https://github.com/igerber/diff-diff)
@@ -3023,7 +3026,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>mbzuai-oryx/LoopedWSP</strong> · 241 stars · 2 open</summary>
+<summary><strong>mbzuai-oryx/LoopedWSP</strong> · 243 stars · 2 open</summary>
 
 [mbzuai-oryx/LoopedWSP](https://github.com/mbzuai-oryx/LoopedWSP)
 
@@ -3153,7 +3156,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>Opentern</strong> · 118 stars · 1 open</summary>
+<summary><strong>Opentern</strong> · 119 stars · 1 open</summary>
 
 [ahaan-shah/opentern](https://github.com/ahaan-shah/opentern)
 
