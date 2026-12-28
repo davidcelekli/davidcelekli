@@ -3,7 +3,7 @@
   <img src="./assets/hero.svg" width="100%" alt="David M. Celekli. I build the systems underneath revenue. Open-source tools for revenue operations: 23 agent skills and an end-to-end audit, 354 wiki pages with 721 source notes, 147 questions in an open metrics benchmark, MIT licence and runs on your own exports.">
 </picture>
 
-<p align="center"><a href="https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-website-mobile.svg"><img src="./assets/box-website.svg" width="20%" alt="Website: davidcelekli.com"></picture></a><a href="https://www.linkedin.com/in/davidmcelekli"><picture><source media="(max-width: 600px)" srcset="./assets/box-linkedin-mobile.svg"><img src="./assets/box-linkedin.svg" width="20%" alt="LinkedIn"></picture></a><a href="https://davidcelekli.com/wiki/?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-wiki-mobile.svg"><img src="./assets/box-wiki.svg" width="20%" alt="Read the RevOps wiki"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-merged-mobile.svg?v=448"><img src="./assets/box-merged.svg?v=448" width="20%" alt="Pull requests merged into other people's projects"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-open-mobile.svg?v=285"><img src="./assets/box-open.svg?v=285" width="20%" alt="Pull requests open in other people's projects"></picture></a></p>
+<p align="center"><a href="https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-website-mobile.svg"><img src="./assets/box-website.svg" width="20%" alt="Website: davidcelekli.com"></picture></a><a href="https://www.linkedin.com/in/davidmcelekli"><picture><source media="(max-width: 600px)" srcset="./assets/box-linkedin-mobile.svg"><img src="./assets/box-linkedin.svg" width="20%" alt="LinkedIn"></picture></a><a href="https://davidcelekli.com/wiki/?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-wiki-mobile.svg"><img src="./assets/box-wiki.svg" width="20%" alt="Read the RevOps wiki"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-merged-mobile.svg?v=448"><img src="./assets/box-merged.svg?v=448" width="20%" alt="Pull requests merged into other people's projects"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-open-mobile.svg?v=289"><img src="./assets/box-open.svg?v=289" width="20%" alt="Pull requests open in other people's projects"></picture></a></p>
 
 I've spent 14+ years in revenue operations, building the systems underneath revenue: territory models, forecasting, pipeline, quote-to-cash, usage-based billing and GTM data.
 
@@ -18,9 +18,9 @@ Career and results are on [davidcelekli.com](https://davidcelekli.com?utm_source
 |:--|--:|
 | Years in revenue operations | 14+ |
 | Merged pull requests | 448 across 105 projects |
-| Open pull requests | 285 across 194 projects |
-| Stars of projects I've merged into | 692,626 |
-| Stars of all projects I've contributed to | 2,064,552 across 245 projects |
+| Open pull requests | 289 across 196 projects |
+| Stars of projects I've merged into | 692,639 |
+| Stars of all projects I've contributed to | 2,064,585 across 245 projects |
 
 <sub>From GitHub's public API, updated daily, last on December 28, 2026. Stars show each project's reach, not personal credit; a project is counted once.</sub>
 <!-- glance:end -->
@@ -135,7 +135,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <!-- contributions:start -->
-**448 pull requests merged across 105 projects, and 285 open across 194 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 28, 2026.</sub>
+**448 pull requests merged across 105 projects, and 289 open across 196 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 28, 2026.</sub>
 
 ### The 10 most-starred projects with a merged fix
 
@@ -887,7 +887,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 
 [sneg55/warpdrive](https://github.com/sneg55/warpdrive)
 
-- fix(contacts): keep the merged record's details when the survivor has none [#120](https://github.com/sneg55/warpdrive/pull/120)
+- Merging two duplicate organizations kept only one record's details, so a domain, revenue or custom field that only the other had was lost. The kept record now takes over what it is missing and combines the labels; its own values stay. [#120](https://github.com/sneg55/warpdrive/pull/120)
 - If the connection dropped while moving or archiving several deals at once, nothing told you. You now see that the change could not be confirmed and to check the record before trying again. [#119](https://github.com/sneg55/warpdrive/pull/119)
 - A deal created in a late stage dropped out of that stage's count in the sales funnel once it was moved back. In a ten-deal example the funnel showed 2 deals reaching Negotiation instead of 4. It now counts the stage a deal started in. [#118](https://github.com/sneg55/warpdrive/pull/118)
 - Moving several deals to a stage at once left no line in their history, so the stats page counted 20 days in Proposal and none in Qualified for a deal that spent 10 in each. Each bulk move is now recorded like a single one. [#117](https://github.com/sneg55/warpdrive/pull/117)
@@ -1027,7 +1027,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>Mustang</strong> · 533 stars · 2 merged</summary>
+<summary><strong>Mustang</strong> · 534 stars · 2 merged</summary>
 
 [ZUGFeRD/mustangproject](https://github.com/ZUGFeRD/mustangproject)
 
@@ -1446,7 +1446,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>All 285 open pull requests, by project stars</strong> (194 projects)</summary>
+<summary><strong>All 289 open pull requests, by project stars</strong> (196 projects)</summary>
 
 <details>
 <summary><strong>mvanhorn/last30days-skill</strong> · 88.3k stars · 1 open</summary>
@@ -2108,10 +2108,11 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>Countly</strong> · 5.9k stars · 2 open</summary>
+<summary><strong>Countly</strong> · 5.9k stars · 3 open</summary>
 
 [Countly/countly-server](https://github.com/Countly/countly-server)
 
+- \[fix\]\[alerts\] Compare the bounce rate, not the number of bounces, in view alerts [#8407](https://github.com/Countly/countly-server/pull/8407)
 - \[fix\]\[alerts\] Count each person once in monthly user alerts [#8405](https://github.com/Countly/countly-server/pull/8405)
 - \[fix\]\[reports\] Show the push section for apps with credentials in plugins.push, and cap its previous total [#8372](https://github.com/Countly/countly-server/pull/8372)
 
@@ -2937,6 +2938,16 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
+<summary><strong>OpenTerminalUI</strong> · 428 stars · 2 open</summary>
+
+[Hitheshkaranth/OpenTerminalUI](https://github.com/Hitheshkaranth/OpenTerminalUI)
+
+- fix(portfolio): keep purchases out of the benchmark overlay's gains [#14](https://github.com/Hitheshkaranth/OpenTerminalUI/pull/14)
+- fix(portfolio): import several CSV rows of one symbol [#13](https://github.com/Hitheshkaranth/OpenTerminalUI/pull/13)
+
+</details>
+
+<details>
 <summary><strong>igerber/diff-diff</strong> · 423 stars · 1 open</summary>
 
 [igerber/diff-diff](https://github.com/igerber/diff-diff)
@@ -3117,6 +3128,15 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 [microsoft/cat-agent-skills](https://github.com/microsoft/cat-agent-skills)
 
 - Add Quote Discount Check skill [#485](https://github.com/microsoft/cat-agent-skills/pull/485)
+
+</details>
+
+<details>
+<summary><strong>Opentern</strong> · 118 stars · 1 open</summary>
+
+[ahaan-shah/opentern](https://github.com/ahaan-shah/opentern)
+
+- Strategy Lab: walk-forward's Efficiency counts open trades on both sides [#177](https://github.com/ahaan-shah/opentern/pull/177)
 
 </details>
 
