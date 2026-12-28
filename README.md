@@ -3,7 +3,7 @@
   <img src="./assets/hero.svg" width="100%" alt="David M. Celekli. I build the systems underneath revenue. Open-source tools for revenue operations: 23 agent skills and an end-to-end audit, 354 wiki pages with 721 source notes, 147 questions in an open metrics benchmark, MIT licence and runs on your own exports.">
 </picture>
 
-<p align="center"><a href="https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-website-mobile.svg"><img src="./assets/box-website.svg" width="20%" alt="Website: davidcelekli.com"></picture></a><a href="https://www.linkedin.com/in/davidmcelekli"><picture><source media="(max-width: 600px)" srcset="./assets/box-linkedin-mobile.svg"><img src="./assets/box-linkedin.svg" width="20%" alt="LinkedIn"></picture></a><a href="https://davidcelekli.com/wiki/?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-wiki-mobile.svg"><img src="./assets/box-wiki.svg" width="20%" alt="Read the RevOps wiki"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-merged-mobile.svg?v=475"><img src="./assets/box-merged.svg?v=475" width="20%" alt="Pull requests merged into other people's projects"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-open-mobile.svg?v=286"><img src="./assets/box-open.svg?v=286" width="20%" alt="Pull requests open in other people's projects"></picture></a></p>
+<p align="center"><a href="https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-website-mobile.svg"><img src="./assets/box-website.svg" width="20%" alt="Website: davidcelekli.com"></picture></a><a href="https://www.linkedin.com/in/davidmcelekli"><picture><source media="(max-width: 600px)" srcset="./assets/box-linkedin-mobile.svg"><img src="./assets/box-linkedin.svg" width="20%" alt="LinkedIn"></picture></a><a href="https://davidcelekli.com/wiki/?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-wiki-mobile.svg"><img src="./assets/box-wiki.svg" width="20%" alt="Read the RevOps wiki"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-merged-mobile.svg?v=476"><img src="./assets/box-merged.svg?v=476" width="20%" alt="Pull requests merged into other people's projects"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-open-mobile.svg?v=285"><img src="./assets/box-open.svg?v=285" width="20%" alt="Pull requests open in other people's projects"></picture></a></p>
 
 I've spent 14+ years in revenue operations, building the systems underneath revenue: territory models, forecasting, pipeline, quote-to-cash, usage-based billing and GTM data.
 
@@ -17,10 +17,10 @@ Career and results are on [davidcelekli.com](https://davidcelekli.com?utm_source
 | Measure | Value |
 |:--|--:|
 | Years in revenue operations | 14+ |
-| Merged pull requests | 475 across 114 projects |
-| Open pull requests | 286 across 192 projects |
-| Stars of projects I've merged into | 744,064 |
-| Stars of all projects I've contributed to | 2,084,024 across 249 projects |
+| Merged pull requests | 476 across 114 projects |
+| Open pull requests | 285 across 191 projects |
+| Stars of projects I've merged into | 744,069 |
+| Stars of all projects I've contributed to | 2,084,037 across 249 projects |
 
 <sub>From GitHub's public API, updated daily, last on December 28, 2026. Stars show each project's reach, not personal credit; a project is counted once.</sub>
 <!-- glance:end -->
@@ -135,7 +135,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <!-- contributions:start -->
-**475 pull requests merged across 114 projects, and 286 open across 192 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 28, 2026.</sub>
+**476 pull requests merged across 114 projects, and 285 open across 191 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 28, 2026.</sub>
 
 ### The 10 most-starred projects with a merged fix
 
@@ -153,7 +153,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 | **[Opik](https://github.com/comet-ml/opik)**<br><sub>23.7k stars · 7 merged</sub> | Resuming an interrupted evaluation dropped the pass or fail verdicts already saved, so in one worked example a 75% pass rate was reported as 100%. The saved verdicts are now kept. [#10698](https://github.com/comet-ml/opik/pull/10698) |
 
 <details>
-<summary><strong>All 475 merged pull requests, by project stars</strong> (114 projects)</summary>
+<summary><strong>All 476 merged pull requests, by project stars</strong> (114 projects)</summary>
 
 <details>
 <summary><strong>AnythingLLM</strong> · 69.7k stars · 2 merged</summary>
@@ -1299,8 +1299,8 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 
 [Panelica/pnlcs](https://github.com/Panelica/pnlcs)
 
-- fix(reports): keep invoices not due yet apart in Aging Invoices [#767](https://github.com/Panelica/pnlcs/pull/767)
-- fix(reports): take a refund with a credit note off the sales reports once [#757](https://github.com/Panelica/pnlcs/pull/757)
+- The invoice aging report put invoices that were not due yet among the late ones: 1,000 due in two weeks and 200 late looked like 1,200 late. Invoices not yet due now have their own group. [#767](https://github.com/Panelica/pnlcs/pull/767)
+- A fully refunded sale with a credit note came off the sales tax report twice: $100 plus $20 tax, refunded in full, showed -$20 of tax. It now comes to $0, and the sale stays in the month it was paid. [#757](https://github.com/Panelica/pnlcs/pull/757)
 - Customer Retention could read 100% when every customer had left, because it only counted accounts marked active. It now shows customer and revenue churn for each of the last twelve months, from the services that actually ended. [#746](https://github.com/Panelica/pnlcs/pull/746)
 - The server revenue forecast counted a price on a term such as 10 months as if it were charged every month: four services worth 10.00 a month each showed 190.00. It now divides by the term's length, so the same server shows 40.00. [#745](https://github.com/Panelica/pnlcs/pull/745)
 
@@ -1474,10 +1474,11 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>Stickler</strong> · 58 stars · 1 merged</summary>
+<summary><strong>Stickler</strong> · 58 stars · 2 merged</summary>
 
 [awslabs/stickler](https://github.com/awslabs/stickler)
 
+- An invoice total written "Rs. 1,250.00" scored 0 even when the AI returned exactly the same text, because the dot in "Rs." was read as a decimal point. It is now read as 1,250. [#888](https://github.com/awslabs/stickler/pull/888)
 - When scoring data read from documents, a credit note total written $(1,250.00) counted as plus 1,250, so a model that lost the minus got full marks. It now counts as negative, and the model that kept the minus gets them. [#871](https://github.com/awslabs/stickler/pull/871)
 
 </details>
@@ -1545,7 +1546,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>All 286 open pull requests, by project stars</strong> (192 projects)</summary>
+<summary><strong>All 285 open pull requests, by project stars</strong> (191 projects)</summary>
 
 <details>
 <summary><strong>mvanhorn/last30days-skill</strong> · 88.4k stars · 1 open</summary>
@@ -3301,15 +3302,6 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 [every-app/open-analytics](https://github.com/every-app/open-analytics)
 
 - Compare report periods from MCP [#7](https://github.com/every-app/open-analytics/pull/7)
-
-</details>
-
-<details>
-<summary><strong>Stickler</strong> · 58 stars · 1 open</summary>
-
-[awslabs/stickler](https://github.com/awslabs/stickler)
-
-- fix: read "Rs. 1,250.00" as 1250.00 in NumericComparator [#888](https://github.com/awslabs/stickler/pull/888)
 
 </details>
 
