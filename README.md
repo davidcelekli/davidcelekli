@@ -19,8 +19,8 @@ Career and results are on [davidcelekli.com](https://davidcelekli.com?utm_source
 | Years in revenue operations | 14+ |
 | Merged pull requests | 445 across 104 projects |
 | Open pull requests | 283 across 191 projects |
-| Stars of projects I've merged into | 692,428 |
-| Stars of all projects I've contributed to | 2,056,061 across 242 projects |
+| Stars of projects I've merged into | 692,431 |
+| Stars of all projects I've contributed to | 2,056,070 across 242 projects |
 
 <sub>From GitHub's public API, updated daily, last on December 28, 2026. Stars show each project's reach, not personal credit; a project is counted once.</sub>
 <!-- glance:end -->
@@ -740,11 +740,11 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>revive-adserver/revive-adserver</strong> · 1.5k stars · 1 merged</summary>
+<summary><strong>Revive Adserver</strong> · 1.5k stars · 1 merged</summary>
 
 [revive-adserver/revive-adserver](https://github.com/revive-adserver/revive-adserver)
 
-- Fix #1863 Only update the revenue of the changed conversion [#1869](https://github.com/revive-adserver/revive-adserver/pull/1869)
+- Approving one conversion after a price change recalculated the whole hour: a banner with 52 in revenue showed 60, and a monthly campaign's share for that hour dropped to 0. Now only the changed conversion updates revenue. [#1869](https://github.com/revive-adserver/revive-adserver/pull/1869)
 
 </details>
 
@@ -882,7 +882,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>Warpdrive</strong> · 886 stars · 5 merged</summary>
+<summary><strong>Warpdrive</strong> · 887 stars · 5 merged</summary>
 
 [sneg55/warpdrive](https://github.com/sneg55/warpdrive)
 
@@ -2733,7 +2733,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>Warpdrive</strong> · 886 stars · 1 open</summary>
+<summary><strong>Warpdrive</strong> · 887 stars · 1 open</summary>
 
 [sneg55/warpdrive](https://github.com/sneg55/warpdrive)
 
