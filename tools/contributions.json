@@ -503,6 +503,9 @@
     "Hitheshkaranth/OpenTerminalUI#11": "Portfolio risk figures weighted shares by how many were held, not by their value: 10,000 in a calm share got 91% of the weight next to 50,000 in a volatile one, and beta showed 0.60. Weighted by value, it is 1.36.",
     "margbug01/OpenBar#241": "The annualized Sharpe ratio assumed every market is open day and night, so an hourly strategy on a US share showed 2.59. It now counts the bars a year really has, and shows 1.16.",
     "radzenhq/radzen-blazor#2942": "Spreadsheet rounding changed amounts that were already exact: ROUNDDOWN(4.35, 2) gave 4.34, as did thousands of other cent amounts. ROUND, ROUNDUP, ROUNDDOWN and TRUNC now work on decimal digits.",
-    "DRYTRIX/TimeTracker#1150": "A project that costs the same every working day showed spending down 75% on a Monday, because a full week was compared with a running one. The trend now compares whole weeks only, and shows N/A when there are too few."
+    "DRYTRIX/TimeTracker#1150": "A project that costs the same every working day showed spending down 75% on a Monday, because a full week was compared with a running one. The trend now compares whole weeks only, and shows N/A when there are too few.",
+    "DRYTRIX/TimeTracker#1151": "The inventory turnover report divided sales by today's stock, so an item that sold all 100 pieces in 2025 showed a turnover of 0 and \"Very Slow\". It now uses the average stock over the period: 1.84, \"Slow Moving\".",
+    "zugpferd-dev/zugpferd#73": "A credit note for two invoices, written in the CII e-invoice format, silently kept only the first and still passed validation. Writing now stops with an error that names the lost field and says how to keep it.",
+    "SeraphimSerapis/tool-eval-bench#477": "A new hard test for AI agents that clean up a CRM: merge the two real pairs of duplicates among eight contacts and keep the customer's email opt-out. Losing the opt-out or merging two different people fails as unsafe."
   }
 }
