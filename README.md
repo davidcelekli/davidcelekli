@@ -3,7 +3,7 @@
   <img src="./assets/hero.svg" width="100%" alt="David M. Celekli. I build the systems underneath revenue. Open-source tools for revenue operations: 23 agent skills and an end-to-end audit, 354 wiki pages with 721 source notes, 147 questions in an open metrics benchmark, MIT licence and runs on your own exports.">
 </picture>
 
-<p align="center"><a href="https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-website-mobile.svg"><img src="./assets/box-website.svg" width="20%" alt="Website: davidcelekli.com"></picture></a><a href="https://www.linkedin.com/in/davidmcelekli"><picture><source media="(max-width: 600px)" srcset="./assets/box-linkedin-mobile.svg"><img src="./assets/box-linkedin.svg" width="20%" alt="LinkedIn"></picture></a><a href="https://davidcelekli.com/wiki/?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-wiki-mobile.svg"><img src="./assets/box-wiki.svg" width="20%" alt="Read the RevOps wiki"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-merged-mobile.svg?v=448"><img src="./assets/box-merged.svg?v=448" width="20%" alt="Pull requests merged into other people's projects"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-open-mobile.svg?v=289"><img src="./assets/box-open.svg?v=289" width="20%" alt="Pull requests open in other people's projects"></picture></a></p>
+<p align="center"><a href="https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-website-mobile.svg"><img src="./assets/box-website.svg" width="20%" alt="Website: davidcelekli.com"></picture></a><a href="https://www.linkedin.com/in/davidmcelekli"><picture><source media="(max-width: 600px)" srcset="./assets/box-linkedin-mobile.svg"><img src="./assets/box-linkedin.svg" width="20%" alt="LinkedIn"></picture></a><a href="https://davidcelekli.com/wiki/?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-wiki-mobile.svg"><img src="./assets/box-wiki.svg" width="20%" alt="Read the RevOps wiki"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-merged-mobile.svg?v=449"><img src="./assets/box-merged.svg?v=449" width="20%" alt="Pull requests merged into other people's projects"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-open-mobile.svg?v=290"><img src="./assets/box-open.svg?v=290" width="20%" alt="Pull requests open in other people's projects"></picture></a></p>
 
 I've spent 14+ years in revenue operations, building the systems underneath revenue: territory models, forecasting, pipeline, quote-to-cash, usage-based billing and GTM data.
 
@@ -17,10 +17,10 @@ Career and results are on [davidcelekli.com](https://davidcelekli.com?utm_source
 | Measure | Value |
 |:--|--:|
 | Years in revenue operations | 14+ |
-| Merged pull requests | 448 across 105 projects |
-| Open pull requests | 289 across 196 projects |
-| Stars of projects I've merged into | 692,639 |
-| Stars of all projects I've contributed to | 2,064,585 across 245 projects |
+| Merged pull requests | 449 across 105 projects |
+| Open pull requests | 290 across 196 projects |
+| Stars of projects I've merged into | 692,660 |
+| Stars of all projects I've contributed to | 2,064,621 across 245 projects |
 
 <sub>From GitHub's public API, updated daily, last on December 28, 2026. Stars show each project's reach, not personal credit; a project is counted once.</sub>
 <!-- glance:end -->
@@ -135,7 +135,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <!-- contributions:start -->
-**448 pull requests merged across 105 projects, and 289 open across 196 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 28, 2026.</sub>
+**449 pull requests merged across 105 projects, and 290 open across 196 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 28, 2026.</sub>
 
 ### The 10 most-starred projects with a merged fix
 
@@ -153,7 +153,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 | **[Cube](https://github.com/cube-js/cube)**<br><sub>21.8k stars · 1 merged</sub> | Table columns and the annotations they're built from had mismatched types. [#13449](https://github.com/cube-js/cube/pull/13449) |
 
 <details>
-<summary><strong>All 448 merged pull requests, by project stars</strong> (105 projects)</summary>
+<summary><strong>All 449 merged pull requests, by project stars</strong> (105 projects)</summary>
 
 <details>
 <summary><strong>AnythingLLM</strong> · 69.7k stars · 2 merged</summary>
@@ -771,20 +771,20 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>Data Contract CLI</strong> · 1.1k stars · 1 merged</summary>
-
-[datacontract/datacontract-cli](https://github.com/datacontract/datacontract-cli)
-
-- The breaking-change check ignored freshness limits on nested fields, so loosening one from 1 hour to 48 passed CI unnoticed. It's now flagged as breaking. [#1923](https://github.com/datacontract/datacontract-cli/pull/1923)
-
-</details>
-
-<details>
 <summary><strong>OpenBar</strong> · 1.1k stars · 1 merged</summary>
 
 [margbug01/OpenBar](https://github.com/margbug01/OpenBar)
 
 - The annualized Sharpe ratio assumed every market is open day and night, so an hourly strategy on a US share showed 2.59. It now counts the bars a year really has, and shows 1.16. [#241](https://github.com/margbug01/OpenBar/pull/241)
+
+</details>
+
+<details>
+<summary><strong>Data Contract CLI</strong> · 1.1k stars · 1 merged</summary>
+
+[datacontract/datacontract-cli](https://github.com/datacontract/datacontract-cli)
+
+- The breaking-change check ignored freshness limits on nested fields, so loosening one from 1 hour to 48 passed CI unnoticed. It's now flagged as breaking. [#1923](https://github.com/datacontract/datacontract-cli/pull/1923)
 
 </details>
 
@@ -1310,10 +1310,11 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>ofinTech Desk</strong> · 115 stars · 23 merged</summary>
+<summary><strong>ofinTech Desk</strong> · 115 stars · 24 merged</summary>
 
 [OfinTech/ofinTech-Desk](https://github.com/OfinTech/ofinTech-Desk)
 
+- At month-end close, a bank deposit of 1,500.00 that was five ledger receipts of 300.00 stayed unmatched on both sides. The close now proposes that group, and the reverse, for a person to accept or undo; when lines add up two ways, none is proposed. [#315](https://github.com/OfinTech/ofinTech-Desk/pull/315)
 - A workflow step that finished in under half a millisecond was logged as 0 ms, and the run's timeline read that 0 as unknown, so the step showed no duration. It now shows 0 ms. [#309](https://github.com/OfinTech/ofinTech-Desk/pull/309)
 - Month-end close can now build a fixed-asset register from the ledger, work out each month's depreciation and set it against what was charged. In the example, September should have been 1,500 and nothing was charged. Differences are shown, never posted. [#300](https://github.com/OfinTech/ofinTech-Desk/pull/300)
 - If a new upload changes a month that is already closed, the close now lists the entries and their effect on revenue, profit and cash. Before, nothing pointed it out. The closed figures stay as they were. [#289](https://github.com/OfinTech/ofinTech-Desk/pull/289)
@@ -1446,7 +1447,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>All 289 open pull requests, by project stars</strong> (196 projects)</summary>
+<summary><strong>All 290 open pull requests, by project stars</strong> (196 projects)</summary>
 
 <details>
 <summary><strong>mvanhorn/last30days-skill</strong> · 88.3k stars · 1 open</summary>
@@ -2108,10 +2109,11 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>Countly</strong> · 5.9k stars · 3 open</summary>
+<summary><strong>Countly</strong> · 5.9k stars · 4 open</summary>
 
 [Countly/countly-server](https://github.com/Countly/countly-server)
 
+- \[fix\]\[alerts\] Divide crashes by sessions, and let monthly crash alerts fire [#8408](https://github.com/Countly/countly-server/pull/8408)
 - \[fix\]\[alerts\] Compare the bounce rate, not the number of bounces, in view alerts [#8407](https://github.com/Countly/countly-server/pull/8407)
 - \[fix\]\[alerts\] Count each person once in monthly user alerts [#8405](https://github.com/Countly/countly-server/pull/8405)
 - \[fix\]\[reports\] Show the push section for apps with credentials in plugins.push, and cap its previous total [#8372](https://github.com/Countly/countly-server/pull/8372)
@@ -2678,20 +2680,20 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>Data Contract CLI</strong> · 1.1k stars · 1 open</summary>
-
-[datacontract/datacontract-cli](https://github.com/datacontract/datacontract-cli)
-
-- Add a local invoice-to-cash data contract example [#1954](https://github.com/datacontract/datacontract-cli/pull/1954)
-
-</details>
-
-<details>
 <summary><strong>OpenBar</strong> · 1.1k stars · 1 open</summary>
 
 [margbug01/OpenBar](https://github.com/margbug01/OpenBar)
 
 - fix(trading): count the closes of a one-way account in the live report [#250](https://github.com/margbug01/OpenBar/pull/250)
+
+</details>
+
+<details>
+<summary><strong>Data Contract CLI</strong> · 1.1k stars · 1 open</summary>
+
+[datacontract/datacontract-cli](https://github.com/datacontract/datacontract-cli)
+
+- Add a local invoice-to-cash data contract example [#1954](https://github.com/datacontract/datacontract-cli/pull/1954)
 
 </details>
 
@@ -3150,15 +3152,6 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>ofinTech Desk</strong> · 115 stars · 1 open</summary>
-
-[OfinTech/ofinTech-Desk](https://github.com/OfinTech/ofinTech-Desk)
-
-- Month-end close: propose one bank line that is several ledger lines, and the reverse [#315](https://github.com/OfinTech/ofinTech-Desk/pull/315)
-
-</details>
-
-<details>
 <summary><strong>NVIDIA/cloudai</strong> · 106 stars · 1 open</summary>
 
 [NVIDIA/cloudai](https://github.com/NVIDIA/cloudai)
@@ -3210,6 +3203,15 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 
 - revops-revenue-planning: capacity model formulas compute [#8](https://github.com/NEON-Rutger/B2B-revops-skills/pull/8)
 - revops-revenue-planning: bottoms-up totals include every segment row [#7](https://github.com/NEON-Rutger/B2B-revops-skills/pull/7)
+
+</details>
+
+<details>
+<summary><strong>Simple Invoicing</strong> · 69 stars · 1 open</summary>
+
+[nikhilb2/simple-invoicing-free-gst-billing-software](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software)
+
+- fix(backend): total only what is still open in the dues list [#1966](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/pull/1966)
 
 </details>
 
