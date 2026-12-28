@@ -3,7 +3,7 @@
   <img src="./assets/hero.svg" width="100%" alt="David M. Celekli. I build the systems underneath revenue. Open-source tools for revenue operations: 23 agent skills and an end-to-end audit, 354 wiki pages with 721 source notes, 147 questions in an open metrics benchmark, MIT licence and runs on your own exports.">
 </picture>
 
-<p align="center"><a href="https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-website-mobile.svg"><img src="./assets/box-website.svg" width="20%" alt="Website: davidcelekli.com"></picture></a><a href="https://www.linkedin.com/in/davidmcelekli"><picture><source media="(max-width: 600px)" srcset="./assets/box-linkedin-mobile.svg"><img src="./assets/box-linkedin.svg" width="20%" alt="LinkedIn"></picture></a><a href="https://davidcelekli.com/wiki/?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-wiki-mobile.svg"><img src="./assets/box-wiki.svg" width="20%" alt="Read the RevOps wiki"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-merged-mobile.svg?v=434"><img src="./assets/box-merged.svg?v=434" width="20%" alt="Pull requests merged into other people's projects"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-open-mobile.svg?v=292"><img src="./assets/box-open.svg?v=292" width="20%" alt="Pull requests open in other people's projects"></picture></a></p>
+<p align="center"><a href="https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-website-mobile.svg"><img src="./assets/box-website.svg" width="20%" alt="Website: davidcelekli.com"></picture></a><a href="https://www.linkedin.com/in/davidmcelekli"><picture><source media="(max-width: 600px)" srcset="./assets/box-linkedin-mobile.svg"><img src="./assets/box-linkedin.svg" width="20%" alt="LinkedIn"></picture></a><a href="https://davidcelekli.com/wiki/?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-wiki-mobile.svg"><img src="./assets/box-wiki.svg" width="20%" alt="Read the RevOps wiki"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-merged-mobile.svg?v=435"><img src="./assets/box-merged.svg?v=435" width="20%" alt="Pull requests merged into other people's projects"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-open-mobile.svg?v=291"><img src="./assets/box-open.svg?v=291" width="20%" alt="Pull requests open in other people's projects"></picture></a></p>
 
 I've spent 14+ years in revenue operations, building the systems underneath revenue: territory models, forecasting, pipeline, quote-to-cash, usage-based billing and GTM data.
 
@@ -17,10 +17,10 @@ Career and results are on [davidcelekli.com](https://davidcelekli.com?utm_source
 | Measure | Value |
 |:--|--:|
 | Years in revenue operations | 14+ |
-| Merged pull requests | 434 across 103 projects |
-| Open pull requests | 292 across 198 projects |
-| Stars of projects I've merged into | 690,470 |
-| Stars of all projects I've contributed to | 2,055,012 across 241 projects |
+| Merged pull requests | 435 across 103 projects |
+| Open pull requests | 291 across 197 projects |
+| Stars of projects I've merged into | 690,478 |
+| Stars of all projects I've contributed to | 2,055,031 across 241 projects |
 
 <sub>From GitHub's public API, updated daily, last on December 28, 2026. Stars show each project's reach, not personal credit; a project is counted once.</sub>
 <!-- glance:end -->
@@ -135,7 +135,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <!-- contributions:start -->
-**434 pull requests merged across 103 projects, and 292 open across 198 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 28, 2026.</sub>
+**435 pull requests merged across 103 projects, and 291 open across 197 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 28, 2026.</sub>
 
 ### The 10 most-starred projects with a merged fix
 
@@ -153,7 +153,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 | **[Cube](https://github.com/cube-js/cube)**<br><sub>21.8k stars · 1 merged</sub> | Table columns and the annotations they're built from had mismatched types. [#13449](https://github.com/cube-js/cube/pull/13449) |
 
 <details>
-<summary><strong>All 434 merged pull requests, by project stars</strong> (103 projects)</summary>
+<summary><strong>All 435 merged pull requests, by project stars</strong> (103 projects)</summary>
 
 <details>
 <summary><strong>AnythingLLM</strong> · 69.7k stars · 2 merged</summary>
@@ -949,10 +949,11 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>TimeTracker</strong> · 661 stars · 24 merged</summary>
+<summary><strong>TimeTracker</strong> · 661 stars · 25 merged</summary>
 
 [DRYTRIX/TimeTracker](https://github.com/DRYTRIX/TimeTracker)
 
+- A rejected expense still counted on a project's Health page, so a 10,000 budget with 6,000 of billable time and a rejected 5,000 expense showed 110% burn, Critical. Rejected expenses are now left out: 60%, Healthy. [#1161](https://github.com/DRYTRIX/TimeTracker/pull/1161)
 - The inventory turnover report divided sales by today's stock, so an item that sold all 100 pieces in 2025 showed a turnover of 0 and "Very Slow". It now uses the average stock over the period: 1.84, "Slow Moving". [#1151](https://github.com/DRYTRIX/TimeTracker/pull/1151)
 - A project that costs the same every working day showed spending down 75% on a Monday, because a full week was compared with a running one. The trend now compares whole weeks only, and shows N/A when there are too few. [#1150](https://github.com/DRYTRIX/TimeTracker/pull/1150)
 - The Estimates vs Actuals report counted only time logged on tasks. A project estimated at 100 hours, with 60 on tasks and 70 logged directly on the project, showed as 40 under. It now shows as 30 over. [#1147](https://github.com/DRYTRIX/TimeTracker/pull/1147)
@@ -1203,7 +1204,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>judge-checker</strong> · 179 stars · 10 merged</summary>
+<summary><strong>judge-checker</strong> · 180 stars · 10 merged</summary>
 
 [Ade-Adeleke/judge-checker](https://github.com/Ade-Adeleke/judge-checker)
 
@@ -1221,7 +1222,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>Panelica</strong> · 165 stars · 2 merged</summary>
+<summary><strong>Panelica</strong> · 166 stars · 2 merged</summary>
 
 [Panelica/pnlcs](https://github.com/Panelica/pnlcs)
 
@@ -1416,7 +1417,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>All 292 open pull requests, by project stars</strong> (198 projects)</summary>
+<summary><strong>All 291 open pull requests, by project stars</strong> (197 projects)</summary>
 
 <details>
 <summary><strong>mvanhorn/last30days-skill</strong> · 88.2k stars · 1 open</summary>
@@ -2771,15 +2772,6 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>TimeTracker</strong> · 661 stars · 1 open</summary>
-
-[DRYTRIX/TimeTracker](https://github.com/DRYTRIX/TimeTracker)
-
-- fix(projects): leave rejected expenses out of project health [#1161](https://github.com/DRYTRIX/TimeTracker/pull/1161)
-
-</details>
-
-<details>
 <summary><strong>microsoft/finops-toolkit</strong> · 642 stars · 1 open</summary>
 
 [microsoft/finops-toolkit](https://github.com/microsoft/finops-toolkit)
@@ -3011,7 +3003,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>judge-checker</strong> · 179 stars · 1 open</summary>
+<summary><strong>judge-checker</strong> · 180 stars · 1 open</summary>
 
 [Ade-Adeleke/judge-checker](https://github.com/Ade-Adeleke/judge-checker)
 
@@ -3038,7 +3030,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>Panelica</strong> · 165 stars · 2 open</summary>
+<summary><strong>Panelica</strong> · 166 stars · 2 open</summary>
 
 [Panelica/pnlcs](https://github.com/Panelica/pnlcs)
 
