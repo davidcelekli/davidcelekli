@@ -99,6 +99,25 @@ class Profile(unittest.TestCase):
         for name in projects:
             self.assertIn(f"(https://github.com/{name})", self.full_list())
 
+    def test_the_readme_folds_every_project_by_stars_with_each_pull_request(self):
+        u.main([], today=DAY)
+        block = self.readme().split(u.START)[1].split(u.END)[0]
+        merged_part = block.split("<summary><strong>All ")[1]
+        open_part = block.split("<summary><strong>All ")[2]
+        self.assertIn("merged pull requests, by project stars", merged_part.splitlines()[0])
+        self.assertIn("open pull requests, by project stars", open_part.splitlines()[0])
+        notes = json.loads((self.dir / "tools" / "contributions.json").read_text())
+        for state, part in (("merged", merged_part), ("open", open_part)):
+            rows = u.by_project([{"number": n["number"], "title": n["title"], "url": n["url"], "repository": n["repository"]}
+                                 for n in self.found[state]])
+            shown = re.findall(r"^\[([^\]]+)\]\(https://github\.com/\1\)$", part, re.M)
+            self.assertEqual(shown, [r["nameWithOwner"] for r, _ in rows], state)  # every project, most stars first
+            self.assertEqual(part.count("</summary>"), len(rows) + 1, state)  # its own summary, then one per project
+            for repo, prs in rows:
+                for p in prs:
+                    text = u.describe(p, notes) if state == "merged" else u.plain(p["title"])
+                    self.assertIn(f"- {text} [#{p['number']}]({p['url']})", part)
+
     def test_no_issue_when_every_merge_is_described(self):
         body = self.dir / "issue.md"
         u.main(["--issue-body", str(body)], today=DAY)

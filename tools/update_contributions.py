@@ -10,6 +10,7 @@ On any doubt about the data it stops and leaves README.md as it was. Standard li
 """
 import argparse
 import datetime
+import html
 import json
 import os
 import re
@@ -23,7 +24,6 @@ from zoneinfo import ZoneInfo
 AUTHOR = "davidcelekli"
 OWN = {"davidcelekli", "rudycelekli"}  # not upstream work
 PAPERWORK = {"espocrm/cla"}  # a licence sign-up
-TOP_OPEN = 10
 TOP = 10  # merged projects shown on the README; the rest are in CONTRIBUTIONS.md
 ROOT = Path(__file__).resolve().parent.parent
 README = ROOT / "README.md"
@@ -162,8 +162,20 @@ def totals(merged, opened, m, o, today):
             f"material a project was missing. <sub>Counts and stars update daily from GitHub, last on {today:%B} {today.day}, {today.year}.</sub>")
 
 
+def folded(rows, notes, verb, text):
+    """One collapsed entry per project, most stars first; opened, it lists each pull request with its line."""
+    out = []
+    for repo, prs in rows:
+        name = repo["nameWithOwner"]
+        out += ["<details>", f"<summary><strong>{html.escape(notes['names'].get(name, name))}</strong> · "
+                f"{stars(repo['stargazerCount'])} stars · {len(prs)} {verb}</summary>", "",
+                f"[{name}](https://github.com/{name})", "",
+                *(f"- {text(p)} [#{p['number']}]({p['url']})" for p in prs), "", "</details>", ""]
+    return out
+
+
 def section(merged, opened, notes, today):
-    """The README block: totals, the ten most-starred projects with a merge, and links to the full list."""
+    """The README block: totals, the ten most-starred projects with a merge, then every project folded by stars, merged and open."""
     m, o = by_project(merged), by_project(opened)
     out = [totals(merged, opened, m, o, today), "", f"### The {min(TOP, len(m))} most-starred projects with a merged fix", "",
            "| Project | The newest fix |", "|:--|:--|"]
@@ -171,10 +183,14 @@ def section(merged, opened, notes, today):
         name = repo["nameWithOwner"]
         out.append(f"| **[{notes['names'].get(name, name)}](https://github.com/{name})**<br><sub>{stars(repo['stargazerCount'])} stars · "
                    f"{len(prs)} merged</sub> | {describe(prs[0], notes)} [#{prs[0]['number']}]({prs[0]['url']}) |")
-    out += ["", f"**[Every merged fix, one line each]({CONTRIBUTIONS.name})** ({count(len(m), 'project')}, by stars) · "
-            f"[The same fixes by theme]({THEMES_URL}) · [The six rules they apply](#where-the-fixes-come-from)",
-            "", "<details>", f"<summary><strong>Open for review: the {min(TOP_OPEN, len(o))} most-starred of {count(len(o), 'project')}</strong></summary>",
-            "", *open_rows(o[:TOP_OPEN]), "", f"The rest are in [{CONTRIBUTIONS.name}]({CONTRIBUTIONS.name}#open-for-review).", "", "</details>"]
+    out += ["", "<details>", f"<summary><strong>All {count(len(merged), 'merged pull request')}, by project stars</strong> "
+            f"({count(len(m), 'project')})</summary>", "",
+            *folded(m, notes, "merged", lambda p: describe(p, notes)), "</details>",
+            "", "<details>", f"<summary><strong>All {count(len(opened), 'open pull request')}, by project stars</strong> "
+            f"({count(len(o), 'project')})</summary>", "",
+            *folded(o, notes, "open", lambda p: plain(p["title"])), "</details>",
+            "", f"[Every merged fix in one table]({CONTRIBUTIONS.name}) · "
+            f"[The same fixes by theme]({THEMES_URL}) · [The six rules they apply](#where-the-fixes-come-from)"]
     return "\n".join(out)
 
 
