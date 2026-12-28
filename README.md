@@ -3,7 +3,7 @@
   <img src="./assets/hero.svg" width="100%" alt="David M. Celekli. I build the systems underneath revenue. Open-source tools for revenue operations: 23 agent skills and an end-to-end audit, 354 wiki pages with 721 source notes, 147 questions in an open metrics benchmark, MIT licence and runs on your own exports.">
 </picture>
 
-<p align="center"><a href="https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-website-mobile.svg"><img src="./assets/box-website.svg" width="20%" alt="Website: davidcelekli.com"></picture></a><a href="https://www.linkedin.com/in/davidmcelekli"><picture><source media="(max-width: 600px)" srcset="./assets/box-linkedin-mobile.svg"><img src="./assets/box-linkedin.svg" width="20%" alt="LinkedIn"></picture></a><a href="https://davidcelekli.com/wiki/?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-wiki-mobile.svg"><img src="./assets/box-wiki.svg" width="20%" alt="Read the RevOps wiki"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-merged-mobile.svg?v=420"><img src="./assets/box-merged.svg?v=420" width="20%" alt="Pull requests merged into other people's projects"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-open-mobile.svg?v=289"><img src="./assets/box-open.svg?v=289" width="20%" alt="Pull requests open in other people's projects"></picture></a></p>
+<p align="center"><a href="https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-website-mobile.svg"><img src="./assets/box-website.svg" width="20%" alt="Website: davidcelekli.com"></picture></a><a href="https://www.linkedin.com/in/davidmcelekli"><picture><source media="(max-width: 600px)" srcset="./assets/box-linkedin-mobile.svg"><img src="./assets/box-linkedin.svg" width="20%" alt="LinkedIn"></picture></a><a href="https://davidcelekli.com/wiki/?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-wiki-mobile.svg"><img src="./assets/box-wiki.svg" width="20%" alt="Read the RevOps wiki"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-merged-mobile.svg?v=420"><img src="./assets/box-merged.svg?v=420" width="20%" alt="Pull requests merged into other people's projects"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-open-mobile.svg?v=293"><img src="./assets/box-open.svg?v=293" width="20%" alt="Pull requests open in other people's projects"></picture></a></p>
 
 I've spent 14+ years in revenue operations, building the systems underneath revenue: territory models, forecasting, pipeline, quote-to-cash, usage-based billing and GTM data.
 
@@ -18,9 +18,9 @@ Career and results are on [davidcelekli.com](https://davidcelekli.com?utm_source
 |:--|--:|
 | Years in revenue operations | 14+ |
 | Merged pull requests | 420 across 100 projects |
-| Open pull requests | 289 across 195 projects |
-| Stars of projects I've merged into | 684,199 |
-| Stars of all projects I've contributed to | 2,053,275 across 239 projects |
+| Open pull requests | 293 across 199 projects |
+| Stars of projects I've merged into | 684,257 |
+| Stars of all projects I've contributed to | 2,053,402 across 239 projects |
 
 <sub>From GitHub's public API, updated daily, last on December 27, 2026. Stars show each project's reach, not personal credit; a project is counted once.</sub>
 <!-- glance:end -->
@@ -135,7 +135,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <!-- contributions:start -->
-**420 pull requests merged across 100 projects, and 289 open across 195 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 27, 2026.</sub>
+**420 pull requests merged across 100 projects, and 293 open across 199 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 27, 2026.</sub>
 
 ### The 10 most-starred projects with a merged fix
 
@@ -155,12 +155,12 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 **[Every merged fix, one line each](CONTRIBUTIONS.md)** (100 projects, by stars) · [The same fixes by theme](https://davidcelekli.github.io/#upstream) · [The six rules they apply](#where-the-fixes-come-from)
 
 <details>
-<summary><strong>Open for review: the 10 most-starred of 195 projects</strong></summary>
+<summary><strong>Open for review: the 10 most-starred of 199 projects</strong></summary>
 
 | Project | Stars | Open |
 |:--|--:|--:|
-| [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 88.1k | [1](https://github.com/mvanhorn/last30days-skill/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
-| [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | 85.4k | [2](https://github.com/ruvnet/ruflo/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
+| [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 88.2k | [1](https://github.com/mvanhorn/last30days-skill/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
+| [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | 85.5k | [2](https://github.com/ruvnet/ruflo/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [microsoft/ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) | 84.2k | [1](https://github.com/microsoft/ai-agents-for-beginners/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [openbq-org/OpenBB](https://github.com/openbq-org/OpenBB) | 77.1k | [1](https://github.com/openbq-org/OpenBB/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm) | 69.7k | [2](https://github.com/Mintplex-Labs/anything-llm/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
