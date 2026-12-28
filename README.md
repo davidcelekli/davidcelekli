@@ -3,7 +3,7 @@
   <img src="./assets/hero.svg" width="100%" alt="David M. Celekli. I build the systems underneath revenue. Open-source tools for revenue operations: 23 agent skills and an end-to-end audit, 354 wiki pages with 721 source notes, 147 questions in an open metrics benchmark, MIT licence and runs on your own exports.">
 </picture>
 
-<p align="center"><a href="https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-website-mobile.svg"><img src="./assets/box-website.svg" width="20%" alt="Website: davidcelekli.com"></picture></a><a href="https://www.linkedin.com/in/davidmcelekli"><picture><source media="(max-width: 600px)" srcset="./assets/box-linkedin-mobile.svg"><img src="./assets/box-linkedin.svg" width="20%" alt="LinkedIn"></picture></a><a href="https://davidcelekli.com/wiki/?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-wiki-mobile.svg"><img src="./assets/box-wiki.svg" width="20%" alt="Read the RevOps wiki"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-merged-mobile.svg?v=457"><img src="./assets/box-merged.svg?v=457" width="20%" alt="Pull requests merged into other people's projects"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-open-mobile.svg?v=291"><img src="./assets/box-open.svg?v=291" width="20%" alt="Pull requests open in other people's projects"></picture></a></p>
+<p align="center"><a href="https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-website-mobile.svg"><img src="./assets/box-website.svg" width="20%" alt="Website: davidcelekli.com"></picture></a><a href="https://www.linkedin.com/in/davidmcelekli"><picture><source media="(max-width: 600px)" srcset="./assets/box-linkedin-mobile.svg"><img src="./assets/box-linkedin.svg" width="20%" alt="LinkedIn"></picture></a><a href="https://davidcelekli.com/wiki/?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-wiki-mobile.svg"><img src="./assets/box-wiki.svg" width="20%" alt="Read the RevOps wiki"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-merged-mobile.svg?v=462"><img src="./assets/box-merged.svg?v=462" width="20%" alt="Pull requests merged into other people's projects"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-open-mobile.svg?v=289"><img src="./assets/box-open.svg?v=289" width="20%" alt="Pull requests open in other people's projects"></picture></a></p>
 
 I've spent 14+ years in revenue operations, building the systems underneath revenue: territory models, forecasting, pipeline, quote-to-cash, usage-based billing and GTM data.
 
@@ -17,10 +17,10 @@ Career and results are on [davidcelekli.com](https://davidcelekli.com?utm_source
 | Measure | Value |
 |:--|--:|
 | Years in revenue operations | 14+ |
-| Merged pull requests | 457 across 108 projects |
-| Open pull requests | 291 across 198 projects |
-| Stars of projects I've merged into | 729,609 |
-| Stars of all projects I've contributed to | 2,083,126 across 248 projects |
+| Merged pull requests | 462 across 109 projects |
+| Open pull requests | 289 across 196 projects |
+| Stars of projects I've merged into | 729,653 |
+| Stars of all projects I've contributed to | 2,083,542 across 249 projects |
 
 <sub>From GitHub's public API, updated daily, last on December 28, 2026. Stars show each project's reach, not personal credit; a project is counted once.</sub>
 <!-- glance:end -->
@@ -135,7 +135,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <!-- contributions:start -->
-**457 pull requests merged across 108 projects, and 291 open across 198 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 28, 2026.</sub>
+**462 pull requests merged across 109 projects, and 289 open across 196 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 28, 2026.</sub>
 
 ### The 10 most-starred projects with a merged fix
 
@@ -147,13 +147,13 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 | **[wshobson/agents](https://github.com/wshobson/agents)**<br><sub>44.2k stars · 7 merged</sub> | Billing examples that AI coding agents copy charged a customer twice for the same month after a declined card was retried: $200 instead of $100. A successful retry now completes that month, so nothing more is due. [#945](https://github.com/wshobson/agents/pull/945) |
 | **[Umami](https://github.com/umami-software/umami)**<br><sub>41.1k stars · 1 merged</sub> | Added the first tests for the retention and UTM reports. [#4886](https://github.com/umami-software/umami/pull/4886) |
 | **[Actual Budget](https://github.com/actualbudget/actual)**<br><sub>31.1k stars · 1 merged</sub> | Splitting $10.01 in half lost a cent. Percentage splits now add up to the exact total. [#9945](https://github.com/actualbudget/actual/pull/9945) |
-| **[Plausible Analytics](https://github.com/plausible/analytics)**<br><sub>30.2k stars · 1 merged</sub> | The visit durations, percentages and period arrows on the dashboard had no tests of their own. They now do, down to a 0.05% rate not showing as 0% and December 31 stepping back to November 30. [#6999](https://github.com/plausible/analytics/pull/6999) |
+| **[Plausible Analytics](https://github.com/plausible/analytics)**<br><sub>30.3k stars · 1 merged</sub> | The visit durations, percentages and period arrows on the dashboard had no tests of their own. They now do, down to a 0.05% rate not showing as 0% and December 31 stepping back to November 30. [#6999](https://github.com/plausible/analytics/pull/6999) |
 | **[Bagisto](https://github.com/bagisto/bagisto)**<br><sub>28.7k stars · 2 merged</sub> | The purchase funnel counted all guests who left without giving an email as one visitor, so the purchase rate looked too high: 33.3% instead of 20% in the test case. Each of those carts now counts as its own visitor. [#11727](https://github.com/bagisto/bagisto/pull/11727) |
 | **[Monica](https://github.com/monicahq/monica)**<br><sub>26.2k stars · 3 merged</sub> | Apps can now download a whole group's contact cards as one file. [#8198](https://github.com/monicahq/monica/pull/8198) |
 | **[Opik](https://github.com/comet-ml/opik)**<br><sub>23.7k stars · 7 merged</sub> | Resuming an interrupted evaluation dropped the pass or fail verdicts already saved, so in one worked example a 75% pass rate was reported as 100%. The saved verdicts are now kept. [#10698](https://github.com/comet-ml/opik/pull/10698) |
 
 <details>
-<summary><strong>All 457 merged pull requests, by project stars</strong> (108 projects)</summary>
+<summary><strong>All 462 merged pull requests, by project stars</strong> (109 projects)</summary>
 
 <details>
 <summary><strong>AnythingLLM</strong> · 69.7k stars · 2 merged</summary>
@@ -219,7 +219,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>Plausible Analytics</strong> · 30.2k stars · 1 merged</summary>
+<summary><strong>Plausible Analytics</strong> · 30.3k stars · 1 merged</summary>
 
 [plausible/analytics](https://github.com/plausible/analytics)
 
@@ -309,10 +309,11 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>Claude Trading Skills</strong> · 11.3k stars · 6 merged</summary>
+<summary><strong>Claude Trading Skills</strong> · 11.3k stars · 7 merged</summary>
 
 [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills)
 
+- Is three months of paper trading enough? A new skill works out the sample before the test starts: a 0.5% edge with 4% scatter needs 398 independent trades, 40 weeks at ten a week. Without the inputs or enough history it says so instead of guessing. [#1352](https://github.com/tradermonty/claude-trading-skills/pull/1352)
 - A trading backtest could earn its whole gain in one year and still pass the check for that. An optional setting now leaves out each calendar year in turn: in the example, the lead falls from 16.74% to 0% without 2020, and a warning appears. [#1346](https://github.com/tradermonty/claude-trading-skills/pull/1346)
 - When results are reviewed in bulk, a signal without a clear LONG or SHORT direction was judged anyway: 20 correct short calls were recorded as severe misses. Such signals are now skipped with a warning. [#1327](https://github.com/tradermonty/claude-trading-skills/pull/1327)
 - A bet on a falling price that came good was shown as a loss: ten correct ones, each with the price down 5%, averaged -5%. The report now also gives the average return in the direction of the signal, here +5%. [#1322](https://github.com/tradermonty/claude-trading-skills/pull/1322)
@@ -721,10 +722,11 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>Pay</strong> · 2.3k stars · 1 merged</summary>
+<summary><strong>Pay</strong> · 2.3k stars · 2 merged</summary>
 
 [pay-rails/pay](https://github.com/pay-rails/pay)
 
+- A customer who canceled on Paddle Billing and changed their mind before access ended got an error when resuming. Resume now removes the scheduled cancellation, as it already did on Stripe, Braintree and Lemon Squeezy; a trial set to pause stays a trial. [#1360](https://github.com/pay-rails/pay/pull/1360)
 - Changing the seats or plan of a Paddle subscription silently removed its add-ons: 5 seats at $30 plus a $10 add-on billed $150, not $160. Add-ons are now kept. [#1357](https://github.com/pay-rails/pay/pull/1357)
 
 </details>
@@ -799,7 +801,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>OpenBar</strong> · 1.1k stars · 2 merged</summary>
+<summary><strong>OpenBar</strong> · 1.2k stars · 2 merged</summary>
 
 [margbug01/OpenBar](https://github.com/margbug01/OpenBar)
 
@@ -1120,10 +1122,11 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>OpenTerminalUI</strong> · 428 stars · 4 merged</summary>
+<summary><strong>OpenTerminalUI</strong> · 428 stars · 5 merged</summary>
 
 [Hitheshkaranth/OpenTerminalUI](https://github.com/Hitheshkaranth/OpenTerminalUI)
 
+- With 100 shares and a dividend of 20 per share announced, the tracker said no upcoming dividends and the income calendar showed 0. It now shows 2,000 in both, without adding it twice to the yearly total or once per data source. [#15](https://github.com/Hitheshkaranth/OpenTerminalUI/pull/15)
 - Buying a second share made the portfolio line jump from 100% to 200% although no price had moved. New purchases no longer count as gains in the benchmark comparison. [#14](https://github.com/Hitheshkaranth/OpenTerminalUI/pull/14)
 - A CSV with two rows of the same share could stop the portfolio import half way with a server error. Every row is now imported as its own holding. [#13](https://github.com/Hitheshkaranth/OpenTerminalUI/pull/13)
 - Analytics for a named portfolio failed to load at all. They now load, and return, daily profit, drawdown and dividends add up: 10 shares bought at 100 and now at 110 show a 0.1% return on 100,000. [#12](https://github.com/Hitheshkaranth/OpenTerminalUI/pull/12)
@@ -1204,7 +1207,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>judge-checker</strong> · 283 stars · 11 merged</summary>
+<summary><strong>judge-checker</strong> · 284 stars · 11 merged</summary>
 
 [Ade-Adeleke/judge-checker](https://github.com/Ade-Adeleke/judge-checker)
 
@@ -1316,7 +1319,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>agentest</strong> · 135 stars · 9 merged</summary>
+<summary><strong>agentest</strong> · 136 stars · 9 merged</summary>
 
 [srpadmanabhuni/agentest](https://github.com/srpadmanabhuni/agentest)
 
@@ -1374,7 +1377,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>BigQuery Agent Analytics SDK</strong> · 85 stars · 8 merged</summary>
+<summary><strong>BigQuery Agent Analytics SDK</strong> · 86 stars · 8 merged</summary>
 
 [GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK](https://github.com/GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK)
 
@@ -1457,10 +1460,11 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>Zugpferd</strong> · 26 stars · 2 merged</summary>
+<summary><strong>Zugpferd</strong> · 26 stars · 3 merged</summary>
 
 [zugpferd-dev/zugpferd](https://github.com/zugpferd-dev/zugpferd)
 
+- fix(cii): read and write payment accounts that are no IBAN [#84](https://github.com/zugpferd-dev/zugpferd/pull/84)
 - A credit note for two invoices, written in the CII e-invoice format, silently kept only the first and still passed validation. Writing now stops with an error that names the lost field and says how to keep it. [#73](https://github.com/zugpferd-dev/zugpferd/pull/73)
 - A discount or surcharge on an invoice line was dropped when an e-invoice was read and could not be written, so 10 pieces at 100.00 with 10% off no longer matched their 900.00 line total. Both are now read and written. [#70](https://github.com/zugpferd-dev/zugpferd/pull/70)
 
@@ -1476,10 +1480,19 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 
 </details>
 
+<details>
+<summary><strong>Lago CLI</strong> · 3 stars · 1 merged</summary>
+
+[getlago/lago-cli](https://github.com/getlago/lago-cli)
+
+- A fixture could set up a billing scenario but never fail when the invoice it produced had the wrong currency or amount. Steps can now state the expected fields, compared exactly even for cents above 2^53, and a mismatch stops the run naming both values. [#57](https://github.com/getlago/lago-cli/pull/57)
+
+</details>
+
 </details>
 
 <details>
-<summary><strong>All 291 open pull requests, by project stars</strong> (198 projects)</summary>
+<summary><strong>All 289 open pull requests, by project stars</strong> (196 projects)</summary>
 
 <details>
 <summary><strong>mvanhorn/last30days-skill</strong> · 88.4k stars · 1 open</summary>
@@ -1666,7 +1679,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>Plausible Analytics</strong> · 30.2k stars · 1 open</summary>
+<summary><strong>Plausible Analytics</strong> · 30.3k stars · 1 open</summary>
 
 [plausible/analytics](https://github.com/plausible/analytics)
 
@@ -1675,7 +1688,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>promptfoo/promptfoo</strong> · 28.9k stars · 1 open</summary>
+<summary><strong>promptfoo/promptfoo</strong> · 29.0k stars · 1 open</summary>
 
 [promptfoo/promptfoo](https://github.com/promptfoo/promptfoo)
 
@@ -1906,15 +1919,6 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 [keephq/keep](https://github.com/keephq/keep)
 
 - fix(ui): limit incident report to the chosen time range or selected incidents [#7068](https://github.com/keephq/keep/pull/7068)
-
-</details>
-
-<details>
-<summary><strong>Claude Trading Skills</strong> · 11.3k stars · 1 open</summary>
-
-[tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills)
-
-- feat(forward-test-designer): plan the sample, looks and stop rules before a forward test [#1352](https://github.com/tradermonty/claude-trading-skills/pull/1352)
 
 </details>
 
@@ -2258,6 +2262,15 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
+<summary><strong>Radzen Blazor</strong> · 4.4k stars · 1 open</summary>
+
+[radzenhq/radzen-blazor](https://github.com/radzenhq/radzen-blazor)
+
+- Chart: keep the slope of a trend line that leaves the chart [#2958](https://github.com/radzenhq/radzen-blazor/pull/2958)
+
+</details>
+
+<details>
 <summary><strong>Bigcapital</strong> · 4.4k stars · 1 open</summary>
 
 [bigcapitalhq/bigcapital](https://github.com/bigcapitalhq/bigcapital)
@@ -2481,15 +2494,6 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 [invoice-x/invoice2data](https://github.com/invoice-x/invoice2data)
 
 - fix(template_builder): keep apostrophe groups in drafted amounts [#849](https://github.com/invoice-x/invoice2data/pull/849)
-
-</details>
-
-<details>
-<summary><strong>Pay</strong> · 2.3k stars · 1 open</summary>
-
-[pay-rails/pay](https://github.com/pay-rails/pay)
-
-- Resume canceled Paddle Billing subscriptions during the grace period [#1360](https://github.com/pay-rails/pay/pull/1360)
 
 </details>
 
@@ -2990,7 +2994,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>igerber/diff-diff</strong> · 424 stars · 1 open</summary>
+<summary><strong>igerber/diff-diff</strong> · 425 stars · 1 open</summary>
 
 [igerber/diff-diff](https://github.com/igerber/diff-diff)
 
@@ -3013,6 +3017,15 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 [google-deepmind/gbench](https://github.com/google-deepmind/gbench)
 
 - fix(evals): let officeqa_pro search by file name and say when results are cut [#239](https://github.com/google-deepmind/gbench/pull/239)
+
+</details>
+
+<details>
+<summary><strong>s-stefanov/actual-mcp</strong> · 315 stars · 1 open</summary>
+
+[s-stefanov/actual-mcp](https://github.com/s-stefanov/actual-mcp)
+
+- fix(budget-vs-actual): keep net refunds negative instead of counting them as spending [#306](https://github.com/s-stefanov/actual-mcp/pull/306)
 
 </details>
 
@@ -3219,7 +3232,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>BigQuery Agent Analytics SDK</strong> · 85 stars · 1 open</summary>
+<summary><strong>BigQuery Agent Analytics SDK</strong> · 86 stars · 1 open</summary>
 
 [GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK](https://github.com/GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK)
 
@@ -3310,15 +3323,6 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>Zugpferd</strong> · 26 stars · 1 open</summary>
-
-[zugpferd-dev/zugpferd](https://github.com/zugpferd-dev/zugpferd)
-
-- fix(cii): read and write payment accounts that are no IBAN [#84](https://github.com/zugpferd-dev/zugpferd/pull/84)
-
-</details>
-
-<details>
 <summary><strong>fivetran/dbt_recurly</strong> · 4 stars · 1 open</summary>
 
 [fivetran/dbt_recurly](https://github.com/fivetran/dbt_recurly)
@@ -3334,15 +3338,6 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 
 - Keep the last month in the MRR date spine [#54](https://github.com/fivetran/dbt_zuora/pull/54)
 - Classify churned and reactivation MRR months in zuora__monthly_recurring_revenue [#53](https://github.com/fivetran/dbt_zuora/pull/53)
-
-</details>
-
-<details>
-<summary><strong>getlago/lago-cli</strong> · 3 stars · 1 open</summary>
-
-[getlago/lago-cli](https://github.com/getlago/lago-cli)
-
-- feat(fixtures): assert exact invoice preview outputs [#57](https://github.com/getlago/lago-cli/pull/57)
 
 </details>
 
