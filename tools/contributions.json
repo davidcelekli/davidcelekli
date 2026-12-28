@@ -558,6 +558,9 @@
     "davidjurgens/potato#216": "When an AI judge checked only 2 of 5 requirements and found both met, the example scored 1.0 and earned a full reward, and the cache repeated it. A reply with too few or too many verdicts is now left ungraded and asked again.",
     "PostHog/posthog-python#1447": "OpenAI Agents calls that filled the prompt cache dropped their cache-write tokens, so a call with 8,000 of them looked cheaper than it was: $0.0455 instead of $0.0555. Those tokens are now reported, as the plain OpenAI wrapper already did.",
     "apelabs-dev/hermes-finance#84": "Rent of $2,000 due on a Saturday but posted on Monday dropped out of the budget on Sunday: Left to spend jumped from $100 to $2,100 for a day. A bill now stays counted until it is charged or its month ends, and a late charge settles it.",
-    "rybbit-io/rybbit#1420": "Visits tagged with some app IDs were counted in the wrong marketing channel: com.google.Gmail landed in Organic Search. Five such apps are now recognised, four as Email and Telegraph as Organic Social."
+    "rybbit-io/rybbit#1420": "Visits tagged with some app IDs were counted in the wrong marketing channel: com.google.Gmail landed in Organic Search. Five such apps are now recognised, four as Email and Telegraph as Organic Social.",
+    "Panelica/pnlcs#757": "A fully refunded sale with a credit note came off the sales tax report twice: $100 plus $20 tax, refunded in full, showed -$20 of tax. It now comes to $0, and the sale stays in the month it was paid.",
+    "Panelica/pnlcs#767": "The invoice aging report put invoices that were not due yet among the late ones: 1,000 due in two weeks and 200 late looked like 1,200 late. Invoices not yet due now have their own group.",
+    "awslabs/stickler#888": "An invoice total written \"Rs. 1,250.00\" scored 0 even when the AI returned exactly the same text, because the dot in \"Rs.\" was read as a decimal point. It is now read as 1,250."
   }
 }
