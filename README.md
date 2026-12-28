@@ -3,7 +3,7 @@
   <img src="./assets/hero.svg" width="100%" alt="David M. Celekli. I build the systems underneath revenue. Open-source tools for revenue operations: 23 agent skills and an end-to-end audit, 354 wiki pages with 721 source notes, 147 questions in an open metrics benchmark, MIT licence and runs on your own exports.">
 </picture>
 
-<p align="center"><a href="https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-website-mobile.svg"><img src="./assets/box-website.svg" width="20%" alt="Website: davidcelekli.com"></picture></a><a href="https://www.linkedin.com/in/davidmcelekli"><picture><source media="(max-width: 600px)" srcset="./assets/box-linkedin-mobile.svg"><img src="./assets/box-linkedin.svg" width="20%" alt="LinkedIn"></picture></a><a href="https://davidcelekli.com/wiki/?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-wiki-mobile.svg"><img src="./assets/box-wiki.svg" width="20%" alt="Read the RevOps wiki"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-merged-mobile.svg?v=424"><img src="./assets/box-merged.svg?v=424" width="20%" alt="Pull requests merged into other people's projects"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-open-mobile.svg?v=294"><img src="./assets/box-open.svg?v=294" width="20%" alt="Pull requests open in other people's projects"></picture></a></p>
+<p align="center"><a href="https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-website-mobile.svg"><img src="./assets/box-website.svg" width="20%" alt="Website: davidcelekli.com"></picture></a><a href="https://www.linkedin.com/in/davidmcelekli"><picture><source media="(max-width: 600px)" srcset="./assets/box-linkedin-mobile.svg"><img src="./assets/box-linkedin.svg" width="20%" alt="LinkedIn"></picture></a><a href="https://davidcelekli.com/wiki/?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-wiki-mobile.svg"><img src="./assets/box-wiki.svg" width="20%" alt="Read the RevOps wiki"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-merged-mobile.svg?v=425"><img src="./assets/box-merged.svg?v=425" width="20%" alt="Pull requests merged into other people's projects"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-open-mobile.svg?v=294"><img src="./assets/box-open.svg?v=294" width="20%" alt="Pull requests open in other people's projects"></picture></a></p>
 
 I've spent 14+ years in revenue operations, building the systems underneath revenue: territory models, forecasting, pipeline, quote-to-cash, usage-based billing and GTM data.
 
@@ -17,10 +17,10 @@ Career and results are on [davidcelekli.com](https://davidcelekli.com?utm_source
 | Measure | Value |
 |:--|--:|
 | Years in revenue operations | 14+ |
-| Merged pull requests | 424 across 100 projects |
+| Merged pull requests | 425 across 100 projects |
 | Open pull requests | 294 across 200 projects |
-| Stars of projects I've merged into | 684,372 |
-| Stars of all projects I've contributed to | 2,054,288 across 240 projects |
+| Stars of projects I've merged into | 684,388 |
+| Stars of all projects I've contributed to | 2,054,746 across 241 projects |
 
 <sub>From GitHub's public API, updated daily, last on December 27, 2026. Stars show each project's reach, not personal credit; a project is counted once.</sub>
 <!-- glance:end -->
@@ -135,7 +135,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <!-- contributions:start -->
-**424 pull requests merged across 100 projects, and 294 open across 200 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 27, 2026.</sub>
+**425 pull requests merged across 100 projects, and 294 open across 200 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 27, 2026.</sub>
 
 ### The 10 most-starred projects with a merged fix
 
@@ -153,7 +153,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 | **[Cube](https://github.com/cube-js/cube)**<br><sub>21.8k stars · 1 merged</sub> | Table columns and the annotations they're built from had mismatched types. [#13449](https://github.com/cube-js/cube/pull/13449) |
 
 <details>
-<summary><strong>All 424 merged pull requests, by project stars</strong> (100 projects)</summary>
+<summary><strong>All 425 merged pull requests, by project stars</strong> (100 projects)</summary>
 
 <details>
 <summary><strong>AnythingLLM</strong> · 69.7k stars · 2 merged</summary>
@@ -875,10 +875,11 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>Dingo</strong> · 773 stars · 15 merged</summary>
+<summary><strong>Dingo</strong> · 773 stars · 16 merged</summary>
 
 [MigoXLab/dingo](https://github.com/MigoXLab/dingo)
 
+- When an AI judge left out its score, six judges read that as 0: a possibly AI-written document was reported as clean, and good text was marked bad. A reply without a score is now an error and stays out of the results. [#587](https://github.com/MigoXLab/dingo/pull/587)
 - When the judge wrote its score as text or left it out, a comparison counted as a tie, so ten pages where tool A was better scored 70. Scores written as text now count, a missing one is an error, and the summary reads 100. [#586](https://github.com/MigoXLab/dingo/pull/586)
 - A perfect answer could get 0 out of 10 for relevance when the AI judge wrote its mark as text, "0" instead of 0. It now gets 10, and a judge reply that cannot be read counts as an error, not as a bad answer. [#585](https://github.com/MigoXLab/dingo/pull/585)
 - After changing an AI judge, you can now test whether it agrees with people more often or just got lucky. Both judges are compared on the same labelled cases, with the fixed and broken cases listed and an exact test for chance. [#581](https://github.com/MigoXLab/dingo/pull/581)
@@ -1170,7 +1171,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>judge-checker</strong> · 176 stars · 10 merged</summary>
+<summary><strong>judge-checker</strong> · 177 stars · 10 merged</summary>
 
 [Ade-Adeleke/judge-checker](https://github.com/Ade-Adeleke/judge-checker)
 
@@ -1286,7 +1287,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 
 [GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK](https://github.com/GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK)
 
-- fix(scripts): follow up on the review of compare_groups [#1129](https://github.com/GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK/pull/1129)
+- Comparing two groupings of agent failures, 9,999 matches out of 10,000 showed as 100.0%, and a row with a missing cell could be misread without warning. It now shows >99.9%, and refuses the row. [#1129](https://github.com/GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK/pull/1129)
 - New script that checks how well automatic grouping of failed AI agent sessions matches a person's grouping of the same sessions. It counts the pairs both put together and reports precision and recall. [#1113](https://github.com/GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK/pull/1113)
 - New record of every AI agent session that was checked, including the ones without problems, so you can see how many sessions were looked at. Two runs of 30 sessions that share 15 now show as 45 sessions, each with its newest result. [#1112](https://github.com/GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK/pull/1112)
 - Saving 500 AI agent diagnoses at once could send 12.5 MB, over BigQuery's 10 MB limit per request. Large saves are now split. One tool failure judged in two ways also no longer becomes two separate issues. [#1103](https://github.com/GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK/pull/1103)
@@ -2736,15 +2737,6 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>Dingo</strong> · 773 stars · 1 open</summary>
-
-[MigoXLab/dingo](https://github.com/MigoXLab/dingo)
-
-- fix(llm): a judge reply without a readable score is no longer a verdict [#587](https://github.com/MigoXLab/dingo/pull/587)
-
-</details>
-
-<details>
 <summary><strong>0din-ai/ai-scanner</strong> · 691 stars · 1 open</summary>
 
 [0din-ai/ai-scanner](https://github.com/0din-ai/ai-scanner)
@@ -2894,6 +2886,15 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
+<summary><strong>Hitheshkaranth/OpenTerminalUI</strong> · 428 stars · 1 open</summary>
+
+[Hitheshkaranth/OpenTerminalUI](https://github.com/Hitheshkaranth/OpenTerminalUI)
+
+- fix(portfolio): weigh risk metrics by holding value, not share count [#11](https://github.com/Hitheshkaranth/OpenTerminalUI/pull/11)
+
+</details>
+
+<details>
 <summary><strong>igerber/diff-diff</strong> · 422 stars · 1 open</summary>
 
 [igerber/diff-diff](https://github.com/igerber/diff-diff)
@@ -2996,7 +2997,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>judge-checker</strong> · 176 stars · 1 open</summary>
+<summary><strong>judge-checker</strong> · 177 stars · 1 open</summary>
 
 [Ade-Adeleke/judge-checker](https://github.com/Ade-Adeleke/judge-checker)
 
