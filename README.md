@@ -3,7 +3,7 @@
   <img src="./assets/hero.svg" width="100%" alt="David M. Celekli. I build the systems underneath revenue. Open-source tools for revenue operations: 23 agent skills and an end-to-end audit, 354 wiki pages with 721 source notes, 147 questions in an open metrics benchmark, MIT licence and runs on your own exports.">
 </picture>
 
-<p align="center"><a href="https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-website-mobile.svg"><img src="./assets/box-website.svg" width="20%" alt="Website: davidcelekli.com"></picture></a><a href="https://www.linkedin.com/in/davidmcelekli"><picture><source media="(max-width: 600px)" srcset="./assets/box-linkedin-mobile.svg"><img src="./assets/box-linkedin.svg" width="20%" alt="LinkedIn"></picture></a><a href="https://davidcelekli.com/wiki/?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-wiki-mobile.svg"><img src="./assets/box-wiki.svg" width="20%" alt="Read the RevOps wiki"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-merged-mobile.svg?v=518"><img src="./assets/box-merged.svg?v=518" width="20%" alt="Pull requests merged into other people's projects"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-open-mobile.svg?v=277"><img src="./assets/box-open.svg?v=277" width="20%" alt="Pull requests open in other people's projects"></picture></a></p>
+<p align="center"><a href="https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-website-mobile.svg"><img src="./assets/box-website.svg" width="20%" alt="Website: davidcelekli.com"></picture></a><a href="https://www.linkedin.com/in/davidmcelekli"><picture><source media="(max-width: 600px)" srcset="./assets/box-linkedin-mobile.svg"><img src="./assets/box-linkedin.svg" width="20%" alt="LinkedIn"></picture></a><a href="https://davidcelekli.com/wiki/?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-wiki-mobile.svg"><img src="./assets/box-wiki.svg" width="20%" alt="Read the RevOps wiki"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-merged-mobile.svg?v=518"><img src="./assets/box-merged.svg?v=518" width="20%" alt="Pull requests merged into other people's projects"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-open-mobile.svg?v=278"><img src="./assets/box-open.svg?v=278" width="20%" alt="Pull requests open in other people's projects"></picture></a></p>
 
 I've spent 14+ years in revenue operations, building the systems underneath revenue: territory models, forecasting, pipeline, quote-to-cash, usage-based billing and GTM data.
 
@@ -19,9 +19,9 @@ Career and results are on [davidcelekli.com](https://davidcelekli.com?utm_source
 <tr><td colspan="2"><a href="https://gitranks.com/profile/davidcelekli"><img src="https://gitranks.com/badge/user/davidcelekli/rank.svg?by=contributions" alt="davidcelekli on GitRanks: contrib rank #4,806 · top 0.5%"></a></td></tr>
 <tr><td>Years in revenue operations</td><td align="right">14+</td></tr>
 <tr><td>Merged pull requests</td><td align="right">518 across 127 projects</td></tr>
-<tr><td>Open pull requests</td><td align="right">277 across 189 projects</td></tr>
-<tr><td>Stars of projects I've merged into</td><td align="right">888,923</td></tr>
-<tr><td>Stars of all projects I've contributed to</td><td align="right">2,276,022 across 267 projects</td></tr>
+<tr><td>Open pull requests</td><td align="right">278 across 190 projects</td></tr>
+<tr><td>Stars of projects I've merged into</td><td align="right">888,932</td></tr>
+<tr><td>Stars of all projects I've contributed to</td><td align="right">2,276,057 across 267 projects</td></tr>
 </table>
 
 <sub>From GitHub's public API, updated daily, last on December 29, 2026; the rank is GitRanks' own badge. Stars show each project's reach, not personal credit; a project is counted once.</sub>
@@ -145,7 +145,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <!-- contributions:start -->
-**518 pull requests merged across 127 projects, and 277 open across 189 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 29, 2026.</sub>
+**518 pull requests merged across 127 projects, and 278 open across 190 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 29, 2026.</sub>
 
 ### Merged, by project stars
 
@@ -282,7 +282,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 ### Open for review, by project stars
 
 <details>
-<summary><strong>All 277 open pull requests, by project stars</strong> (189 projects)</summary>
+<summary><strong>All 278 open pull requests, by project stars</strong> (190 projects)</summary>
 
 <details>
 <summary><strong>mvanhorn/last30days-skill</strong> · 88.7k stars · 1 open</summary>
@@ -700,7 +700,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>NVIDIA/personaplex</strong> · 12.8k stars · 1 open</summary>
+<summary><strong>NVIDIA/personaplex</strong> · 12.9k stars · 1 open</summary>
 
 [NVIDIA/personaplex](https://github.com/NVIDIA/personaplex)
 
@@ -1630,7 +1630,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>DjangoCRM/django-crm</strong> · 675 stars · 2 open</summary>
+<summary><strong>DjangoCRM/django-crm</strong> · 676 stars · 2 open</summary>
 
 [DjangoCRM/django-crm](https://github.com/DjangoCRM/django-crm)
 
@@ -1765,6 +1765,15 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 [google-deepmind/physics-IQ-benchmark](https://github.com/google-deepmind/physics-IQ-benchmark)
 
 - Reject submission runs that share a folder name [#121](https://github.com/google-deepmind/physics-IQ-benchmark/pull/121)
+
+</details>
+
+<details>
+<summary><strong>MagnusBilling</strong> · 402 stars · 1 open</summary>
+
+[magnussolution/magnusbilling](https://github.com/magnussolution/magnusbilling)
+
+- Fix refund when a service is cancelled [#780](https://github.com/magnussolution/magnusbilling/pull/780)
 
 </details>
 

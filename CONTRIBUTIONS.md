@@ -2,7 +2,7 @@
 
 <!-- Written by tools/update_contributions.py every day. Edit tools/contributions.json instead. -->
 
-**518 pull requests merged across 127 projects, and 277 open across 189 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 29, 2026.</sub>
+**518 pull requests merged across 127 projects, and 278 open across 190 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 29, 2026.</sub>
 
 Back to [the profile](README.md) · [The same fixes grouped by theme](https://davidcelekli.github.io/#upstream)
 
@@ -185,7 +185,7 @@ Back to [the profile](README.md) · [The same fixes grouped by theme](https://da
 | [NVIDIA/garak](https://github.com/NVIDIA/garak) | 13.7k | [1](https://github.com/NVIDIA/garak/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [rybbit-io/rybbit](https://github.com/rybbit-io/rybbit) | 13.5k | [2](https://github.com/rybbit-io/rybbit/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [openreplay/openreplay](https://github.com/openreplay/openreplay) | 13.4k | [2](https://github.com/openreplay/openreplay/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
-| [NVIDIA/personaplex](https://github.com/NVIDIA/personaplex) | 12.8k | [1](https://github.com/NVIDIA/personaplex/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
+| [NVIDIA/personaplex](https://github.com/NVIDIA/personaplex) | 12.9k | [1](https://github.com/NVIDIA/personaplex/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [keephq/keep](https://github.com/keephq/keep) | 12.7k | [1](https://github.com/keephq/keep/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills) | 11.4k | [1](https://github.com/tradermonty/claude-trading-skills/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [mautic/mautic](https://github.com/mautic/mautic) | 11.3k | [2](https://github.com/mautic/mautic/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
@@ -283,7 +283,7 @@ Back to [the profile](README.md) · [The same fixes grouped by theme](https://da
 | [surendrapandar/minilytics](https://github.com/surendrapandar/minilytics) | 851 | [1](https://github.com/surendrapandar/minilytics/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [brexhq/CrabTrap](https://github.com/brexhq/CrabTrap) | 822 | [2](https://github.com/brexhq/CrabTrap/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [0din-ai/ai-scanner](https://github.com/0din-ai/ai-scanner) | 693 | [1](https://github.com/0din-ai/ai-scanner/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
-| [DjangoCRM/django-crm](https://github.com/DjangoCRM/django-crm) | 675 | [2](https://github.com/DjangoCRM/django-crm/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
+| [DjangoCRM/django-crm](https://github.com/DjangoCRM/django-crm) | 676 | [2](https://github.com/DjangoCRM/django-crm/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [blnkfinance/blnk](https://github.com/blnkfinance/blnk) | 643 | [1](https://github.com/blnkfinance/blnk/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [microsoft/finops-toolkit](https://github.com/microsoft/finops-toolkit) | 643 | [1](https://github.com/microsoft/finops-toolkit/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [IamRamgarhia/Free-GST-Billing-Software](https://github.com/IamRamgarhia/Free-GST-Billing-Software) | 607 | [1](https://github.com/IamRamgarhia/Free-GST-Billing-Software/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
@@ -298,6 +298,7 @@ Back to [the profile](README.md) · [The same fixes grouped by theme](https://da
 | [getlago/lago-api](https://github.com/getlago/lago-api) | 447 | [2](https://github.com/getlago/lago-api/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [zencart/zencart](https://github.com/zencart/zencart) | 431 | [1](https://github.com/zencart/zencart/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [google-deepmind/physics-IQ-benchmark](https://github.com/google-deepmind/physics-IQ-benchmark) | 406 | [1](https://github.com/google-deepmind/physics-IQ-benchmark/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
+| [magnussolution/magnusbilling](https://github.com/magnussolution/magnusbilling) | 402 | [1](https://github.com/magnussolution/magnusbilling/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [google-deepmind/gbench](https://github.com/google-deepmind/gbench) | 364 | [3](https://github.com/google-deepmind/gbench/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [s-stefanov/actual-mcp](https://github.com/s-stefanov/actual-mcp) | 315 | [1](https://github.com/s-stefanov/actual-mcp/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [strands-agents/evals](https://github.com/strands-agents/evals) | 296 | [1](https://github.com/strands-agents/evals/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
