@@ -16,11 +16,13 @@ I've spent 14+ years in revenue operations, building the systems underneath reve
 <tr><td>Years in revenue operations</td><td align="right">14+</td></tr>
 <tr><td>Merged pull requests</td><td align="right">123 across 49 projects</td></tr>
 <tr><td>Open pull requests</td><td align="right">205 across 123 projects</td></tr>
+<tr><td>Decided pull requests merged</td><td align="right">75% (3 of 4)</td></tr>
+<tr><td>Median time to merge</td><td align="right">10.0 hours</td></tr>
 <tr><td>Stars of projects I've merged into</td><td align="right">481,146</td></tr>
 <tr><td>Stars of all projects I've contributed to</td><td align="right">1,440,038&nbsp;across&nbsp;147 projects</td></tr>
 </table>
 
-<sub>From GitHub's public API, updated daily, last on December 22, 2026; the rank is GitRanks' own badge. Stars show each project's reach, not personal credit; a project is counted once.</sub>
+<sub>From GitHub's public API, updated daily, last on December 22, 2026; the rank is GitRanks' own badge; merge rate and time from the record on davidcelekli.github.io. Stars show each project's reach, not personal credit; a project is counted once.</sub>
 <!-- glance:end -->
 
 | What | Where |

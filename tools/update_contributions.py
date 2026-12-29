@@ -35,6 +35,8 @@ RANK_BADGE = ('<a href="https://gitranks.com/profile/davidcelekli"><img src="htt
 START, END = "<!-- contributions:start -->", "<!-- contributions:end -->"
 GLANCE = ("<!-- glance:start -->", "<!-- glance:end -->")
 API = "https://api.github.com"
+# github.io keeps every pull request with its open, merge and close times; the merge rate and speed come from it.
+RECORD_URL = "https://davidcelekli.github.io/data/record.json"
 _repos = {}
 
 
@@ -63,6 +65,26 @@ def rest(path):
     fraction of these public pull requests (0 of 127 merged, 47 of 210 open on 23 Dec 2026), while an anonymous
     search returns them all. The few searches a run makes fit the anonymous limit of 10 a minute."""
     return call(urllib.request.Request(API + path, headers=headers(token=False)))
+
+
+def record():
+    """github.io's record of every pull request, or None if it can't be read: the README then goes without the two rows."""
+    try:
+        return call(urllib.request.Request(RECORD_URL, headers={"User-Agent": "profile-readme"}))
+    except (OSError, ValueError):
+        return None
+
+
+def pace(rec):
+    """Share of decided pull requests (merged or closed unmerged) that merged, and the median hours from opening to merge."""
+    if not rec or not rec.get("merged"):
+        return None
+    when = lambda s: datetime.datetime.fromisoformat(s.replace("Z", "+00:00"))
+    hours = sorted((when(p["merged"]) - when(p["created"])).total_seconds() / 3600 for p in rec["merged"])
+    middle = len(hours) // 2
+    median = hours[middle] if len(hours) % 2 else (hours[middle - 1] + hours[middle]) / 2
+    merged, closed = len(rec["merged"]), len(rec.get("closed", []))
+    return (f"{round(100 * merged / (merged + closed))}% ({merged:,} of {merged + closed:,})", f"{median:.1f} hours")
 
 
 def graphql(query):
@@ -200,18 +222,20 @@ def contributions_page(merged, opened, notes, today):
                       "## Open for review", "", *open_rows(o), ""])
 
 
-def glance(merged, opened, notes, today):
+def glance(merged, opened, notes, today, speed=None):
     """The numbers table near the top, with the GitRanks rank badge as its first row. The last row's non-breaking spaces keep the value column wide enough that phones don't shrink the badge to half size. Stars are counted once per project; they are the projects' reach, not mine."""
     m, o = by_project(merged), by_project(opened)
     reach = {r["nameWithOwner"]: r["stargazerCount"] for r, _ in m + o}
     rows = [("Years in revenue operations", notes["years"].replace(" years", "")),
             ("Merged pull requests", f"{len(merged):,} across {count(len(m), 'project')}"),
             ("Open pull requests", f"{len(opened):,} across {count(len(o), 'project')}"),
+            *([("Decided pull requests merged", speed[0]), ("Median time to merge", speed[1])] if speed else []),
             ("Stars of projects I've merged into", f"{sum(r['stargazerCount'] for r, _ in m):,}"),
             ("Stars of all projects I've contributed to", f"{sum(reach.values()):,}&nbsp;across&nbsp;{count(len(reach), 'project')}")]
     return "\n".join(["<table>", '<tr><th align="left">Measure</th><th align="right">Value</th></tr>', f'<tr><td>GitHub Badge</td><td align="right">{RANK_BADGE}</td></tr>',
                       *(f'<tr><td>{a}</td><td align="right">{b}</td></tr>' for a, b in rows), "</table>", "",
-                      f"<sub>From GitHub's public API, updated daily, last on {today:%B} {today.day}, {today.year}; the rank is GitRanks' own badge. "
+                      f"<sub>From GitHub's public API, updated daily, last on {today:%B} {today.day}, {today.year}; the rank is GitRanks' own badge"
+                      f"{'; merge rate and time from the record on davidcelekli.github.io' if speed else ''}. "
                       "Stars show each project's reach, not personal credit; a project is counted once.</sub>"])
 
 
@@ -283,7 +307,7 @@ def main(argv=None, today=None):
         args.issue_body.write_text(issue_body(missing))
     today = today or datetime.datetime.now(ZoneInfo("America/New_York")).date()  # the same calendar as github.io
     text = replace(README.read_text(), (START, END), section(merged, opened, notes, today))
-    text = replace(text, GLANCE, glance(merged, opened, notes, today))
+    text = replace(text, GLANCE, glance(merged, opened, notes, today, pace(record())))
     README.write_text(stamp_boxes(text, {"merged": len(merged), "open": len(opened)}))
     CONTRIBUTIONS.write_text(contributions_page(merged, opened, notes, today))
     draw_counts({"merged": len(merged), "open": len(opened)})

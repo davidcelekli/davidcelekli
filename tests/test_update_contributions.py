@@ -45,10 +45,14 @@ class Profile(unittest.TestCase):
         shutil.copytree(FIXTURES / "tools", self.dir / "tools")
         (self.dir / "assets").mkdir()
         shutil.copy(FIXTURES / "README-before.md", self.dir / "README.md")
-        self.saved = {k: getattr(u, k) for k in ("ROOT", "README", "CONTRIBUTIONS", "STATS", "rest", "graphql")}
+        self.saved = {k: getattr(u, k) for k in ("ROOT", "README", "CONTRIBUTIONS", "STATS", "rest", "graphql", "record")}
         u.ROOT, u.README, u.CONTRIBUTIONS, u.STATS = self.dir, self.dir / "README.md", self.dir / "CONTRIBUTIONS.md", self.dir / "stats.json"
         self.found = json.loads((FIXTURES / "search-2026-12-22.json").read_text())
         u.rest, u.graphql = search_from(self.found)
+        # github.io's record: three merged (2, 10 and 30 hours to merge) and one closed unmerged
+        u.record = lambda: {"merged": [{"pr": f"a/b#{n}", "created": "2026-12-20T00:00:00Z", "merged": f"2026-12-{20 + h // 24:02d}T{h % 24:02d}:00:00Z"}
+                                       for n, h in ((1, 2), (2, 10), (3, 30))],
+                            "open": [], "closed": [{"pr": "a/b#4", "created": "2026-12-20T00:00:00Z", "closed": "2026-12-21T00:00:00Z"}]}
         u._repos.clear()
 
     def tearDown(self):
@@ -77,6 +81,18 @@ class Profile(unittest.TestCase):
         self.assertEqual(rows[1], f'<tr><td>GitHub Badge</td><td align="right">{u.RANK_BADGE}</td></tr>')
         self.assertEqual(table.count(u.RANK_BADGE), 1)
         self.assertIn("the rank is GitRanks' own badge", table)
+
+    def test_the_glance_table_shows_the_merge_rate_and_median_time_to_merge(self):
+        u.main([], today=DAY)
+        self.assertIn('<tr><td>Decided pull requests merged</td><td align="right">75% (3 of 4)</td></tr>', self.readme())
+        self.assertIn('<tr><td>Median time to merge</td><td align="right">10.0 hours</td></tr>', self.readme())
+        self.assertIn("merge rate and time from the record on davidcelekli.github.io", self.readme())
+
+    def test_without_the_record_the_glance_table_leaves_out_the_two_rows(self):
+        u.record = lambda: None
+        u.main([], today=DAY)
+        self.assertNotIn("Median time to merge", self.readme())
+        self.assertNotIn("merge rate and time", self.readme())
 
     def test_the_daily_run_refreshes_stars_and_date_without_a_new_pr(self):
         u.main([], today=DAY)
