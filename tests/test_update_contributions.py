@@ -69,12 +69,13 @@ class Profile(unittest.TestCase):
         for box in ("box-merged.svg", "box-merged-mobile.svg", "box-open.svg", "box-open-mobile.svg"):
             self.assertEqual((self.dir / "assets" / box).read_text(), (FIXTURES / "boxes" / box).read_text(), box)
 
-    def test_the_gitranks_badge_has_its_own_line_above_the_glance_table_and_the_note_says_where_the_rank_comes_from(self):
+    def test_the_gitranks_badge_is_the_first_row_of_the_glance_table_and_the_note_says_where_the_rank_comes_from(self):
         u.main([], today=DAY)
         table = self.readme().split(u.GLANCE[0])[1].split(u.GLANCE[1])[0]
-        rows = [line for line in table.splitlines() if line.startswith("| ")]
-        self.assertTrue(table.startswith(f"\n{u.RANK_BADGE}\n\n| Measure | Value |\n"))
-        self.assertFalse([row for row in rows if "gitranks" in row])
+        rows = [line for line in table.splitlines() if line.startswith("<tr>")]
+        self.assertIn("<th", rows[0])
+        self.assertEqual(rows[1], f'<tr><td colspan="2">{u.RANK_BADGE}</td></tr>')
+        self.assertEqual(table.count(u.RANK_BADGE), 1)
         self.assertIn("the rank is GitRanks' own badge", table)
 
     def test_the_daily_run_refreshes_stars_and_date_without_a_new_pr(self):
@@ -134,7 +135,7 @@ class Profile(unittest.TestCase):
                                  "open": len(self.found["open"]), "openProjects": len(o),
                                  "starsMerged": sum(r["stargazerCount"] for r, _ in m),
                                  "starsAll": sum(reach.values()), "projectsAll": len(reach), "updated": "2026-12-22"})
-        self.assertIn(f"| Stars of projects I've merged into | {stats['starsMerged']:,} |", self.readme())
+        self.assertIn(f"""<tr><td>Stars of projects I've merged into</td><td align="right">{stats['starsMerged']:,}</td></tr>""", self.readme())
 
     def test_no_issue_when_every_merge_is_described(self):
         body = self.dir / "issue.md"

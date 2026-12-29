@@ -30,8 +30,8 @@ CONTRIBUTIONS = ROOT / "CONTRIBUTIONS.md"
 STATS = ROOT / "stats.json"  # the same counts for machines: davidcelekli.com reads it live
 THEMES_URL = "https://davidcelekli.github.io/#upstream"
 # GitRanks draws the rank into the badge itself and updates it; the alt text is the wording David chose for it.
-RANK_BADGE = ("[![davidcelekli on GitRanks: contrib rank #4,806 · top 0.5%](https://gitranks.com/badge/user/davidcelekli/rank.svg?by=contributions)]"
-              "(https://gitranks.com/profile/davidcelekli)")
+RANK_BADGE = ('<a href="https://gitranks.com/profile/davidcelekli"><img src="https://gitranks.com/badge/user/davidcelekli/rank.svg?by=contributions" '
+              'alt="davidcelekli on GitRanks: contrib rank #4,806 · top 0.5%"></a>')
 START, END = "<!-- contributions:start -->", "<!-- contributions:end -->"
 GLANCE = ("<!-- glance:start -->", "<!-- glance:end -->")
 API = "https://api.github.com"
@@ -201,7 +201,7 @@ def contributions_page(merged, opened, notes, today):
 
 
 def glance(merged, opened, notes, today):
-    """The numbers table near the top, under the GitRanks rank badge, which has its own line because a table column shrinks it on phones. Stars are counted once per project; they are the projects' reach, not mine."""
+    """The numbers table near the top, with the GitRanks rank badge as its first row. The row spans both columns, which Markdown tables can't do, because one column shrinks the badge on phones. Stars are counted once per project; they are the projects' reach, not mine."""
     m, o = by_project(merged), by_project(opened)
     reach = {r["nameWithOwner"]: r["stargazerCount"] for r, _ in m + o}
     rows = [("Years in revenue operations", notes["years"].replace(" years", "")),
@@ -209,7 +209,8 @@ def glance(merged, opened, notes, today):
             ("Open pull requests", f"{len(opened):,} across {count(len(o), 'project')}"),
             ("Stars of projects I've merged into", f"{sum(r['stargazerCount'] for r, _ in m):,}"),
             ("Stars of all projects I've contributed to", f"{sum(reach.values()):,} across {count(len(reach), 'project')}")]
-    return "\n".join([RANK_BADGE, "", "| Measure | Value |", "|:--|--:|", *(f"| {a} | {b} |" for a, b in rows), "",
+    return "\n".join(["<table>", '<tr><th align="left">Measure</th><th align="right">Value</th></tr>', f'<tr><td colspan="2">{RANK_BADGE}</td></tr>',
+                      *(f'<tr><td>{a}</td><td align="right">{b}</td></tr>' for a, b in rows), "</table>", "",
                       f"<sub>From GitHub's public API, updated daily, last on {today:%B} {today.day}, {today.year}; the rank is GitRanks' own badge. "
                       "Stars show each project's reach, not personal credit; a project is counted once.</sub>"])
 
