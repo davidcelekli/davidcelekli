@@ -569,6 +569,7 @@
     "bruin-data/ingestr#1603": "Stripe invoices with many lines were loaded with only the first few: an invoice of 1,000.00 with 25 lines arrived with 10 lines adding to 400.00. The remaining lines are now fetched, and if that fails the load fails instead of writing a partial invoice.",
     "bennycode/trading-signals#1603": "A backtest could lose money and still show a 100% win rate: buying at 100 and selling at 100.40 with 0.25% fees lost 1.01 but counted as a win. The win rate and streaks now count fees, so that trade is a loss.",
     "genspark-ai/genoffice#3471": "Sorting a GROUPBY or PIVOTBY by a value column (for example sales, largest first) was ignored, so groups stayed in source order. Now both functions sort by their totals, descending or ascending, the way Excel does.",
-    "Hitheshkaranth/OpenTerminalUI#16": "Dividend notices could be read wrong: \"Rs 10 face value, dividend Rs 5\" gave 10, and \"Rs5.50\" or \"INR20\" gave nothing. They now read 5, 5.50 and 20, and when two sources disagree on a day, the one listing more separate dividends is kept."
+    "Hitheshkaranth/OpenTerminalUI#16": "Dividend notices could be read wrong: \"Rs 10 face value, dividend Rs 5\" gave 10, and \"Rs5.50\" or \"INR20\" gave nothing. They now read 5, 5.50 and 20, and when two sources disagree on a day, the one listing more separate dividends is kept.",
+    "schmitech/orbit#517": "Voice sessions on OpenAI Realtime billed every resent, cached token at the full rate, so cached audio cost $32 per million instead of $0.40. One documented session came to $0.0181 instead of $0.0050. Cached text and audio are now priced at their cached rates."
   }
 }
