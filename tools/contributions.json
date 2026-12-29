@@ -1,6 +1,13 @@
 {
   "years": "14+ years",
   "names": {
+    "opencart/opencart": "OpenCart",
+    "career-ops-hq/career-ops": "career-ops",
+    "0sec-labs/0security": "0security",
+    "dokimos-dev/dokimos": "Dokimos",
+    "magnussolution/magnusbilling": "MagnusBilling",
+    "shopperlabs/shopper": "Shopper",
+    "MervinPraison/PraisonAI": "PraisonAI",
     "bonguynvan/tradecanvas": "TradeCanvas",
     "AI4Finance-Foundation/FinRL": "FinRL",
     "OpenDCAI/DataFlow": "DataFlow",
@@ -596,6 +603,19 @@
     "NVIDIA/AutoFA#105": "Runs whose logs could not be read counted as 0 steps, so long failures looked short: failed runs of 40 steps averaged 20, below passes at 30. Unreadable runs are now left out of the averages, and the number of runs behind each average is shown.",
     "schmitech/orbit#518": "The default text-to-speech model had no cost, because it is billed by tokens and the app counted characters. A minute of speech now costs $0.0246 instead of nothing, and voice sessions on mini models are no longer priced at full-model rates.",
     "genspark-ai/genoffice#3503": "Each group's share of a total with PERCENTOF in GROUPBY or PIVOTBY gave #VALUE!. Sales of 150 East and 50 West now show 0.75 and 0.25, and PIVOTBY's choice of column, row or grand total is used.",
-    "bonguynvan/tradecanvas#649": "A backtest's trades left out the commission, so a losing strategy could show a 100% win rate: one share bought at 100 and sold at 102 with a 2 commission each way showed +2 instead of -2. Trades now count their commissions."
+    "bonguynvan/tradecanvas#649": "A backtest's trades left out the commission, so a losing strategy could show a 100% win rate: one share bought at 100 and sold at 102 with a 2 commission each way showed +2 instead of -2. Trades now count their commissions.",
+    "NVIDIA/SkillEvaluator#1179": "When none of a dimension's evaluators produced a score, for example because they all errored, the dimension was reported as scoring 0 and failing. Nothing had been measured. It now gets no score and no verdict, and says so.",
+    "opencart/opencart#16029": "The Subscriptions Report ignored its status filter: with two active subscriptions at $10 and a cancelled one at $30, \"Active\" showed 3 and $50 instead of 2 and $20. A subscription with two products crashed the report. Both are fixed in 4.1.",
+    "opencart/opencart#16030": "The same Subscriptions Report fix for 4.2: the status filter is now applied, so \"Active\" shows 2 subscriptions and $20 instead of 3 and $50, and a subscription with two products no longer crashes the report.",
+    "FinancePy-Org/FinancePy#652": "Bond options and Bermudan swaptions were mispriced when the discount curve started before the valuation date: a one-year American put came to 1.09 instead of 2.16. They now read the curve from the valuation date and match the hand calculation.",
+    "DRYTRIX/TimeTracker#1168": "Monthly reports set to cover the previous calendar month covered the last 30 days or a saved month instead: December showed 176 or 168 hours, not 184. Reports split by a custom field failed. All now cover the previous month.",
+    "career-ops-hq/career-ops#10443": "An interview that later ended in rejection counted as no interview in calibration: five such applications showed 0 of 5 interviewed instead of 5 of 5, which could flip the verdict on whether scores predict interviews. It now counts.",
+    "0sec-labs/0security#1722": "Pattern checks read only the first 10,000 characters of a reply but judged all of it, so a check for leaked keys passed a 12,009-character reply ending in one. Such checks are now inconclusive and say what was left unread.",
+    "dokimos-dev/dokimos#315": "Comparing two runs, the pass rate's direction came from all items while its significance test used only shared ones, so a real drop from 10 to 2 of 20 passes was reported as an improvement. The direction now comes from the shared items.",
+    "DRYTRIX/TimeTracker#1169": "Reports on a custom cron schedule were sent every day at 08:00 whatever was entered: a Monday schedule sent 7 e-mails a week, a quarterly one 365 a year. They now run at the times entered, in the app's time zone, and invalid schedules are refused.",
+    "awslabs/stickler#901": "Number comparisons can now refuse a value in the wrong unit: with strip_units off, \"10 kg\" against \"10 lb\" scores 0 instead of full marks. Separators, signs and accounting brackets still count as part of the number.",
+    "magnussolution/magnusbilling#779": "Resellers were never charged the monthly fee for their customers' phone numbers after the first month, and the fee was logged as money in. A $5 number over a year left $95 of $100 instead of $40. Resellers are now charged each month.",
+    "shopperlabs/shopper#842": "The last allowed use of a discount code gave no discount: the cart showed $80 but the order was created at $100, and the code was spent. This hit every single-use code. The order now keeps the discount.",
+    "MervinPraison/PraisonAI#8701": "The cost command priced cached input tokens at the full rate, so a gpt-4o session with 900,000 of 1,000,000 input tokens cached showed $2.60 instead of $1.475. Cached tokens are now priced at the cache rate."
   }
 }
