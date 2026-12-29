@@ -620,6 +620,7 @@
     "MervinPraison/PraisonAI#8701": "The cost command priced cached input tokens at the full rate, so a gpt-4o session with 900,000 of 1,000,000 input tokens cached showed $2.60 instead of $1.475. Cached tokens are now priced at the cache rate.",
     "piratuks/invoice-builder#408": "A paid invoice can now be downloaded as a PDF receipt listing the total, each payment and the balance: 110.00 paid in two payments, 0.00 left. It is offered only once recorded payments cover the total, since an invoice can be marked paid without one.",
     "ruvnet/ruflo#5488": "The agent spend budget counted only the newest 20 sessions, so $125 spent against a $100 budget read as $100 and new agents still started. It now counts every session and stops at the budget.",
-    "GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK#1185": "A problem found in agent sessions can now be marked open, in progress, resolved or not an issue, and linked to the fix that shipped. One marked not an issue, like a test site, stops coming back in the default list as new sessions match it."
+    "GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK#1185": "A problem found in agent sessions can now be marked open, in progress, resolved or not an issue, and linked to the fix that shipped. One marked not an issue, like a test site, stops coming back in the default list as new sessions match it.",
+    "melgarafael/DeskcommCRM#7309": "In the referral programme, a 20% commission on a R$ 1,200 annual plan showed as R$ 240 due every month, R$ 2,880 a year instead of R$ 240. Annual plans now pay one twelfth a month."
   }
 }
