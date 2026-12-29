@@ -98,6 +98,14 @@ claude mcp add --transport http davidcelekli-revops https://davidcelekli.com/mcp
 
 On 98 new simulated businesses, 90-day plans written with the skills passed 575 of 588 rubric checks, against 258 to 274 without them. On 50 held-out cases rerun with Claude Opus 5.6, the gain shrank to 298.5 against 288 of 300, all of it in naming one owner and putting first what blocks the decision. [Held-out rerun](https://github.com/davidcelekli/davidc-revops/blob/main/bench/skills-ab/heldout-opus/README.md).
 
+**Against other packs:** I ran the same 50 cases with three public RevOps skill packs, kept anonymous. Mine gave the only clear gain.
+
+| Checks gained over no skills, of 300 | My skills | Pack A | Pack B | Pack C |
+|:--|--:|--:|--:|--:|
+| Written advice | **+10.5** | +5 | +3.5 | −2 |
+
+On six longer hands-on jobs, neither my skills nor Pack A made a measurable difference. My skills had been tuned on the same six checks the written test uses, so the lead isn't a neutral ranking. [Results, method and limits](https://davidcelekli.com/benchmark?utm_source=github&utm_medium=profile-readme&utm_campaign=benchmark).
+
 <details>
 <summary><strong>How it was tested, and every round so far</strong></summary>
 
