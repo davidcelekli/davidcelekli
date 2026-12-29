@@ -1,6 +1,7 @@
 {
   "years": "14+ years",
   "names": {
+    "AI4Finance-Foundation/FinRL": "FinRL",
     "OpenDCAI/DataFlow": "DataFlow",
     "horilla/horilla-hr": "Horilla HR",
     "IamRamgarhia/Free-GST-Billing-Software": "Free GST Billing Software",
@@ -588,6 +589,11 @@
     "Kamra-PMS/kamra-pms#1087": "The forecast counted nights before a hotel's first recorded sale as empty. A hotel 80% full every night with three weeks of history was told to expect 26.7%; it now sees 80%.",
     "invoice-x/invoice2data#849": "A template drafted from an invoice that prints 1'234.56 read the total as 234.56. Amounts grouped with apostrophes are now read in full.",
     "sneg55/warpdrive#121": "Merging a deal worth 50,000 into a duplicate without a value lost the amount, and the pipeline total fell to 0. The kept deal now takes over the value, close date and other details it is missing.",
-    "MigoXLab/dingo#589": "A judge reply without a usable score counted as 0, so a match scored 0.8 on the other four criteria fell to 0.48 and \"Not Recommended\". Missing scores are now left out or flagged, and \"not a number\" no longer counts as a perfect 1.0."
+    "MigoXLab/dingo#589": "A judge reply without a usable score counted as 0, so a match scored 0.8 on the other four criteria fell to 0.48 and \"Not Recommended\". Missing scores are now left out or flagged, and \"not a number\" no longer counts as a perfect 1.0.",
+    "AI4Finance-Foundation/FinRL#1528": "Adding the VIX index dropped the last trading day for every share, because the index was fetched up to that day without including it. A share at 100, 110 and 99 showed +10% instead of -1%. The last day is now kept.",
+    "cosmoplat-opensource/cosmo-datamind#134": "Metrics learned from past SQL ignored IN, NOT IN, IS NULL and IS NOT NULL conditions and waited for a person to confirm them. Revenue for paid or settled orders, 150 of 180, is now read with its condition and gives the same number as its source.",
+    "NVIDIA/AutoFA#105": "Runs whose logs could not be read counted as 0 steps, so long failures looked short: failed runs of 40 steps averaged 20, below passes at 30. Unreadable runs are now left out of the averages, and the number of runs behind each average is shown.",
+    "schmitech/orbit#518": "The default text-to-speech model had no cost, because it is billed by tokens and the app counted characters. A minute of speech now costs $0.0246 instead of nothing, and voice sessions on mini models are no longer priced at full-model rates.",
+    "genspark-ai/genoffice#3503": "Each group's share of a total with PERCENTOF in GROUPBY or PIVOTBY gave #VALUE!. Sales of 150 East and 50 West now show 0.75 and 0.25, and PIVOTBY's choice of column, row or grand total is used."
   }
 }
