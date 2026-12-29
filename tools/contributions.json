@@ -1,6 +1,7 @@
 {
   "years": "14+ years",
   "names": {
+    "OpenDCAI/DataFlow": "DataFlow",
     "horilla/horilla-hr": "Horilla HR",
     "IamRamgarhia/Free-GST-Billing-Software": "Free GST Billing Software",
     "bennycode/trading-signals": "trading-signals",
@@ -577,6 +578,11 @@
     "GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK#1138": "Agent issues can now be ranked by the business results they cost, not only by how often they happen. In the worked example, an order tool failing in 2 sessions that lost 2 orders ranks above a search failing in 4 sessions with no order lost.",
     "kLOsk/adloop#164": "An account with 100 Google Ads conversions could be told its tracking was broken, because the row holding its 95 matching Analytics conversions was cut from a long report. When that row wasn't read, the result now says the paid total is unknown.",
     "SeraphimSerapis/tool-eval-bench#483": "Added a test of whether a model works out net revenue retention by a stated definition: six customers paying $200,000 a year, later $184,000, is 92.0%. Each common mistake, such as counting new customers or using a fraction, fails with its reason.",
-    "horilla/horilla-hr#1465": "The recruitment dashboard's Acceptance Rate fell when a candidate who had accepted an offer joined: two accepted offers, one already joined, showed 50%. It now counts accepted and joined out of all offers made: 100%."
+    "horilla/horilla-hr#1465": "The recruitment dashboard's Acceptance Rate fell when a candidate who had accepted an offer joined: two accepted offers, one already joined, showed 50%. It now counts accepted and joined out of all offers made: 100%.",
+    "coreyhaines31/marketingskills#1211": "The churn skill listed retention metrics without the math behind them. A new reference shows the common mistakes with worked numbers: counting new customers in net revenue retention gives 121% where 96% is right.",
+    "coreyhaines31/marketingskills#1212": "The RevOps skill quoted speed-to-lead figures its sources don't support, such as \"10x\" for replies in 5 to 10 minutes. It now gives what the 2007 and 2011 studies report, with their limits, and shows how to measure response time on your own leads.",
+    "coreyhaines31/marketingskills#1215": "Two new test cases for the RevOps skill: spotting duplicate follow-ups and unauthorized routing in a planned batch of leads, and finding a $1,200 yearly shortfall between the signed quote and the billing draft.",
+    "OpenDCAI/DataFlow#641": "Generated SQL that returned the right figure was marked wrong if its column had another name: ten correct replies scored 0 of 10, and an easy question was labelled extra hard. Results are now compared by position when the names differ.",
+    "OfinTech/ofinTech-Desk#322": "Before switching on an AI agent, you now see what next month would cost, worked out from its own tests: 21 weekday runs at 0.138 USD come to about 2.90 USD, shown with the cheapest and dearest case."
   }
 }
