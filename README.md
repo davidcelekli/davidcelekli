@@ -7,7 +7,7 @@
 
 <p align="center"><a href="https://gitranks.com/profile/davidcelekli"><img src="https://gitranks.com/badge/user/davidcelekli/rank.svg?by=contributions" alt="davidcelekli on GitRanks: contrib rank #4,806 · top 0.5%"></a></p>
 
-I work on one question: when an AI agent does revenue operations work, how do you know its numbers and its advice are right? I've spent 14+ years building the systems underneath revenue (territories, forecasting, pipeline, quote-to-cash, usage-based billing, GTM data), and I now build the knowledge, agent skills and evaluations that hold agents to that standard. The same checks find wrong numbers in other people's AI-evaluation, finance and CRM software, and I fix them upstream.
+I'm an AI-native revenue operations and systems professional: I do the work with AI agents, and I measure whether they get it right. The question underneath: when an agent does revenue operations work, how do you know its numbers and its advice are right? I've spent 14+ years building the systems underneath revenue (territories, forecasting, pipeline, quote-to-cash, usage-based billing, GTM data), and I now build the knowledge, agent skills and evaluations that hold agents to that standard. The same checks find wrong numbers in other people's AI-evaluation, finance and CRM software, and I fix them upstream.
 
 Career and results: [davidcelekli.com](https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=intro). The method, with every figure traced to its source: [davidcelekli.github.io](https://davidcelekli.github.io/?utm_source=github&utm_medium=profile-readme&utm_campaign=intro).
 
