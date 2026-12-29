@@ -583,6 +583,11 @@
     "coreyhaines31/marketingskills#1212": "The RevOps skill quoted speed-to-lead figures its sources don't support, such as \"10x\" for replies in 5 to 10 minutes. It now gives what the 2007 and 2011 studies report, with their limits, and shows how to measure response time on your own leads.",
     "coreyhaines31/marketingskills#1215": "Two new test cases for the RevOps skill: spotting duplicate follow-ups and unauthorized routing in a planned batch of leads, and finding a $1,200 yearly shortfall between the signed quote and the billing draft.",
     "OpenDCAI/DataFlow#641": "Generated SQL that returned the right figure was marked wrong if its column had another name: ten correct replies scored 0 of 10, and an easy question was labelled extra hard. Results are now compared by position when the names differ.",
-    "OfinTech/ofinTech-Desk#322": "Before switching on an AI agent, you now see what next month would cost, worked out from its own tests: 21 weekday runs at 0.138 USD come to about 2.90 USD, shown with the cheapest and dearest case."
+    "OfinTech/ofinTech-Desk#322": "Before switching on an AI agent, you now see what next month would cost, worked out from its own tests: 21 weekday runs at 0.138 USD come to about 2.90 USD, shown with the cheapest and dearest case.",
+    "hidai25/eval-view#293": "A skill check could pass on a score guessed from an unreadable judge reply, and a safety check whose judge call failed reported the output as safe. Both now fail, and the safety result says it was unavailable.",
+    "Kamra-PMS/kamra-pms#1087": "The forecast counted nights before a hotel's first recorded sale as empty. A hotel 80% full every night with three weeks of history was told to expect 26.7%; it now sees 80%.",
+    "invoice-x/invoice2data#849": "A template drafted from an invoice that prints 1'234.56 read the total as 234.56. Amounts grouped with apostrophes are now read in full.",
+    "sneg55/warpdrive#121": "Merging a deal worth 50,000 into a duplicate without a value lost the amount, and the pipeline total fell to 0. The kept deal now takes over the value, close date and other details it is missing.",
+    "MigoXLab/dingo#589": "A judge reply without a usable score counted as 0, so a match scored 0.8 on the other four criteria fell to 0.48 and \"Not Recommended\". Missing scores are now left out or flagged, and \"not a number\" no longer counts as a perfect 1.0."
   }
 }
