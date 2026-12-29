@@ -20,10 +20,10 @@ Career and results are on [davidcelekli.com](https://davidcelekli.com?utm_source
 <tr><td>Years in revenue operations</td><td align="right">14+</td></tr>
 <tr><td>Merged pull requests</td><td align="right">519 across 127 projects</td></tr>
 <tr><td>Open pull requests</td><td align="right">279 across 191 projects</td></tr>
-<tr><td>Decided pull requests merged</td><td align="right">96% (518 of 540)</td></tr>
+<tr><td>Decided pull requests merged</td><td align="right">96% (519 of 541)</td></tr>
 <tr><td>Median time to merge</td><td align="right">8.7 hours</td></tr>
-<tr><td>Stars of projects I've merged into</td><td align="right">888,960</td></tr>
-<tr><td>Stars of all projects I've contributed to</td><td align="right">2,276,269&nbsp;across&nbsp;268 projects</td></tr>
+<tr><td>Stars of projects I've merged into</td><td align="right">888,961</td></tr>
+<tr><td>Stars of all projects I've contributed to</td><td align="right">2,276,272&nbsp;across&nbsp;268 projects</td></tr>
 </table>
 
 <sub>From GitHub's public API, updated daily, last on December 29, 2026; the rank is GitRanks' own badge; merge rate and time from the record on davidcelekli.github.io. Stars show each project's reach, not personal credit; a project is counted once.</sub>
