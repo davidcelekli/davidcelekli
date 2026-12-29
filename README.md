@@ -3,7 +3,7 @@
   <img src="./assets/hero.svg" width="100%" alt="David M. Celekli. I build the systems underneath revenue. Open-source tools for revenue operations: 23 agent skills and an end-to-end audit, 354 wiki pages with 721 source notes, 147 questions in an open metrics benchmark, MIT licence and runs on your own exports.">
 </picture>
 
-<p align="center"><a href="https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-website-mobile.svg"><img src="./assets/box-website.svg" width="20%" alt="Website: davidcelekli.com"></picture></a><a href="https://www.linkedin.com/in/davidmcelekli"><picture><source media="(max-width: 600px)" srcset="./assets/box-linkedin-mobile.svg"><img src="./assets/box-linkedin.svg" width="20%" alt="LinkedIn"></picture></a><a href="https://davidcelekli.com/wiki/?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-wiki-mobile.svg"><img src="./assets/box-wiki.svg" width="20%" alt="Read the RevOps wiki"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-merged-mobile.svg?v=484"><img src="./assets/box-merged.svg?v=484" width="20%" alt="Pull requests merged into other people's projects"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-open-mobile.svg?v=285"><img src="./assets/box-open.svg?v=285" width="20%" alt="Pull requests open in other people's projects"></picture></a></p>
+<p align="center"><a href="https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-website-mobile.svg"><img src="./assets/box-website.svg" width="20%" alt="Website: davidcelekli.com"></picture></a><a href="https://www.linkedin.com/in/davidmcelekli"><picture><source media="(max-width: 600px)" srcset="./assets/box-linkedin-mobile.svg"><img src="./assets/box-linkedin.svg" width="20%" alt="LinkedIn"></picture></a><a href="https://davidcelekli.com/wiki/?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-wiki-mobile.svg"><img src="./assets/box-wiki.svg" width="20%" alt="Read the RevOps wiki"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-merged-mobile.svg?v=484"><img src="./assets/box-merged.svg?v=484" width="20%" alt="Pull requests merged into other people's projects"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-open-mobile.svg?v=286"><img src="./assets/box-open.svg?v=286" width="20%" alt="Pull requests open in other people's projects"></picture></a></p>
 
 I've spent 14+ years in revenue operations, building the systems underneath revenue: territory models, forecasting, pipeline, quote-to-cash, usage-based billing and GTM data.
 
@@ -18,9 +18,9 @@ Career and results are on [davidcelekli.com](https://davidcelekli.com?utm_source
 |:--|--:|
 | Years in revenue operations | 14+ |
 | Merged pull requests | 484 across 115 projects |
-| Open pull requests | 285 across 192 projects |
-| Stars of projects I've merged into | 745,320 |
-| Stars of all projects I've contributed to | 2,177,802 across 252 projects |
+| Open pull requests | 286 across 193 projects |
+| Stars of projects I've merged into | 745,408 |
+| Stars of all projects I've contributed to | 2,178,011 across 252 projects |
 
 <sub>From GitHub's public API, updated daily, last on December 28, 2026. Stars show each project's reach, not personal credit; a project is counted once.</sub>
 <!-- glance:end -->
@@ -135,7 +135,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <!-- contributions:start -->
-**484 pull requests merged across 115 projects, and 285 open across 192 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 28, 2026.</sub>
+**484 pull requests merged across 115 projects, and 286 open across 193 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 28, 2026.</sub>
 
 ### Merged, by project stars
 
@@ -209,9 +209,9 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 | **[NVIDIA AutoFA](https://github.com/NVIDIA/AutoFA)** | 1.0k | Errors that an agent's tool returned as structured data were missing from the failure statistics: a mail tool that failed in three runs showed no error at all. They are now read, and a clean exit no longer counts as an error. [#83](https://github.com/NVIDIA/AutoFA/pull/83)<br>Added tests that a fault report keeps model errors apart from grading errors, sends judge disagreements for review, and doesn't count a timed-out judge as a vote. [#73](https://github.com/NVIDIA/AutoFA/pull/73) |
 | **[pandas_market_calendars](https://github.com/rsheftel/pandas_market_calendars)** | 1.0k | India's two stock exchanges had no holidays for 2027, so a trading schedule showed normal hours on days like Republic Day. The ten weekday holidays both exchanges published are now closed: 251 trading days instead of 261. [#579](https://github.com/rsheftel/pandas_market_calendars/pull/579) |
 | **[trading-signals](https://github.com/bennycode/trading-signals)** | 1.0k | A backtest could lose money and still show a 100% win rate: buying at 100 and selling at 100.40 with 0.25% fees lost 1.01 but counted as a win. The win rate and streaks now count fees, so that trade is a loss. [#1603](https://github.com/bennycode/trading-signals/pull/1603) |
-| **[elmo](https://github.com/elmohq/elmo)** | 973 | The analysis of what AI assistants search for cut accented words apart and dropped other scripts: German Selbstständige became selbstst and ndige, and most Russian words vanished. Words in those languages now stay whole. [#1425](https://github.com/elmohq/elmo/pull/1425) |
+| **[elmo](https://github.com/elmohq/elmo)** | 974 | The analysis of what AI assistants search for cut accented words apart and dropped other scripts: German Selbstständige became selbstst and ndige, and most Russian words vanished. Words in those languages now stay whole. [#1425](https://github.com/elmohq/elmo/pull/1425) |
 | **[WYGIWYH](https://github.com/eitchtee/WYGIWYH)** | 918 | A holding without a price raised the chart's Invested line but not its Value line, so a gain looked like a loss of R$ 9,500. Such holdings are now left out of both lines. [#734](https://github.com/eitchtee/WYGIWYH/pull/734)<br>An investment without a price yet counted as worthless once converted to another currency: a fund just bought for $2,000 showed as a loss of R$10,000. It now counts at its cost until it has a price. [#730](https://github.com/eitchtee/WYGIWYH/pull/730)<br>With exchange rates entered in both directions, the converter used today's rate (1 EUR = $1.17) while the list below it showed one from a year ago ($1.25). The list now uses the closest rate too. [#728](https://github.com/eitchtee/WYGIWYH/pull/728)<br>With no exchange rate, the dollar-cost averaging page valued 0.1 BTC bought for $5,000 at $0.00 and showed a $5,000 loss (-100%). Value and profit now show "-" until there is a rate. [#726](https://github.com/eitchtee/WYGIWYH/pull/726)<br>The monthly and yearly insight pages counted accounts the user had chosen not to track: with 100 spent in a tracked account and 900 in an untracked one, they showed 1,000. They now show 100, like the overview. [#724](https://github.com/eitchtee/WYGIWYH/pull/724)<br>Grouped by tags, the total counted a transaction once for each of its tags: a 300 expense with two tags and a 50 expense came to 650. The total is now 350, the same as when grouped by category. [#721](https://github.com/eitchtee/WYGIWYH/pull/721)<br>Spending without a category was left out of the emergency fund: with 1,500 a month spent, 500 of it uncategorized, the page said the savings last 18 months. It now says 12, and an archived account no longer breaks the page. [#720](https://github.com/eitchtee/WYGIWYH/pull/720) |
-| **[Repo2RLEnv (Hugging Face)](https://github.com/huggingface/Repo2RLEnv)** | 916 | Files with spaces or accents in their names were missing when a patch was scored, so a wrong or skipped one cost nothing: a patch that fixed the wrong file scored 0.875. Those names are now read, and it scores 0.715. [#381](https://github.com/huggingface/Repo2RLEnv/pull/381)<br>A grader for AI coding tasks gave a correct fix 0 for its location when the reference patch also added 100 lines higher up, while an edit 100 lines away got 0.5. It now compares line numbers in the original file, so the correct fix gets 0.5 and the other 0. [#379](https://github.com/huggingface/Repo2RLEnv/pull/379) |
+| **[Repo2RLEnv (Hugging Face)](https://github.com/huggingface/Repo2RLEnv)** | 917 | Files with spaces or accents in their names were missing when a patch was scored, so a wrong or skipped one cost nothing: a patch that fixed the wrong file scored 0.875. Those names are now read, and it scores 0.715. [#381](https://github.com/huggingface/Repo2RLEnv/pull/381)<br>A grader for AI coding tasks gave a correct fix 0 for its location when the reference patch also added 100 lines higher up, while an edit 100 lines away got 0.5. It now compares line numbers in the original file, so the correct fix gets 0.5 and the other 0. [#379](https://github.com/huggingface/Repo2RLEnv/pull/379) |
 | **[Warpdrive](https://github.com/sneg55/warpdrive)** | 887 | Merging two duplicate organizations kept only one record's details, so a domain, revenue or custom field that only the other had was lost. The kept record now takes over what it is missing and combines the labels; its own values stay. [#120](https://github.com/sneg55/warpdrive/pull/120)<br>If the connection dropped while moving or archiving several deals at once, nothing told you. You now see that the change could not be confirmed and to check the record before trying again. [#119](https://github.com/sneg55/warpdrive/pull/119)<br>A deal created in a late stage dropped out of that stage's count in the sales funnel once it was moved back. In a ten-deal example the funnel showed 2 deals reaching Negotiation instead of 4. It now counts the stage a deal started in. [#118](https://github.com/sneg55/warpdrive/pull/118)<br>Moving several deals to a stage at once left no line in their history, so the stats page counted 20 days in Proposal and none in Qualified for a deal that spent 10 in each. Each bulk move is now recorded like a single one. [#117](https://github.com/sneg55/warpdrive/pull/117)<br>A sales team can now change the owner of several deals at once from the deal list. When a salesperson left with 40 open deals, someone had to open each one. Deals the user may not reassign are skipped, and a message says so. [#116](https://github.com/sneg55/warpdrive/pull/116)<br>A new workspace's first admin had no guided start. They now land on a setup page that checks the currency, pipeline stages, team invites and data import, with a sidebar count until it's done. [#115](https://github.com/sneg55/warpdrive/pull/115) |
 | **[scikit-uplift](https://github.com/maks-sh/scikit-uplift)** | 824 | Teams can compare a new rule for choosing which customers to target with the rule they already use, on the same randomized test group. The result shows the gain and how many customers the two rules treat differently. [#313](https://github.com/maks-sh/scikit-uplift/pull/313)<br>The total row's standard error was the sum of the bands' errors, so it grew with the number of bands and could make a real effect look like noise. It's now computed for the whole sample. [#303](https://github.com/maks-sh/scikit-uplift/pull/303) |
 | **[Dingo](https://github.com/MigoXLab/dingo)** | 774 | When an AI judge left out its score, six judges read that as 0: a possibly AI-written document was reported as clean, and good text was marked bad. A reply without a score is now an error and stays out of the results. [#587](https://github.com/MigoXLab/dingo/pull/587)<br>When the judge wrote its score as text or left it out, a comparison counted as a tie, so ten pages where tool A was better scored 70. Scores written as text now count, a missing one is an error, and the summary reads 100. [#586](https://github.com/MigoXLab/dingo/pull/586)<br>A perfect answer could get 0 out of 10 for relevance when the AI judge wrote its mark as text, "0" instead of 0. It now gets 10, and a judge reply that cannot be read counts as an error, not as a bad answer. [#585](https://github.com/MigoXLab/dingo/pull/585)<br>After changing an AI judge, you can now test whether it agrees with people more often or just got lucky. Both judges are compared on the same labelled cases, with the fixed and broken cases listed and an exact test for chance. [#581](https://github.com/MigoXLab/dingo/pull/581)<br>The search evaluation's JSON output crashed after a complete, paid run, so a script reading it got no scores. It now prints every score, and leaves out an overall average that would have mixed rates with error counts. [#580](https://github.com/MigoXLab/dingo/pull/580)<br>When four of ten test searches failed, the report still showed zero errors and scored each failed search 0. Failed searches are now counted and listed with their reason, and the report says how many of the ten were graded. [#578](https://github.com/MigoXLab/dingo/pull/578)<br>An AI judge that wrote "false" in quotes was read as "true", so two irrelevant sources scored 10 out of 10 and passed. That now scores 0 and fails. A reply that can't be read is an error on that record; before, it could end the whole run. [#575](https://github.com/MigoXLab/dingo/pull/575)<br>Nine tool calls of 1 second and one of 600 got "no outliers", because with ten steps or fewer the check could never flag any. Such short runs now say there are too few steps to judge, instead of counting as good. [#574](https://github.com/MigoXLab/dingo/pull/574)<br>When an AI judge found one of three statements supported but wrote 8 out of 10 itself, the answer passed. The score is now counted from the statements, so that answer gets 3.33 and fails. Verdicts that can't be read are an error, not a grade. [#573](https://github.com/MigoXLab/dingo/pull/573)<br>Checking an AI judge against human labels now shows how sure each rate is. A judge with no wrong passes in 5 cases could really be wrong up to 43.4% of the time; with none in 100 cases, up to 3.7%. Before, both just showed 0. [#572](https://github.com/MigoXLab/dingo/pull/572)<br>When the AI judge's reply couldn't be read, the record was marked as bad data: one good record and one failed check scored 50%. Failed checks are now saved as errors and counted apart, so the score is 100%. [#570](https://github.com/MigoXLab/dingo/pull/570)<br>The judge-calibration command rejected the results file Dingo itself writes. Now it reads that file directly and takes the human pass or fail label from a field you name. [#568](https://github.com/MigoXLab/dingo/pull/568)<br>Added a command that compares an AI judge's saved decisions with human labels: how often they agree, wrong passes, wrong fails, and how many cases went unscored. [#566](https://github.com/MigoXLab/dingo/pull/566)<br>The query-difficulty score copied the AI judge's own sum, even when its arithmetic was wrong. It's now worked out from the judge's three ratings using the published formula. [#565](https://github.com/MigoXLab/dingo/pull/565)<br>When the AI judge failed to answer, the record still counted as a pass in the summary score. Those records are now left out of the score. [#564](https://github.com/MigoXLab/dingo/pull/564)<br>The judge that grades agent runs passed results on scores it should have rejected, such as "NaN" or 85 out of 10. It now flags those scores as errors. [#563](https://github.com/MigoXLab/dingo/pull/563) |
@@ -260,7 +260,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 ### Open for review, by project stars
 
 <details>
-<summary><strong>All 285 open pull requests, by project stars</strong> (192 projects)</summary>
+<summary><strong>All 286 open pull requests, by project stars</strong> (193 projects)</summary>
 
 <details>
 <summary><strong>career-ops-hq/career-ops</strong> · 91.4k stars · 1 open</summary>
@@ -1321,15 +1321,6 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>dj-stripe/dj-stripe</strong> · 1.8k stars · 1 open</summary>
-
-[dj-stripe/dj-stripe](https://github.com/dj-stripe/dj-stripe)
-
-- Add a period to Subscription.objects.churn() [#2269](https://github.com/dj-stripe/dj-stripe/pull/2269)
-
-</details>
-
-<details>
 <summary><strong>forcedotcom/sf-skills</strong> · 1.8k stars · 5 open</summary>
 
 [forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills)
@@ -1339,6 +1330,15 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 - fix(platform-validation-rule-generate): name the ISCHANGED formula function correctly [#467](https://github.com/forcedotcom/sf-skills/pull/467)
 - fix(platform-soql-query): stop false reports in the post-write SOQL check [#465](https://github.com/forcedotcom/sf-skills/pull/465)
 - test(platform-data-manage): add tests for the data and SOQL validators [#463](https://github.com/forcedotcom/sf-skills/pull/463)
+
+</details>
+
+<details>
+<summary><strong>dj-stripe/dj-stripe</strong> · 1.8k stars · 1 open</summary>
+
+[dj-stripe/dj-stripe](https://github.com/dj-stripe/dj-stripe)
+
+- Add a period to Subscription.objects.churn() [#2269](https://github.com/dj-stripe/dj-stripe/pull/2269)
 
 </details>
 
@@ -1566,7 +1566,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>elmo</strong> · 973 stars · 1 open</summary>
+<summary><strong>elmo</strong> · 974 stars · 1 open</summary>
 
 [elmohq/elmo](https://github.com/elmohq/elmo)
 
@@ -1781,6 +1781,15 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
+<summary><strong>AdLoop</strong> · 322 stars · 1 open</summary>
+
+[kLOsk/adloop](https://github.com/kLOsk/adloop)
+
+- attribution_check, analyze_campaign_conversions: don't call tracking broken when the GA4 report is cut [#164](https://github.com/kLOsk/adloop/pull/164)
+
+</details>
+
+<details>
 <summary><strong>s-stefanov/actual-mcp</strong> · 315 stars · 1 open</summary>
 
 [s-stefanov/actual-mcp](https://github.com/s-stefanov/actual-mcp)
@@ -1817,7 +1826,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>mbzuai-oryx/LoopedWSP</strong> · 246 stars · 2 open</summary>
+<summary><strong>mbzuai-oryx/LoopedWSP</strong> · 248 stars · 2 open</summary>
 
 [mbzuai-oryx/LoopedWSP](https://github.com/mbzuai-oryx/LoopedWSP)
 
@@ -1919,7 +1928,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>microsoft/cat-agent-skills</strong> · 136 stars · 1 open</summary>
+<summary><strong>microsoft/cat-agent-skills</strong> · 137 stars · 1 open</summary>
 
 [microsoft/cat-agent-skills](https://github.com/microsoft/cat-agent-skills)
 
@@ -1973,7 +1982,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>every-app/open-crm</strong> · 90 stars · 1 open</summary>
+<summary><strong>every-app/open-crm</strong> · 91 stars · 1 open</summary>
 
 [every-app/open-crm](https://github.com/every-app/open-crm)
 
