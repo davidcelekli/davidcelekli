@@ -13,10 +13,9 @@ I've spent 14+ years in revenue operations, building the systems underneath reve
 <table>
 <tr><th align="left">Record</th><th align="right">Value</th></tr>
 <tr><td>Merged pull requests</td><td align="right">123 across 49 projects</td></tr>
-<tr><td>Decided pull requests merged</td><td align="right">75% (3 of 4)</td></tr>
+<tr><td>Decided pull requests merged</td><td align="right">75% (3 of 4; 95% CI 30.1–95.4%)</td></tr>
 <tr><td>Median time to merge</td><td align="right">10.0 hours</td></tr>
 <tr><td>Open pull requests</td><td align="right">205 across 123 projects</td></tr>
-<tr><td>Years in revenue operations</td><td align="right">14+</td></tr>
 </table>
 
 <sub>From GitHub's public API, updated daily, last on December 22, 2026; merge rate and time from the record on davidcelekli.github.io. Projects I own or collaborate on are left out.</sub>

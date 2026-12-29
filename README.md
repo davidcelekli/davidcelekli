@@ -9,6 +9,8 @@
 
 I'm an AI-native revenue operations and systems professional: I do the work with AI agents, and I measure whether they get it right. The question underneath: when an agent does revenue operations work, how do you know its numbers and its advice are right? I've spent 14+ years building the systems underneath revenue (territories, forecasting, pipeline, quote-to-cash, usage-based billing, GTM data), and I now build the knowledge, agent skills and evaluations that hold agents to that standard. The same checks find wrong numbers in other people's AI-evaluation, finance and CRM software, and I fix them upstream.
 
+**How I think: knowledge, then procedure, then arithmetic.** A sourced wiki says what each revenue metric means and how it goes wrong. Agent skills turn that into procedures, deterministic scripts compute every number, and evaluations test the result. The same rules find bugs in other people's software.
+
 Career and results: [davidcelekli.com](https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=intro). The method, with every figure traced to its source: [davidcelekli.github.io](https://davidcelekli.github.io/?utm_source=github&utm_medium=profile-readme&utm_campaign=intro).
 
 ## Selected results
@@ -18,26 +20,83 @@ Career and results: [davidcelekli.com](https://davidcelekli.com?utm_source=githu
 | Do the skills improve an agent's decisions on cases they were never tuned on? | **+10.5 of 300 rubric checks**, 95% CI 5.5 to 16.5; 13 of 50 scenarios better, 1 worse (sign test p = 0.002). All of the gain is in naming one owner (+7) and putting first what blocks the decision (+3.5). | [Held-out rerun, Claude Opus 5.6](https://github.com/davidcelekli/davidc-revops/blob/main/bench/skills-ab/heldout-opus/README.md), plan committed before any output |
 | Do public RevOps skill packs do the same? | +5, +3.5 and −2 checks, with 95% CIs of −0.5 to 11, −1.5 to 8.5 and −8 to 4: none distinguishable from no skills. | [Same 50 cases, packs anonymised](https://github.com/davidcelekli/davidc-revops/blob/main/bench/skills-ab/heldout-opus/README.md#against-three-public-revops-skill-packs) |
 | Does grounding skills in a sourced wiki make them more accurate? | 35 → 58 of 64 held-out wiki-keyed cases (55% → 91%; Wilson 95% intervals 43–66% and 81–96%) after one blind round of fixes. | [Workpaper 0](https://davidcelekli.github.io/#method) |
-| Is the AI judge consistent enough to trust? | Agrees with itself on 90.9% of checks across order-swapped regrading (κ 0.78); 5 of 600 verdicts changed on the held-out rerun. Two checks never reached κ 0.60 and are reported as the weakest figures. | [Workpaper E](https://davidcelekli.github.io/#evals), statistics with [Gradia](https://www.gradiahq.com) |
+| Is the AI judge consistent enough to trust? | Agrees with itself on 90.9% of checks when regrading in swapped order (κ 0.78, where 1 is perfect agreement and 0 is chance); 5 of 600 verdicts changed on the held-out rerun. Two checks never reached κ 0.60 and are reported as the weakest figures. | [Workpaper E](https://davidcelekli.github.io/#evals), statistics with [Gradia](https://www.gradiahq.com) |
 | Do the skills help on long tasks graded by code? | **No measurable difference**: 0.702 without skills, 0.707 with them, 0.694 for the strongest public pack. | [Benchmark](https://davidcelekli.com/benchmark?utm_source=github&utm_medium=profile-readme&utm_campaign=benchmark) |
 | Do the skills' scripts get the arithmetic right on messy data? | 199,755 of 199,758 checks on 100 simulated companies; 0 of 41,191 planted decoys flagged. | [100-company bench](https://github.com/davidcelekli/davidc-revops/tree/main/bench) |
 
-<sub>Intervals for the first two rows come from 20,000 bootstrap resamples of the 50 scenarios in the published verdict files; the write-up's own pre-registered noise rule reaches the same verdicts. The negative result stays in the table on purpose.</sub>
+<sub>How to read it: a 95% CI is the range the true gain most likely falls in; the sign test counts scenarios the skills won against lost and asks how likely that split is by chance. Intervals for the first two rows come from 20,000 bootstrap resamples of the 50 scenarios in the published verdict files; the write-up's own pre-registered noise rule reaches the same verdicts. The negative result stays in on purpose.</sub>
 
-## Record
+## How I work with agents
+
+- **Agents choose, scripts count.** An agent decides what to run; deterministic scripts compute every number it reports.
+- **Reproduce before any code.** Each upstream bug is shown on the project's own main branch with a worked number before a fix is written, and the fix lands with a test, most of them shown failing on the old code.
+- **Measured like any other system.** Agent output goes through pre-registered plans, held-out sets and blind, order-swapped judges, and the misses stay in the write-up.
+- **People decide what merges.** Every upstream change is reviewed by that project's maintainers, and each description states AI assistance in the form the project asks for.
+
+## In operating roles
+
+| Result | Where |
+|:--|:--|
+| **$30M** ARR added as the company grew from 60 to 250 people, on the systems, reporting, territories and operating cadences I built | Ease, 2022–24 |
+| **10 → 5** days to close the books for the combined $100M+ ARR business | Ease, 2022–24 |
+| **95%** forecast accuracy after I overhauled sales operations across three global territories | ScienceLogic, 2018 |
+| **4.1M** companies scored and enriched by FireGTM, the GTM intelligence tool I designed and launched | Firecrawl, 2026 |
+| **$200K+** saved each year by consolidating the tech stack and bringing vendor tools in-house | People Data Labs, 2024–26 |
+
+Every role, with the résumé you can question: [davidcelekli.com](https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=results).
+
+## Outside review
+
+Every upstream change is reviewed by another project's maintainers before it merges: the one test of this work I don't control.
 
 <!-- glance:start -->
 <table>
 <tr><th align="left">Record</th><th align="right">Value</th></tr>
 <tr><td>Merged pull requests</td><td align="right">522 across 128 projects</td></tr>
-<tr><td>Decided pull requests merged</td><td align="right">96% (522 of 544)</td></tr>
+<tr><td>Decided pull requests merged</td><td align="right">96% (522 of 544; 95% CI 94.0–97.3%)</td></tr>
 <tr><td>Median time to merge</td><td align="right">8.7 hours</td></tr>
 <tr><td>Open pull requests</td><td align="right">292 across 200 projects</td></tr>
-<tr><td>Years in revenue operations</td><td align="right">14+</td></tr>
 </table>
 
 <sub>From GitHub's public API, updated daily, last on December 29, 2026; merge rate and time from the record on davidcelekli.github.io. Projects I own or collaborate on are left out.</sub>
 <!-- glance:end -->
+
+## Use it
+
+<a href="https://github.com/davidcelekli/davidc-revops"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/card-skills-dark-mobile.svg"><source media="(max-width: 600px)" srcset="./assets/card-skills-light-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/card-skills-dark.svg"><img src="./assets/card-skills-light.svg" width="49%" alt="Agent skills: 23 agent skills and a complete audit. Read your exports, show the evidence. MIT."></picture></a> <a href="https://davidcelekli.com/wiki/?utm_source=github&utm_medium=profile-readme&utm_campaign=card"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/card-wiki-dark-mobile.svg"><source media="(max-width: 600px)" srcset="./assets/card-wiki-light-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/card-wiki-dark.svg"><img src="./assets/card-wiki-light.svg" width="49%" alt="RevOps wiki: 359 wiki pages, 758 source notes. Definitions an agent can be held to."></picture></a>
+<a href="https://davidcelekli.com/mcp-server?utm_source=github&utm_medium=profile-readme&utm_campaign=card"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/card-tools-dark-mobile.svg"><source media="(max-width: 600px)" srcset="./assets/card-tools-light-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/card-tools-dark.svg"><img src="./assets/card-tools-light.svg" width="49%" alt="Live tools: 3 MCP servers with 42 read-only tools. Calculators, demos, an Ask box."></picture></a> <a href="https://davidcelekli.github.io/#evals"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/card-evals-dark-mobile.svg"><source media="(max-width: 600px)" srcset="./assets/card-evals-light-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/card-evals-dark.svg"><img src="./assets/card-evals-light.svg" width="49%" alt="Evals: 147 questions in a metrics benchmark. Plans committed before any result."></picture></a>
+
+- **[davidc&#8209;revops](https://github.com/davidcelekli/davidc-revops)**: 23 agent skills and an end-to-end audit, MIT. They read the exports you already have and show the evidence behind each answer.
+- **[RevOps wiki](https://davidcelekli.com/wiki/?utm_source=github&utm_medium=profile-readme&utm_campaign=list)**: a 359-page wiki with 758 source notes. Each of the 115 metrics has a machine-readable definition the skills are tested against.
+- **[RevOps Metrics](https://github.com/davidcelekli/revops-metrics-bench-data)**: a 147-question metrics benchmark. Can a model calculate NRR, pipeline coverage, win rate and four other metrics from a stated rule?
+- **Live MCP servers**: profile, docs and revops at davidcelekli.com/mcp, free and read-only with no key; the revops server is submitted to OpenAI's ChatGPT app directory. [Connect a server](https://davidcelekli.com/mcp-server?utm_source=github&utm_medium=profile-readme&utm_campaign=list) · [API and docs](https://davidcelekli.com/developers?utm_source=github&utm_medium=profile-readme&utm_campaign=list)
+
+<details>
+<summary><strong>All 23 skills, with links</strong></summary>
+
+<picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/system-dark-mobile.svg">
+  <source media="(max-width: 600px)" srcset="./assets/system-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/system-dark.svg">
+  <img src="./assets/system-light.svg" width="100%" alt="The 23 RevOps skills grouped by revenue stage, with the complete audit running across every stage and the wiki underneath. The same list, with links, is below.">
+</picture>
+
+| Revenue stage | Skills |
+|:--|:--|
+| Marketing and demand | [ICP scoring](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-icp-scoring) · [Lead lifecycle](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-lead-lifecycle) · [Marketing performance](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-marketing-performance) · [Outbound compliance](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-outbound-compliance) |
+| Sales and deal execution | [Pipeline and forecast](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-pipeline-health-forecast) · [Stage conversion](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-stage-conversion) · [Deal inspection](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-deal-inspection) · [Win/loss](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-win-loss) · [Partner deals](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-partner-deals) · [Call notes to CRM](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-call-notes-to-crm) |
+| Contract to cash | [CPQ](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-cpq) · [Deal desk](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-deal-desk) · [Contract extract](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-contract-extract) · [Billing and collections](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-billing-collections) |
+| Delivery and customer success | [Onboarding and support](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-onboarding-support) · [Feedback themes](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-feedback-themes) |
+| Renewal and expansion | [Renewals](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-renewals) · [Account plays](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-account-plays) |
+| RevOps operating system | [CRM data audit](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-crm-data-audit) · [Territories](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-territories) · [Quota and capacity](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-quota-capacity) · [Dashboards](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-dashboards) · [Board deck check](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-board-deck-check) |
+
+</details>
+
+```
+/plugin marketplace add davidcelekli/davidc-revops
+/plugin install revops-cpq@davidc-revops
+claude mcp add --transport http davidcelekli-revops https://davidcelekli.com/mcp/revops
+```
 
 ## Contributions to AI evaluation
 
@@ -91,50 +150,12 @@ flowchart LR
   S --> L
 ```
 
-- **Knowledge, then procedure, then arithmetic.** The wiki says what a metric means and how it goes wrong, each claim footnoted to a source. The model decides what to run; deterministic scripts do every count.
 - **Evaluations are experiments.** Plans and noise rules are committed before any output exists, inputs are frozen by hash, held-out sets are checked for contamination, and judges grade blind, twice, in swapped order.
 - **Several baselines.** No skills, earlier versions of the rules, and three public skill packs.
 - **The tests are tested.** Mutation testing, metamorphic tests, fuzzing with messy exports, byte-identical reruns and adversarial inputs.
 - **Misses stay in the write-up.** A round that missed its pre-set bar is reported as a miss.
 
 Judge statistics use [Gradia](https://www.gradiahq.com), the evaluation framework by Rudy Celekli. [The full method](https://davidcelekli.github.io/#method).
-
-## Open artifacts
-
-<a href="https://github.com/davidcelekli/davidc-revops"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/card-skills-dark-mobile.svg"><source media="(max-width: 600px)" srcset="./assets/card-skills-light-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/card-skills-dark.svg"><img src="./assets/card-skills-light.svg" width="49%" alt="Agent skills: 23 agent skills and a complete audit. Read your exports, show the evidence. MIT."></picture></a> <a href="https://davidcelekli.com/wiki/?utm_source=github&utm_medium=profile-readme&utm_campaign=card"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/card-wiki-dark-mobile.svg"><source media="(max-width: 600px)" srcset="./assets/card-wiki-light-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/card-wiki-dark.svg"><img src="./assets/card-wiki-light.svg" width="49%" alt="RevOps wiki: 359 wiki pages, 758 source notes. Definitions an agent can be held to."></picture></a>
-<a href="https://davidcelekli.com/mcp-server?utm_source=github&utm_medium=profile-readme&utm_campaign=card"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/card-tools-dark-mobile.svg"><source media="(max-width: 600px)" srcset="./assets/card-tools-light-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/card-tools-dark.svg"><img src="./assets/card-tools-light.svg" width="49%" alt="Live tools: 3 MCP servers with 42 read-only tools. Calculators, demos, an Ask box."></picture></a> <a href="https://davidcelekli.github.io/#evals"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/card-evals-dark-mobile.svg"><source media="(max-width: 600px)" srcset="./assets/card-evals-light-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/card-evals-dark.svg"><img src="./assets/card-evals-light.svg" width="49%" alt="Evals: 147 questions in a metrics benchmark. Plans committed before any result."></picture></a>
-
-- **[davidc&#8209;revops](https://github.com/davidcelekli/davidc-revops)**: 23 agent skills and an end-to-end audit, MIT. They read the exports you already have and show the evidence behind each answer.
-- **[RevOps wiki](https://davidcelekli.com/wiki/?utm_source=github&utm_medium=profile-readme&utm_campaign=list)**: a 359-page wiki with 758 source notes. Each of the 115 metrics has a machine-readable definition the skills are tested against.
-- **[RevOps Metrics](https://github.com/davidcelekli/revops-metrics-bench-data)**: a 147-question metrics benchmark. Can a model calculate NRR, pipeline coverage, win rate and four other metrics from a stated rule?
-- **Live MCP servers**: profile, docs and revops at davidcelekli.com/mcp, free and read-only with no key; the revops server is submitted to OpenAI's ChatGPT app directory. [Connect a server](https://davidcelekli.com/mcp-server?utm_source=github&utm_medium=profile-readme&utm_campaign=list) · [API and docs](https://davidcelekli.com/developers?utm_source=github&utm_medium=profile-readme&utm_campaign=list)
-
-<details>
-<summary><strong>All 23 skills, with links</strong></summary>
-
-<picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/system-dark-mobile.svg">
-  <source media="(max-width: 600px)" srcset="./assets/system-light-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/system-dark.svg">
-  <img src="./assets/system-light.svg" width="100%" alt="The 23 RevOps skills grouped by revenue stage, with the complete audit running across every stage and the wiki underneath. The same list, with links, is below.">
-</picture>
-
-| Revenue stage | Skills |
-|:--|:--|
-| Marketing and demand | [ICP scoring](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-icp-scoring) · [Lead lifecycle](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-lead-lifecycle) · [Marketing performance](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-marketing-performance) · [Outbound compliance](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-outbound-compliance) |
-| Sales and deal execution | [Pipeline and forecast](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-pipeline-health-forecast) · [Stage conversion](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-stage-conversion) · [Deal inspection](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-deal-inspection) · [Win/loss](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-win-loss) · [Partner deals](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-partner-deals) · [Call notes to CRM](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-call-notes-to-crm) |
-| Contract to cash | [CPQ](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-cpq) · [Deal desk](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-deal-desk) · [Contract extract](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-contract-extract) · [Billing and collections](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-billing-collections) |
-| Delivery and customer success | [Onboarding and support](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-onboarding-support) · [Feedback themes](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-feedback-themes) |
-| Renewal and expansion | [Renewals](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-renewals) · [Account plays](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-account-plays) |
-| RevOps operating system | [CRM data audit](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-crm-data-audit) · [Territories](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-territories) · [Quota and capacity](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-quota-capacity) · [Dashboards](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-dashboards) · [Board deck check](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-board-deck-check) |
-
-</details>
-
-```
-/plugin marketplace add davidcelekli/davidc-revops
-/plugin install revops-cpq@davidc-revops
-claude mcp add --transport http davidcelekli-revops https://davidcelekli.com/mcp/revops
-```
 
 ## Private work, described not linked
 

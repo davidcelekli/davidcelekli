@@ -203,13 +203,29 @@ def contributions_page(merged, opened, notes, today):
                       "## Open for review", "", *open_rows(o), ""])
 
 
+def wilson(k, n, z=1.96):
+    """The 95% Wilson interval for k of n, in percent."""
+    p, d = k / n, 1 + z * z / n
+    centre, half = p + z * z / (2 * n), z * (p * (1 - p) / n + z * z / (4 * n * n)) ** 0.5
+    return 100 * (centre - half) / d, 100 * (centre + half) / d
+
+
+def with_interval(rate):
+    """'96% (521 of 543)' becomes '96% (521 of 543; 95% CI 93.9–97.3%)', so the rate shows how sure it is."""
+    found = re.search(r"\((\d[\d,]*) of (\d[\d,]*)\)", rate)
+    if not found:
+        return rate
+    k, n = (int(g.replace(",", "")) for g in found.groups())
+    low, high = wilson(k, n)
+    return f"{rate[:found.end() - 1]}; 95% CI {low:.1f}\u2013{high:.1f}%)"
+
+
 def glance(merged, opened, notes, today, speed=None):
     """The record table near the top: how many pull requests were merged, how many of the decided ones, and how fast. Star counts stay in stats.json: they are the projects' reach, not evidence about the work."""
     m, o = by_project(merged), by_project(opened)
     rows = [("Merged pull requests", f"{len(merged):,} across {count(len(m), 'project')}"),
-            *([("Decided pull requests merged", speed[0]), ("Median time to merge", speed[1])] if speed else []),
-            ("Open pull requests", f"{len(opened):,} across {count(len(o), 'project')}"),
-            ("Years in revenue operations", notes["years"].replace(" years", ""))]
+            *([("Decided pull requests merged", with_interval(speed[0])), ("Median time to merge", speed[1])] if speed else []),
+            ("Open pull requests", f"{len(opened):,} across {count(len(o), 'project')}")]
     return "\n".join(["<table>", '<tr><th align="left">Record</th><th align="right">Value</th></tr>',
                       *(f'<tr><td>{a}</td><td align="right">{b}</td></tr>' for a, b in rows), "</table>", "",
                       f"<sub>From GitHub's public API, updated daily, last on {today:%B} {today.day}, {today.year}"

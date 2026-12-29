@@ -65,13 +65,10 @@ def svg(name, w, h, label, parts):
 
 
 GREEN, CREAM, SOFT, RULE, OCHRE = "#14432b", "#fbfaf7", "#c9d6cc", "#3d6b52", "#e2b54a"
-# Evidence, not counts that change daily: each figure is a published result or a size that the update check tracks.
-RESULTS = [("+10.5 of 300", "held-out gain, 95% CI 5.5–16.5"), ("90.9%", "judge self-agreement, order swapped"),
-           ("23 agent skills", "grounded in a sourced wiki"), ("147 questions", "in an open metrics benchmark")]
-ROLE = ("AI-native revenue operations", "and systems professional.")
-METHOD = "Pre-registered evals, held-out tests, blind judges"
-HERO = (f"David M. Celekli. {ROLE[0]} {ROLE[1]} {METHOD}. "
-        + "; ".join(f"{a} {b}" for a, b in RESULTS) + ".")
+# A slim banner: who and what. The evidence is in the README's own text, where it can be read, searched and updated.
+ROLE = ("AI-native revenue operations:", "agents, evals and the systems underneath revenue.")
+CONTEXT = ("14+ years in revenue operations", "San Francisco")
+HERO = f"David M. Celekli. {ROLE[0]} {ROLE[1]} {CONTEXT[0]}, {CONTEXT[1]}."
 
 
 def fits(width, room, what):
@@ -80,49 +77,34 @@ def fits(width, room, what):
 
 
 def hero_wide():
-    w, h = 1280, 400
+    w, h = 1280, 260
     p = [f'<rect width="{w}" height="{h}" fill="{GREEN}"/>']
-    p.append(text(64, 120, "David M. Celekli", 68, CREAM, "display", 600, track=-0.02)[0])
+    p.append(text(64, 108, "David M. Celekli", 64, CREAM, "display", 600, track=-0.02)[0])
     for i, line in enumerate(ROLE):
-        part, width = text(64, 186 + i * 42, line, 33, CREAM, "display", 400, track=-0.01)
-        fits(width, 600, line)
+        part, width = text(64, 164 + i * 40, line, 30, CREAM, "display", 400, track=-0.01)
+        fits(width, 820, line)
         p.append(part)
-    p.append(f'<rect x="64" y="272" width="56" height="4" fill="{OCHRE}"/>')
-    part, width = text(64, 314, METHOD, 21, SOFT)
-    fits(width, 600, METHOD)
-    p.append(part)
-    p.append(text(64, 344, "San Francisco", 21, SOFT)[0])
-    x0, x1 = 700, 1216
-    for i, (big, small) in enumerate(RESULTS):
-        y = 56 + i * 76
-        p.append(f'<rect x="{x0}" y="{y}" width="{x1 - x0}" height="1" fill="{RULE}"/>')
-        b, bw = text(x0, y + 49, big, 31, CREAM, "display", 600)
-        sm, sw = text(x1, y + 47, small, 19, SOFT, anchor="end")
-        fits(bw + sw + 24, x1 - x0, big)
-        p += [b, sm]
-    p.append(f'<rect x="{x0}" y="{56 + 4 * 76}" width="{x1 - x0}" height="1" fill="{RULE}"/>')
+    p.append(f'<rect x="64" y="226" width="56" height="4" fill="{OCHRE}"/>')
+    for i, line in enumerate(CONTEXT):
+        part, width = text(1216, 164 + i * 32, line, 21, SOFT, anchor="end")
+        fits(width, 330, line)
+        p.append(part)
     svg("hero.svg", w, h, HERO, p)
 
 
 def hero_small():
-    w, h = 720, 760
+    w, h = 720, 420
     p = [f'<rect width="{w}" height="{h}" fill="{GREEN}"/>']
-    p.append(text(44, 108, "David M. Celekli", 72, CREAM, "display", 600, track=-0.02)[0])
-    for i, line in enumerate(ROLE):
-        part, width = text(44, 178 + i * 50, line, 40, CREAM, "display", 400, track=-0.01)
+    p.append(text(44, 104, "David M. Celekli", 72, CREAM, "display", 600, track=-0.02)[0])
+    lines = ["AI-native revenue operations:", "agents, evals and the systems", "underneath revenue."]
+    for i, line in enumerate(lines):
+        part, width = text(44, 170 + i * 48, line, 38, CREAM, "display", 400, track=-0.01)
         fits(width, w - 88, line)
         p.append(part)
-    p.append(f'<rect x="44" y="268" width="64" height="5" fill="{OCHRE}"/>')
-    part, width = text(44, 322, "Pre-registered evals, blind judges", 30, SOFT)
-    fits(width, w - 88, "mobile method line")
+    p.append(f'<rect x="44" y="306" width="64" height="5" fill="{OCHRE}"/>')
+    part, width = text(44, 362, f"{CONTEXT[0]} \u00b7 {CONTEXT[1]}", 26, SOFT)
+    fits(width, w - 88, "mobile context line")
     p.append(part)
-    for i, (big, small) in enumerate(RESULTS):
-        y = 372 + i * 92
-        p.append(f'<rect x="44" y="{y}" width="{w - 88}" height="1.5" fill="{RULE}"/>')
-        p.append(text(44, y + 41, big, 35, CREAM, "display", 600)[0])
-        part, width = text(44, y + 74, small, 26, SOFT)
-        fits(width, w - 88, small)
-        p.append(part)
     svg("hero-mobile.svg", w, h, HERO, p)
 
 

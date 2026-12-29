@@ -78,15 +78,19 @@ class Profile(unittest.TestCase):
         table = self.readme().split(u.GLANCE[0])[1].split(u.GLANCE[1])[0]
         rows = [line for line in table.splitlines() if line.startswith("<tr>")]
         self.assertEqual([re.search(r"<td>([^<]+)</td>", r)[1] for r in rows[1:]],
-                         ["Merged pull requests", "Decided pull requests merged", "Median time to merge", "Open pull requests", "Years in revenue operations"])
+                         ["Merged pull requests", "Decided pull requests merged", "Median time to merge", "Open pull requests"])
         self.assertNotIn("Stars", table)
         self.assertNotIn("gitranks", table)
 
     def test_the_glance_table_shows_the_merge_rate_and_median_time_to_merge(self):
         u.main([], today=DAY)
-        self.assertIn('<tr><td>Decided pull requests merged</td><td align="right">75% (3 of 4)</td></tr>', self.readme())
+        self.assertIn('<tr><td>Decided pull requests merged</td><td align="right">75% (3 of 4; 95% CI 30.1\u201395.4%)</td></tr>', self.readme())
         self.assertIn('<tr><td>Median time to merge</td><td align="right">10.0 hours</td></tr>', self.readme())
         self.assertIn("merge rate and time from the record on davidcelekli.github.io", self.readme())
+
+    def test_the_interval_matches_a_known_wilson_value(self):
+        self.assertEqual(u.with_interval("96% (521 of 543)"), "96% (521 of 543; 95% CI 93.9\u201397.3%)")
+        self.assertEqual(u.with_interval("no counts"), "no counts")
 
     def test_without_the_record_the_glance_table_leaves_out_the_two_rows(self):
         u.record = lambda: None
