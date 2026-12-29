@@ -29,9 +29,6 @@ README = ROOT / "README.md"
 CONTRIBUTIONS = ROOT / "CONTRIBUTIONS.md"
 STATS = ROOT / "stats.json"  # the same counts for machines: davidcelekli.com reads it live
 THEMES_URL = "https://davidcelekli.github.io/#upstream"
-# GitRanks draws the rank into the badge itself and updates it; the alt text is the wording David chose for it.
-RANK_BADGE = ('<a href="https://gitranks.com/profile/davidcelekli"><img src="https://gitranks.com/badge/user/davidcelekli/rank.svg?by=contributions" '
-              'alt="davidcelekli on GitRanks: contrib rank #4,806 · top 0.5%"></a>')
 START, END = "<!-- contributions:start -->", "<!-- contributions:end -->"
 GLANCE = ("<!-- glance:start -->", "<!-- glance:end -->")
 API = "https://api.github.com"
@@ -187,28 +184,12 @@ def totals(merged, opened, m, o, today):
             f"material a project was missing. <sub>Counts and stars update daily from GitHub, last on {today:%B} {today.day}, {today.year}.</sub>")
 
 
-def folded(rows, notes, verb, text):
-    """One collapsed entry per project, most stars first; opened, it lists each pull request with its line."""
-    out = []
-    for repo, prs in rows:
-        name = repo["nameWithOwner"]
-        out += ["<details>", f"<summary><strong>{html.escape(notes['names'].get(name, name))}</strong> · "
-                f"{stars(repo['stargazerCount'])} stars · {len(prs)} {verb}</summary>", "",
-                f"[{name}](https://github.com/{name})", "",
-                *(f"- {text(p)} [#{p['number']}]({p['url']})" for p in prs), "", "</details>", ""]
-    return out
-
-
 def section(merged, opened, notes, today):
-    """The README block: totals, every merged project by stars with what each fix did, then every open project folded by stars."""
+    """The README block: the totals and where to read every pull request. The full lists live in CONTRIBUTIONS.md, so the profile stays short."""
     m, o = by_project(merged), by_project(opened)
-    out = [totals(merged, opened, m, o, today), "", "### Merged, by project stars", "", *merged_rows(m, notes),
-           "", "### Open for review, by project stars", "",
-           "<details>", f"<summary><strong>All {count(len(opened), 'open pull request')}, by project stars</strong> "
-           f"({count(len(o), 'project')})</summary>", "",
-           *folded(o, notes, "open", lambda p: plain(p["title"])), "</details>",
-           "", f"[Every merged fix in one table]({CONTRIBUTIONS.name}) · "
-           f"[The same fixes by theme]({THEMES_URL}) · [The six rules they apply](#where-the-fixes-come-from)"]
+    out = [totals(merged, opened, m, o, today), "",
+           f"[Every merged fix, by project, with what it changed]({CONTRIBUTIONS.name}) · "
+           f"[The same fixes by theme]({THEMES_URL}) · [Every open pull request]({CONTRIBUTIONS.name}#open-for-review)"]
     return "\n".join(out)
 
 
@@ -223,20 +204,17 @@ def contributions_page(merged, opened, notes, today):
 
 
 def glance(merged, opened, notes, today, speed=None):
-    """The numbers table near the top, with the GitRanks rank badge as its first row. The last row's non-breaking spaces keep the value column wide enough that phones don't shrink the badge to half size. Stars are counted once per project; they are the projects' reach, not mine."""
+    """The record table near the top: how many pull requests were merged, how many of the decided ones, and how fast. Star counts stay in stats.json: they are the projects' reach, not evidence about the work."""
     m, o = by_project(merged), by_project(opened)
-    reach = {r["nameWithOwner"]: r["stargazerCount"] for r, _ in m + o}
-    rows = [("Years in revenue operations", notes["years"].replace(" years", "")),
-            ("Merged pull requests", f"{len(merged):,} across {count(len(m), 'project')}"),
-            ("Open pull requests", f"{len(opened):,} across {count(len(o), 'project')}"),
+    rows = [("Merged pull requests", f"{len(merged):,} across {count(len(m), 'project')}"),
             *([("Decided pull requests merged", speed[0]), ("Median time to merge", speed[1])] if speed else []),
-            ("Stars of projects I've merged into", f"{sum(r['stargazerCount'] for r, _ in m):,}"),
-            ("Stars of all projects I've contributed to", f"{sum(reach.values()):,}&nbsp;across&nbsp;{count(len(reach), 'project')}")]
-    return "\n".join(["<table>", '<tr><th align="left">Measure</th><th align="right">Value</th></tr>', f'<tr><td>GitHub Badge</td><td align="right">{RANK_BADGE}</td></tr>',
+            ("Open pull requests", f"{len(opened):,} across {count(len(o), 'project')}"),
+            ("Years in revenue operations", notes["years"].replace(" years", ""))]
+    return "\n".join(["<table>", '<tr><th align="left">Record</th><th align="right">Value</th></tr>',
                       *(f'<tr><td>{a}</td><td align="right">{b}</td></tr>' for a, b in rows), "</table>", "",
-                      f"<sub>From GitHub's public API, updated daily, last on {today:%B} {today.day}, {today.year}; the rank is GitRanks' own badge"
+                      f"<sub>From GitHub's public API, updated daily, last on {today:%B} {today.day}, {today.year}"
                       f"{'; merge rate and time from the record on davidcelekli.github.io' if speed else ''}. "
-                      "Stars show each project's reach, not personal credit; a project is counted once.</sub>"])
+                      "Projects I own or collaborate on are left out.</sub>"])
 
 
 def stats(merged, opened, today):

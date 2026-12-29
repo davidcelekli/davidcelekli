@@ -73,14 +73,14 @@ class Profile(unittest.TestCase):
         for box in ("box-merged.svg", "box-merged-mobile.svg", "box-open.svg", "box-open-mobile.svg"):
             self.assertEqual((self.dir / "assets" / box).read_text(), (FIXTURES / "boxes" / box).read_text(), box)
 
-    def test_the_gitranks_badge_is_the_first_row_of_the_glance_table_and_the_note_says_where_the_rank_comes_from(self):
+    def test_the_record_table_shows_counts_and_pace_but_no_star_reach_or_rank(self):
         u.main([], today=DAY)
         table = self.readme().split(u.GLANCE[0])[1].split(u.GLANCE[1])[0]
         rows = [line for line in table.splitlines() if line.startswith("<tr>")]
-        self.assertIn("<th", rows[0])
-        self.assertEqual(rows[1], f'<tr><td>GitHub Badge</td><td align="right">{u.RANK_BADGE}</td></tr>')
-        self.assertEqual(table.count(u.RANK_BADGE), 1)
-        self.assertIn("the rank is GitRanks' own badge", table)
+        self.assertEqual([re.search(r"<td>([^<]+)</td>", r)[1] for r in rows[1:]],
+                         ["Merged pull requests", "Decided pull requests merged", "Median time to merge", "Open pull requests", "Years in revenue operations"])
+        self.assertNotIn("Stars", table)
+        self.assertNotIn("gitranks", table)
 
     def test_the_glance_table_shows_the_merge_rate_and_median_time_to_merge(self):
         u.main([], today=DAY)
@@ -114,32 +114,23 @@ class Profile(unittest.TestCase):
         self.assertIn("124 pull requests merged", self.readme())
         self.assertIn("124 pull requests merged", self.full_list())
 
-    def test_the_readme_shows_every_merged_project_by_stars_with_each_fix(self):
+    def test_the_readme_block_gives_the_totals_and_links_to_the_full_lists(self):
         u.main([], today=DAY)
         block = self.readme().split(u.START)[1].split(u.END)[0]
-        merged_table = block.split("### Merged, by project stars")[1].split("\n\n")[1].splitlines()
+        self.assertIn("123 pull requests merged", block)
+        self.assertIn("](CONTRIBUTIONS.md)", block)
+        self.assertIn("](CONTRIBUTIONS.md#open-for-review)", block)
+        self.assertNotIn("<details>", block)  # the full lists live in CONTRIBUTIONS.md, not on the profile
+
+    def test_contributions_md_shows_every_merged_project_by_stars_with_each_fix_and_every_open_project(self):
+        u.main([], today=DAY)
+        page = self.full_list()
         notes = json.loads((self.dir / "tools" / "contributions.json").read_text())
         rows = u.by_project([dict(n) for n in self.found["merged"]])
-        self.assertEqual(len(merged_table), 2 + len(rows))  # header, rule, then every project: none hidden
-        self.assertEqual(merged_table, u.merged_rows(rows, notes))  # the same rows as CONTRIBUTIONS.md
-        for repo, prs in rows:
-            for p in prs:
-                self.assertIn(f"{u.describe(p, notes)} [#{p['number']}]({p['url']})", block)
-        self.assertIn("](CONTRIBUTIONS.md)", block)
-
-    def test_the_readme_folds_every_open_project_by_stars_with_each_pull_request(self):
-        u.main([], today=DAY)
-        block = self.readme().split(u.START)[1].split(u.END)[0]
-        part = block.split("### Open for review, by project stars")[1]
-        self.assertIn("open pull requests, by project stars", part.split("<summary><strong>All ")[1].splitlines()[0])
-        rows = u.by_project([{"number": n["number"], "title": n["title"], "url": n["url"], "repository": n["repository"]}
-                             for n in self.found["open"]])
-        shown = re.findall(r"^\[([^\]]+)\]\(https://github\.com/\1\)$", part, re.M)
-        self.assertEqual(shown, [r["nameWithOwner"] for r, _ in rows])  # every project, most stars first
-        self.assertEqual(part.count("</summary>"), len(rows) + 1)  # its own summary, then one per project
-        for repo, prs in rows:
-            for p in prs:
-                self.assertIn(f"- {u.plain(p['title'])} [#{p['number']}]({p['url']})", part)
+        for line in u.merged_rows(rows, notes):
+            self.assertIn(line, page)
+        for repo, _ in u.by_project([dict(n) for n in self.found["open"]]):
+            self.assertIn(f"[{repo['nameWithOwner']}](https://github.com/{repo['nameWithOwner']})", page.split("## Open for review")[1])
 
     def test_stats_json_gives_the_same_counts_and_star_reach_as_the_readme(self):
         u.main([], today=DAY)
@@ -151,7 +142,6 @@ class Profile(unittest.TestCase):
                                  "open": len(self.found["open"]), "openProjects": len(o),
                                  "starsMerged": sum(r["stargazerCount"] for r, _ in m),
                                  "starsAll": sum(reach.values()), "projectsAll": len(reach), "updated": "2026-12-22"})
-        self.assertIn(f"""<tr><td>Stars of projects I've merged into</td><td align="right">{stats['starsMerged']:,}</td></tr>""", self.readme())
 
     def test_no_issue_when_every_merge_is_described(self):
         body = self.dir / "issue.md"
