@@ -271,12 +271,12 @@ Back to [the profile](README.md) · [The same fixes grouped by theme](https://da
 | [sneg55/warpdrive](https://github.com/sneg55/warpdrive) | 887 | [1](https://github.com/sneg55/warpdrive/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [surendrapandar/minilytics](https://github.com/surendrapandar/minilytics) | 851 | [1](https://github.com/surendrapandar/minilytics/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [brexhq/CrabTrap](https://github.com/brexhq/CrabTrap) | 814 | [2](https://github.com/brexhq/CrabTrap/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
+| [MigoXLab/dingo](https://github.com/MigoXLab/dingo) | 774 | [1](https://github.com/MigoXLab/dingo/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [0din-ai/ai-scanner](https://github.com/0din-ai/ai-scanner) | 693 | [1](https://github.com/0din-ai/ai-scanner/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [DjangoCRM/django-crm](https://github.com/DjangoCRM/django-crm) | 675 | [2](https://github.com/DjangoCRM/django-crm/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [DRYTRIX/TimeTracker](https://github.com/DRYTRIX/TimeTracker) | 661 | [2](https://github.com/DRYTRIX/TimeTracker/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [blnkfinance/blnk](https://github.com/blnkfinance/blnk) | 643 | [1](https://github.com/blnkfinance/blnk/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [microsoft/finops-toolkit](https://github.com/microsoft/finops-toolkit) | 643 | [1](https://github.com/microsoft/finops-toolkit/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
-| [IamRamgarhia/Free-GST-Billing-Software](https://github.com/IamRamgarhia/Free-GST-Billing-Software) | 608 | [1](https://github.com/IamRamgarhia/Free-GST-Billing-Software/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [moov-io/ach](https://github.com/moov-io/ach) | 578 | [2](https://github.com/moov-io/ach/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [kevinrivm/vocero-crm](https://github.com/kevinrivm/vocero-crm) | 547 | [1](https://github.com/kevinrivm/vocero-crm/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [elementary-data/dbt-data-reliability](https://github.com/elementary-data/dbt-data-reliability) | 531 | [2](https://github.com/elementary-data/dbt-data-reliability/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |

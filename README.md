@@ -19,8 +19,8 @@ Career and results are on [davidcelekli.com](https://davidcelekli.com?utm_source
 | Years in revenue operations | 14+ |
 | Merged pull requests | 484 across 115 projects |
 | Open pull requests | 286 across 193 projects |
-| Stars of projects I've merged into | 745,408 |
-| Stars of all projects I've contributed to | 2,178,011 across 252 projects |
+| Stars of projects I've merged into | 745,418 |
+| Stars of all projects I've contributed to | 2,177,420 across 251 projects |
 
 <sub>From GitHub's public API, updated daily, last on December 28, 2026. Stars show each project's reach, not personal credit; a project is counted once.</sub>
 <!-- glance:end -->
@@ -1612,6 +1612,15 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
+<summary><strong>Dingo</strong> · 774 stars · 1 open</summary>
+
+[MigoXLab/dingo](https://github.com/MigoXLab/dingo)
+
+- fix(llm): flag a judge reply with no usable score instead of scoring it 0 [#589](https://github.com/MigoXLab/dingo/pull/589)
+
+</details>
+
+<details>
 <summary><strong>0din-ai/ai-scanner</strong> · 693 stars · 1 open</summary>
 
 [0din-ai/ai-scanner](https://github.com/0din-ai/ai-scanner)
@@ -1655,15 +1664,6 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 [microsoft/finops-toolkit](https://github.com/microsoft/finops-toolkit)
 
 - fix(hubs): Correct Azure Hybrid Benefit license quantity and status [#2512](https://github.com/microsoft/finops-toolkit/pull/2512)
-
-</details>
-
-<details>
-<summary><strong>IamRamgarhia/Free-GST-Billing-Software</strong> · 608 stars · 1 open</summary>
-
-[IamRamgarhia/Free-GST-Billing-Software](https://github.com/IamRamgarhia/Free-GST-Billing-Software)
-
-- fix(gstr1): the original invoice decides where a credit note to an unregistered buyer goes [#334](https://github.com/IamRamgarhia/Free-GST-Billing-Software/pull/334)
 
 </details>
 
