@@ -3,7 +3,7 @@
   <img src="./assets/hero.svg" width="100%" alt="David M. Celekli. I build the systems underneath revenue. Open-source tools for revenue operations: 23 agent skills and an end-to-end audit, 354 wiki pages with 721 source notes, 147 questions in an open metrics benchmark, MIT licence and runs on your own exports.">
 </picture>
 
-<p align="center"><a href="https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-website-mobile.svg"><img src="./assets/box-website.svg" width="20%" alt="Website: davidcelekli.com"></picture></a><a href="https://www.linkedin.com/in/davidmcelekli"><picture><source media="(max-width: 600px)" srcset="./assets/box-linkedin-mobile.svg"><img src="./assets/box-linkedin.svg" width="20%" alt="LinkedIn"></picture></a><a href="https://davidcelekli.com/wiki/?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-wiki-mobile.svg"><img src="./assets/box-wiki.svg" width="20%" alt="Read the RevOps wiki"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-merged-mobile.svg?v=504"><img src="./assets/box-merged.svg?v=504" width="20%" alt="Pull requests merged into other people's projects"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-open-mobile.svg?v=290"><img src="./assets/box-open.svg?v=290" width="20%" alt="Pull requests open in other people's projects"></picture></a></p>
+<p align="center"><a href="https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-website-mobile.svg"><img src="./assets/box-website.svg" width="20%" alt="Website: davidcelekli.com"></picture></a><a href="https://www.linkedin.com/in/davidmcelekli"><picture><source media="(max-width: 600px)" srcset="./assets/box-linkedin-mobile.svg"><img src="./assets/box-linkedin.svg" width="20%" alt="LinkedIn"></picture></a><a href="https://davidcelekli.com/wiki/?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-wiki-mobile.svg"><img src="./assets/box-wiki.svg" width="20%" alt="Read the RevOps wiki"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-merged-mobile.svg?v=505"><img src="./assets/box-merged.svg?v=505" width="20%" alt="Pull requests merged into other people's projects"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-open-mobile.svg?v=290"><img src="./assets/box-open.svg?v=290" width="20%" alt="Pull requests open in other people's projects"></picture></a></p>
 
 I've spent 14+ years in revenue operations, building the systems underneath revenue: territory models, forecasting, pipeline, quote-to-cash, usage-based billing and GTM data.
 
@@ -17,10 +17,10 @@ Career and results are on [davidcelekli.com](https://davidcelekli.com?utm_source
 | Measure | Value |
 |:--|--:|
 | Years in revenue operations | 14+ |
-| Merged pull requests | 504 across 119 projects |
+| Merged pull requests | 505 across 120 projects |
 | Open pull requests | 290 across 200 projects |
-| Stars of projects I've merged into | 774,256 |
-| Stars of all projects I've contributed to | 2,273,886 across 266 projects |
+| Stars of projects I've merged into | 774,448 |
+| Stars of all projects I've contributed to | 2,275,539 across 267 projects |
 
 <sub>From GitHub's public API, updated daily, last on December 29, 2026. Stars show each project's reach, not personal credit; a project is counted once.</sub>
 <!-- glance:end -->
@@ -135,7 +135,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <!-- contributions:start -->
-**504 pull requests merged across 119 projects, and 290 open across 200 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 29, 2026.</sub>
+**505 pull requests merged across 120 projects, and 290 open across 200 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 29, 2026.</sub>
 
 ### Merged, by project stars
 
@@ -241,6 +241,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 | **[Sendbird cc-plugin-codex](https://github.com/sendbird/cc-plugin-codex)** | 247 | When Claude ended a code review without an answer, the plugin reported it as completed with a blank page. The review now fails and its first line says why. [#166](https://github.com/sendbird/cc-plugin-codex/pull/166) |
 | **[Backlot](https://github.com/brekkylab/backlot)** | 238 | A new example scores a document search on seven invented sales questions, with the same numbers on every run and no AI judge. It fails a search that returns a document its caller may not read, such as the salary bands. [#2118](https://github.com/brekkylab/backlot/pull/2118) |
 | **[Kamra PMS](https://github.com/Kamra-PMS/kamra-pms)** | 184 | The forecast counted nights before a hotel's first recorded sale as empty. A hotel 80% full every night with three weeks of history was told to expect 26.7%; it now sees 80%. [#1087](https://github.com/Kamra-PMS/kamra-pms/pull/1087)<br>Fixed who a hotel is told to chase first for overdue bills. A company whose 6,000 was all in dispute ranked first, and a bounced cheque still counted as a payment. Disputed bills no longer count as overdue, and reversed payments no longer count as paid. [#1073](https://github.com/Kamra-PMS/kamra-pms/pull/1073) |
+| **[TradeCanvas](https://github.com/bonguynvan/tradecanvas)** | 183 | A backtest's trades left out the commission, so a losing strategy could show a 100% win rate: one share bought at 100 and sold at 102 with a 2 commission each way showed +2 instead of -2. Trades now count their commissions. [#649](https://github.com/bonguynvan/tradecanvas/pull/649) |
 | **[Panelica](https://github.com/Panelica/pnlcs)** | 166 | The invoice aging report put invoices that were not due yet among the late ones: 1,000 due in two weeks and 200 late looked like 1,200 late. Invoices not yet due now have their own group. [#767](https://github.com/Panelica/pnlcs/pull/767)<br>A fully refunded sale with a credit note came off the sales tax report twice: $100 plus $20 tax, refunded in full, showed -$20 of tax. It now comes to $0, and the sale stays in the month it was paid. [#757](https://github.com/Panelica/pnlcs/pull/757)<br>Customer Retention could read 100% when every customer had left, because it only counted accounts marked active. It now shows customer and revenue churn for each of the last twelve months, from the services that actually ended. [#746](https://github.com/Panelica/pnlcs/pull/746)<br>The server revenue forecast counted a price on a term such as 10 months as if it were charged every month: four services worth 10.00 a month each showed 190.00. It now divides by the term's length, so the same server shows 40.00. [#745](https://github.com/Panelica/pnlcs/pull/745) |
 | **[Inkvoice](https://github.com/pigontech/inkvoice)** | 165 | You can now see what became of your quotes: a report by issue date counts open, won, rejected and expired quotes per currency, with win rates by count and by value, and a CSV. [#136](https://github.com/pigontech/inkvoice/pull/136)<br>The reports showed what was still unpaid but not which customers pay late once they do. A new Payment times report lists each customer's average days to pay and days late, counted by last payment, with a CSV. [#107](https://github.com/pigontech/inkvoice/pull/107)<br>With an invoice of 1,000 paid by card and a 29 fee on top, the dashboard showed net income of 1,000 while profit and loss showed 1,029. The dashboard total and its monthly trend now count card fees too, so both show 1,029. [#101](https://github.com/pigontech/inkvoice/pull/101)<br>The cash-flow forecast counted a repeating invoice in the month it is made. A 1,000 retainer made on January 20 with 30 days to pay now counts in February. Open invoices without a due date were missing and now have their own amount. [#97](https://github.com/pigontech/inkvoice/pull/97)<br>A late fee on one overdue invoice was billed again on every later invoice of the same schedule: 1,250 instead of 1,200 each month in one worked example. The fee now stays on the invoice that was paid late. [#95](https://github.com/pigontech/inkvoice/pull/95)<br>Splitting a quote into instalments rounded the unit price first, so a 60.00 quote split in half became invoices of 36.00 and 24.00 with too much tax. They now come to 30.00 each. [#94](https://github.com/pigontech/inkvoice/pull/94)<br>The cash-flow forecast dropped invoices already past due, so money owed from earlier months never appeared. It now shows overdue receivables as their own figure, kept out of the expected total. [#82](https://github.com/pigontech/inkvoice/pull/82)<br>The cash-flow forecast skipped February for invoices that recur on the 31st, though the scheduler bills them on the 28th. The forecast now matches the scheduler. [#78](https://github.com/pigontech/inkvoice/pull/78) |
 | **[Stigmer](https://github.com/stigmer/stigmer)** | 161 | Turning an agent's answer into a test kept only a check of its final message, so an agent that merely claimed to have written the report could pass. The test now also checks that each file the answer wrote exists. [#4197](https://github.com/stigmer/stigmer/pull/4197) |
@@ -1444,6 +1445,15 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
+<summary><strong>tddworks/ClaudeBar</strong> · 1.6k stars · 1 open</summary>
+
+[tddworks/ClaudeBar](https://github.com/tddworks/ClaudeBar)
+
+- fix(usage-history): price a new version by its family, not as the older model its name starts with [#801](https://github.com/tddworks/ClaudeBar/pull/801)
+
+</details>
+
+<details>
 <summary><strong>Auriti-Labs/geo-optimizer-skill</strong> · 1.6k stars · 1 open</summary>
 
 [Auriti-Labs/geo-optimizer-skill](https://github.com/Auriti-Labs/geo-optimizer-skill)
@@ -1881,7 +1891,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>mbzuai-oryx/LoopedWSP</strong> · 252 stars · 2 open</summary>
+<summary><strong>mbzuai-oryx/LoopedWSP</strong> · 253 stars · 2 open</summary>
 
 [mbzuai-oryx/LoopedWSP](https://github.com/mbzuai-oryx/LoopedWSP)
 
@@ -1934,15 +1944,6 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 [splunk/token-meter](https://github.com/splunk/token-meter)
 
 - fix(pricing): end the GPT-5.6 Sol promotion on November 30 [#194](https://github.com/splunk/token-meter/pull/194)
-
-</details>
-
-<details>
-<summary><strong>bonguynvan/tradecanvas</strong> · 183 stars · 1 open</summary>
-
-[bonguynvan/tradecanvas](https://github.com/bonguynvan/tradecanvas)
-
-- fix(analytics): count a closed trade after its commission [#649](https://github.com/bonguynvan/tradecanvas/pull/649)
 
 </details>
 
