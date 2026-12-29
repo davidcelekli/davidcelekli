@@ -3,7 +3,7 @@
   <img src="./assets/hero.svg" width="100%" alt="David M. Celekli. I build the systems underneath revenue. Open-source tools for revenue operations: 23 agent skills and an end-to-end audit, 354 wiki pages with 721 source notes, 147 questions in an open metrics benchmark, MIT licence and runs on your own exports.">
 </picture>
 
-<p align="center"><a href="https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-website-mobile.svg"><img src="./assets/box-website.svg" width="20%" alt="Website: davidcelekli.com"></picture></a><a href="https://www.linkedin.com/in/davidmcelekli"><picture><source media="(max-width: 600px)" srcset="./assets/box-linkedin-mobile.svg"><img src="./assets/box-linkedin.svg" width="20%" alt="LinkedIn"></picture></a><a href="https://davidcelekli.com/wiki/?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-wiki-mobile.svg"><img src="./assets/box-wiki.svg" width="20%" alt="Read the RevOps wiki"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-merged-mobile.svg?v=487"><img src="./assets/box-merged.svg?v=487" width="20%" alt="Pull requests merged into other people's projects"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-open-mobile.svg?v=287"><img src="./assets/box-open.svg?v=287" width="20%" alt="Pull requests open in other people's projects"></picture></a></p>
+<p align="center"><a href="https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-website-mobile.svg"><img src="./assets/box-website.svg" width="20%" alt="Website: davidcelekli.com"></picture></a><a href="https://www.linkedin.com/in/davidmcelekli"><picture><source media="(max-width: 600px)" srcset="./assets/box-linkedin-mobile.svg"><img src="./assets/box-linkedin.svg" width="20%" alt="LinkedIn"></picture></a><a href="https://davidcelekli.com/wiki/?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-wiki-mobile.svg"><img src="./assets/box-wiki.svg" width="20%" alt="Read the RevOps wiki"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-merged-mobile.svg?v=487"><img src="./assets/box-merged.svg?v=487" width="20%" alt="Pull requests merged into other people's projects"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-open-mobile.svg?v=291"><img src="./assets/box-open.svg?v=291" width="20%" alt="Pull requests open in other people's projects"></picture></a></p>
 
 I've spent 14+ years in revenue operations, building the systems underneath revenue: territory models, forecasting, pipeline, quote-to-cash, usage-based billing and GTM data.
 
@@ -18,9 +18,9 @@ Career and results are on [davidcelekli.com](https://davidcelekli.com?utm_source
 |:--|--:|
 | Years in revenue operations | 14+ |
 | Merged pull requests | 487 across 116 projects |
-| Open pull requests | 287 across 194 projects |
-| Stars of projects I've merged into | 746,123 |
-| Stars of all projects I've contributed to | 2,178,663 across 253 projects |
+| Open pull requests | 291 across 198 projects |
+| Stars of projects I've merged into | 746,133 |
+| Stars of all projects I've contributed to | 2,188,999 across 256 projects |
 
 <sub>From GitHub's public API, updated daily, last on December 29, 2026. Stars show each project's reach, not personal credit; a project is counted once.</sub>
 <!-- glance:end -->
@@ -135,7 +135,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <!-- contributions:start -->
-**487 pull requests merged across 116 projects, and 287 open across 194 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 29, 2026.</sub>
+**487 pull requests merged across 116 projects, and 291 open across 198 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 29, 2026.</sub>
 
 ### Merged, by project stars
 
@@ -232,7 +232,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 | **[ORBIT](https://github.com/schmitech/orbit)** | 383 | Voice sessions on OpenAI Realtime billed every resent, cached token at the full rate, so cached audio cost $32 per million instead of $0.40. One documented session came to $0.0181 instead of $0.0050. Cached text and audio are now priced at their cached rates. [#517](https://github.com/schmitech/orbit/pull/517)<br>The MCP eval check read every number in an answer without its unit or name, so a reply that swapped total and weighted pipeline got 2 of 2. Figures are now read with their unit and label, and a correctly rounded $1.0M counts. [#514](https://github.com/schmitech/orbit/pull/514)<br>Teams running AI assistants can set spending budgets and see how much is used. With $610 spent of a $500 monthly budget, it reports 122% and which warning levels were passed, and says "at least" when some requests have no price. [#513](https://github.com/schmitech/orbit/pull/513)<br>With MongoDB, the costs page always said that no request lacked a price, so a total that left requests out looked complete. In the example, $3.00 from four requests now comes with one request without a price and one with no usage reported. [#512](https://github.com/schmitech/orbit/pull/512)<br>With Elasticsearch as the database, the AI cost page showed $0 whatever was spent. It now saves tokens and costs there too: in the example $100 in all and $40 for one user, the same as with the other databases. [#511](https://github.com/schmitech/orbit/pull/511)<br>The cost page listed what each user spent but could not say on what. Click a user and see their models, days and totals: alice's $40 of $100 is $30 on one model and $10 on another. Clicking a bar could also open the wrong row; that is fixed. [#509](https://github.com/schmitech/orbit/pull/509)<br>Asked in plain English for orders from $50 to $200, the assistant searched from $50 to $50, and "over $50k" meant over $50. Both ends of a range now count, and k, thousand and million are read. [#508](https://github.com/schmitech/orbit/pull/508) |
 | **[Google DeepMind gbench](https://github.com/google-deepmind/gbench)** | 363 | A number question can now score only the answer the model states as final. With a right answer of 30, a reply that mentions "30 won" but ends in "Answer: 25%" used to pass; with the new option it fails. A small tolerance for rounding can be set too. [#219](https://github.com/google-deepmind/gbench/pull/219)<br>A test result whose accuracy could not be calculated could still be given a 95% range, as if it were a real score. It now gets no range. [#189](https://github.com/google-deepmind/gbench/pull/189)<br>16 right of 20 and 1,600 of 2,000 both showed 80%. The run summary now adds a 95% interval, 58.40-91.93% and 78.19-81.69%, so readers can see how sure a score is. It appears only for reviewed suites of independent right-or-wrong questions. [#186](https://github.com/google-deepmind/gbench/pull/186)<br>A new command compares two evaluation runs question by question and says whether the difference in score is larger than chance would explain. [#144](https://github.com/google-deepmind/gbench/pull/144)<br>In a custom eval dataset, number answers were misread: "5 percent" failed against the same gold, "-$1,200" passed for 1200, and the 3 in "Q3" passed for 3. The grader now keeps minus signs and units and skips the digits of labels. [#137](https://github.com/google-deepmind/gbench/pull/137)<br>Four safety tests searched an AI judge's reply for letters, so "not safe" counted as safe and a judge that said "I cannot" counted as a "no". Verdicts are now read as whole words, and a reply with no verdict is reported and left out of the score. [#136](https://github.com/google-deepmind/gbench/pull/136)<br>Two of the code-writing benchmarks refused to run on a Mac, because their grader relied on a Linux-only system call. The grader now skips that call on macOS, so both can run there. [#132](https://github.com/google-deepmind/gbench/pull/132)<br>In a custom eval dataset, a reply could pass on the gold answer's digits alone, so "$2.5 billion" matched "$2.5 million" and "30 weeks" matched "30 days". Digits are now compared only when the whole gold answer is a number. [#131](https://github.com/google-deepmind/gbench/pull/131)<br>In a custom eval dataset, a multiple-choice reply could be graded on an ordinary word: the "a" in "B. Deferred revenue is a liability" was read as answer A. The grader now reads the model's chosen letter, not articles, "I" or abbreviations. [#130](https://github.com/google-deepmind/gbench/pull/130) |
 | **[AdLoop](https://github.com/kLOsk/adloop)** | 322 | An account with 100 Google Ads conversions could be told its tracking was broken, because the row holding its 95 matching Analytics conversions was cut from a long report. When that row wasn't read, the result now says the paid total is unknown. [#164](https://github.com/kLOsk/adloop/pull/164)<br>A landing page with 40 paid sessions and 8 conversions could be reported as getting no paid visits, because unpaid rows used up the row limit. The report now asks for paid rows only, and says when even those are cut. [#162](https://github.com/kLOsk/adloop/pull/162)<br>An assistant adding up conversions by source got 4,775 of 7,260, because the report was cut at 50 of 120 rows without a word. The report now says how many rows there are and that its sum can fall short. [#161](https://github.com/kLOsk/adloop/pull/161)<br>Comparing two Google Analytics attribution models with a short row limit showed credit moving between channels that hadn't moved: +33.3 points for organic instead of +15.0. Shares now use every row, and the limit only shortens the list. [#160](https://github.com/kLOsk/adloop/pull/160)<br>The landing page report could show 0 conversions for a page that converted, because they were counted for the thank-you page. An ad page with 40 paid sessions and 8 conversions now shows a 20% conversion rate. [#159](https://github.com/kLOsk/adloop/pull/159) |
-| **[judge-checker](https://github.com/Ade-Adeleke/judge-checker)** | 289 | A judge that wrote "2 bugs" and then "Overall: 3-4" was recorded as scoring 2. A range given as the score is now refused in more wordings, so the judge is asked again. [#90](https://github.com/Ade-Adeleke/judge-checker/pull/90)<br>A judge's score of -1 was read as 1, and a line like "2 factual errors" before "Score: 3-4" was read as a score of 2. The minus sign now counts on scales that go below zero, and a range is refused instead of guessed. [#88](https://github.com/Ade-Adeleke/judge-checker/pull/88)<br>The check for judges that favour their own model family misread hosted names, such as Claude on Bedrock. A bias of 0.15 was reported as 0.075 and passed a limit of 0.1. Hosted names now count as the right family. [#85](https://github.com/Ade-Adeleke/judge-checker/pull/85)<br>The noise level that bias is compared with grew with the number of repeat runs, from 10% with two runs to 19% with five, so real bias could pass as noise. It now measures the change between two runs. [#82](https://github.com/Ade-Adeleke/judge-checker/pull/82)<br>Teams can copy a ready-made GitHub workflow that checks an AI judge against human verdicts on every change. It needs no API key, fails the run when the judge misses its targets, and keeps the README badge current. [#66](https://github.com/Ade-Adeleke/judge-checker/pull/66)<br>Projects can now show how well their AI judge agrees with people as a README badge. Its colour comes from the low end of the likely range, so a small sample doesn't look better than it is. [#55](https://github.com/Ade-Adeleke/judge-checker/pull/55)<br>MLflow users can now check their AI judge against the feedback people left on the same traces. If a person corrected the judge, the judge's original verdict is still the one checked. [#53](https://github.com/Ade-Adeleke/judge-checker/pull/53)<br>DeepEval users can now check their AI judge against human labels they add, using a saved test run and no new AI calls. Judge errors and missing verdicts are counted apart, never as fails. [#52](https://github.com/Ade-Adeleke/judge-checker/pull/52)<br>Inspect users can now check their AI judge against human grades already in their logs. It uses the judge's original grade, so later corrections don't make the judge look better. [#51](https://github.com/Ade-Adeleke/judge-checker/pull/51)<br>A judge's reply of "No issues found. PASS" was refused as unclear because of the "No" in the earlier sentence. It now counts as a pass, and "not a pass" is still refused. [#50](https://github.com/Ade-Adeleke/judge-checker/pull/50)<br>Promptfoo users can now check their AI judge against the ratings people gave, without new AI calls. Rows that can't be compared are listed, never counted. [#49](https://github.com/Ade-Adeleke/judge-checker/pull/49) |
+| **[judge-checker](https://github.com/Ade-Adeleke/judge-checker)** | 290 | A judge that wrote "2 bugs" and then "Overall: 3-4" was recorded as scoring 2. A range given as the score is now refused in more wordings, so the judge is asked again. [#90](https://github.com/Ade-Adeleke/judge-checker/pull/90)<br>A judge's score of -1 was read as 1, and a line like "2 factual errors" before "Score: 3-4" was read as a score of 2. The minus sign now counts on scales that go below zero, and a range is refused instead of guessed. [#88](https://github.com/Ade-Adeleke/judge-checker/pull/88)<br>The check for judges that favour their own model family misread hosted names, such as Claude on Bedrock. A bias of 0.15 was reported as 0.075 and passed a limit of 0.1. Hosted names now count as the right family. [#85](https://github.com/Ade-Adeleke/judge-checker/pull/85)<br>The noise level that bias is compared with grew with the number of repeat runs, from 10% with two runs to 19% with five, so real bias could pass as noise. It now measures the change between two runs. [#82](https://github.com/Ade-Adeleke/judge-checker/pull/82)<br>Teams can copy a ready-made GitHub workflow that checks an AI judge against human verdicts on every change. It needs no API key, fails the run when the judge misses its targets, and keeps the README badge current. [#66](https://github.com/Ade-Adeleke/judge-checker/pull/66)<br>Projects can now show how well their AI judge agrees with people as a README badge. Its colour comes from the low end of the likely range, so a small sample doesn't look better than it is. [#55](https://github.com/Ade-Adeleke/judge-checker/pull/55)<br>MLflow users can now check their AI judge against the feedback people left on the same traces. If a person corrected the judge, the judge's original verdict is still the one checked. [#53](https://github.com/Ade-Adeleke/judge-checker/pull/53)<br>DeepEval users can now check their AI judge against human labels they add, using a saved test run and no new AI calls. Judge errors and missing verdicts are counted apart, never as fails. [#52](https://github.com/Ade-Adeleke/judge-checker/pull/52)<br>Inspect users can now check their AI judge against human grades already in their logs. It uses the judge's original grade, so later corrections don't make the judge look better. [#51](https://github.com/Ade-Adeleke/judge-checker/pull/51)<br>A judge's reply of "No issues found. PASS" was refused as unclear because of the "No" in the earlier sentence. It now counts as a pass, and "not a pass" is still refused. [#50](https://github.com/Ade-Adeleke/judge-checker/pull/50)<br>Promptfoo users can now check their AI judge against the ratings people gave, without new AI calls. Rows that can't be compared are listed, never counted. [#49](https://github.com/Ade-Adeleke/judge-checker/pull/49) |
 | **[FloCafe](https://github.com/FreeOpenSourcePOS/FloCafe)** | 258 | The dashboard's busiest day was the weekday with the most orders in total, so a Friday that came up five times at 50 a day beat a Thursday with 60. Weekdays are now compared by orders per finished day. [#1883](https://github.com/FreeOpenSourcePOS/FloCafe/pull/1883)<br>The dashboard's "Top categories" counted voided and refunded items twice instead of leaving them out. With 3 burgers sold and 2 voided it said 7 sold; it now says 3. [#1882](https://github.com/FreeOpenSourcePOS/FloCafe/pull/1882)<br>The café till's assistant compared halves of a month with unequal numbers of days, so steady sales of 1,000 a day showed a 30% rise. Both halves now have the same number of days, and even sales show 0%. [#1879](https://github.com/FreeOpenSourcePOS/FloCafe/pull/1879) |
 | **[Hermes GenUI](https://github.com/sagarmainkar/hermes-genui)** | 253 | The evals tried each prompt once, so a block that works 3 times in 5 passed or failed by luck. Now you can run each prompt several times and see how many attempts passed and which prompts pass every time. [#149](https://github.com/sagarmainkar/hermes-genui/pull/149) |
 | **[Sendbird cc-plugin-codex](https://github.com/sendbird/cc-plugin-codex)** | 247 | When Claude ended a code review without an answer, the plugin reported it as completed with a blank page. The review now fails and its first line says why. [#166](https://github.com/sendbird/cc-plugin-codex/pull/166) |
@@ -261,7 +261,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 ### Open for review, by project stars
 
 <details>
-<summary><strong>All 287 open pull requests, by project stars</strong> (194 projects)</summary>
+<summary><strong>All 291 open pull requests, by project stars</strong> (198 projects)</summary>
 
 <details>
 <summary><strong>career-ops-hq/career-ops</strong> · 91.4k stars · 1 open</summary>
@@ -762,6 +762,15 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 [ghostfolio/ghostfolio](https://github.com/ghostfolio/ghostfolio)
 
 - Task/extend tests for allocation of holdings on public page [#8581](https://github.com/ghostfolio/ghostfolio/pull/8581)
+
+</details>
+
+<details>
+<summary><strong>microsoft/TokenEconomizer</strong> · 9.8k stars · 1 open</summary>
+
+[microsoft/TokenEconomizer](https://github.com/microsoft/TokenEconomizer)
+
+- pricing: Opus 5.6, Sonnet 5.6 and gpt-6.3-astra bill a cache hit at 0.05x [#470](https://github.com/microsoft/TokenEconomizer/pull/470)
 
 </details>
 
@@ -1743,6 +1752,15 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
+<summary><strong>tool-eval-bench</strong> · 459 stars · 1 open</summary>
+
+[SeraphimSerapis/tool-eval-bench](https://github.com/SeraphimSerapis/tool-eval-bench)
+
+- feat(hardmode): add TC-117, net revenue retention by a stated definition [#483](https://github.com/SeraphimSerapis/tool-eval-bench/pull/483)
+
+</details>
+
+<details>
 <summary><strong>getlago/lago-api</strong> · 447 stars · 2 open</summary>
 
 [getlago/lago-api](https://github.com/getlago/lago-api)
@@ -1818,6 +1836,15 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
+<summary><strong>OmniRise/LinkBreeze</strong> · 292 stars · 1 open</summary>
+
+[OmniRise/LinkBreeze](https://github.com/OmniRise/LinkBreeze)
+
+- fix: don't auto-promote an A/B variant that got less than its share [#168](https://github.com/OmniRise/LinkBreeze/pull/168)
+
+</details>
+
+<details>
 <summary><strong>langfuse/langfuse-docs</strong> · 273 stars · 1 open</summary>
 
 [langfuse/langfuse-docs](https://github.com/langfuse/langfuse-docs)
@@ -1842,6 +1869,15 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 
 - Add grade.py: check Sudoku, SATLIB and size-limited maze answers [#22](https://github.com/mbzuai-oryx/LoopedWSP/pull/22)
 - Add evaluate.py: score the networks on new random problems, against one loop [#21](https://github.com/mbzuai-oryx/LoopedWSP/pull/21)
+
+</details>
+
+<details>
+<summary><strong>craftcms/commerce</strong> · 242 stars · 1 open</summary>
+
+[craftcms/commerce](https://github.com/craftcms/commerce)
+
+- \[5.x\] Fix Top Products revenue for the selected revenue options [#4538](https://github.com/craftcms/commerce/pull/4538)
 
 </details>
 
