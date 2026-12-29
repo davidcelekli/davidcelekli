@@ -12,12 +12,12 @@ I've spent 14+ years in revenue operations, building the systems underneath reve
 <!-- glance:start -->
 <table>
 <tr><th align="left">Measure</th><th align="right">Value</th></tr>
-<tr><td>GitHub Badge</td><td align="right" width="180"><a href="https://gitranks.com/profile/davidcelekli"><img src="https://gitranks.com/badge/user/davidcelekli/rank.svg?by=contributions" alt="davidcelekli on GitRanks: contrib rank #4,806 · top 0.5%"></a></td></tr>
+<tr><td>GitHub Badge</td><td align="right"><a href="https://gitranks.com/profile/davidcelekli"><img src="https://gitranks.com/badge/user/davidcelekli/rank.svg?by=contributions" alt="davidcelekli on GitRanks: contrib rank #4,806 · top 0.5%"></a></td></tr>
 <tr><td>Years in revenue operations</td><td align="right">14+</td></tr>
 <tr><td>Merged pull requests</td><td align="right">123 across 49 projects</td></tr>
 <tr><td>Open pull requests</td><td align="right">205 across 123 projects</td></tr>
 <tr><td>Stars of projects I've merged into</td><td align="right">481,146</td></tr>
-<tr><td>Stars of all projects I've contributed to</td><td align="right">1,440,038 across 147 projects</td></tr>
+<tr><td>Stars of all projects I've contributed to</td><td align="right">1,440,038&nbsp;across&nbsp;147 projects</td></tr>
 </table>
 
 <sub>From GitHub's public API, updated daily, last on December 22, 2026; the rank is GitRanks' own badge. Stars show each project's reach, not personal credit; a project is counted once.</sub>

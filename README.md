@@ -16,12 +16,12 @@ Career and results are on [davidcelekli.com](https://davidcelekli.com?utm_source
 <!-- glance:start -->
 <table>
 <tr><th align="left">Measure</th><th align="right">Value</th></tr>
-<tr><td>GitHub Badge</td><td align="right" width="180"><a href="https://gitranks.com/profile/davidcelekli"><img src="https://gitranks.com/badge/user/davidcelekli/rank.svg?by=contributions" alt="davidcelekli on GitRanks: contrib rank #4,806 · top 0.5%"></a></td></tr>
+<tr><td>GitHub Badge</td><td align="right"><a href="https://gitranks.com/profile/davidcelekli"><img src="https://gitranks.com/badge/user/davidcelekli/rank.svg?by=contributions" alt="davidcelekli on GitRanks: contrib rank #4,806 · top 0.5%"></a></td></tr>
 <tr><td>Years in revenue operations</td><td align="right">14+</td></tr>
 <tr><td>Merged pull requests</td><td align="right">518 across 127 projects</td></tr>
 <tr><td>Open pull requests</td><td align="right">278 across 190 projects</td></tr>
 <tr><td>Stars of projects I've merged into</td><td align="right">888,932</td></tr>
-<tr><td>Stars of all projects I've contributed to</td><td align="right">2,276,057 across 267 projects</td></tr>
+<tr><td>Stars of all projects I've contributed to</td><td align="right">2,276,057&nbsp;across&nbsp;267 projects</td></tr>
 </table>
 
 <sub>From GitHub's public API, updated daily, last on December 29, 2026; the rank is GitRanks' own badge. Stars show each project's reach, not personal credit; a project is counted once.</sub>

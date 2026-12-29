@@ -74,7 +74,7 @@ class Profile(unittest.TestCase):
         table = self.readme().split(u.GLANCE[0])[1].split(u.GLANCE[1])[0]
         rows = [line for line in table.splitlines() if line.startswith("<tr>")]
         self.assertIn("<th", rows[0])
-        self.assertEqual(rows[1], f'<tr><td>GitHub Badge</td><td align="right" width="180">{u.RANK_BADGE}</td></tr>')
+        self.assertEqual(rows[1], f'<tr><td>GitHub Badge</td><td align="right">{u.RANK_BADGE}</td></tr>')
         self.assertEqual(table.count(u.RANK_BADGE), 1)
         self.assertIn("the rank is GitRanks' own badge", table)
 

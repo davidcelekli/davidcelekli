@@ -201,15 +201,15 @@ def contributions_page(merged, opened, notes, today):
 
 
 def glance(merged, opened, notes, today):
-    """The numbers table near the top, with the GitRanks rank badge as its first row. Its cell has a width, which Markdown tables can't set, because phones would shrink the badge to half size. Stars are counted once per project; they are the projects' reach, not mine."""
+    """The numbers table near the top, with the GitRanks rank badge as its first row. The last row's non-breaking spaces keep the value column wide enough that phones don't shrink the badge to half size. Stars are counted once per project; they are the projects' reach, not mine."""
     m, o = by_project(merged), by_project(opened)
     reach = {r["nameWithOwner"]: r["stargazerCount"] for r, _ in m + o}
     rows = [("Years in revenue operations", notes["years"].replace(" years", "")),
             ("Merged pull requests", f"{len(merged):,} across {count(len(m), 'project')}"),
             ("Open pull requests", f"{len(opened):,} across {count(len(o), 'project')}"),
             ("Stars of projects I've merged into", f"{sum(r['stargazerCount'] for r, _ in m):,}"),
-            ("Stars of all projects I've contributed to", f"{sum(reach.values()):,} across {count(len(reach), 'project')}")]
-    return "\n".join(["<table>", '<tr><th align="left">Measure</th><th align="right">Value</th></tr>', f'<tr><td>GitHub Badge</td><td align="right" width="180">{RANK_BADGE}</td></tr>',
+            ("Stars of all projects I've contributed to", f"{sum(reach.values()):,}&nbsp;across&nbsp;{count(len(reach), 'project')}")]
+    return "\n".join(["<table>", '<tr><th align="left">Measure</th><th align="right">Value</th></tr>', f'<tr><td>GitHub Badge</td><td align="right">{RANK_BADGE}</td></tr>',
                       *(f'<tr><td>{a}</td><td align="right">{b}</td></tr>' for a, b in rows), "</table>", "",
                       f"<sub>From GitHub's public API, updated daily, last on {today:%B} {today.day}, {today.year}; the rank is GitRanks' own badge. "
                       "Stars show each project's reach, not personal credit; a project is counted once.</sub>"])
