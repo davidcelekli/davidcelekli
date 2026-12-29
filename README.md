@@ -30,7 +30,7 @@ Career and results: [davidcelekli.com](https://davidcelekli.com?utm_source=githu
 <table>
 <tr><th align="left">Record</th><th align="right">Value</th></tr>
 <tr><td>Merged pull requests</td><td align="right">522 across 128 projects</td></tr>
-<tr><td>Decided pull requests merged</td><td align="right">96% (521 of 543)</td></tr>
+<tr><td>Decided pull requests merged</td><td align="right">96% (522 of 544)</td></tr>
 <tr><td>Median time to merge</td><td align="right">8.7 hours</td></tr>
 <tr><td>Open pull requests</td><td align="right">292 across 200 projects</td></tr>
 <tr><td>Years in revenue operations</td><td align="right">14+</td></tr>
