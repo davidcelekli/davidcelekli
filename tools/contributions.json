@@ -1,6 +1,7 @@
 {
   "years": "14+ years",
   "names": {
+    "horilla/horilla-hr": "Horilla HR",
     "IamRamgarhia/Free-GST-Billing-Software": "Free GST Billing Software",
     "bennycode/trading-signals": "trading-signals",
     "rybbit-io/rybbit": "Rybbit",
@@ -575,6 +576,7 @@
     "IamRamgarhia/Free-GST-Billing-Software#334": "A ₹23,600 credit note on a ₹1,77,000 inter-state invoice to an unregistered buyer was missing from table 9B of the GSTR-1 export and lowered that month's small-sales total. The original invoice's value now decides which table the note goes in.",
     "GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK#1138": "Agent issues can now be ranked by the business results they cost, not only by how often they happen. In the worked example, an order tool failing in 2 sessions that lost 2 orders ranks above a search failing in 4 sessions with no order lost.",
     "kLOsk/adloop#164": "An account with 100 Google Ads conversions could be told its tracking was broken, because the row holding its 95 matching Analytics conversions was cut from a long report. When that row wasn't read, the result now says the paid total is unknown.",
-    "SeraphimSerapis/tool-eval-bench#483": "Added a test of whether a model works out net revenue retention by a stated definition: six customers paying $200,000 a year, later $184,000, is 92.0%. Each common mistake, such as counting new customers or using a fraction, fails with its reason."
+    "SeraphimSerapis/tool-eval-bench#483": "Added a test of whether a model works out net revenue retention by a stated definition: six customers paying $200,000 a year, later $184,000, is 92.0%. Each common mistake, such as counting new customers or using a fraction, fails with its reason.",
+    "horilla/horilla-hr#1465": "The recruitment dashboard's Acceptance Rate fell when a candidate who had accepted an offer joined: two accepted offers, one already joined, showed 50%. It now counts accepted and joined out of all offers made: 100%."
   }
 }
