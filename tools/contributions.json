@@ -1,6 +1,7 @@
 {
   "years": "14+ years",
   "names": {
+    "bonguynvan/tradecanvas": "TradeCanvas",
     "AI4Finance-Foundation/FinRL": "FinRL",
     "OpenDCAI/DataFlow": "DataFlow",
     "horilla/horilla-hr": "Horilla HR",
@@ -594,6 +595,7 @@
     "cosmoplat-opensource/cosmo-datamind#134": "Metrics learned from past SQL ignored IN, NOT IN, IS NULL and IS NOT NULL conditions and waited for a person to confirm them. Revenue for paid or settled orders, 150 of 180, is now read with its condition and gives the same number as its source.",
     "NVIDIA/AutoFA#105": "Runs whose logs could not be read counted as 0 steps, so long failures looked short: failed runs of 40 steps averaged 20, below passes at 30. Unreadable runs are now left out of the averages, and the number of runs behind each average is shown.",
     "schmitech/orbit#518": "The default text-to-speech model had no cost, because it is billed by tokens and the app counted characters. A minute of speech now costs $0.0246 instead of nothing, and voice sessions on mini models are no longer priced at full-model rates.",
-    "genspark-ai/genoffice#3503": "Each group's share of a total with PERCENTOF in GROUPBY or PIVOTBY gave #VALUE!. Sales of 150 East and 50 West now show 0.75 and 0.25, and PIVOTBY's choice of column, row or grand total is used."
+    "genspark-ai/genoffice#3503": "Each group's share of a total with PERCENTOF in GROUPBY or PIVOTBY gave #VALUE!. Sales of 150 East and 50 West now show 0.75 and 0.25, and PIVOTBY's choice of column, row or grand total is used.",
+    "bonguynvan/tradecanvas#649": "A backtest's trades left out the commission, so a losing strategy could show a 100% win rate: one share bought at 100 and sold at 102 with a 2 commission each way showed +2 instead of -2. Trades now count their commissions."
   }
 }
