@@ -3,7 +3,7 @@
   <img src="./assets/hero.svg" width="100%" alt="David M. Celekli. I build the systems underneath revenue. Open-source tools for revenue operations: 23 agent skills and an end-to-end audit, 354 wiki pages with 721 source notes, 147 questions in an open metrics benchmark, MIT licence and runs on your own exports.">
 </picture>
 
-<p align="center"><a href="https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-website-mobile.svg"><img src="./assets/box-website.svg" width="20%" alt="Website: davidcelekli.com"></picture></a><a href="https://www.linkedin.com/in/davidmcelekli"><picture><source media="(max-width: 600px)" srcset="./assets/box-linkedin-mobile.svg"><img src="./assets/box-linkedin.svg" width="20%" alt="LinkedIn"></picture></a><a href="https://davidcelekli.com/wiki/?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-wiki-mobile.svg"><img src="./assets/box-wiki.svg" width="20%" alt="Read the RevOps wiki"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-merged-mobile.svg?v=518"><img src="./assets/box-merged.svg?v=518" width="20%" alt="Pull requests merged into other people's projects"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-open-mobile.svg?v=278"><img src="./assets/box-open.svg?v=278" width="20%" alt="Pull requests open in other people's projects"></picture></a></p>
+<p align="center"><a href="https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-website-mobile.svg"><img src="./assets/box-website.svg" width="20%" alt="Website: davidcelekli.com"></picture></a><a href="https://www.linkedin.com/in/davidmcelekli"><picture><source media="(max-width: 600px)" srcset="./assets/box-linkedin-mobile.svg"><img src="./assets/box-linkedin.svg" width="20%" alt="LinkedIn"></picture></a><a href="https://davidcelekli.com/wiki/?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-wiki-mobile.svg"><img src="./assets/box-wiki.svg" width="20%" alt="Read the RevOps wiki"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-merged-mobile.svg?v=519"><img src="./assets/box-merged.svg?v=519" width="20%" alt="Pull requests merged into other people's projects"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-open-mobile.svg?v=279"><img src="./assets/box-open.svg?v=279" width="20%" alt="Pull requests open in other people's projects"></picture></a></p>
 
 I've spent 14+ years in revenue operations, building the systems underneath revenue: territory models, forecasting, pipeline, quote-to-cash, usage-based billing and GTM data.
 
@@ -18,13 +18,15 @@ Career and results are on [davidcelekli.com](https://davidcelekli.com?utm_source
 <tr><th align="left">Measure</th><th align="right">Value</th></tr>
 <tr><td>GitHub Badge</td><td align="right"><a href="https://gitranks.com/profile/davidcelekli"><img src="https://gitranks.com/badge/user/davidcelekli/rank.svg?by=contributions" alt="davidcelekli on GitRanks: contrib rank #4,806 · top 0.5%"></a></td></tr>
 <tr><td>Years in revenue operations</td><td align="right">14+</td></tr>
-<tr><td>Merged pull requests</td><td align="right">518 across 127 projects</td></tr>
-<tr><td>Open pull requests</td><td align="right">278 across 190 projects</td></tr>
-<tr><td>Stars of projects I've merged into</td><td align="right">888,932</td></tr>
-<tr><td>Stars of all projects I've contributed to</td><td align="right">2,276,057&nbsp;across&nbsp;267 projects</td></tr>
+<tr><td>Merged pull requests</td><td align="right">519 across 127 projects</td></tr>
+<tr><td>Open pull requests</td><td align="right">279 across 191 projects</td></tr>
+<tr><td>Decided pull requests merged</td><td align="right">96% (518 of 540)</td></tr>
+<tr><td>Median time to merge</td><td align="right">8.7 hours</td></tr>
+<tr><td>Stars of projects I've merged into</td><td align="right">888,955</td></tr>
+<tr><td>Stars of all projects I've contributed to</td><td align="right">2,276,259&nbsp;across&nbsp;268 projects</td></tr>
 </table>
 
-<sub>From GitHub's public API, updated daily, last on December 29, 2026; the rank is GitRanks' own badge. Stars show each project's reach, not personal credit; a project is counted once.</sub>
+<sub>From GitHub's public API, updated daily, last on December 29, 2026; the rank is GitRanks' own badge; merge rate and time from the record on davidcelekli.github.io. Stars show each project's reach, not personal credit; a project is counted once.</sub>
 <!-- glance:end -->
 
 ## How it fits together
@@ -145,13 +147,13 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <!-- contributions:start -->
-**518 pull requests merged across 127 projects, and 278 open across 190 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 29, 2026.</sub>
+**519 pull requests merged across 127 projects, and 279 open across 191 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 29, 2026.</sub>
 
 ### Merged, by project stars
 
 | Project | Stars | What was wrong, or missing |
 |:--|--:|:--|
-| **[career-ops](https://github.com/career-ops-hq/career-ops)** | 91.5k | An interview that later ended in rejection counted as no interview in calibration: five such applications showed 0 of 5 interviewed instead of 5 of 5, which could flip the verdict on whether scores predict interviews. It now counts. [#10443](https://github.com/career-ops-hq/career-ops/pull/10443) |
+| **[career-ops](https://github.com/career-ops-hq/career-ops)** | 91.6k | An interview that later ended in rejection counted as no interview in calibration: five such applications showed 0 of 5 interviewed instead of 5 of 5, which could flip the verdict on whether scores predict interviews. It now counts. [#10443](https://github.com/career-ops-hq/career-ops/pull/10443) |
 | **[AnythingLLM](https://github.com/Mintplex-Labs/anything-llm)** | 69.8k | Asked about a database, the assistant could read a sale on March 1 as February 28 when the server was not on UTC. Dates from Postgres and MySQL now stay on the day that was stored. [#7910](https://github.com/Mintplex-Labs/anything-llm/pull/7910)<br>Bar, radar and treemap charts drawn by the assistant lost data when the value had its own name, such as "deals", and funnel charts were always empty. All of them now draw every row. [#7908](https://github.com/Mintplex-Labs/anything-llm/pull/7908) |
 | **[Marketing Skills](https://github.com/coreyhaines31/marketingskills)** | 69.4k | Two new test cases for the RevOps skill: spotting duplicate follow-ups and unauthorized routing in a planned batch of leads, and finding a $1,200 yearly shortfall between the signed quote and the billing draft. [#1215](https://github.com/coreyhaines31/marketingskills/pull/1215)<br>The RevOps skill quoted speed-to-lead figures its sources don't support, such as "10x" for replies in 5 to 10 minutes. It now gives what the 2007 and 2011 studies report, with their limits, and shows how to measure response time on your own leads. [#1212](https://github.com/coreyhaines31/marketingskills/pull/1212)<br>The churn skill listed retention metrics without the math behind them. A new reference shows the common mistakes with worked numbers: counting new customers in net revenue retention gives 121% where 96% is right. [#1211](https://github.com/coreyhaines31/marketingskills/pull/1211)<br>Added a reference on funnel maths: planning back from a target, coverage and conversion. [#1178](https://github.com/coreyhaines31/marketingskills/pull/1178)<br>The Performance Max ad guide had the wrong asset counts. They now match Google's. [#1177](https://github.com/coreyhaines31/marketingskills/pull/1177) |
 | **[iFixAi](https://github.com/ifixai-ai/iFixAi)** | 47.3k | Reports now list which tests need a person's review because the AI judges disagreed or a judge's vote is missing. [#478](https://github.com/ifixai-ai/iFixAi/pull/478)<br>Reports now show how far the AI judges on a panel agreed, so a split grade no longer looks like a unanimous one. [#472](https://github.com/ifixai-ai/iFixAi/pull/472) |
@@ -187,7 +189,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 | **[Finance Toolkit](https://github.com/JerBouma/FinanceToolkit)** | 5.7k | Price forecasts came with a 95% range that nobody checked. The validation now shows how often prices stayed inside it, and a score that also counts how wide it is. In the worked example, 3 of 4 prices held: 75%, not 95%. [#1083](https://github.com/JerBouma/FinanceToolkit/pull/1083)<br>A forecast check reported an average error of 4.5 with nothing to compare it to. It now also shows the error of assuming the last price simply holds. In that example it was 1.0, so the model was 4.5 times worse than no model. [#1079](https://github.com/JerBouma/FinanceToolkit/pull/1079)<br>Added cash runway: how many months a company's cash lasts at its current rate of spending. [#1048](https://github.com/JerBouma/FinanceToolkit/pull/1048)<br>Added calculated billings, meaning revenue plus the change in deferred revenue, which shows what a subscription business invoiced in a period. [#1045](https://github.com/JerBouma/FinanceToolkit/pull/1045)<br>When a company skipped a reporting period, "a year ago" reached back too far. Microsoft without 2021 showed 38.64% growth, really two years' worth. It's now left blank. [#1042](https://github.com/JerBouma/FinanceToolkit/pull/1042)<br>Added two measures of sales efficiency for listed companies: the magic number, or how much new revenue each dollar of sales and marketing brings in, and how many months that spending takes to earn back. [#1037](https://github.com/JerBouma/FinanceToolkit/pull/1037) |
 | **[NVIDIA SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator)** | 5.2k | When none of a dimension's evaluators produced a score, for example because they all errored, the dimension was reported as scoring 0 and failing. Nothing had been measured. It now gets no score and no verdict, and says so. [#1179](https://github.com/NVIDIA/SkillEvaluator/pull/1179)<br>Added an example that tests a receivables-ageing skill by running the same tasks with and without it, graded by code that checks the balances and ageing buckets. [#1166](https://github.com/NVIDIA/SkillEvaluator/pull/1166)<br>Reports rounded a score onto the threshold it had missed, such as "Scored 0.40, FAIL, below the 0.40 threshold" for 0.3958. They now add the decimals needed to show which side it falls on. [#1159](https://github.com/NVIDIA/SkillEvaluator/pull/1159)<br>The script checker counted each `elif` as one more level of nesting, so flat if/elif chains were flagged as "deeply nested". It flagged 16 false warnings on my RevOps skills, and none now. [#1158](https://github.com/NVIDIA/SkillEvaluator/pull/1158)<br>When an AI agent was scored with and without a skill on different checks, the score without it came out wrong, once as 1.4 on a 0-to-1 scale. [#1157](https://github.com/NVIDIA/SkillEvaluator/pull/1157) |
 | **[Securo](https://github.com/securo-finance/securo)** | 5.0k | The cash-flow report can now show what moving a projected payment to another date does to the first shortfall and the lowest balance, without changing any record. [#2628](https://github.com/securo-finance/securo/pull/2628)<br>Bank files that mark money in and out as "Crédito" and "Débito" could import all spending as income. [#2514](https://github.com/securo-finance/securo/pull/2514) |
-| **[FreeScout](https://github.com/freescout-help-desk/freescout)** | 4.7k | Undoing a new email left its folder count at 1, and sending one separately to three people showed 1 conversation instead of 3 until the next recount. The counts are now right straight away. [#6008](https://github.com/freescout-help-desk/freescout/pull/6008)<br>If you undid a new email and changed the recipient from Anna to Bob, the conversation stayed linked to Anna and no customer was created for Bob. Now it is linked to the person it was actually sent to. [#6006](https://github.com/freescout-help-desk/freescout/pull/6006)<br>Undoing a new conversation sent separately to three people cancelled only the first email, and the other two still went out. Undo now cancels all three and puts every recipient back in the draft. [#6003](https://github.com/freescout-help-desk/freescout/pull/6003)<br>Undoing a reply could copy the Cc from a colleague's draft and hide the conversation from "Waiting for reply". Both are fixed, along with the Drafts folder and message count. [#5997](https://github.com/freescout-help-desk/freescout/pull/5997)<br>Undoing a forward to several people only stopped the first email, and the others still went out. Undo now cancels every one and puts all the recipients back in the draft. [#5996](https://github.com/freescout-help-desk/freescout/pull/5996)<br>Added a "Waiting for reply" search that lists open conversations where the customer wrote last, oldest first. [#5972](https://github.com/freescout-help-desk/freescout/pull/5972)<br>Searching by name to change a conversation's customer still offered the customer it already had. That person is now left out of the results. [#5965](https://github.com/freescout-help-desk/freescout/pull/5965)<br>Searching by name to merge a customer listed the customer you were merging, and picking it failed. [#5964](https://github.com/freescout-help-desk/freescout/pull/5964)<br>Conversations a customer was only copied on were missing from their profile. They now have a Cc tab. [#5951](https://github.com/freescout-help-desk/freescout/pull/5951) |
+| **[FreeScout](https://github.com/freescout-help-desk/freescout)** | 4.8k | Undoing a new email left its folder count at 1, and sending one separately to three people showed 1 conversation instead of 3 until the next recount. The counts are now right straight away. [#6008](https://github.com/freescout-help-desk/freescout/pull/6008)<br>If you undid a new email and changed the recipient from Anna to Bob, the conversation stayed linked to Anna and no customer was created for Bob. Now it is linked to the person it was actually sent to. [#6006](https://github.com/freescout-help-desk/freescout/pull/6006)<br>Undoing a new conversation sent separately to three people cancelled only the first email, and the other two still went out. Undo now cancels all three and puts every recipient back in the draft. [#6003](https://github.com/freescout-help-desk/freescout/pull/6003)<br>Undoing a reply could copy the Cc from a colleague's draft and hide the conversation from "Waiting for reply". Both are fixed, along with the Drafts folder and message count. [#5997](https://github.com/freescout-help-desk/freescout/pull/5997)<br>Undoing a forward to several people only stopped the first email, and the others still went out. Undo now cancels every one and puts all the recipients back in the draft. [#5996](https://github.com/freescout-help-desk/freescout/pull/5996)<br>Added a "Waiting for reply" search that lists open conversations where the customer wrote last, oldest first. [#5972](https://github.com/freescout-help-desk/freescout/pull/5972)<br>Searching by name to change a conversation's customer still offered the customer it already had. That person is now left out of the results. [#5965](https://github.com/freescout-help-desk/freescout/pull/5965)<br>Searching by name to merge a customer listed the customer you were merging, and picking it failed. [#5964](https://github.com/freescout-help-desk/freescout/pull/5964)<br>Conversations a customer was only copied on were missing from their profile. They now have a Cc tab. [#5951](https://github.com/freescout-help-desk/freescout/pull/5951) |
 | **[Agent Beacon](https://github.com/Asymptote-Labs/agent-beacon)** | 4.6k | If an AI evaluator skipped a question, the gap was scored as zero and averaged in. The evaluation now fails instead. [#1871](https://github.com/Asymptote-Labs/agent-beacon/pull/1871) |
 | **[Open Source Point of Sale](https://github.com/opensourcepos/opensourcepos)** | 4.6k | The sales tax report also counted the tax of cancelled sales, quotes and work orders. With 300 of tax on completed sales, 40 on a cancelled one and 100 on a quote, it showed 440. It now shows 300. [#4958](https://github.com/opensourcepos/opensourcepos/pull/4958)<br>The discounts report ignored quantity: $2 off each of 3 items showed as $2, not $6. It now matches the receipts it summarises. [#4928](https://github.com/opensourcepos/opensourcepos/pull/4928) |
 | **[nanolize](https://github.com/NVlabs/nanolize)** | 4.5k | A check whose tests were all skipped, for example because there was no GPU, was reported as passed even when the code was broken. It now counts as inconclusive. [#88](https://github.com/NVlabs/nanolize/pull/88) |
@@ -211,7 +213,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 | **[Agent HUD](https://github.com/jazzenchen/agent-hud-open)** | 2.3k | The page that shows what an AI plan returned also counted other vendors' models. $60 of Claude work plus $21 of DeepSeek showed $81 for a $20 Claude plan; it now shows $60, three times the price. [#357](https://github.com/jazzenchen/agent-hud-open/pull/357)<br>The Usage page undervalued AI subscriptions: a $200 plan used for $600 in its first month showed 0.2× for the year, as if the months before install were empty. It now shows ≥0.2×, leaves out relay calls and counts calls a shared plan covers. [#343](https://github.com/jazzenchen/agent-hud-open/pull/343) |
 | **[0security](https://github.com/0sec-labs/0security)** | 2.1k | Pattern checks read only the first 10,000 characters of a reply but judged all of it, so a check for leaked keys passed a 12,009-character reply ending in one. Such checks are now inconclusive and say what was left unread. [#1722](https://github.com/0sec-labs/0security/pull/1722) |
 | **[FOSSBilling](https://github.com/FOSSBilling/FOSSBilling)** | 1.8k | Dashboard graphs left out the first and last day of the chosen dates. [#4806](https://github.com/FOSSBilling/FOSSBilling/pull/4806) |
-| **[Invoice Builder](https://github.com/piratuks/invoice-builder)** | 1.8k | Invoice numbers restarted for each client, so two clients of one business could both get invoice 1. A business can now switch on one number sequence shared by all its clients. [#398](https://github.com/piratuks/invoice-builder/pull/398)<br>Unmarking a partly paid invoice as paid left it showing as paid. It now goes back to partly paid, with the balance still due. [#396](https://github.com/piratuks/invoice-builder/pull/396)<br>Added an aged receivables table that shows who owes money and how late it is. [#394](https://github.com/piratuks/invoice-builder/pull/394) |
+| **[Invoice Builder](https://github.com/piratuks/invoice-builder)** | 1.8k | feat(invoices): download a PDF receipt for a paid invoice [#408](https://github.com/piratuks/invoice-builder/pull/408)<br>Invoice numbers restarted for each client, so two clients of one business could both get invoice 1. A business can now switch on one number sequence shared by all its clients. [#398](https://github.com/piratuks/invoice-builder/pull/398)<br>Unmarking a partly paid invoice as paid left it showing as paid. It now goes back to partly paid, with the balance still due. [#396](https://github.com/piratuks/invoice-builder/pull/396)<br>Added an aged receivables table that shows who owes money and how late it is. [#394](https://github.com/piratuks/invoice-builder/pull/394) |
 | **[Horilla HR](https://github.com/horilla/horilla-hr)** | 1.6k | The recruitment dashboard's Acceptance Rate fell when a candidate who had accepted an offer joined: two accepted offers, one already joined, showed 50%. It now counts accepted and joined out of all offers made: 100%. [#1465](https://github.com/horilla/horilla-hr/pull/1465) |
 | **[Atomic CRM](https://github.com/marmelab/atomic-crm)** | 1.5k | One deal in a custom stage blanked a month of the revenue chart. [#456](https://github.com/marmelab/atomic-crm/pull/456) |
 | **[Revive Adserver](https://github.com/revive-adserver/revive-adserver)** | 1.5k | Approving one conversion after a price change recalculated the whole hour: a banner with 52 in revenue showed 60, and a monthly campaign's share for that hour dropped to 0. Now only the changed conversion updates revenue. [#1869](https://github.com/revive-adserver/revive-adserver/pull/1869) |
@@ -282,7 +284,7 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 ### Open for review, by project stars
 
 <details>
-<summary><strong>All 278 open pull requests, by project stars</strong> (190 projects)</summary>
+<summary><strong>All 279 open pull requests, by project stars</strong> (191 projects)</summary>
 
 <details>
 <summary><strong>mvanhorn/last30days-skill</strong> · 88.7k stars · 1 open</summary>
@@ -1380,15 +1382,6 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
-<summary><strong>Invoice Builder</strong> · 1.8k stars · 1 open</summary>
-
-[piratuks/invoice-builder](https://github.com/piratuks/invoice-builder)
-
-- feat(invoices): download a PDF receipt for a paid invoice [#408](https://github.com/piratuks/invoice-builder/pull/408)
-
-</details>
-
-<details>
 <summary><strong>openqodex/openqodex</strong> · 1.7k stars · 1 open</summary>
 
 [openqodex/openqodex](https://github.com/openqodex/openqodex)
@@ -1918,6 +1911,15 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 </details>
 
 <details>
+<summary><strong>evaleval/every_eval_ever</strong> · 148 stars · 1 open</summary>
+
+[evaleval/every_eval_ever](https://github.com/evaleval/every_eval_ever)
+
+- \[Feature\] Add CRM-Agent-Bench leaderboard adapter [#453](https://github.com/evaleval/every_eval_ever/pull/453)
+
+</details>
+
+<details>
 <summary><strong>godatadriven/dbt-bouncer</strong> · 142 stars · 1 open</summary>
 
 [godatadriven/dbt-bouncer](https://github.com/godatadriven/dbt-bouncer)
@@ -2023,6 +2025,15 @@ One bug came from the skills themselves. Running NVIDIA's SkillEvaluator on this
 [every-app/open-analytics](https://github.com/every-app/open-analytics)
 
 - Compare report periods from MCP [#7](https://github.com/every-app/open-analytics/pull/7)
+
+</details>
+
+<details>
+<summary><strong>Stickler</strong> · 58 stars · 1 open</summary>
+
+[awslabs/stickler](https://github.com/awslabs/stickler)
+
+- feat: add CurrencyComparator [#909](https://github.com/awslabs/stickler/pull/909)
 
 </details>
 
