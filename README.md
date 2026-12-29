@@ -25,8 +25,6 @@ Career and results are on [davidcelekli.com](https://davidcelekli.com?utm_source
 <sub>From GitHub's public API, updated daily, last on December 29, 2026. Stars show each project's reach, not personal credit; a project is counted once.</sub>
 <!-- glance:end -->
 
-[![davidcelekli on GitRanks: contrib rank #4,806 · top 0.5%](https://gitranks.com/badge/user/davidcelekli/rank.svg?by=contributions)](https://gitranks.com/profile/davidcelekli)
-
 ## How it fits together
 
 ```mermaid

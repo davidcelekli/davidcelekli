@@ -29,6 +29,9 @@ README = ROOT / "README.md"
 CONTRIBUTIONS = ROOT / "CONTRIBUTIONS.md"
 STATS = ROOT / "stats.json"  # the same counts for machines: davidcelekli.com reads it live
 THEMES_URL = "https://davidcelekli.github.io/#upstream"
+# GitRanks draws the rank into the badge itself and updates it; the alt text is the wording David chose for it.
+RANK_BADGE = ("[![davidcelekli on GitRanks: contrib rank #4,806 · top 0.5%](https://gitranks.com/badge/user/davidcelekli/rank.svg?by=contributions)]"
+              "(https://gitranks.com/profile/davidcelekli)")
 START, END = "<!-- contributions:start -->", "<!-- contributions:end -->"
 GLANCE = ("<!-- glance:start -->", "<!-- glance:end -->")
 API = "https://api.github.com"
@@ -198,16 +201,17 @@ def contributions_page(merged, opened, notes, today):
 
 
 def glance(merged, opened, notes, today):
-    """The numbers table near the top. Stars are counted once per project; they are the projects' reach, not mine."""
+    """The numbers table near the top, ending with the GitRanks rank badge. Stars are counted once per project; they are the projects' reach, not mine."""
     m, o = by_project(merged), by_project(opened)
     reach = {r["nameWithOwner"]: r["stargazerCount"] for r, _ in m + o}
     rows = [("Years in revenue operations", notes["years"].replace(" years", "")),
             ("Merged pull requests", f"{len(merged):,} across {count(len(m), 'project')}"),
             ("Open pull requests", f"{len(opened):,} across {count(len(o), 'project')}"),
             ("Stars of projects I've merged into", f"{sum(r['stargazerCount'] for r, _ in m):,}"),
-            ("Stars of all projects I've contributed to", f"{sum(reach.values()):,} across {count(len(reach), 'project')}")]
+            ("Stars of all projects I've contributed to", f"{sum(reach.values()):,} across {count(len(reach), 'project')}"),
+            ("GitHub contribution rank", RANK_BADGE)]
     return "\n".join(["| Measure | Value |", "|:--|--:|", *(f"| {a} | {b} |" for a, b in rows), "",
-                      f"<sub>From GitHub's public API, updated daily, last on {today:%B} {today.day}, {today.year}. "
+                      f"<sub>From GitHub's public API, updated daily, last on {today:%B} {today.day}, {today.year}; the rank is GitRanks' own badge. "
                       "Stars show each project's reach, not personal credit; a project is counted once.</sub>"])
 
 

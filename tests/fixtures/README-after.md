@@ -17,8 +17,9 @@ I've spent 14+ years in revenue operations, building the systems underneath reve
 | Open pull requests | 205 across 123 projects |
 | Stars of projects I've merged into | 481,146 |
 | Stars of all projects I've contributed to | 1,440,038 across 147 projects |
+| GitHub contribution rank | [![davidcelekli on GitRanks: contrib rank #4,806 · top 0.5%](https://gitranks.com/badge/user/davidcelekli/rank.svg?by=contributions)](https://gitranks.com/profile/davidcelekli) |
 
-<sub>From GitHub's public API, updated daily, last on December 22, 2026. Stars show each project's reach, not personal credit; a project is counted once.</sub>
+<sub>From GitHub's public API, updated daily, last on December 22, 2026; the rank is GitRanks' own badge. Stars show each project's reach, not personal credit; a project is counted once.</sub>
 <!-- glance:end -->
 
 | What | Where |
