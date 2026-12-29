@@ -14,6 +14,8 @@ Career and results are on [davidcelekli.com](https://davidcelekli.com?utm_source
 ## At a glance
 
 <!-- glance:start -->
+[![davidcelekli on GitRanks: contrib rank #4,806 · top 0.5%](https://gitranks.com/badge/user/davidcelekli/rank.svg?by=contributions)](https://gitranks.com/profile/davidcelekli)
+
 | Measure | Value |
 |:--|--:|
 | Years in revenue operations | 14+ |
@@ -21,7 +23,6 @@ Career and results are on [davidcelekli.com](https://davidcelekli.com?utm_source
 | Open pull requests | 277 across 189 projects |
 | Stars of projects I've merged into | 888,923 |
 | Stars of all projects I've contributed to | 2,276,022 across 267 projects |
-| GitHub contribution rank | [![davidcelekli on GitRanks: contrib rank #4,806 · top 0.5%](https://gitranks.com/badge/user/davidcelekli/rank.svg?by=contributions)](https://gitranks.com/profile/davidcelekli) |
 
 <sub>From GitHub's public API, updated daily, last on December 29, 2026; the rank is GitRanks' own badge. Stars show each project's reach, not personal credit; a project is counted once.</sub>
 <!-- glance:end -->

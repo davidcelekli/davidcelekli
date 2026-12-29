@@ -69,11 +69,12 @@ class Profile(unittest.TestCase):
         for box in ("box-merged.svg", "box-merged-mobile.svg", "box-open.svg", "box-open-mobile.svg"):
             self.assertEqual((self.dir / "assets" / box).read_text(), (FIXTURES / "boxes" / box).read_text(), box)
 
-    def test_the_glance_table_ends_with_the_gitranks_badge_and_says_where_the_rank_comes_from(self):
+    def test_the_gitranks_badge_has_its_own_line_above_the_glance_table_and_the_note_says_where_the_rank_comes_from(self):
         u.main([], today=DAY)
         table = self.readme().split(u.GLANCE[0])[1].split(u.GLANCE[1])[0]
         rows = [line for line in table.splitlines() if line.startswith("| ")]
-        self.assertEqual(rows[-1], f"| GitHub contribution rank | {u.RANK_BADGE} |")
+        self.assertTrue(table.startswith(f"\n{u.RANK_BADGE}\n\n| Measure | Value |\n"))
+        self.assertFalse([row for row in rows if "gitranks" in row])
         self.assertIn("the rank is GitRanks' own badge", table)
 
     def test_the_daily_run_refreshes_stars_and_date_without_a_new_pr(self):

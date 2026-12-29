@@ -201,16 +201,15 @@ def contributions_page(merged, opened, notes, today):
 
 
 def glance(merged, opened, notes, today):
-    """The numbers table near the top, ending with the GitRanks rank badge. Stars are counted once per project; they are the projects' reach, not mine."""
+    """The numbers table near the top, under the GitRanks rank badge, which has its own line because a table column shrinks it on phones. Stars are counted once per project; they are the projects' reach, not mine."""
     m, o = by_project(merged), by_project(opened)
     reach = {r["nameWithOwner"]: r["stargazerCount"] for r, _ in m + o}
     rows = [("Years in revenue operations", notes["years"].replace(" years", "")),
             ("Merged pull requests", f"{len(merged):,} across {count(len(m), 'project')}"),
             ("Open pull requests", f"{len(opened):,} across {count(len(o), 'project')}"),
             ("Stars of projects I've merged into", f"{sum(r['stargazerCount'] for r, _ in m):,}"),
-            ("Stars of all projects I've contributed to", f"{sum(reach.values()):,} across {count(len(reach), 'project')}"),
-            ("GitHub contribution rank", RANK_BADGE)]
-    return "\n".join(["| Measure | Value |", "|:--|--:|", *(f"| {a} | {b} |" for a, b in rows), "",
+            ("Stars of all projects I've contributed to", f"{sum(reach.values()):,} across {count(len(reach), 'project')}")]
+    return "\n".join([RANK_BADGE, "", "| Measure | Value |", "|:--|--:|", *(f"| {a} | {b} |" for a, b in rows), "",
                       f"<sub>From GitHub's public API, updated daily, last on {today:%B} {today.day}, {today.year}; the rank is GitRanks' own badge. "
                       "Stars show each project's reach, not personal credit; a project is counted once.</sub>"])
 
