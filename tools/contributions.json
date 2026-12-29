@@ -1,6 +1,8 @@
 {
   "years": "14+ years",
   "names": {
+    "cheaper-inference/OmniRoute": "OmniRoute",
+    "Piebald-AI/splitrail": "Splitrail",
     "ruvnet/ruflo": "ruflo",
     "opencart/opencart": "OpenCart",
     "career-ops-hq/career-ops": "career-ops",
@@ -621,6 +623,8 @@
     "piratuks/invoice-builder#408": "A paid invoice can now be downloaded as a PDF receipt listing the total, each payment and the balance: 110.00 paid in two payments, 0.00 left. It is offered only once recorded payments cover the total, since an invoice can be marked paid without one.",
     "ruvnet/ruflo#5488": "The agent spend budget counted only the newest 20 sessions, so $125 spent against a $100 budget read as $100 and new agents still started. It now counts every session and stops at the budget.",
     "GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK#1185": "A problem found in agent sessions can now be marked open, in progress, resolved or not an issue, and linked to the fix that shipped. One marked not an issue, like a test site, stops coming back in the default list as new sessions match it.",
-    "melgarafael/DeskcommCRM#7309": "In the referral programme, a 20% commission on a R$ 1,200 annual plan showed as R$ 240 due every month, R$ 2,880 a year instead of R$ 240. Annual plans now pay one twelfth a month."
+    "melgarafael/DeskcommCRM#7309": "In the referral programme, a 20% commission on a R$ 1,200 annual plan showed as R$ 240 due every month, R$ 2,880 a year instead of R$ 240. Annual plans now pay one twelfth a month.",
+    "cheaper-inference/OmniRoute#24759": "Monthly usage tracked by OmniRoute counted cached and reasoning tokens twice, so a plan could show as used up at about half its limit: 4.12 billion tokens instead of 2.12 billion in the example. Each token is now counted once.",
+    "Piebald-AI/splitrail#324": "The cost of a long, mostly cached Qwen Code request was too low because each part picked its own price bracket: $0.028 instead of $0.049 for a 300,000-token prompt. The whole request is now priced in one bracket."
   }
 }
