@@ -22,14 +22,14 @@
 
 | Result | Where |
 |:--|:--|
-| **$30M** ARR added as the company grew from 60 to 250 people, on the systems, reporting, territories and operating cadences I built | Ease, 2022–24 |
-| **$10M** added revenue a year from sales and pipeline efficiency, after I co-founded global revenue and sales operations | comScore, 2014–18 |
-| **7 figures** of first-year revenue from a new revenue stream I modeled, launched and ran | Ease, 2019–22 |
 | **4.1M** companies scored and enriched by FireGTM, the GTM intelligence tool I designed and launched | Firecrawl, 2026 |
-| **10 → 5** days to close the books for the combined $100M+ ARR business | Ease, 2022–24 |
-| **95%** forecast accuracy after I overhauled sales operations across three global territories | ScienceLogic, 2018 |
-| **$200K+** saved each year by consolidating the tech stack and bringing vendor tools in-house | People Data Labs, 2024–26 |
 | **30% → 95%** SOC 2 readiness in Vanta, reached within two months | Firecrawl, 2026 |
+| **$200K+** saved each year by consolidating the tech stack and bringing vendor tools in-house | People Data Labs, 2024–26 |
+| **$30M** ARR added as the company grew from 60 to 250 people, on the systems, reporting, territories and operating cadences I built | Ease, 2022–24 |
+| **10 → 5** days to close the books for the combined $100M+ ARR business | Ease, 2022–24 |
+| **7 figures** of first-year revenue from a new revenue stream I modeled, launched and ran | Ease, 2019–22 |
+| **95%** forecast accuracy after I overhauled sales operations across three global territories | ScienceLogic, 2018 |
+| **$10M** added revenue a year from sales and pipeline efficiency, after I co-founded global revenue and sales operations | comScore, 2014–18 |
 
 Every role, with a résumé you can question: [davidcelekli.com](https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=results).
 
