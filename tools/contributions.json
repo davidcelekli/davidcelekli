@@ -1,6 +1,7 @@
 {
   "years": "14+ years",
   "names": {
+    "PreferredAI/cornac": "Cornac",
     "microsoft/SkillOpt": "SkillOpt",
     "microsoft/conductor": "Conductor",
     "mvanhorn/last30days-skill": "last30days",
@@ -679,6 +680,7 @@
     "NVIDIA-NeMo/labs-molt#373": "Eval pass rates left out dropped rollouts, so an eval where 2 of 8 came back scored 1.0 and stayed the best checkpoint for good. Dropped rollouts now count as failures when picking the best checkpoint, and their share is logged.",
     "GoogleCloudPlatform/professional-services-data-validator#1970": "Schema validation passed a decimal target with fewer digits before the point, such as decimal(38,2) to decimal(38,9), where 12,345,678.90 no longer fits. Such columns now fail, unless allowed on purpose.",
     "microsoft/SkillOpt#589": "Answers about financial tables were scored without their sign and scale: (1,234) counted as +1,234, and $5.2 billion matched $5.2 million. Bracketed amounts are now read as negative, and a wrong scale no longer scores as exact.",
-    "microsoft/conductor#773": "Agents on the newest Claude models were priced at older rates or not at all. A run with 1M input tokens on Opus 5.6, 900k of them cached, showed $2.20; it now shows $1.58."
+    "microsoft/conductor#773": "Agents on the newest Claude models were priced at older rates or not at all. A run with 1M input tokens on Opus 5.6, 900k of them cached, showed $2.20; it now shows $1.58.",
+    "PreferredAI/cornac#807": "Testing a recommender on items a shopper had not bought before could crash, leave the result out, or show 0 when the model had found one of the two new items. The new-item score now appears whenever you ask for it and gives 0.5 in that case."
   }
 }
