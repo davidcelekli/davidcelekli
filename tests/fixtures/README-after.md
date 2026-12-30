@@ -16,6 +16,8 @@ I've spent 14+ years in revenue operations, building the systems underneath reve
 <tr><td>Decided pull requests merged</td><td align="right">75% (3 of 4; 95% CI 30.1–95.4%)</td></tr>
 <tr><td>Median time to merge</td><td align="right">10.0 hours</td></tr>
 <tr><td>Open pull requests</td><td align="right">205 across 123 projects</td></tr>
+<tr><td>Star reach, projects with a merged pull request</td><td align="right">481.1k stars across 49 projects</td></tr>
+<tr><td>Star reach, all projects contributed to</td><td align="right">1.44M stars across 147 projects</td></tr>
 </table>
 
 <sub>From GitHub's public API, updated daily, last on December 22, 2026; merge rate and time from the record on davidcelekli.github.io. Projects I own or collaborate on are left out.</sub>

@@ -73,14 +73,24 @@ class Profile(unittest.TestCase):
         for box in ("box-merged.svg", "box-merged-mobile.svg", "box-open.svg", "box-open-mobile.svg"):
             self.assertEqual((self.dir / "assets" / box).read_text(), (FIXTURES / "boxes" / box).read_text(), box)
 
-    def test_the_record_table_shows_counts_and_pace_but_no_star_reach_or_rank(self):
+    def test_the_record_table_shows_counts_pace_and_star_reach_but_no_rank(self):
         u.main([], today=DAY)
         table = self.readme().split(u.GLANCE[0])[1].split(u.GLANCE[1])[0]
         rows = [line for line in table.splitlines() if line.startswith("<tr>")]
         self.assertEqual([re.search(r"<td>([^<]+)</td>", r)[1] for r in rows[1:]],
-                         ["Merged pull requests", "Decided pull requests merged", "Median time to merge", "Open pull requests"])
-        self.assertNotIn("Stars", table)
+                         ["Merged pull requests", "Decided pull requests merged", "Median time to merge", "Open pull requests",
+                          "Star reach, projects with a merged pull request", "Star reach, all projects contributed to"])
         self.assertNotIn("gitranks", table)
+
+    def test_the_star_reach_rows_match_stats_json(self):
+        u.main([], today=DAY)
+        got = json.loads((self.dir / "stats.json").read_text())
+        table = self.readme().split(u.GLANCE[0])[1].split(u.GLANCE[1])[0]
+        self.assertIn(f'<td>Star reach, projects with a merged pull request</td><td align="right">{u.reach(got["starsMerged"])} stars across {u.count(got["mergedProjects"], "project")}</td>', table)
+        self.assertIn(f'<td>Star reach, all projects contributed to</td><td align="right">{u.reach(got["starsAll"])} stars across {u.count(got["projectsAll"], "project")}</td>', table)
+
+    def test_star_totals_are_short(self):
+        self.assertEqual([u.reach(n) for n in (950, 4200, 1083564, 2747028)], ["950", "4.2k", "1.08M", "2.75M"])
 
     def test_the_glance_table_shows_the_merge_rate_and_median_time_to_merge(self):
         u.main([], today=DAY)

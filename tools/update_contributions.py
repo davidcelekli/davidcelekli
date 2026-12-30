@@ -220,12 +220,20 @@ def with_interval(rate):
     return f"{rate[:found.end() - 1]}; 95% CI {low:.1f}\u2013{high:.1f}%)"
 
 
+def reach(n):
+    """A star total in a few characters: 1.08M, 4.2k, 950."""
+    return f"{n / 1e6:.2f}M" if n >= 1e6 else stars(n)
+
+
 def glance(merged, opened, notes, today, speed=None):
-    """The record table near the top: how many pull requests were merged, how many of the decided ones, and how fast. Star counts stay in stats.json: they are the projects' reach, not evidence about the work."""
+    """The record table near the top: how many pull requests were merged, how many of the decided ones, how fast, and the star reach of the projects they went to."""
     m, o = by_project(merged), by_project(opened)
+    total = stats(merged, opened, today)
     rows = [("Merged pull requests", f"{len(merged):,} across {count(len(m), 'project')}"),
             *([("Decided pull requests merged", with_interval(speed[0])), ("Median time to merge", speed[1])] if speed else []),
-            ("Open pull requests", f"{len(opened):,} across {count(len(o), 'project')}")]
+            ("Open pull requests", f"{len(opened):,} across {count(len(o), 'project')}"),
+            ("Star reach, projects with a merged pull request", f"{reach(total['starsMerged'])} stars across {count(len(m), 'project')}"),
+            ("Star reach, all projects contributed to", f"{reach(total['starsAll'])} stars across {count(total['projectsAll'], 'project')}")]
     return "\n".join(["<table>", '<tr><th align="left">Record</th><th align="right">Value</th></tr>',
                       *(f'<tr><td>{a}</td><td align="right">{b}</td></tr>' for a, b in rows), "</table>", "",
                       f"<sub>From GitHub's public API, updated daily, last on {today:%B} {today.day}, {today.year}"
