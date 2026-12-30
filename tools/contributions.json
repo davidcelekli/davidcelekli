@@ -1,6 +1,12 @@
 {
   "years": "14+ years",
   "names": {
+    "mvanhorn/last30days-skill": "last30days",
+    "tddworks/ClaudeBar": "ClaudeBar",
+    "google/agentmesh": "AgentMesh",
+    "feast-dev/feast": "Feast",
+    "NVIDIA-NeMo/labs-molt": "NeMo labs-molt",
+    "GoogleCloudPlatform/professional-services-data-validator": "Data Validation Tool",
     "Hebbian-Robotics/hflow": "hflow",
     "elie222/rakazo": "Rakazo",
     "AI4Finance-Foundation/FinRobot": "FinRobot",
@@ -656,6 +662,19 @@
     "GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK#1209": "A fix recorded with a nanosecond timestamp was refused as a different one when it was read back and recorded again. Times are now cut to the microseconds BigQuery keeps. A failed check for an old report view no longer stops the event from being saved.",
     "OpenDCAI/DataFlow#650": "Failed model requests counted as wrong answers when rating how hard a database question is: 4 right answers and 6 failed requests gave \"hard\". Such questions are now marked as a response error, or as a gold error if the reference query fails.",
     "Hebbian-Robotics/hflow#907": "A data quality check that crashed or was skipped on all 20 episodes disappeared from the coverage report, while one that ran on a single episode showed 5%. It now shows as 0 of 20.",
-    "elie222/rakazo#11534": "Comparing two eval reports now shows what a change fixed as well as what it broke, with pass counts such as 1/4 before and 3/4 after. Trials lost to a provider or test-harness failure are listed apart and no longer count as regressions."
+    "elie222/rakazo#11534": "Comparing two eval reports now shows what a change fixed as well as what it broke, with pass counts such as 1/4 before and 3/4 after. Trials lost to a provider or test-harness failure are listed apart and no longer count as regressions.",
+    "mautic/mautic#18733": "An email A/B test could pick the wrong winner: emails sent during the test but opened after it ended dropped out of the sent count, so a variant with late opens showed too high an open rate. They now count as sent.",
+    "akaunting/akaunting#3481": "On the Profit & Loss report, a figure's link could open the wrong period: clicking Feb 2026 on the 31st showed March, and with a year starting 1 April it showed January to December. Links now open the column's own dates.",
+    "mvanhorn/last30days-skill#2035": "The search eval gave a perfect score to a revision that returns almost nothing: one good result out of one scored P@5 1.00 against a baseline with 4 good of 5. Short lists now score as short: 0.20.",
+    "blnkfinance/blnk#542": "Reconciliation missed a bank line at the edge of the allowed drift: a 100.00 payment that arrived as 98.50 after a 1.5% fee, with a 1.5% drift, was reported unmatched. The search now covers every ledger amount the rule accepts.",
+    "tddworks/ClaudeBar#801": "Usage for Claude Opus 5.6 was priced as Opus 5, so one session read $111.25 instead of $69.00, in the daily card, recap and cost by model. A newer version is now priced as the newest model of its family.",
+    "shopperlabs/shopper#847": "A discount's performance panel added orders in every currency into one: a $100 and a €100 order showed $200.00 gross revenue. It now counts only orders in the panel's currency: $100.00.",
+    "google/agentmesh#1162": "Built-in model rates stopped at older models, so newer ones cost $0 or an older model's price: a Claude Opus 4.6 request read $3.94 instead of $1.31. The rates now match the current price pages.",
+    "OfinTech/ofinTech-Desk#326": "An agent's memories were chosen partly by today's date, so on the 30th every agent was told a rule about 30 days overdue, whatever its task. Memories are now chosen by the task alone; the agent is still told the date.",
+    "feast-dev/feast#7555": "Adding one feature to a monitored view cleared the baselines of all its other features, and the next run rebuilt them from newer data: a January mean of 10 became 15. Only the baselines that are recomputed are now replaced.",
+    "schmitech/orbit#519": "Gemini Live voice sessions priced audio as text, so a turn Google bills at $0.135 showed $0.030 and used up cost budgets too slowly. Audio and text tokens are now priced at their own rates.",
+    "cosmoplat-opensource/cosmo-datamind#155": "When a past SQL query computed several measures, each mined metric was checked against the whole result, so all were blocked as mismatched. Each metric is now checked against its own column, so a count of 3 and revenue of 1,100 are verified.",
+    "NVIDIA-NeMo/labs-molt#373": "Eval pass rates left out dropped rollouts, so an eval where 2 of 8 came back scored 1.0 and stayed the best checkpoint for good. Dropped rollouts now count as failures when picking the best checkpoint, and their share is logged.",
+    "GoogleCloudPlatform/professional-services-data-validator#1970": "Schema validation passed a decimal target with fewer digits before the point, such as decimal(38,2) to decimal(38,9), where 12,345,678.90 no longer fits. Such columns now fail, unless allowed on purpose."
   }
 }
