@@ -131,7 +131,6 @@ Some work stays private so it can't leak into training or tuning, or because its
 ## Limits
 
 - **One model family writes and judges.** No RevOps practitioner has rated the reports yet.
-- **Home advantage.** My skills were tuned on the same checks, so the comparison with public packs isn't neutral.
 - **Ceiling.** Four of the six held-out checks are passed by both arms in every scenario.
 
 ## Get in touch
