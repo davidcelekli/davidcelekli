@@ -1,6 +1,8 @@
 {
   "years": "14+ years",
   "names": {
+    "Hebbian-Robotics/hflow": "hflow",
+    "elie222/rakazo": "Rakazo",
     "AI4Finance-Foundation/FinRobot": "FinRobot",
     "raycast/extensions": "Raycast extensions",
     "MemTensor/OmniMemEval": "OmniMemEval",
@@ -648,6 +650,12 @@
     "raycast/extensions#36234": "In the Claude Code usage extension, \"Cost by Model\" gave a session's whole cost to its most expensive model: Opus $62 and Sonnet $4 instead of $38, $24 and $4 for Haiku. Each model now gets its own share.",
     "AI4Finance-Foundation/FinRobot#133": "A news test began failing once its fixed-date sample article fell outside the 5-day news window, though the code was fine. The sample now uses yesterday's date, so the test keeps checking that recent articles are kept.",
     "AI4Finance-Foundation/FinRobot#134": "Equity reports always labelled forecasts 2025E to 2027E, so a report with 2026 actuals showed forecast years running backwards. Forecast years now follow the latest actual year: 2027E, 2028E and 2029E.",
-    "AI4Finance-Foundation/FinRobot#135": "A peer whose data ended a year early got its EBITDA projection a year late, with a gap: AMD showed $7.3B for 2025, nothing for 2026 and $8.6B for 2027. Each peer is now projected from its own last year, so $8.6B is 2026."
+    "AI4Finance-Foundation/FinRobot#135": "A peer whose data ended a year early got its EBITDA projection a year late, with a gap: AMD showed $7.3B for 2025, nothing for 2026 and $8.6B for 2027. Each peer is now projected from its own last year, so $8.6B is 2026.",
+    "bagisto/bagisto#11728": "The top selling products report listed a product several times if it sold at two prices, in two currencies or under a translated name. A shirt with $580 in sales ranked below a mug with $225. Each product now has one row with all of its sales.",
+    "MervinPraison/PraisonAI#8706": "The cost estimate charged cached input at the full price for some OpenAI models, so a $2 budget stopped a run that had cost $1.475. Cached tokens now get their lower price, and tokens written to the cache get theirs.",
+    "GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK#1209": "A fix recorded with a nanosecond timestamp was refused as a different one when it was read back and recorded again. Times are now cut to the microseconds BigQuery keeps. A failed check for an old report view no longer stops the event from being saved.",
+    "OpenDCAI/DataFlow#650": "Failed model requests counted as wrong answers when rating how hard a database question is: 4 right answers and 6 failed requests gave \"hard\". Such questions are now marked as a response error, or as a gold error if the reference query fails.",
+    "Hebbian-Robotics/hflow#907": "A data quality check that crashed or was skipped on all 20 episodes disappeared from the coverage report, while one that ran on a single episode showed 5%. It now shows as 0 of 20.",
+    "elie222/rakazo#11534": "Comparing two eval reports now shows what a change fixed as well as what it broke, with pass counts such as 1/4 before and 3/4 after. Trials lost to a provider or test-harness failure are listed apart and no longer count as regressions."
   }
 }
