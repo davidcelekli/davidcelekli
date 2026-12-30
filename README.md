@@ -7,7 +7,7 @@
 
 <p align="center"><a href="https://gitranks.com/profile/davidcelekli"><img src="https://gitranks.com/badge/user/davidcelekli/rank.svg?by=contributions" alt="davidcelekli on GitRanks: contrib rank #4,806 · top 0.5%"></a></p>
 
-**AI-native revenue operations: agents, evals and the systems underneath revenue.** I do the work with AI agents, and I measure whether they get it right. The question underneath: when an agent does revenue operations work, how do you know its numbers and its advice are right? I've spent 14+ years building the systems underneath revenue (territories, forecasting, pipeline, quote-to-cash, usage-based billing, GTM data), and I now build the knowledge, agent skills and evaluations that hold agents to that standard. The same checks find wrong numbers in other people's AI-evaluation, finance and CRM software, and I fix them upstream.
+**AI-native revenue operations. 14+ years building the systems underneath revenue, now run by AI agents and checked with evals.** The systems: territories, forecasting, pipeline, quote-to-cash, usage-based billing and GTM data. The question underneath: when an agent does revenue operations work, how do you know its numbers and its advice are right? I build the knowledge, agent skills and evaluations that hold agents to that standard. The same checks find wrong numbers in other people's AI-evaluation, finance and CRM software, and I fix them upstream.
 
 **How I think: knowledge, then procedure, then arithmetic.** A sourced wiki says what each revenue metric means and how it goes wrong. Agent skills turn that into procedures, deterministic scripts compute every number, and evaluations test the result. The same rules find bugs in other people's software.
 

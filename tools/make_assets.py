@@ -66,7 +66,7 @@ def svg(name, w, h, label, parts):
 
 GREEN, CREAM, SOFT, RULE, OCHRE = "#14432b", "#fbfaf7", "#c9d6cc", "#3d6b52", "#e2b54a"
 # A slim banner: who and what. The evidence is in the README's own text, where it can be read, searched and updated.
-ROLE = ("AI-native revenue operations:", "agents, evals and the systems underneath revenue.")
+ROLE = ("AI-native revenue operations.", "Run by AI agents, checked with evals.")
 CONTEXT = ("14+ years in revenue operations", "San Francisco")
 HERO = f"David M. Celekli. {ROLE[0]} {ROLE[1]} {CONTEXT[0]}, {CONTEXT[1]}."
 
@@ -96,7 +96,7 @@ def hero_small():
     w, h = 720, 420
     p = [f'<rect width="{w}" height="{h}" fill="{GREEN}"/>']
     p.append(text(44, 104, "David M. Celekli", 72, CREAM, "display", 600, track=-0.02)[0])
-    lines = ["AI-native revenue operations:", "agents, evals and the systems", "underneath revenue."]
+    lines = ["AI-native revenue operations.", "Run by AI agents,", "checked with evals."]
     for i, line in enumerate(lines):
         part, width = text(44, 170 + i * 48, line, 38, CREAM, "display", 400, track=-0.01)
         fits(width, w - 88, line)
