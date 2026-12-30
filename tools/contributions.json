@@ -636,6 +636,7 @@
     "Kaelio/ktx#463": "Filtering revenue and billed totals by a line-item column counted an order once per matching item: 3,800 instead of 1,800. Such a query is now rejected with an explanation, as it already was for a single total.",
     "Hitheshkaranth/OpenTerminalUI#19": "The portfolio's correlation card failed for everyone who had bought a stock twice, and showed -0.03 for a US and an Indian stock that move together. It now counts each ticker once, matches prices by day and shows 0.88 for that pair.",
     "zhukunpenglinyutong/jetbrains-cc-gui#2245": "The cost shown under each AI reply used old prices for six models. A GPT-5.5 turn read $0.0975 instead of $0.33, because the model was priced as an older one. The footer now has the current prices.",
-    "Kaelio/ktx#468": "A filter on total revenue above 1,200 dropped a customer plan with 1,500, because it was tested on the plan's paid revenue of 1,000. The filter now tests the total it names."
+    "Kaelio/ktx#468": "A filter on total revenue above 1,200 dropped a customer plan with 1,500, because it was tested on the plan's paid revenue of 1,000. The filter now tests the total it names.",
+    "Kaelio/ktx#477": "Filters on imported dbt ratio and derived metrics were dropped, so a paid share of revenue read 100% when 9,000 of 22,000 came from paid channels. The filters are now kept, and it reads 40.9%."
   }
 }
