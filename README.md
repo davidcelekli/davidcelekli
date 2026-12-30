@@ -11,7 +11,7 @@
 
 **How I think: knowledge, then procedure, then arithmetic.** A sourced wiki says what each revenue metric means and how it goes wrong. Agent skills turn that into procedures, deterministic scripts compute every number, and evaluations test the result. The same rules find bugs in other people's software.
 
-Career and results: [davidcelekli.com](https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=intro). The method, with every figure traced to its source: [davidcelekli.github.io](https://davidcelekli.github.io/?utm_source=github&utm_medium=profile-readme&utm_campaign=intro).
+Career and results: [davidcelekli.com](https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=intro). The method, with every figure traced to its source: [davidcelekli.github.io](https://davidcelekli.github.io/?utm_source=github&utm_medium=profile-readme&utm_campaign=intro). To talk about a role, consulting or a project: **[book a 30-minute call](https://cal.com/david-m-celekli-tzxl2e/30min)**.
 
 ## Selected results
 
