@@ -1,6 +1,8 @@
 {
   "years": "14+ years",
   "names": {
+    "microsoft/SkillOpt": "SkillOpt",
+    "microsoft/conductor": "Conductor",
     "mvanhorn/last30days-skill": "last30days",
     "tddworks/ClaudeBar": "ClaudeBar",
     "google/agentmesh": "AgentMesh",
@@ -675,6 +677,8 @@
     "schmitech/orbit#519": "Gemini Live voice sessions priced audio as text, so a turn Google bills at $0.135 showed $0.030 and used up cost budgets too slowly. Audio and text tokens are now priced at their own rates.",
     "cosmoplat-opensource/cosmo-datamind#155": "When a past SQL query computed several measures, each mined metric was checked against the whole result, so all were blocked as mismatched. Each metric is now checked against its own column, so a count of 3 and revenue of 1,100 are verified.",
     "NVIDIA-NeMo/labs-molt#373": "Eval pass rates left out dropped rollouts, so an eval where 2 of 8 came back scored 1.0 and stayed the best checkpoint for good. Dropped rollouts now count as failures when picking the best checkpoint, and their share is logged.",
-    "GoogleCloudPlatform/professional-services-data-validator#1970": "Schema validation passed a decimal target with fewer digits before the point, such as decimal(38,2) to decimal(38,9), where 12,345,678.90 no longer fits. Such columns now fail, unless allowed on purpose."
+    "GoogleCloudPlatform/professional-services-data-validator#1970": "Schema validation passed a decimal target with fewer digits before the point, such as decimal(38,2) to decimal(38,9), where 12,345,678.90 no longer fits. Such columns now fail, unless allowed on purpose.",
+    "microsoft/SkillOpt#589": "Answers about financial tables were scored without their sign and scale: (1,234) counted as +1,234, and $5.2 billion matched $5.2 million. Bracketed amounts are now read as negative, and a wrong scale no longer scores as exact.",
+    "microsoft/conductor#773": "Agents on the newest Claude models were priced at older rates or not at all. A run with 1M input tokens on Opus 5.6, 900k of them cached, showed $2.20; it now shows $1.58."
   }
 }
