@@ -1,6 +1,7 @@
 {
   "years": "14+ years",
   "names": {
+    "MemTensor/OmniMemEval": "OmniMemEval",
     "zhukunpenglinyutong/jetbrains-cc-gui": "CC GUI for JetBrains",
     "OmniRise/LinkBreeze": "LinkBreeze",
     "Audrey-cn/agent-dispatch": "agent-dispatch",
@@ -638,6 +639,8 @@
     "zhukunpenglinyutong/jetbrains-cc-gui#2245": "The cost shown under each AI reply used old prices for six models. A GPT-5.5 turn read $0.0975 instead of $0.33, because the model was priced as an older one. The footer now has the current prices.",
     "Kaelio/ktx#468": "A filter on total revenue above 1,200 dropped a customer plan with 1,500, because it was tested on the plan's paid revenue of 1,000. The filter now tests the total it names.",
     "Kaelio/ktx#477": "Filters on imported dbt ratio and derived metrics were dropped, so a paid share of revenue read 100% when 9,000 of 22,000 came from paid channels. The filters are now kept, and it reads 40.9%.",
-    "Kaelio/ktx#479": "Imported dbt metrics over time became plain totals: growth over the previous month read 0% every month, even when revenue rose from 10,000 to 12,000. Such metrics are now skipped with a warning until they can be imported correctly."
+    "Kaelio/ktx#479": "Imported dbt metrics over time became plain totals: growth over the previous month read 0% every month, even when revenue rose from 10,000 to 12,000. Such metrics are now skipped with a warning until they can be imported correctly.",
+    "MemTensor/OmniMemEval#51": "An empty or unreadable judge reply was saved as a score of 0, so a question with three of four points right scored 0.75 and a resumed run never asked again. It is now a failed judge call, and judging it again gives 1.0.",
+    "Hitheshkaranth/OpenTerminalUI#20": "The Correlation page found no shared prices once one symbol traded on another market, such as TCS.NS beside AAPL and MSFT, since it matched prices on exact opening times. Prices are now matched by day, and the matrix shows all three."
   }
 }
