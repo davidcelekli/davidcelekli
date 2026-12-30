@@ -1,6 +1,7 @@
 {
   "years": "14+ years",
   "names": {
+    "AI4Finance-Foundation/FinRobot": "FinRobot",
     "raycast/extensions": "Raycast extensions",
     "MemTensor/OmniMemEval": "OmniMemEval",
     "zhukunpenglinyutong/jetbrains-cc-gui": "CC GUI for JetBrains",
@@ -644,6 +645,9 @@
     "MemTensor/OmniMemEval#51": "An empty or unreadable judge reply was saved as a score of 0, so a question with three of four points right scored 0.75 and a resumed run never asked again. It is now a failed judge call, and judging it again gives 1.0.",
     "Hitheshkaranth/OpenTerminalUI#20": "The Correlation page found no shared prices once one symbol traded on another market, such as TCS.NS beside AAPL and MSFT, since it matched prices on exact opening times. Prices are now matched by day, and the matrix shows all three.",
     "Hitheshkaranth/OpenTerminalUI#21": "Sydney, Auckland and London FX prices were paired with the previous day of other markets, since their bars are stamped before midnight UTC: BHP.AX at Dec 28, 23:00 for Dec 29. Closes are now matched by each exchange's own trading day.",
-    "raycast/extensions#36234": "In the Claude Code usage extension, \"Cost by Model\" gave a session's whole cost to its most expensive model: Opus $62 and Sonnet $4 instead of $38, $24 and $4 for Haiku. Each model now gets its own share."
+    "raycast/extensions#36234": "In the Claude Code usage extension, \"Cost by Model\" gave a session's whole cost to its most expensive model: Opus $62 and Sonnet $4 instead of $38, $24 and $4 for Haiku. Each model now gets its own share.",
+    "AI4Finance-Foundation/FinRobot#133": "A news test began failing once its fixed-date sample article fell outside the 5-day news window, though the code was fine. The sample now uses yesterday's date, so the test keeps checking that recent articles are kept.",
+    "AI4Finance-Foundation/FinRobot#134": "Equity reports always labelled forecasts 2025E to 2027E, so a report with 2026 actuals showed forecast years running backwards. Forecast years now follow the latest actual year: 2027E, 2028E and 2029E.",
+    "AI4Finance-Foundation/FinRobot#135": "A peer whose data ended a year early got its EBITDA projection a year late, with a gap: AMD showed $7.3B for 2025, nothing for 2026 and $8.6B for 2027. Each peer is now projected from its own last year, so $8.6B is 2026."
   }
 }
