@@ -1,6 +1,7 @@
 {
   "years": "14+ years",
   "names": {
+    "zhukunpenglinyutong/jetbrains-cc-gui": "CC GUI for JetBrains",
     "OmniRise/LinkBreeze": "LinkBreeze",
     "Audrey-cn/agent-dispatch": "agent-dispatch",
     "Kaelio/ktx": "ktx",
@@ -632,6 +633,9 @@
     "OmniRise/LinkBreeze#168": "In an A/B test with an uneven split, automatic promotion could pick the version that did worse than its share: weighted 70% with 65% of the clicks, it still won. Such a test now keeps running.",
     "genspark-ai/genoffice#3504": "In PIVOTBY tables the two total switches were swapped: turning off the Total row removed the Total column instead. Each switch now controls its own total, as in Excel.",
     "Audrey-cn/agent-dispatch#32": "DeepSeek calls at peak hours were shown at half their price, and off-peak hours were wrong: a call on Monday at 14:00 in Beijing showed $0.125 instead of $0.251. Costs now follow DeepSeek's own rates and hours.",
-    "Kaelio/ktx#463": "Filtering revenue and billed totals by a line-item column counted an order once per matching item: 3,800 instead of 1,800. Such a query is now rejected with an explanation, as it already was for a single total."
+    "Kaelio/ktx#463": "Filtering revenue and billed totals by a line-item column counted an order once per matching item: 3,800 instead of 1,800. Such a query is now rejected with an explanation, as it already was for a single total.",
+    "Hitheshkaranth/OpenTerminalUI#19": "The portfolio's correlation card failed for everyone who had bought a stock twice, and showed -0.03 for a US and an Indian stock that move together. It now counts each ticker once, matches prices by day and shows 0.88 for that pair.",
+    "zhukunpenglinyutong/jetbrains-cc-gui#2245": "The cost shown under each AI reply used old prices for six models. A GPT-5.5 turn read $0.0975 instead of $0.33, because the model was priced as an older one. The footer now has the current prices.",
+    "Kaelio/ktx#468": "A filter on total revenue above 1,200 dropped a customer plan with 1,500, because it was tested on the plan's paid revenue of 1,000. The filter now tests the total it names."
   }
 }
