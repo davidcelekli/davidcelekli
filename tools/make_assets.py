@@ -119,9 +119,9 @@ THEMES = {"light": dict(bg="#fbfaf7", head="#1f5a3a", headtext="#fbfaf7", ink="#
 MAP = "How the RevOps skills fit together. " + " ".join(f"{a} {b}: {', '.join(s)}." for a, b, s in STAGES) + " The complete audit runs across every stage, and 359 wiki pages with 761 source notes sit underneath."
 
 
-# The five link boxes under the hero. Each image is a fifth of the width; the gaps are drawn inside it, so the row's
+# The link boxes under the hero. Each image is an equal share of the width; the gaps are drawn inside it, so the row's
 # outer edges line up with the hero. (file, words on a computer, words on a phone, has a count)
-BOXES = [("website", "davidcelekli.com", "Website", False), ("linkedin", "LinkedIn", "LinkedIn", False),
+BOXES = [("call", "Book a call", "Book call", False), ("website", "davidcelekli.com", "Website", False), ("linkedin", "LinkedIn", "LinkedIn", False),
          ("wiki", "RevOps wiki", "Wiki", False), ("merged", "Merged upstream", "Merged", True),
          ("open", "Open upstream", "Open", True)]
 RUST, LEAF = "#b5542f", "#1f5a3a"
@@ -143,13 +143,17 @@ def boxes():
     counted = {"digits": digits(), "boxes": {}}
     for small in (False, True):
         slot, h, gap = (100, 70, 5) if small else (210, 44, 8)
-        box = (5 * slot - 4 * gap) / 5
+        n = len(BOXES)
+        box = (n * slot - (n - 1) * gap) / n
         for i, (name, wide_words, small_words, count) in enumerate(BOXES):
             file, words = f"box-{name}{'-mobile' if small else ''}.svg", small_words if small else wide_words
             x = i * (box + gap - slot)
-            p = [f'<rect x="{x:.1f}" width="{box:.1f}" height="{h}" fill="{LEAF}"/>']
+            call = name == "call"  # the booking box stands out in the banner's ochre
+            p = [f'<rect x="{x:.1f}" width="{box:.1f}" height="{h}" fill="{OCHRE if call else LEAF}"/>']
             if not count:
-                p.append(text(x + box / 2, 41 if small else 28, words, 19 if small else 17, CREAM, weight=600, anchor="middle")[0])
+                part, width = text(x + box / 2, 41 if small else 28, words, 19 if small else 17, GREEN if call else CREAM, weight=600, anchor="middle")
+                fits(width, box - 8, f"{file} words")
+                p.append(part)
                 svg(file, slot, h, words, p)
                 continue
             fill = RUST if name == "merged" else GREEN
