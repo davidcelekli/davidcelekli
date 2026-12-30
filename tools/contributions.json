@@ -683,6 +683,8 @@
     "microsoft/conductor#773": "Agents on the newest Claude models were priced at older rates or not at all. A run with 1M input tokens on Opus 5.6, 900k of them cached, showed $2.20; it now shows $1.58.",
     "PreferredAI/cornac#807": "Testing a recommender on items a shopper had not bought before could crash, leave the result out, or show 0 when the model had found one of the two new items. The new-item score now appears whenever you ask for it and gives 0.5 in that case.",
     "OfinTech/ofinTech-Desk#325": "A figure planted in a document counted as checked against the books. The chat now says it came from a document. Fifty invented hostile documents test this: the planted figure is now listed for all 50, up from 5.",
-    "OfinTech/ofinTech-Desk#329": "An imported column of invoice numbers was read as money, so INV-1001 became -1,001 and could not be found by its number. Only real currency codes are now read as amounts; invoice numbers stay as text."
+    "OfinTech/ofinTech-Desk#329": "An imported column of invoice numbers was read as money, so INV-1001 became -1,001 and could not be found by its number. Only real currency codes are now read as amounts; invoice numbers stay as text.",
+    "davidjurgens/potato#218": "An agent that crashed on all 50 test examples passed the quality gate, so a wrong model name or an expired key went unnoticed. A crashed example now scores 0 and the gate fails.",
+    "davidjurgens/potato#219": "When comparing experiments, an agent that answered 2 of 8 examples and crashed on the rest showed a perfect 1.000. The page now shows how many examples each average rests on and says that some failed."
   }
 }
