@@ -720,6 +720,11 @@
     "thedotmack/claude-mem#8629": "The AI cost report priced long Claude Haiku 5.5 prompts at a fifth of the listed rate. A batch of 1,000 replies with long prompts now shows $15.50 instead of $3.10.",
     "thedotmack/claude-mem#8630": "Archiving a Codex session took its cost out of the report: two sessions worth $4.88 showed as $2.44. Archived sessions now count, and compressed ones that can't be read are reported.",
     "dokimos-dev/dokimos#342": "When comparing two test runs, the page could show a green verdict although the cases both runs share got much worse, for example from 10 of 20 passing to 2, hidden by easier new cases. The verdict now follows the shared cases.",
-    "ruvnet/ruflo#5570": "The budget check left out what sub-agents spent. A session with $34 of spending on a $20 budget showed $10 and 50% used, so more agents could start. It now counts sub-agents and stops at 170%."
+    "ruvnet/ruflo#5570": "The budget check left out what sub-agents spent. A session with $34 of spending on a $20 budget showed $10 and 50% used, so more agents could start. It now counts sub-agents and stops at 170%.",
+    "bagisto/bagisto#11752": "The abandoned carts report left out the last two days of any past period but still divided by all its carts. A week with 42 of 70 carts abandoned now shows 60% instead of 42.9%.",
+    "MemTensor/OmniMemEval#55": "The GDPVal grader could take the first number in the judge's reply as the score. A heading with \"2 files\" above a score of 8.5 gave 2.0 and no reward. It now reads only the labelled score, and a reply without one is an error.",
+    "zhayujie/CowAgent#4872": "In the AgentDojo security benchmark, a failed model call counted as a repelled attack, so an outage made the defence look better. Failed turns are now left out of the rates, counted separately and run again.",
+    "zhayujie/CowAgent#4879": "In the Deep Dream memory benchmark, a model outage was scored as a lost memory. With 72 questions, four failures moved a result by 5.6 points. Those questions are now left out for both methods compared and counted separately.",
+    "ruvnet/ruflo#5569": "The cost tracker priced two new Claude models at retired models' rates. An Opus 5.6 session that costs $12.00 was shown as $52.50 and stopped at a $50 budget. Both models now have their own prices."
   }
 }
