@@ -1,6 +1,8 @@
 {
   "years": "14+ years",
   "names": {
+    "rowboatlabs/rowboat": "Rowboat",
+    "thedotmack/claude-mem": "claude-mem",
     "gotempsh/temps": "Temps",
     "zhayujie/CowAgent": "CowAgent",
     "algorithmicsuperintelligence/optillm": "optillm",
@@ -709,6 +711,10 @@
     "zhayujie/CowAgent#4838": "When the AI judge was down in the LoCoMo memory benchmark, its answers counted as wrong: with 100 of 1,540 judge calls failing, a 76.3% score showed as about 71%. Those answers are now left out of the score and counted separately.",
     "OpenDCAI/DataFlow#658": "A new release of a text-splitting package broke document chunking on fresh DataFlow installs, and every test run failed. The install now stays on the version that works.",
     "algorithmicsuperintelligence/optillm#380": "The SimpleQA benchmark script showed an F1 that was too high: 30 right and 70 wrong gave 0.462 instead of the paper's 0.300. It now follows the paper. A grader's \"Answer: B\" (incorrect) was also read as correct, and is now read as given.",
-    "gotempsh/temps#2800": "When a customer cancelled their last subscription, the revenue page still counted them as active. With 10 of 50 customers gone it showed 0 churned and $16 average revenue per customer; it now shows 10 and $20."
+    "gotempsh/temps#2800": "When a customer cancelled their last subscription, the revenue page still counted them as active. With 10 of 50 customers gone it showed 0 churned and $16 average revenue per customer; it now shows 10 and $20.",
+    "tradermonty/claude-trading-skills#1354": "The candidate finder can now report what it left out: with twelve candidates for ten slots, the two omitted ones are listed with score, rank and reason, along with any setup type that got no slot.",
+    "rowboatlabs/rowboat#1945": "A time window that crosses midnight, such as 22:00–06:00, could be saved but never ran. It now runs once a night, and the hours after midnight count toward the evening before.",
+    "davidjurgens/potato#222": "The analytics page showed traces sent through OpenTelemetry as free and error-free. For 100 traces with ten failures it now shows $3.00 and a 10% error rate instead of $0.00 and 0%.",
+    "thedotmack/claude-mem#8621": "The agent cost report showed $0.00 for a second computer although the total included its cost. Each device now gets the dollars of its own usage: $1.59 and $0.55 of $2.14 in the test example."
   }
 }
