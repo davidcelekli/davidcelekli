@@ -76,8 +76,6 @@ Each of the 115 metrics in the wiki has a definition the skills are tested again
 
 Most bugs in evaluation, billing and reporting code don't crash. They return a plausible number. I find them in other people's software and fix them at the cause, and some changes add the tests, features or reference material a project was missing; each fix is reviewed by that project's maintainers, and states its AI assistance unless the project's rules forbid that line.
 
-<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/names-dark-mobile.svg"><source media="(max-width: 600px)" srcset="./assets/names-light-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/names-dark.svg"><img src="./assets/names-light.svg" width="100%" alt="Merged into projects from Google DeepMind, NVIDIA, Microsoft, Hugging Face, AWS Labs, Tencent, LangChain and Comet, and into projects with over 40,000 stars each: claude-mem, OmniRoute, last30days, ruflo, AnythingLLM and CowAgent."></picture>
-
 <!-- glance:start -->
 <table>
 <tr><th align="left">Record</th><th align="right">Value</th></tr>

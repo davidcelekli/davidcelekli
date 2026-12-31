@@ -345,54 +345,6 @@ def gains(theme, c, small):
     svg(f"gains-{theme}{'-mobile' if small else ''}.svg", w, h, GAINS_LABEL, p)
 
 
-ORGS = ["Google DeepMind", "NVIDIA", "Microsoft", "Hugging Face", "AWS Labs", "Tencent", "LangChain", "Comet"]
-POPULAR = ["claude-mem", "OmniRoute", "last30days", "ruflo", "AnythingLLM", "CowAgent"]
-NAMES_LABEL = ("Merged into projects from " + ", ".join(ORGS) + ", and into projects with over 40,000 stars each: "
-               + ", ".join(POPULAR) + ".")
-
-
-def row_of(names, x, y, size, room, c, family="display", weight=600, gap=34):
-    parts, widths = [], []
-    for n in names:
-        widths.append(text(0, 0, n, size, c["ink"], family, weight)[1])
-    total = sum(widths) + gap * (len(names) - 1)
-    fits(total, room, " ".join(names))
-    for n, wd in zip(names, widths):
-        parts.append(text(x, y, n, size, c["ink"], family, weight)[0])
-        x += wd + gap
-    return parts
-
-
-def names(theme, c, small):
-    if small:
-        w = 720
-        rows = [ORGS[:3], ORGS[3:6], ORGS[6:], POPULAR[:3], POPULAR[3:]]
-        p = [f'<rect width="{w}" height="10" fill="{c["bg"]}"/>']
-        y = 40
-        p.append(text(0, y, "MERGED INTO", 20, c["accent"], weight=600, track=0.08)[0])
-        for i, r in enumerate(rows):
-            if i == 3:
-                y += 34
-                p.append(text(0, y + 20, "AND PROJECTS WITH 40,000+ STARS", 20, c["accent"], weight=600, track=0.08)[0])
-                y += 20
-            y += 56
-            p += row_of(r, 0, y, 34, w, c, gap=30)
-        h = y + 24
-        p[0] = f'<rect width="{w}" height="{h}" fill="{c["bg"]}"/>'
-        svg(f"names-{theme}-mobile.svg", w, h, NAMES_LABEL, p)
-        return
-    w = 960
-    p = [None, f'<rect width="{w}" height="2" fill="{c["rule"]}"/>']
-    p.append(text(0, 40, "MERGED INTO", 16, c["accent"], weight=600, track=0.08)[0])
-    p += row_of(ORGS[:4], 0, 84, 30, w, c, gap=30)
-    p += row_of(ORGS[4:], 0, 128, 30, w, c, gap=30)
-    p.append(text(0, 178, "AND PROJECTS WITH OVER 40,000 STARS EACH", 16, c["accent"], weight=600, track=0.08)[0])
-    p += row_of(POPULAR, 0, 218, 23, w, c, "text", 600, gap=26)
-    h = 242
-    p[0] = f'<rect width="{w}" height="{h}" fill="{c["bg"]}"/>'
-    p.append(f'<rect y="{h - 2}" width="{w}" height="2" fill="{c["rule"]}"/>')
-    svg(f"names-{theme}.svg", w, h, NAMES_LABEL, p)
-
 
 OUT.mkdir(exist_ok=True)
 hero_wide()
@@ -407,4 +359,3 @@ for name, colours in PIC.items():
     flow_small(name, colours)
     for small in (False, True):
         gains(name, colours, small)
-        names(name, colours, small)
