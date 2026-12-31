@@ -1,6 +1,9 @@
 {
   "years": "14+ years",
   "names": {
+    "idurar/idurar-erp-crm": "IDURAR",
+    "l0ng-ai/openidea": "openidea",
+    "coollabsio/jean": "Jean",
     "rowboatlabs/rowboat": "Rowboat",
     "thedotmack/claude-mem": "claude-mem",
     "gotempsh/temps": "Temps",
@@ -725,6 +728,17 @@
     "MemTensor/OmniMemEval#55": "The GDPVal grader could take the first number in the judge's reply as the score. A heading with \"2 files\" above a score of 8.5 gave 2.0 and no reward. It now reads only the labelled score, and a reply without one is an error.",
     "zhayujie/CowAgent#4872": "In the AgentDojo security benchmark, a failed model call counted as a repelled attack, so an outage made the defence look better. Failed turns are now left out of the rates, counted separately and run again.",
     "zhayujie/CowAgent#4879": "In the Deep Dream memory benchmark, a model outage was scored as a lost memory. With 72 questions, four failures moved a result by 5.6 points. Those questions are now left out for both methods compared and counted separately.",
-    "ruvnet/ruflo#5569": "The cost tracker priced two new Claude models at retired models' rates. An Opus 5.6 session that costs $12.00 was shown as $52.50 and stopped at a $50 budget. Both models now have their own prices."
+    "ruvnet/ruflo#5569": "The cost tracker priced two new Claude models at retired models' rates. An Opus 5.6 session that costs $12.00 was shown as $52.50 and stopped at a $50 budget. Both models now have their own prices.",
+    "plausible/analytics#6998": "For websites in time zones behind UTC, the dashboard could treat today as a finished day and show the same numbers for up to 12 hours. Periods that include today are now refreshed after five minutes.",
+    "opensourcepos/opensourcepos#4942": "With cash rounding on, reports counted the rounding once per line of a sale. A five-line sale paid with 12.30 showed 12.22 due and 0.08 change. It now counts once, so the sale shows 12.30 and no change.",
+    "Mintplex-Labs/anything-llm#7926": "Amounts in Excel files made by the assistant arrived without their currency: $1,250.00 became 1250. They now keep the symbol and decimals, and are still numbers that formulas can use.",
+    "idurar/idurar-erp-crm#1564": "The dashboard counted draft and cancelled invoices as money customers owe. With 600 really open, a draft of 5,000 and a cancelled invoice of 2,000 made it show 7,600. It now shows 600.",
+    "awslabs/stickler#909": "When extracted documents are scored, $1,250.00 and €1,250.00 counted as a perfect match. A new comparison checks the amount and its currency, and also reads forms such as 1.250,00 €.",
+    "splitrb/split#783": "After an A/B test was reset, the dashboard kept showing the old chance of winning, such as 98.2% beside zero participants, for up to a day. A reset now clears it.",
+    "microsoft/conductor#780": "A cost budget leaves out AI models without a known price, but said so only if no model had one. In a run with a $5 budget, 5 million tokens went uncounted in silence. It now warns and names the models.",
+    "cheaper-inference/OmniRoute#25155": "When a model returned no text, the test graded the placeholder \"[No content returned]\" as its answer, and some cases passed. A model that never answered scored 20% on two built-in suites. It now scores 0%.",
+    "l0ng-ai/openidea#15783": "The first turn after resuming a Claude Code session was charged with all tokens the session had ever used: about 3 million old ones on a turn that used 30,258. Only the new tokens count now.",
+    "coollabsio/jean#1050": "The usage page added up running totals, so five messages of $0.10 each showed as $1.50. Each message now counts once: $0.50.",
+    "wealthfolio/wealthfolio#3186": "Year-to-date income was compared with all of last year. An account that receives $100 every month showed a 50% drop in June. It is now compared with the same part of last year, and shows 0%."
   }
 }
