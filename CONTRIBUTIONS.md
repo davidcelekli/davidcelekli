@@ -2,7 +2,7 @@
 
 <!-- Written by tools/update_contributions.py every day. Edit tools/contributions.json instead. -->
 
-**582 pull requests merged across 154 projects, and 301 open across 214 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 30, 2026.</sub>
+**583 pull requests merged across 155 projects, and 302 open across 214 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 31, 2026.</sub>
 
 Back to [the profile](README.md) · [The same fixes grouped by theme](https://davidcelekli.github.io/#upstream)
 
@@ -92,6 +92,7 @@ Back to [the profile](README.md) · [The same fixes grouped by theme](https://da
 | **[NeMo labs-molt](https://github.com/NVIDIA-NeMo/labs-molt)** | 1.5k | Eval pass rates left out dropped rollouts, so an eval where 2 of 8 came back scored 1.0 and stayed the best checkpoint for good. Dropped rollouts now count as failures when picking the best checkpoint, and their share is logged. [#373](https://github.com/NVIDIA-NeMo/labs-molt/pull/373) |
 | **[OpenBar](https://github.com/margbug01/OpenBar)** | 1.3k | On a one-way exchange account, the live trading report left out positions closed with the Close button: two trades that made 150 showed as one that made 200. Closes now count, so the profit, win rate and drawdown use both trades. [#250](https://github.com/margbug01/OpenBar/pull/250)<br>The annualized Sharpe ratio assumed every market is open day and night, so an hourly strategy on a US share showed 2.59. It now counts the bars a year really has, and shows 1.16. [#241](https://github.com/margbug01/OpenBar/pull/241) |
 | **[Shopper](https://github.com/shopperlabs/shopper)** | 1.3k | A discount's performance panel added orders in every currency into one: a $100 and a €100 order showed $200.00 gross revenue. It now counts only orders in the panel's currency: $100.00. [#847](https://github.com/shopperlabs/shopper/pull/847)<br>The last allowed use of a discount code gave no discount: the cart showed $80 but the order was created at $100, and the code was spent. This hit every single-use code. The order now keeps the discount. [#842](https://github.com/shopperlabs/shopper/pull/842) |
+| **[Temps](https://github.com/gotempsh/temps)** | 1.2k | When a customer cancelled their last subscription, the revenue page still counted them as active. With 10 of 50 customers gone it showed 0 churned and $16 average revenue per customer; it now shows 10 and $20. [#2800](https://github.com/gotempsh/temps/pull/2800) |
 | **[Invio](https://github.com/kittendevv/Invio)** | 1.2k | A discount could only be set through the API, and the editor's live total left it out: 1,000.00 with 10% off and 19% VAT showed 1,190.00. The editor now has a Discount field, as a percentage or a fixed amount, and the total reads 1,071.00. [#219](https://github.com/kittendevv/Invio/pull/219)<br>The dashboard now shows how late unpaid invoices are, in 30-day steps for each currency, and which customers owe the most overdue money. Overdue invoices also have their own filter. [#214](https://github.com/kittendevv/Invio/pull/214)<br>The dashboard added euros and yen into one total. Each currency now has its own. [#212](https://github.com/kittendevv/Invio/pull/212) |
 | **[OpenJudge](https://github.com/agentscope-ai/OpenJudge)** | 1.2k | When the AI judge timed out, 17 graders scored the agent 0, the same as the worst verdict, so a network problem looked like a bad agent. They now report an error, which averages and votes skip. [#296](https://github.com/agentscope-ai/OpenJudge/pull/296)<br>When the judge failed on one side of a comparison, the benchmark still counted the pair, as always right or always wrong. Failed pairs are now left out and counted separately. [#295](https://github.com/agentscope-ai/OpenJudge/pull/295) |
 | **[Data Contract CLI](https://github.com/datacontract/datacontract-cli)** | 1.1k | The breaking-change check ignored freshness limits on nested fields, so loosening one from 1 hour to 48 passed CI unnoticed. It's now flagged as breaking. [#1923](https://github.com/datacontract/datacontract-cli/pull/1923) |
@@ -170,6 +171,7 @@ Back to [the profile](README.md) · [The same fixes grouped by theme](https://da
 | Project | Stars | Open |
 |:--|--:|--:|
 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 332.3k | [1](https://github.com/affaan-m/ECC/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
+| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | 124.7k | [1](https://github.com/thedotmack/claude-mem/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 117.2k | [1](https://github.com/heygen-com/hyperframes/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | 91.8k | [1](https://github.com/career-ops-hq/career-ops/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | 85.8k | [1](https://github.com/ruvnet/ruflo/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
@@ -228,7 +230,7 @@ Back to [the profile](README.md) · [The same fixes grouped by theme](https://da
 | [ellite/Wallos](https://github.com/ellite/Wallos) | 9.1k | [2](https://github.com/ellite/Wallos/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [idurar/idurar-erp-crm](https://github.com/idurar/idurar-erp-crm) | 9.0k | [1](https://github.com/idurar/idurar-erp-crm/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [growthbook/growthbook](https://github.com/growthbook/growthbook) | 8.8k | [2](https://github.com/growthbook/growthbook/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
-| [OpenDCAI/DataFlow](https://github.com/OpenDCAI/DataFlow) | 8.7k | [1](https://github.com/OpenDCAI/DataFlow/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
+| [OpenDCAI/DataFlow](https://github.com/OpenDCAI/DataFlow) | 8.7k | [2](https://github.com/OpenDCAI/DataFlow/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [opencart/opencart](https://github.com/opencart/opencart) | 8.3k | [4](https://github.com/opencart/opencart/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [Tencent/AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard) | 8.1k | [1](https://github.com/Tencent/AI-Infra-Guard/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [gepa-ai/gepa](https://github.com/gepa-ai/gepa) | 8.1k | [2](https://github.com/gepa-ai/gepa/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
@@ -303,7 +305,6 @@ Back to [the profile](README.md) · [The same fixes grouped by theme](https://da
 | [googleads/google-ads-mcp](https://github.com/googleads/google-ads-mcp) | 1.4k | [1](https://github.com/googleads/google-ads-mcp/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [aws-samples/bedrock-chat](https://github.com/aws-samples/bedrock-chat) | 1.3k | [1](https://github.com/aws-samples/bedrock-chat/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [langchain-ai/openevals](https://github.com/langchain-ai/openevals) | 1.3k | [3](https://github.com/langchain-ai/openevals/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
-| [gotempsh/temps](https://github.com/gotempsh/temps) | 1.2k | [1](https://github.com/gotempsh/temps/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [kittendevv/Invio](https://github.com/kittendevv/Invio) | 1.2k | [1](https://github.com/kittendevv/Invio/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [agentscope-ai/OpenJudge](https://github.com/agentscope-ai/OpenJudge) | 1.2k | [1](https://github.com/agentscope-ai/OpenJudge/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [GoogleCloudPlatform/knowledge-compiler](https://github.com/GoogleCloudPlatform/knowledge-compiler) | 1.2k | [1](https://github.com/GoogleCloudPlatform/knowledge-compiler/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
@@ -343,7 +344,7 @@ Back to [the profile](README.md) · [The same fixes grouped by theme](https://da
 | [pleaseai/shunt](https://github.com/pleaseai/shunt) | 283 | [1](https://github.com/pleaseai/shunt/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [langfuse/langfuse-docs](https://github.com/langfuse/langfuse-docs) | 273 | [1](https://github.com/langfuse/langfuse-docs/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [microsoft/BCQuality](https://github.com/microsoft/BCQuality) | 262 | [1](https://github.com/microsoft/BCQuality/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
-| [mbzuai-oryx/LoopedWSP](https://github.com/mbzuai-oryx/LoopedWSP) | 258 | [2](https://github.com/mbzuai-oryx/LoopedWSP/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
+| [mbzuai-oryx/LoopedWSP](https://github.com/mbzuai-oryx/LoopedWSP) | 259 | [2](https://github.com/mbzuai-oryx/LoopedWSP/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [btsouth/toolport](https://github.com/btsouth/toolport) | 255 | [1](https://github.com/btsouth/toolport/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [craftcms/commerce](https://github.com/craftcms/commerce) | 242 | [1](https://github.com/craftcms/commerce/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [ucbepic/DataAgentBench](https://github.com/ucbepic/DataAgentBench) | 228 | [3](https://github.com/ucbepic/DataAgentBench/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
