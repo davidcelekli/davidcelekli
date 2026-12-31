@@ -1,6 +1,7 @@
 {
   "years": "14+ years",
   "names": {
+    "zioder/TaskbarQuota": "TaskbarQuota",
     "idurar/idurar-erp-crm": "IDURAR",
     "l0ng-ai/openidea": "openidea",
     "coollabsio/jean": "Jean",
@@ -740,6 +741,7 @@
     "l0ng-ai/openidea#15783": "The first turn after resuming a Claude Code session was charged with all tokens the session had ever used: about 3 million old ones on a turn that used 30,258. Only the new tokens count now.",
     "coollabsio/jean#1050": "The usage page added up running totals, so five messages of $0.10 each showed as $1.50. Each message now counts once: $0.50.",
     "wealthfolio/wealthfolio#3186": "Year-to-date income was compared with all of last year. An account that receives $100 every month showed a 50% drop in June. It is now compared with the same part of last year, and shows 0%.",
-    "thedotmack/claude-mem#8757": "The agent cost report counted finished work with an unknown cost as $0, so two items at $6.00 and two without a price showed about $3.00 each. It now shows $6.00 each and says that 2 of 4 have a known cost."
+    "thedotmack/claude-mem#8757": "The agent cost report counted finished work with an unknown cost as $0, so two items at $6.00 and two without a price showed about $3.00 each. It now shows $6.00 each and says that 2 of 4 have a known cost.",
+    "zioder/TaskbarQuota#191": "Every Claude Haiku model was priced as Claude 3.5 Haiku. The same usage showed $3.40, but costs $4.25 on Haiku 4.5 and $0.43 on Haiku 5.5. Each model now has its own rates, including the higher ones for long prompts."
   }
 }
