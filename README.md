@@ -93,8 +93,8 @@ Most failures in evaluation code don't crash. They return a plausible score. The
 <table>
 <tr><th align="left">Record</th><th align="right">Value</th></tr>
 <tr><td>Merged pull requests</td><td align="right">572 across 148 projects</td></tr>
-<tr><td>Decided pull requests merged</td><td align="right">96% (570 of 593; 95% CI 94.2–97.4%)</td></tr>
-<tr><td>Median time to merge</td><td align="right">9.4 hours</td></tr>
+<tr><td>Decided pull requests merged</td><td align="right">96% (572 of 595; 95% CI 94.3–97.4%)</td></tr>
+<tr><td>Median time to merge</td><td align="right">9.3 hours</td></tr>
 <tr><td>Open pull requests</td><td align="right">302 across 214 projects</td></tr>
 <tr><td>Star reach, projects with a merged pull request</td><td align="right">1.24M stars across 148 projects</td></tr>
 <tr><td>Star reach, all projects contributed to</td><td align="right">2.97M stars across 298 projects</td></tr>
