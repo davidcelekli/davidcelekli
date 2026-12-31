@@ -94,8 +94,6 @@ These are the fourth round: 98 new scenarios, fixed before the plan-writing rule
 ## Upstream contributions
 
 <!-- contributions:start -->
-**123 pull requests merged across 49 projects, and 205 open across 123 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 22, 2026.</sub>
-
 [Every merged fix, by project, with what it changed](CONTRIBUTIONS.md) · [The same fixes by theme](https://davidcelekli.github.io/#upstream) · [Every open pull request](CONTRIBUTIONS.md#open-for-review)
 <!-- contributions:end -->
 

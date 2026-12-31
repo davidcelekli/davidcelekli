@@ -125,13 +125,13 @@ class Profile(unittest.TestCase):
         name = new["repository"]["nameWithOwner"]
         self.assertIn(f"[{name}#{new['number']}]({new['url']}) {new['title']}", body.read_text())
         self.assertIn(f"{u.plain(new['title'])} [#{new['number']}]({new['url']})", self.full_list())
-        self.assertIn("124 pull requests merged", self.readme())
+        self.assertRegex(self.readme(), r"Merged pull requests</td><td[^>]*>124 across")
         self.assertIn("124 pull requests merged", self.full_list())
 
-    def test_the_readme_block_gives_the_totals_and_links_to_the_full_lists(self):
+    def test_the_readme_block_links_to_the_full_lists_without_repeating_the_counts(self):
         u.main([], today=DAY)
         block = self.readme().split(u.START)[1].split(u.END)[0]
-        self.assertIn("123 pull requests merged", block)
+        self.assertNotIn("pull requests merged", block)  # the record table above already gives them
         self.assertIn("](CONTRIBUTIONS.md)", block)
         self.assertIn("](CONTRIBUTIONS.md#open-for-review)", block)
         self.assertNotIn("<details>", block)  # the full lists live in CONTRIBUTIONS.md, not on the profile

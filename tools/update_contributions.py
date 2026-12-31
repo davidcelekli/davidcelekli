@@ -185,10 +185,9 @@ def totals(merged, opened, m, o, today):
 
 
 def section(merged, opened, notes, today):
-    """The README block: the totals and where to read every pull request. The full lists live in CONTRIBUTIONS.md, so the profile stays short."""
-    m, o = by_project(merged), by_project(opened)
-    out = [totals(merged, opened, m, o, today), "",
-           f"[Every merged fix, by project, with what it changed]({CONTRIBUTIONS.name}) · "
+    """The README block: where to read every pull request. The full lists live in CONTRIBUTIONS.md, so the profile stays short."""
+    # the counts are already in the record table above it, so this block only says where to read every pull request
+    out = [f"[Every merged fix, by project, with what it changed]({CONTRIBUTIONS.name}) · "
            f"[The same fixes by theme]({THEMES_URL}) · [Every open pull request]({CONTRIBUTIONS.name}#open-for-review)"]
     return "\n".join(out)
 

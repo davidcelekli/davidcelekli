@@ -254,6 +254,146 @@ def cards():
                 card(key, title, lines, tag, accent, theme, c, small)
 
 
+# Three pictures that replace paragraphs: how the work is built, what the held-out test found, and where fixes merged.
+PIC = {"light": dict(bg="#fbfaf7", ink="#1d2321", soft="#4d5250", rule="#dcd8ce", box="#eef3ef", accent="#b5542f", band="#e9e6de", grey="#9aa09c"),
+       "dark": dict(bg="#151b19", ink="#eceae3", soft="#b3b8b1", rule="#2e3935", box="#1c2723", accent="#e08a5e", band="#26302c", grey="#6f7772")}
+FLOW = [("Knowledge", "Wiki", ["Sourced meaning", "of each metric", "and its failures"]),
+        ("Procedure", "Skills", ["Steps an agent", "follows, chosen", "for the case"]),
+        ("Arithmetic", "Scripts", ["Deterministic", "code computes", "every number"]),
+        ("Proof", "Evals", ["Blind grading,", "run twice, misses", "published"])]
+FLOW_LABEL = "How the work is built: " + " ".join(f"{a}, {b}: {' '.join(c)}." for a, b, c in FLOW)
+
+
+def flow_wide(theme, c):
+    w, h, m, gap = 960, 256, 2, 34
+    bw = (w - 2 * m - 3 * gap) / 4
+    p = [f'<rect width="{w}" height="{h}" fill="{c["bg"]}"/>']
+    for i, (step, name, lines) in enumerate(FLOW):
+        x = m + i * (bw + gap)
+        p.append(f'<rect x="{x:.1f}" y="2" width="{bw:.1f}" height="{h - 4}" rx="6" fill="{c["box"]}" stroke="{c["rule"]}" stroke-width="2"/>')
+        p.append(text(x + 20, 42, step.upper(), 15, c["accent"], weight=600, track=0.08)[0])
+        p.append(text(x + 20, 92, name, 38, c["ink"], "display", 600, track=-0.015)[0])
+        for j, line in enumerate(lines):
+            t, lw = text(x + 20, 146 + j * 30, line, 21, c["soft"])
+            fits(lw, bw - 32, line)
+            p.append(t)
+        if i < 3:
+            ax = x + bw + 10
+            p.append(f'<path d="M{ax:.1f} {h / 2 - 11}l12 11l-12 11" fill="none" stroke="{c["accent"]}" stroke-width="4"/>')
+    svg(f"flow-{theme}.svg", w, h, FLOW_LABEL, p)
+
+
+def flow_small(theme, c):
+    w, m, rh, gap = 720, 2, 150, 46
+    h = 4 * rh + 3 * gap + 4
+    p = [f'<rect width="{w}" height="{h}" fill="{c["bg"]}"/>']
+    for i, (step, name, lines) in enumerate(FLOW):
+        y = 2 + i * (rh + gap)
+        p.append(f'<rect x="{m}" y="{y}" width="{w - 2 * m}" height="{rh}" rx="6" fill="{c["box"]}" stroke="{c["rule"]}" stroke-width="2"/>')
+        p.append(text(28, y + 44, step.upper(), 20, c["accent"], weight=600, track=0.08)[0])
+        p.append(text(28, y + 110, name, 52, c["ink"], "display", 600, track=-0.015)[0])
+        for j, line in enumerate(lines):
+            t, lw = text(w - 28, y + 46 + j * 34, line, 26, c["soft"], anchor="end")
+            fits(lw, 430, line)
+            p.append(t)
+        if i < 3:
+            ay = y + rh + 12
+            p.append(f'<path d="M{w / 2 - 14} {ay}l14 14l14 -14" fill="none" stroke="{c["accent"]}" stroke-width="4"/>')
+    svg(f"flow-{theme}-mobile.svg", w, h, FLOW_LABEL, p)
+
+
+# Held-out test, 50 scenarios: gain over the same reports without skills, average of two blind gradings, and the noise
+# (most verdicts that changed between the two gradings on one side). Source: davidc-revops bench/skills-ab/heldout-opus.
+GAINS = [("These skills", 10.5, 4), ("Public pack A", 5.0, 5), ("Public pack B", 3.5, 5), ("Public pack C", -2.0, 3)]
+GAINS_LABEL = ("Gain over no skills on 50 held-out scenarios, checks passed of 300: " +
+               "; ".join(f"{n} {g:+.1f}, noise {k}" for n, g, k in GAINS) + ". Only these skills clear the noise.")
+
+
+def gains(theme, c, small):
+    w = 720 if small else 960
+    left, right = (232, 120) if small else (180, 190)
+    lo, hi = -6, 14
+    x0, x1 = left, w - right
+    sx = lambda v: x0 + (v - lo) / (hi - lo) * (x1 - x0)
+    rh, top = (78, 20) if small else (62, 20)
+    fs = 27 if small else 21
+    h = top + len(GAINS) * rh + (112 if small else 70)
+    p = [f'<rect width="{w}" height="{h}" fill="{c["bg"]}"/>']
+    for i, (name, g, k) in enumerate(GAINS):
+        y = top + i * rh
+        mid = y + rh / 2
+        ours = i == 0
+        p.append(f'<rect x="{sx(-k):.1f}" y="{y + 8}" width="{sx(k) - sx(-k):.1f}" height="{rh - 16}" fill="{c["band"]}"/>')
+        a, b = sorted((sx(0), sx(g)))
+        p.append(f'<rect x="{a:.1f}" y="{mid - 13}" width="{b - a:.1f}" height="26" fill="{c["accent"] if ours else c["grey"]}"/>')
+        t, lw = text(0, mid + fs * 0.35, name, fs, c["ink"], weight=600 if ours else 400)
+        fits(lw, left - 16, name)
+        p.append(t)
+        vx = sx(max(g, 0)) + 10
+        p.append(text(vx, mid + fs * 0.35, f"{g:+.1f}".replace("-", "\u2212"), fs, c["ink"], weight=600 if ours else 400)[0])
+        if not small:
+            verdict = "clears the noise" if g > k else "within the noise"
+            p.append(text(w, mid + fs * 0.35, verdict, 19, c["accent"] if g > k else c["soft"], weight=600 if g > k else 400, anchor="end")[0])
+    base = top + len(GAINS) * rh
+    p.append(f'<rect x="{sx(0) - 1:.1f}" y="{top}" width="2" height="{base - top}" fill="{c["ink"]}"/>')
+    for v in (-5, 0, 5, 10):
+        p.append(text(sx(v), base + (32 if small else 26), f"{v:+d}".replace("+0", "0").replace("-", "\u2212"), fs - 4, c["soft"], anchor="middle")[0])
+    note = "Shaded: noise between two blind gradings" if small else "Checks gained, of 300  \u00b7  shaded: noise between two gradings"
+    t, lw = text(0 if small else sx(lo), base + (86 if small else 60), note, fs - 4, c["soft"])
+    fits(lw, w - (0 if small else sx(lo)), "gains note")
+    p.append(t)
+    svg(f"gains-{theme}{'-mobile' if small else ''}.svg", w, h, GAINS_LABEL, p)
+
+
+ORGS = ["Google DeepMind", "NVIDIA", "Microsoft", "Hugging Face", "AWS Labs", "Tencent", "LangChain", "Comet"]
+POPULAR = ["claude-mem", "OmniRoute", "last30days", "ruflo", "AnythingLLM", "CowAgent"]
+NAMES_LABEL = ("Merged into projects from " + ", ".join(ORGS) + ", and into projects with over 40,000 stars each: "
+               + ", ".join(POPULAR) + ".")
+
+
+def row_of(names, x, y, size, room, c, family="display", weight=600, gap=34):
+    parts, widths = [], []
+    for n in names:
+        widths.append(text(0, 0, n, size, c["ink"], family, weight)[1])
+    total = sum(widths) + gap * (len(names) - 1)
+    fits(total, room, " ".join(names))
+    for n, wd in zip(names, widths):
+        parts.append(text(x, y, n, size, c["ink"], family, weight)[0])
+        x += wd + gap
+    return parts
+
+
+def names(theme, c, small):
+    if small:
+        w = 720
+        rows = [ORGS[:3], ORGS[3:6], ORGS[6:], POPULAR[:3], POPULAR[3:]]
+        p = [f'<rect width="{w}" height="10" fill="{c["bg"]}"/>']
+        y = 40
+        p.append(text(0, y, "MERGED INTO", 20, c["accent"], weight=600, track=0.08)[0])
+        for i, r in enumerate(rows):
+            if i == 3:
+                y += 34
+                p.append(text(0, y + 20, "AND PROJECTS WITH 40,000+ STARS", 20, c["accent"], weight=600, track=0.08)[0])
+                y += 20
+            y += 56
+            p += row_of(r, 0, y, 34, w, c, gap=30)
+        h = y + 24
+        p[0] = f'<rect width="{w}" height="{h}" fill="{c["bg"]}"/>'
+        svg(f"names-{theme}-mobile.svg", w, h, NAMES_LABEL, p)
+        return
+    w = 960
+    p = [None, f'<rect width="{w}" height="2" fill="{c["rule"]}"/>']
+    p.append(text(0, 40, "MERGED INTO", 16, c["accent"], weight=600, track=0.08)[0])
+    p += row_of(ORGS[:4], 0, 84, 30, w, c, gap=30)
+    p += row_of(ORGS[4:], 0, 128, 30, w, c, gap=30)
+    p.append(text(0, 178, "AND PROJECTS WITH OVER 40,000 STARS EACH", 16, c["accent"], weight=600, track=0.08)[0])
+    p += row_of(POPULAR, 0, 218, 23, w, c, "text", 600, gap=26)
+    h = 242
+    p[0] = f'<rect width="{w}" height="{h}" fill="{c["bg"]}"/>'
+    p.append(f'<rect y="{h - 2}" width="{w}" height="2" fill="{c["rule"]}"/>')
+    svg(f"names-{theme}.svg", w, h, NAMES_LABEL, p)
+
+
 OUT.mkdir(exist_ok=True)
 hero_wide()
 hero_small()
@@ -262,3 +402,9 @@ for name, colours in THEMES.items():
     map_wide(name, colours)
     map_small(name, colours)
 cards()
+for name, colours in PIC.items():
+    flow_wide(name, colours)
+    flow_small(name, colours)
+    for small in (False, True):
+        gains(name, colours, small)
+        names(name, colours, small)
