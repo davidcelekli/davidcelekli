@@ -107,6 +107,7 @@ Most failures in evaluation code don't crash. They return a plausible score. The
 |:--|:--|:--|
 | **Google DeepMind** gbench | A grader read the "a" in "Deferred revenue is a liability" as answer A, and passed "$2.5 billion" for "$2.5 million". | [#130](https://github.com/google-deepmind/gbench/pull/130) [#131](https://github.com/google-deepmind/gbench/pull/131) |
 | **NVIDIA** SkillEvaluator | Scoring with and without a skill on different checks gave the no-skill arm 1.4 on a 0-to-1 scale. | [#1157](https://github.com/NVIDIA/SkillEvaluator/pull/1157) |
+| **Microsoft** SkillOpt | A financial-table answer of (1,234) scored as +1,234, and "$5.2 billion" matched "$5.2 million". | [#589](https://github.com/microsoft/SkillOpt/pull/589) |
 | **Hugging Face** Repo2RLEnv | A correct fix scored 0 for its location; a patch to the wrong file scored 0.875. | [#379](https://github.com/huggingface/Repo2RLEnv/pull/379) |
 | **AWS Labs** Stickler | A credit note written $(1,250.00) scored as +1,250, so dropping the minus got full marks. | [#871](https://github.com/awslabs/stickler/pull/871) |
 | **Comet** Opik | Resuming an interrupted run turned a 75% pass rate into 100%. | [#10698](https://github.com/comet-ml/opik/pull/10698) |
