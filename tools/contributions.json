@@ -1,6 +1,7 @@
 {
   "years": "14+ years",
   "names": {
+    "splunk/token-meter": "Splunk Token Meter",
     "zencart/zencart": "Zen Cart",
     "Tencent/teamai-cli": "TeamAI CLI",
     "langchain-ai/langchain-azure": "LangChain Azure",
@@ -698,6 +699,8 @@
     "zencart/zencart#8230": "The daily sales report stopped with an error in a week with a clock change: 1 November 2026 lasted 25 hours, so 1 to 7 November counted as 7.04 days, and the previous and next links missed days. It now counts in calendar days.",
     "Tencent/teamai-cli#2715": "The dashboard's price list was two months old: GPT-5.6 Sol was charged at an ended promotion price, $12.00 instead of $16.00 for 100 sample requests, and Claude Opus 5.6 had no price. The prices are now current.",
     "langchain-ai/langchain-azure#1538": "Foundry evaluators that need the agent's tool definitions, such as tool-call accuracy, never received them, so they gave no score and an evaluate-and-refine loop used up every attempt. The definitions are now passed on.",
-    "Mintplex-Labs/anything-llm#8084": "Imported spreadsheets reached the model as bare numbers: growth of 150% arrived as 1.5, and $1,250.00 and €980.00 lost their currencies. Percent and currency signs are now kept next to each number."
+    "Mintplex-Labs/anything-llm#8084": "Imported spreadsheets reached the model as bare numbers: growth of 150% arrived as 1.5, and $1,250.00 and €980.00 lost their currencies. Percent and currency signs are now kept next to each number.",
+    "Canner/WrenAI#2968": "Filtering a cube on a condition with an \"or\" in it let rows past the other filters. A revenue total for at-risk accounts in one region showed 600 instead of 400, and a one-month query returned a second month. Such a condition now counts as one.",
+    "splunk/token-meter#194": "GPT-5.6 Sol sessions kept a promotional price that ended on November 30, so a December session read $12.00 instead of $16.00. Later sessions now use the current price, and earlier ones keep their cost."
   }
 }
