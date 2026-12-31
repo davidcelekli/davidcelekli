@@ -701,6 +701,7 @@
     "langchain-ai/langchain-azure#1538": "Foundry evaluators that need the agent's tool definitions, such as tool-call accuracy, never received them, so they gave no score and an evaluate-and-refine loop used up every attempt. The definitions are now passed on.",
     "Mintplex-Labs/anything-llm#8084": "Imported spreadsheets reached the model as bare numbers: growth of 150% arrived as 1.5, and $1,250.00 and €980.00 lost their currencies. Percent and currency signs are now kept next to each number.",
     "Canner/WrenAI#2968": "Filtering a cube on a condition with an \"or\" in it let rows past the other filters. A revenue total for at-risk accounts in one region showed 600 instead of 400, and a one-month query returned a second month. Such a condition now counts as one.",
-    "splunk/token-meter#194": "GPT-5.6 Sol sessions kept a promotional price that ended on November 30, so a December session read $12.00 instead of $16.00. Later sessions now use the current price, and earlier ones keep their cost."
+    "splunk/token-meter#194": "GPT-5.6 Sol sessions kept a promotional price that ended on November 30, so a December session read $12.00 instead of $16.00. Later sessions now use the current price, and earlier ones keep their cost.",
+    "langchain-ai/langchain-azure#1541": "When an AI judge in Azure Foundry crashed or skipped a row, the result just said \"None\", so it looked like a bad answer. It now says error or skipped, with the reason. A canceled evaluation is reported at once, not after a wait of up to 5 minutes."
   }
 }
