@@ -1,6 +1,7 @@
 {
   "years": "14+ years",
   "names": {
+    "gotempsh/temps": "Temps",
     "zhayujie/CowAgent": "CowAgent",
     "algorithmicsuperintelligence/optillm": "optillm",
     "splunk/token-meter": "Splunk Token Meter",
@@ -707,6 +708,7 @@
     "langchain-ai/langchain-azure#1541": "When an AI judge in Azure Foundry crashed or skipped a row, the result just said \"None\", so it looked like a bad answer. It now says error or skipped, with the reason. A canceled evaluation is reported at once, not after a wait of up to 5 minutes.",
     "zhayujie/CowAgent#4838": "When the AI judge was down in the LoCoMo memory benchmark, its answers counted as wrong: with 100 of 1,540 judge calls failing, a 76.3% score showed as about 71%. Those answers are now left out of the score and counted separately.",
     "OpenDCAI/DataFlow#658": "A new release of a text-splitting package broke document chunking on fresh DataFlow installs, and every test run failed. The install now stays on the version that works.",
-    "algorithmicsuperintelligence/optillm#380": "The SimpleQA benchmark script showed an F1 that was too high: 30 right and 70 wrong gave 0.462 instead of the paper's 0.300. It now follows the paper. A grader's \"Answer: B\" (incorrect) was also read as correct, and is now read as given."
+    "algorithmicsuperintelligence/optillm#380": "The SimpleQA benchmark script showed an F1 that was too high: 30 right and 70 wrong gave 0.462 instead of the paper's 0.300. It now follows the paper. A grader's \"Answer: B\" (incorrect) was also read as correct, and is now read as given.",
+    "gotempsh/temps#2800": "When a customer cancelled their last subscription, the revenue page still counted them as active. With 10 of 50 customers gone it showed 0 churned and $16 average revenue per customer; it now shows 10 and $20."
   }
 }
