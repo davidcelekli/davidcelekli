@@ -715,6 +715,11 @@
     "tradermonty/claude-trading-skills#1354": "The candidate finder can now report what it left out: with twelve candidates for ten slots, the two omitted ones are listed with score, rank and reason, along with any setup type that got no slot.",
     "rowboatlabs/rowboat#1945": "A time window that crosses midnight, such as 22:00–06:00, could be saved but never ran. It now runs once a night, and the hours after midnight count toward the evening before.",
     "davidjurgens/potato#222": "The analytics page showed traces sent through OpenTelemetry as free and error-free. For 100 traces with ten failures it now shows $3.00 and a 10% error rate instead of $0.00 and 0%.",
-    "thedotmack/claude-mem#8621": "The agent cost report showed $0.00 for a second computer although the total included its cost. Each device now gets the dollars of its own usage: $1.59 and $0.55 of $2.14 in the test example."
+    "thedotmack/claude-mem#8621": "The agent cost report showed $0.00 for a second computer although the total included its cost. Each device now gets the dollars of its own usage: $1.59 and $0.55 of $2.14 in the test example.",
+    "NVIDIA/SkillEvaluator#1232": "Adds an example that tests whether an AI agent keeps net retention, gross retention and renewal rate apart. In its first case the three are 102.5%, 90% and 80%, and a rate with a missing input must be marked not assessed.",
+    "thedotmack/claude-mem#8629": "The AI cost report priced long Claude Haiku 5.5 prompts at a fifth of the listed rate. A batch of 1,000 replies with long prompts now shows $15.50 instead of $3.10.",
+    "thedotmack/claude-mem#8630": "Archiving a Codex session took its cost out of the report: two sessions worth $4.88 showed as $2.44. Archived sessions now count, and compressed ones that can't be read are reported.",
+    "dokimos-dev/dokimos#342": "When comparing two test runs, the page could show a green verdict although the cases both runs share got much worse, for example from 10 of 20 passing to 2, hidden by easier new cases. The verdict now follows the shared cases.",
+    "ruvnet/ruflo#5570": "The budget check left out what sub-agents spent. A session with $34 of spending on a $20 budget showed $10 and 50% used, so more agents could start. It now counts sub-agents and stops at 170%."
   }
 }
