@@ -739,6 +739,7 @@
     "cheaper-inference/OmniRoute#25155": "When a model returned no text, the test graded the placeholder \"[No content returned]\" as its answer, and some cases passed. A model that never answered scored 20% on two built-in suites. It now scores 0%.",
     "l0ng-ai/openidea#15783": "The first turn after resuming a Claude Code session was charged with all tokens the session had ever used: about 3 million old ones on a turn that used 30,258. Only the new tokens count now.",
     "coollabsio/jean#1050": "The usage page added up running totals, so five messages of $0.10 each showed as $1.50. Each message now counts once: $0.50.",
-    "wealthfolio/wealthfolio#3186": "Year-to-date income was compared with all of last year. An account that receives $100 every month showed a 50% drop in June. It is now compared with the same part of last year, and shows 0%."
+    "wealthfolio/wealthfolio#3186": "Year-to-date income was compared with all of last year. An account that receives $100 every month showed a 50% drop in June. It is now compared with the same part of last year, and shows 0%.",
+    "thedotmack/claude-mem#8757": "The agent cost report counted finished work with an unknown cost as $0, so two items at $6.00 and two without a price showed about $3.00 each. It now shows $6.00 each and says that 2 of 4 have a known cost."
   }
 }
