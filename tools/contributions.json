@@ -742,6 +742,7 @@
     "coollabsio/jean#1050": "The usage page added up running totals, so five messages of $0.10 each showed as $1.50. Each message now counts once: $0.50.",
     "wealthfolio/wealthfolio#3186": "Year-to-date income was compared with all of last year. An account that receives $100 every month showed a 50% drop in June. It is now compared with the same part of last year, and shows 0%.",
     "thedotmack/claude-mem#8757": "The agent cost report counted finished work with an unknown cost as $0, so two items at $6.00 and two without a price showed about $3.00 each. It now shows $6.00 each and says that 2 of 4 have a known cost.",
-    "zioder/TaskbarQuota#191": "Every Claude Haiku model was priced as Claude 3.5 Haiku. The same usage showed $3.40, but costs $4.25 on Haiku 4.5 and $0.43 on Haiku 5.5. Each model now has its own rates, including the higher ones for long prompts."
+    "zioder/TaskbarQuota#191": "Every Claude Haiku model was priced as Claude 3.5 Haiku. The same usage showed $3.40, but costs $4.25 on Haiku 4.5 and $0.43 on Haiku 5.5. Each model now has its own rates, including the higher ones for long prompts.",
+    "kittendevv/Invio#220": "When prices included tax, the invoice PDF printed the full 119.00 as the taxable amount, while the XML inside the same file said 100.00. The PDF now shows the net amount too, also after a discount."
   }
 }
