@@ -56,6 +56,7 @@ Judge statistics use [Gradia](https://www.gradiahq.com), the evaluation framewor
 - **[revops-skills](https://github.com/davidcelekli/davidc-revops)**: 23 agent skills and an end-to-end audit, MIT. They read the exports you already have and show the evidence behind each answer.
 - **[RevOps wiki](https://davidcelekli.com/wiki/?utm_source=github&utm_medium=profile-readme&utm_campaign=list)**: a 359-page wiki with 761 source notes. Each of the 115 metrics has a machine-readable definition the skills are tested against.
 - **[RevOps Metrics](https://github.com/davidcelekli/revops-metrics-bench-data)**: a 147-question metrics benchmark for calculating NRR, pipeline coverage, win rate and more from a stated rule.
+- **[Price sheet transformer](https://github.com/davidcelekli/price-sheet-transformer)**: a tiny transformer that fills in an order form. Choose any amount and it shows which prices, discounts and terms the model read. Its weights are calculated from the rate card, not trained, and the repo has an interactive film on how attention works. Rust, no dependencies.
 - **Live MCP servers**: profile, docs and revops at davidcelekli.com/mcp, free and read-only. [Connect a server](https://davidcelekli.com/mcp-server?utm_source=github&utm_medium=profile-readme&utm_campaign=list)
 
 <details>
@@ -137,6 +138,7 @@ Some work stays private so it can't leak into training or tuning, or because its
 
 - **Revenue task environments.** Containerised agent tasks inside simulated companies, graded by code. Rule-following tasks proved too easy for frontier models; the current tasks hide shifting economics and score the value an agent creates.
 - **Held-out evaluation set.** The scenarios and keys behind the held-out result above. The plan, scripts, key hashes and every verdict are public.
+- **Contract ambiguity finder.** Reads a contract, order form or single clause, finds the pricing and payment terms two people could honestly read two ways, and calculates what each question is worth in dollars. Testing it on real contracts comes next.
 - **Learning pipeline.** A daily job reads what went wrong in logged runs and opens each proposed rule change as a pull request, held behind tests and my review.
 - **Site insights.** A dashboard on Cloudflare's free tier that separates people, AI assistants fetching a page for someone, training crawlers and MCP tool calls, and follows a visit through to a booked call.
 - **Agent delivery team.** Specialist agents under a delivery lead, plus an auditor that replays frozen engagements and proposes edits backed by the replay.
@@ -152,7 +154,7 @@ Some work stays private so it can't leak into training or tuning, or because its
 
 **What if reality as a whole is one undivided consciousness, and each of us is that consciousness seen from one place?** I've been following that question in two forms: a short book for anyone, and an open research project that puts the idea to the test.
 
-**The book.** *"ZERO": How Nothingness Generates Reality, Consciousness and Everything Else* starts from a puzzle: if the energy of the universe adds up to zero, why is there anything at all? It moves from the quantum vacuum to Buddhist śūnyatā, and from Spencer-Brown's *Laws of Form* to neuroscience, then invites you through seven thresholds to experience the idea and not only read about it. 59 pages, March 2026, free on Google Play: **[read it in English](https://play.google.com/store/books/details?id=KH3KEQAAQBAJ)** or **[in Turkish, as *SIFIR*](https://play.google.com/store/books/details?id=jcrJEQAAQBAJ)**.
+**The book.** *"ZERO": How Nothingness Generates Reality, Consciousness and Everything Else* starts from a puzzle: if the energy of the universe adds up to zero, why is there anything at all? It moves from the quantum vacuum to Buddhist śūnyatā, and from Spencer-Brown's *Laws of Form* to neuroscience, then invites you through seven thresholds to experience the idea and not only read about it. 59 pages, March 2026, free on Google Play: **[read it in English](https://play.google.com/store/books/details?id=KH3KEQAAQBAJ)** or **[in Turkish, as *SIFIR*](https://play.google.com/store/books/details?id=jcrJEQAAQBAJ)**. A [revised edition](https://github.com/davidcelekli/zero-thesis/blob/main/book/ZERO-revised-edition.pdf) from December 2026 is free as a PDF.
 
 **The research.** [**The Complete State**](https://github.com/davidcelekli/zero-thesis) puts the book's central idea on a formal footing, and changes parts of the argument. "Nothing" means what it means in the book: not an empty void, but a fertile completeness. No thing has been set apart in it, so nothing is left out, and it is also everything. The project states its axioms, proves what it can, and tests the rest in code.
 
