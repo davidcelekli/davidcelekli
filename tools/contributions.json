@@ -689,6 +689,8 @@
     "elie222/rakazo#11734": "Eval reports counted provider outages and unfinished trials as failures of the bot: five outages in a row showed a 0% success rate. The rate now covers only trials that measured the bot, and the report says how many that was.",
     "Mintplex-Labs/anything-llm#7915": "A Postgres query for total sales and total refunds could show the AI only the refunds, because both columns are called \"sum\": 1,500.00 was dropped and 300.00 kept. Now every column of the result reaches it.",
     "career-ops-hq/career-ops#10538": "The job-search report counted an interview that ended in rejection as no progress: 4 of 12 applications through one channel showed as 0 of 12, with advice to avoid it. The rates now also read the status history.",
-    "genspark-ai/genoffice#3526": "A PIVOTBY formula summing sales and number of deals left out the deals without an error. It now shows every values column, in each period and in the totals."
+    "genspark-ai/genoffice#3526": "A PIVOTBY formula summing sales and number of deals left out the deals without an error. It now shows every values column, in each period and in the totals.",
+    "schmitech/orbit#522": "Every Claude Opus model was priced at an old, higher rate, so one Opus 5.5 example cost $22.50 on screen instead of $6.00, and budgets ran out too early. Current Claude models now have their own rates.",
+    "Mintplex-Labs/anything-llm#8082": "When a MySQL query joined deals to customers and sales reps, both names were called \"name\" and the AI saw only the rep. Now every column of the result reaches it."
   }
 }
