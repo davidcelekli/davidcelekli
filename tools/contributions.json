@@ -686,6 +686,9 @@
     "OfinTech/ofinTech-Desk#329": "An imported column of invoice numbers was read as money, so INV-1001 became -1,001 and could not be found by its number. Only real currency codes are now read as amounts; invoice numbers stay as text.",
     "davidjurgens/potato#218": "An agent that crashed on all 50 test examples passed the quality gate, so a wrong model name or an expired key went unnoticed. A crashed example now scores 0 and the gate fails.",
     "davidjurgens/potato#219": "When comparing experiments, an agent that answered 2 of 8 examples and crashed on the rest showed a perfect 1.000. The page now shows how many examples each average rests on and says that some failed.",
-    "elie222/rakazo#11734": "Eval reports counted provider outages and unfinished trials as failures of the bot: five outages in a row showed a 0% success rate. The rate now covers only trials that measured the bot, and the report says how many that was."
+    "elie222/rakazo#11734": "Eval reports counted provider outages and unfinished trials as failures of the bot: five outages in a row showed a 0% success rate. The rate now covers only trials that measured the bot, and the report says how many that was.",
+    "Mintplex-Labs/anything-llm#7915": "A Postgres query for total sales and total refunds could show the AI only the refunds, because both columns are called \"sum\": 1,500.00 was dropped and 300.00 kept. Now every column of the result reaches it.",
+    "career-ops-hq/career-ops#10538": "The job-search report counted an interview that ended in rejection as no progress: 4 of 12 applications through one channel showed as 0 of 12, with advice to avoid it. The rates now also read the status history.",
+    "genspark-ai/genoffice#3526": "A PIVOTBY formula summing sales and number of deals left out the deals without an error. It now shows every values column, in each period and in the totals."
   }
 }
