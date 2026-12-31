@@ -141,17 +141,17 @@ Some work stays private so it can't leak into training or tuning, or because its
 
 **The book.** *"ZERO": How Nothingness Generates Reality, Consciousness and Everything Else* starts from a puzzle: if the energy of the universe adds up to zero, why is there anything at all? It moves from the quantum vacuum to Buddhist śūnyatā, and from Spencer-Brown's *Laws of Form* to neuroscience, then invites you through seven thresholds to experience the idea and not only read about it. 59 pages, March 2026, free on Google Play: **[read it in English](https://play.google.com/store/books/details?id=KH3KEQAAQBAJ)** or **[in Turkish, as *SIFIR*](https://play.google.com/store/books/details?id=jcrJEQAAQBAJ)**.
 
-**The research.** [**The Complete State**](https://github.com/davidcelekli/zero-thesis) develops the idea further and changes parts of it. "Nothing" no longer means a void. It means a whole in which no thing has been set apart, so nothing is left out, and it is also everything. The project states its axioms, proves what it can, and tests the rest in code.
+**The research.** [**The Complete State**](https://github.com/davidcelekli/zero-thesis) puts the book's central idea on a formal footing, and changes parts of the argument. "Nothing" means what it means in the book: not an empty void, but a fertile completeness. No thing has been set apart in it, so nothing is left out, and it is also everything. The project states its axioms, proves what it can, and tests the rest in code.
 
 | | Where it stands |
 |:--|:--|
 | **Assumed** | That the whole is consciousness. This is an axiom, and nothing in the project proves it. |
 | **Proved, in a simple model** | A whole that sets nothing apart includes every perspective, and seeing from one place never breaks its balance. |
-| **Derived, for one yes-or-no question** | Quantum theory's rule for chances, from completeness and a strong form of balance. The mathematics was already known, and is credited. |
+| **Derived, for one yes-or-no question** | Quantum theory's rule for chances, from four conditions. Two of them resemble completeness and balance, but are stronger. The mathematics was already known, and is credited. |
 | **Failed and rebuilt** | The first account of a shared world conflicted with quantum theory. One version of the simplicity hypothesis failed its test. |
 | **Open** | Why experience feels like anything, and how to get from here to space, time and the rest of physics. |
 
-Start with [the two-page summary](https://github.com/davidcelekli/zero-thesis/blob/main/zero-thesis.md), [the full argument](https://github.com/davidcelekli/zero-thesis/blob/main/nothingness-as-generative-ground.md) or [the seven experiments](https://github.com/davidcelekli/zero-thesis/blob/main/foundations/experiments.md). If you're a physicist or a philosopher and can see where it breaks, please [open an issue](https://github.com/davidcelekli/zero-thesis/issues).
+Start with [the two-page summary](https://github.com/davidcelekli/zero-thesis/blob/main/zero-thesis.md), [the full argument](https://github.com/davidcelekli/zero-thesis/blob/main/nothingness-as-generative-ground.md) or [the thirteen experiments](https://github.com/davidcelekli/zero-thesis/blob/main/foundations/experiments.md). If you're a physicist or a philosopher and can see where it breaks, please [open an issue](https://github.com/davidcelekli/zero-thesis/issues).
 
 ## Get in touch
 
