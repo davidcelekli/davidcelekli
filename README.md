@@ -3,7 +3,7 @@
   <img src="./assets/hero.svg" width="100%" alt="David M. Celekli. AI-native revenue operations. Run by AI agents, checked with evals.">
 </picture>
 
-<p align="center"><a href="https://cal.com/david-m-celekli-tzxl2e/30min"><picture><source media="(max-width: 600px)" srcset="./assets/box-call-mobile.svg"><img src="./assets/box-call.svg" width="16.6%" alt="Book a 30-minute call"></picture></a><a href="https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-website-mobile.svg"><img src="./assets/box-website.svg" width="16.6%" alt="Website: davidcelekli.com"></picture></a><a href="https://www.linkedin.com/in/davidmcelekli"><picture><source media="(max-width: 600px)" srcset="./assets/box-linkedin-mobile.svg"><img src="./assets/box-linkedin.svg" width="16.6%" alt="LinkedIn"></picture></a><a href="https://davidcelekli.com/wiki/?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-wiki-mobile.svg"><img src="./assets/box-wiki.svg" width="16.6%" alt="Read the RevOps wiki"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-merged-mobile.svg?v=597"><img src="./assets/box-merged.svg?v=597" width="16.6%" alt="Pull requests merged into other people's projects"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-open-mobile.svg?v=307"><img src="./assets/box-open.svg?v=307" width="16.6%" alt="Pull requests open in other people's projects"></picture></a></p>
+<p align="center"><a href="https://cal.com/david-m-celekli-tzxl2e/30min"><picture><source media="(max-width: 600px)" srcset="./assets/box-call-mobile.svg"><img src="./assets/box-call.svg" width="16.6%" alt="Book a 30-minute call"></picture></a><a href="https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-website-mobile.svg"><img src="./assets/box-website.svg" width="16.6%" alt="Website: davidcelekli.com"></picture></a><a href="https://www.linkedin.com/in/davidmcelekli"><picture><source media="(max-width: 600px)" srcset="./assets/box-linkedin-mobile.svg"><img src="./assets/box-linkedin.svg" width="16.6%" alt="LinkedIn"></picture></a><a href="https://davidcelekli.com/wiki/?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-wiki-mobile.svg"><img src="./assets/box-wiki.svg" width="16.6%" alt="Read the RevOps wiki"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-merged-mobile.svg?v=608"><img src="./assets/box-merged.svg?v=608" width="16.6%" alt="Pull requests merged into other people's projects"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-open-mobile.svg?v=294"><img src="./assets/box-open.svg?v=294" width="16.6%" alt="Pull requests open in other people's projects"></picture></a></p>
 
 <p align="center"><a href="https://gitranks.com/profile/davidcelekli"><img src="https://gitranks.com/badge/user/davidcelekli/rank.svg?by=contributions" alt="davidcelekli on GitRanks: contrib rank #4,806 · top 0.5%"></a></p>
 
@@ -93,11 +93,11 @@ Most failures in evaluation, billing and reporting code don't crash. They return
 <!-- glance:start -->
 <table>
 <tr><th align="left">Record</th><th align="right">Value</th></tr>
-<tr><td>Merged pull requests</td><td align="right">597 across 157 projects</td></tr>
-<tr><td>Decided pull requests merged</td><td align="right">96% (597 of 622; 95% CI 94.1–97.3%)</td></tr>
-<tr><td>Median time to merge</td><td align="right">9.3 hours</td></tr>
-<tr><td>Open pull requests</td><td align="right">307 across 214 projects</td></tr>
-<tr><td>Star reach, projects with a merged pull request</td><td align="right">1.44M stars across 157 projects</td></tr>
+<tr><td>Merged pull requests</td><td align="right">608 across 160 projects</td></tr>
+<tr><td>Decided pull requests merged</td><td align="right">96% (608 of 635; 95% CI 93.9–97.1%)</td></tr>
+<tr><td>Median time to merge</td><td align="right">9.4 hours</td></tr>
+<tr><td>Open pull requests</td><td align="right">294 across 205 projects</td></tr>
+<tr><td>Star reach, projects with a merged pull request</td><td align="right">1.47M stars across 160 projects</td></tr>
 <tr><td>Star reach, all projects contributed to</td><td align="right">3.21M stars across 309 projects</td></tr>
 </table>
 
@@ -127,7 +127,7 @@ Most failures in evaluation, billing and reporting code don't crash. They return
 claude-mem to CowAgent are six of the eight most-starred projects with a merged fix. [Every project, sorted by stars](CONTRIBUTIONS.md).
 
 <!-- contributions:start -->
-**597 pull requests merged across 157 projects, and 307 open across 214 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 31, 2026.</sub>
+**608 pull requests merged across 160 projects, and 294 open across 205 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 31, 2026.</sub>
 
 [Every merged fix, by project, with what it changed](CONTRIBUTIONS.md) · [The same fixes by theme](https://davidcelekli.github.io/#upstream) · [Every open pull request](CONTRIBUTIONS.md#open-for-review)
 <!-- contributions:end -->
