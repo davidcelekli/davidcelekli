@@ -56,7 +56,7 @@ Judge statistics use [Gradia](https://www.gradiahq.com), the evaluation framewor
 - **[revops-skills](https://github.com/davidcelekli/davidc-revops)**: 23 agent skills and an end-to-end audit, MIT. They read the exports you already have and show the evidence behind each answer.
 - **[RevOps wiki](https://davidcelekli.com/wiki/?utm_source=github&utm_medium=profile-readme&utm_campaign=list)**: a 359-page wiki with 761 source notes. Each of the 115 metrics has a machine-readable definition the skills are tested against.
 - **[RevOps Metrics](https://github.com/davidcelekli/revops-metrics-bench-data)**: a 147-question metrics benchmark for calculating NRR, pipeline coverage, win rate and more from a stated rule.
-- **[Price sheet transformer](https://github.com/davidcelekli/price-sheet-transformer)**: a tiny transformer that fills in an order form. Choose any amount and it shows which prices, discounts and terms the model read. Its weights are calculated from the rate card, not trained, and the repo has an interactive film on how attention works. Rust, no dependencies.
+- **[Price sheet transformer](https://github.com/davidcelekli/price-sheet-transformer)**: a tiny transformer that fills in an order form. Choose any amount and it shows which prices, discounts and terms the model read. Its weights are calculated from the rate card, not trained, and the page has an interactive film on how attention works. Rust, no dependencies. [Try it in your browser](https://davidcelekli.github.io/price-sheet-transformer/).
 - **Live MCP servers**: profile, docs and revops at davidcelekli.com/mcp, free and read-only. [Connect a server](https://davidcelekli.com/mcp-server?utm_source=github&utm_medium=profile-readme&utm_campaign=list)
 
 <details>
