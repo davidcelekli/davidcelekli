@@ -147,7 +147,7 @@ Some work stays private so it can't leak into training or tuning, or because its
 |:--|:--|
 | **Assumed** | That the whole is consciousness. This is an axiom, and nothing in the project proves it. |
 | **Proved, in a simple model** | A whole that sets nothing apart includes every perspective, and seeing from one place never breaks its balance. |
-| **Derived, for one yes-or-no question** | Quantum theory's rule for chances, from completeness and a strong form of balance. The mathematics for larger cases was already known, and is credited. |
+| **Derived, for one yes-or-no question** | Quantum theory's rule for chances, from completeness and a strong form of balance. The mathematics was already known, and is credited. |
 | **Failed and rebuilt** | The first account of a shared world conflicted with quantum theory. One version of the simplicity hypothesis failed its test. |
 | **Open** | Why experience feels like anything, and how to get from here to space, time and the rest of physics. |
 
