@@ -5,14 +5,15 @@
 
 <p align="center"><a href="https://cal.com/david-m-celekli-tzxl2e/30min"><picture><source media="(max-width: 600px)" srcset="./assets/box-call-mobile.svg"><img src="./assets/box-call.svg" width="16.6%" alt="Book a 30-minute call"></picture></a><a href="https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-website-mobile.svg"><img src="./assets/box-website.svg" width="16.6%" alt="Website: davidcelekli.com"></picture></a><a href="https://www.linkedin.com/in/davidmcelekli"><picture><source media="(max-width: 600px)" srcset="./assets/box-linkedin-mobile.svg"><img src="./assets/box-linkedin.svg" width="16.6%" alt="LinkedIn"></picture></a><a href="https://davidcelekli.com/wiki/?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-wiki-mobile.svg"><img src="./assets/box-wiki.svg" width="16.6%" alt="Read the RevOps wiki"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-merged-mobile.svg?v=609"><img src="./assets/box-merged.svg?v=609" width="16.6%" alt="Pull requests merged into other people's projects"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-open-mobile.svg?v=298"><img src="./assets/box-open.svg?v=298" width="16.6%" alt="Pull requests open in other people's projects"></picture></a></p>
 
+<p align="center"><a href="https://gitranks.com/profile/davidcelekli"><img src="https://gitranks.com/badge/user/davidcelekli/rank.svg?by=contributions" alt="davidcelekli on GitRanks: contrib rank #4,806 · top 0.5%"></a></p>
 
-**14+ years building the systems underneath revenue:** territories, forecasting, pipeline, quote-to-cash, usage-based billing and GTM data. Now I work on one question: when an AI agent does revenue work, how do you know its numbers are right?
+**14+ years building the systems underneath revenue:** territories, forecasting, pipeline, quote-to-cash, usage-based billing and GTM data. Now I work on one question: when an AI agent does revenue work, how do you know its numbers and advice are right?
 
 ## How I work
 
 <picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/flow-dark-mobile.svg"><source media="(max-width: 600px)" srcset="./assets/flow-light-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/flow-dark.svg"><img src="./assets/flow-light.svg" width="100%" alt="How the work is built. Knowledge: a sourced wiki defines each metric and how it goes wrong. Procedure: skills give the steps an agent follows. Arithmetic: deterministic scripts compute every number. Proof: evals grade the result blind and twice, and misses are published."></picture>
 
-Agents choose what to run; scripts do the counting. A bug is reproduced with a worked number before any fix, noise is measured before any claim, and a round that misses its bar is published as a miss.
+Agents choose what to run; scripts do the counting. A bug is reproduced with a worked number before any fix, and the fix lands with a test that fails on the old code. Noise is measured before any claim. When several models agree against an answer key, the key is checked first. A round that misses its bar is published as a miss.
 
 ## In operating roles
 
@@ -33,25 +34,47 @@ Every role, with a résumé you can question: [davidcelekli.com](https://davidce
 
 <picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/gains-dark-mobile.svg"><source media="(max-width: 600px)" srcset="./assets/gains-light-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/gains-dark.svg"><img src="./assets/gains-light.svg" width="100%" alt="Gain over no skills on 50 held-out scenarios, checks passed of 300: these skills +10.5, public pack A +5.0, pack B +3.5, pack C minus 2.0. Only these skills clear the noise between two blind gradings."></picture>
 
-On 50 decision cases the skills were never tuned on, only these skills beat no skills by more than the noise; three public RevOps skill packs did not. [The held-out test](https://github.com/davidcelekli/davidc-revops/blob/main/bench/skills-ab/heldout-opus/README.md)
+On 50 decision cases the skills were never tuned on, only these skills beat no skills by more than the noise; [three public RevOps skill packs](https://github.com/davidcelekli/davidc-revops/blob/main/bench/skills-ab/heldout-opus/README.md#against-three-public-revops-skill-packs) did not. The gain is +10.5 of 300 checks (95% CI 5.5 to 16.5), with 13 of 50 scenarios better and 1 worse. [The held-out test](https://github.com/davidcelekli/davidc-revops/blob/main/bench/skills-ab/heldout-opus/README.md)
 
 - **Grounding in a sourced wiki:** 35 → 58 of 64 held-out cases right. [Workpaper](https://davidcelekli.github.io/#method)
 - **Arithmetic on messy data:** 199,755 of 199,758 checks right, across 100 simulated companies. [Bench](https://github.com/davidcelekli/davidc-revops/tree/main/bench)
+- **A consistent AI judge:** it agrees with itself on 90.9% of checks (κ 0.78). [Workpaper E](https://davidcelekli.github.io/#evals)
 - **Long tasks graded by code:** no measurable difference yet. [Benchmark](https://davidcelekli.com/benchmark?utm_source=github&utm_medium=profile-readme&utm_campaign=benchmark)
 - **Limits:** one model family writes and judges, no RevOps practitioner has rated the reports yet, and four of the six checks are passed with and without skills in every scenario.
 
-Judges grade blind and twice, with [Gradia](https://www.gradiahq.com), the evaluation framework by Rudy Celekli. Every figure, traced to its source: [davidcelekli.github.io](https://davidcelekli.github.io/?utm_source=github&utm_medium=profile-readme&utm_campaign=intro).
+Plans and noise rules are committed before any output exists, held-out sets are checked for contamination, and agent tasks count only once a reference solution scores 1 and a broken run scores 0. Judges grade blind and twice, in swapped order, with [Gradia](https://www.gradiahq.com), the evaluation framework by Rudy Celekli. Every figure, traced to its source: [davidcelekli.github.io](https://davidcelekli.github.io/?utm_source=github&utm_medium=profile-readme&utm_campaign=intro).
 
 ## Open-source tools
 
 <a href="https://github.com/davidcelekli/davidc-revops"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/card-skills-dark-mobile.svg"><source media="(max-width: 600px)" srcset="./assets/card-skills-light-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/card-skills-dark.svg"><img src="./assets/card-skills-light.svg" width="49%" alt="Agent skills: 23 agent skills and a complete audit. Read your exports, show the evidence. MIT."></picture></a> <a href="https://davidcelekli.com/wiki/?utm_source=github&utm_medium=profile-readme&utm_campaign=card"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/card-wiki-dark-mobile.svg"><source media="(max-width: 600px)" srcset="./assets/card-wiki-light-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/card-wiki-dark.svg"><img src="./assets/card-wiki-light.svg" width="49%" alt="RevOps wiki: 359 wiki pages, 761 source notes. Definitions an agent can be held to."></picture></a>
 <a href="https://davidcelekli.com/mcp-server?utm_source=github&utm_medium=profile-readme&utm_campaign=card"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/card-tools-dark-mobile.svg"><source media="(max-width: 600px)" srcset="./assets/card-tools-light-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/card-tools-dark.svg"><img src="./assets/card-tools-light.svg" width="49%" alt="Live tools: 3 MCP servers with 42 read-only tools. Calculators, demos, an Ask box."></picture></a> <a href="https://davidcelekli.github.io/#evals"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/card-evals-dark-mobile.svg"><source media="(max-width: 600px)" srcset="./assets/card-evals-light-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/card-evals-dark.svg"><img src="./assets/card-evals-light.svg" width="49%" alt="Evals: 147 questions in a metrics benchmark. Plans committed before any result."></picture></a>
 
-Each of the 115 metrics in the wiki has a definition the skills are tested against. [RevOps Metrics](https://github.com/davidcelekli/revops-metrics-bench-data) is a 147-question metrics benchmark for calculating NRR, pipeline coverage, win rate and more from a stated rule. Also: the [price sheet transformer](https://github.com/davidcelekli/price-sheet-transformer), whose weights are calculated from a rate card instead of trained, prices an order exactly. [Try it in your browser](https://davidcelekli.github.io/price-sheet-transformer/).
+Each of the 115 metrics in the wiki has a definition the skills are tested against. [RevOps Metrics](https://github.com/davidcelekli/revops-metrics-bench-data) is a 147-question metrics benchmark for calculating NRR, pipeline coverage, win rate and more from a stated rule. Also: the [price sheet transformer](https://github.com/davidcelekli/price-sheet-transformer), a Rust model with no dependencies whose weights are calculated from a rate card instead of trained, prices an order exactly. [Try it in your browser](https://davidcelekli.github.io/price-sheet-transformer/): change the order form and see which prices, discounts and terms the model read. The three live MCP servers are free and read-only: [connect one](https://davidcelekli.com/mcp-server?utm_source=github&utm_medium=profile-readme&utm_campaign=list).
+
+<details>
+<summary><strong>All 23 skills, with links</strong></summary>
+
+<picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/system-dark-mobile.svg">
+  <source media="(max-width: 600px)" srcset="./assets/system-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/system-dark.svg">
+  <img src="./assets/system-light.svg" width="100%" alt="The 23 RevOps skills grouped by revenue stage, with the complete audit running across every stage and the wiki underneath. The same list, with links, is below.">
+</picture>
+
+| Revenue stage | Skills |
+|:--|:--|
+| Marketing and demand | [ICP scoring](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-icp-scoring) · [Lead lifecycle](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-lead-lifecycle) · [Marketing performance](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-marketing-performance) · [Outbound compliance](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-outbound-compliance) |
+| Sales and deal execution | [Pipeline and forecast](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-pipeline-health-forecast) · [Stage conversion](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-stage-conversion) · [Deal inspection](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-deal-inspection) · [Win/loss](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-win-loss) · [Partner deals](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-partner-deals) · [Call notes to CRM](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-call-notes-to-crm) |
+| Contract to cash | [CPQ](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-cpq) · [Deal desk](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-deal-desk) · [Contract extract](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-contract-extract) · [Billing and collections](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-billing-collections) |
+| Delivery and customer success | [Onboarding and support](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-onboarding-support) · [Feedback themes](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-feedback-themes) |
+| Renewal and expansion | [Renewals](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-renewals) · [Account plays](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-account-plays) |
+| RevOps operating system | [CRM data audit](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-crm-data-audit) · [Territories](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-territories) · [Quota and capacity](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-quota-capacity) · [Dashboards](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-dashboards) · [Board deck check](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-board-deck-check) |
+
+</details>
 
 ## Upstream
 
-Most bugs in evaluation, billing and reporting code don't crash. They return a plausible number. I find them in other people's software and fix them at the cause; each fix is reviewed by that project's maintainers, and states its AI assistance unless the project's rules forbid that line.
+Most bugs in evaluation, billing and reporting code don't crash. They return a plausible number. I find them in other people's software and fix them at the cause, and some changes add the tests, features or reference material a project was missing; each fix is reviewed by that project's maintainers, and states its AI assistance unless the project's rules forbid that line.
 
 <picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/names-dark-mobile.svg"><source media="(max-width: 600px)" srcset="./assets/names-light-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/names-dark.svg"><img src="./assets/names-light.svg" width="100%" alt="Merged into projects from Google DeepMind, NVIDIA, Microsoft, Hugging Face, AWS Labs, Tencent, LangChain and Comet, and into projects with over 40,000 stars each: claude-mem, OmniRoute, last30days, ruflo, AnythingLLM and CowAgent."></picture>
 
@@ -77,6 +100,8 @@ Most bugs in evaluation, billing and reporting code don't crash. They return a p
 | **Hugging Face** Repo2RLEnv | A correct fix scored 0 for its location; a patch to the wrong file scored 0.875. | [#379](https://github.com/huggingface/Repo2RLEnv/pull/379) |
 | **Comet** Opik | Resuming an interrupted run turned a 75% pass rate into 100%. | [#10698](https://github.com/comet-ml/opik/pull/10698) |
 | ruflo | $125 spent against a $100 agent budget read as $100, so new agents still started. | [#5488](https://github.com/ruvnet/ruflo/pull/5488) |
+
+Every project, sorted by stars, is in [CONTRIBUTIONS.md](CONTRIBUTIONS.md).
 
 <details>
 <summary><b>11 more fixes</b>, from AWS Labs, NVIDIA NeMo, Google, Tencent, LangChain and projects with over 40,000 stars</summary>
@@ -134,11 +159,13 @@ Some work stays private so it can't leak into training or tuning, or because its
 | **Failed and rebuilt** | The first account of a shared world conflicted with quantum theory. One version of the simplicity hypothesis failed its test. |
 | **Open** | Why experience feels like anything, and how to get from here to space, time and the rest of physics. |
 
-Start with [the two-page summary](https://github.com/davidcelekli/zero-thesis/blob/main/zero-thesis.md). If you can see where it breaks, please [open an issue](https://github.com/davidcelekli/zero-thesis/issues). The [revised edition](https://github.com/davidcelekli/zero-thesis/blob/main/book/ZERO-revised-edition.pdf) of the book is a free PDF.
+The book (59 pages, March 2026) starts from a puzzle: if the energy of the universe adds up to zero, why is there anything at all? It moves from the quantum vacuum to Buddhist śūnyatā, and from Spencer-Brown's *Laws of Form* to neuroscience. The research states its axioms, proves what it can, and tests the rest in code.
+
+Start with [the two-page summary](https://github.com/davidcelekli/zero-thesis/blob/main/zero-thesis.md), [the full argument](https://github.com/davidcelekli/zero-thesis/blob/main/nothingness-as-generative-ground.md) or [the thirteen experiments](https://github.com/davidcelekli/zero-thesis/blob/main/foundations/experiments.md). If you're a physicist or a philosopher and can see where it breaks, please [open an issue](https://github.com/davidcelekli/zero-thesis/issues). The [revised edition](https://github.com/davidcelekli/zero-thesis/blob/main/book/ZERO-revised-edition.pdf) of the book is a free PDF.
 
 </details>
 <br clear="right">
 
 ## Get in touch
 
-Found a wrong number in one of these tools? [Open an issue](https://github.com/davidcelekli/davidc-revops/issues). For anything else, [book a 30-minute call](https://cal.com/david-m-celekli-tzxl2e/30min), use [the contact form](https://davidcelekli.com/contact?utm_source=github&utm_medium=profile-readme&utm_campaign=contact) or find me on [LinkedIn](https://www.linkedin.com/in/davidmcelekli).
+Found a wrong number in one of these tools? [Open an issue](https://github.com/davidcelekli/davidc-revops/issues) or a pull request. For anything else, [book a 30-minute call](https://cal.com/david-m-celekli-tzxl2e/30min), use [the contact form](https://davidcelekli.com/contact?utm_source=github&utm_medium=profile-readme&utm_campaign=contact) or find me on [LinkedIn](https://www.linkedin.com/in/davidmcelekli).
