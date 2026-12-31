@@ -1,6 +1,9 @@
 {
   "years": "14+ years",
   "names": {
+    "zencart/zencart": "Zen Cart",
+    "Tencent/teamai-cli": "TeamAI CLI",
+    "langchain-ai/langchain-azure": "LangChain Azure",
     "PreferredAI/cornac": "Cornac",
     "microsoft/SkillOpt": "SkillOpt",
     "microsoft/conductor": "Conductor",
@@ -691,6 +694,10 @@
     "career-ops-hq/career-ops#10538": "The job-search report counted an interview that ended in rejection as no progress: 4 of 12 applications through one channel showed as 0 of 12, with advice to avoid it. The rates now also read the status history.",
     "genspark-ai/genoffice#3526": "A PIVOTBY formula summing sales and number of deals left out the deals without an error. It now shows every values column, in each period and in the totals.",
     "schmitech/orbit#522": "Every Claude Opus model was priced at an old, higher rate, so one Opus 5.5 example cost $22.50 on screen instead of $6.00, and budgets ran out too early. Current Claude models now have their own rates.",
-    "Mintplex-Labs/anything-llm#8082": "When a MySQL query joined deals to customers and sales reps, both names were called \"name\" and the AI saw only the rep. Now every column of the result reaches it."
+    "Mintplex-Labs/anything-llm#8082": "When a MySQL query joined deals to customers and sales reps, both names were called \"name\" and the AI saw only the rep. Now every column of the result reaches it.",
+    "zencart/zencart#8230": "The daily sales report stopped with an error in a week with a clock change: 1 November 2026 lasted 25 hours, so 1 to 7 November counted as 7.04 days, and the previous and next links missed days. It now counts in calendar days.",
+    "Tencent/teamai-cli#2715": "The dashboard's price list was two months old: GPT-5.6 Sol was charged at an ended promotion price, $12.00 instead of $16.00 for 100 sample requests, and Claude Opus 5.6 had no price. The prices are now current.",
+    "langchain-ai/langchain-azure#1538": "Foundry evaluators that need the agent's tool definitions, such as tool-call accuracy, never received them, so they gave no score and an evaluate-and-refine loop used up every attempt. The definitions are now passed on.",
+    "Mintplex-Labs/anything-llm#8084": "Imported spreadsheets reached the model as bare numbers: growth of 150% arrived as 1.5, and $1,250.00 and €980.00 lost their currencies. Percent and currency signs are now kept next to each number."
   }
 }
