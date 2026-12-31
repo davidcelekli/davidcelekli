@@ -16,7 +16,7 @@
 - **Measure the noise first.** Before calling a change better, I run the same thing twice to see how far results move on their own, and treat smaller gaps as level.
 - **Suspect the answer key too.** When several models agree against a key, the key gets checked first. When a model misses a hidden rule, I count how often the data shows it.
 - **Misses stay in.** A round that missed its pre-set bar is published as a miss, with the reason.
-- **People decide what merges.** Every outside change is reviewed by that project's maintainers, and each states its AI assistance.
+- **People decide what merges.** Every outside change is reviewed by that project's maintainers, and states its AI assistance unless the project's rules forbid that line.
 
 ## In operating roles
 
@@ -87,7 +87,7 @@ claude mcp add --transport http davidcelekli-revops https://davidcelekli.com/mcp
 
 ## Upstream
 
-Most failures in evaluation code don't crash. They return a plausible score. The checks behind the skills find these in other people's software, and maintainers review every fix.
+Most failures in evaluation, billing and reporting code don't crash. They return a plausible number. The checks behind the skills find these in other people's software, and maintainers review every fix.
 
 <!-- glance:start -->
 <table>
@@ -111,7 +111,19 @@ Most failures in evaluation code don't crash. They return a plausible score. The
 | **Hugging Face** Repo2RLEnv | A correct fix scored 0 for its location; a patch to the wrong file scored 0.875. | [#379](https://github.com/huggingface/Repo2RLEnv/pull/379) |
 | **AWS Labs** Stickler | A credit note written $(1,250.00) scored as +1,250, so dropping the minus got full marks. | [#871](https://github.com/awslabs/stickler/pull/871) |
 | **Comet** Opik | Resuming an interrupted run turned a 75% pass rate into 100%. | [#10698](https://github.com/comet-ml/opik/pull/10698) |
+| **NVIDIA NeMo** labs-molt | An eval where 2 of 8 rollouts came back scored 1.0 and stayed the best checkpoint for good. | [#373](https://github.com/NVIDIA-NeMo/labs-molt/pull/373) |
+| **Google** AgentMesh | Built-in rates stopped at older models, so a Claude Opus 4.6 request read $3.94 instead of $1.31. | [#1162](https://github.com/google/agentmesh/pull/1162) |
+| **Tencent** TeamAI CLI | An ended promotion price charged 100 sample GPT-5.6 Sol requests $12.00 instead of $16.00. | [#2715](https://github.com/Tencent/teamai-cli/pull/2715) |
+| **LangChain** Azure | Evaluators that need the agent's tool definitions never received them, so they gave no score. | [#1538](https://github.com/langchain-ai/langchain-azure/pull/1538) |
+| claude-mem | The agent cost report showed $0.00 for a second computer although the total included its cost. | [#8621](https://github.com/thedotmack/claude-mem/pull/8621) |
+| OmniRoute | Cached and reasoning tokens counted twice, so a plan showed 4.12 billion tokens used instead of 2.12 billion. | [#24759](https://github.com/cheaper-inference/OmniRoute/pull/24759) |
+| last30days | A revision returning one good result scored P@5 1.00, above a baseline with 4 good of 5. | [#2035](https://github.com/mvanhorn/last30days-skill/pull/2035) |
+| ruflo | $125 spent against a $100 agent budget read as $100, so new agents still started. | [#5488](https://github.com/ruvnet/ruflo/pull/5488) |
+| AnythingLLM | A Postgres query's sales total of 1,500.00 was dropped and only the refunds reached the model. | [#7915](https://github.com/Mintplex-Labs/anything-llm/pull/7915) |
+| CowAgent | With 100 of 1,540 judge calls failing, a 76.3% memory-benchmark score showed as about 71%. | [#4838](https://github.com/zhayujie/CowAgent/pull/4838) |
 | Invio, DeskcommCRM | A dashboard added euros and yen into one total; a deal moved between pipelines counted twice in the win rate. | [#212](https://github.com/kittendevv/Invio/pull/212) [#6916](https://github.com/melgarafael/DeskcommCRM/pull/6916) |
+
+claude-mem to CowAgent are six of the eight most-starred projects with a merged fix. [Every project, sorted by stars](CONTRIBUTIONS.md).
 
 <!-- contributions:start -->
 **587 pull requests merged across 157 projects, and 300 open across 212 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on December 31, 2026.</sub>
