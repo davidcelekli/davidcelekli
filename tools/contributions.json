@@ -1,6 +1,8 @@
 {
   "years": "14+ years",
   "names": {
+    "kalil0321/reverse-api-engineer": "reverse-api-engineer",
+    "d-kavinraja/revora": "revora",
     "btsouth/toolport": "Toolport",
     "warmbly/warmbly": "Warmbly",
     "llmmanorg/llmman": "llmman",
@@ -770,6 +772,9 @@
     "google-deepmind/gbench#286": "Comparing two runs counted one question asked in ten languages as ten, so a single changed question read as a real difference (p = 0.002). Each question now counts once, and the same runs show no clear difference (p = 1.0).",
     "btsouth/toolport#1574": "The usage report priced Opus 5.6, Sonnet 5.6 and Fable 5.1 with older models' rates: one Opus 5.6 session read $61.25 instead of $39.00. Each now has its own rates, and saved costs are worked out again.",
     "warmbly/warmbly#1645": "Campaign emails from a self-hosted install with no public address carried an unsubscribe link to localhost that no recipient could open. They now ask the reader to reply \"stop\" instead, and leave out the broken header.",
-    "shopperlabs/shopper#857": "On month-end days such as 31 December, the dashboard compared the month with itself, so a store with 2 orders in November and 1 in December showed 0% instead of 50% down, and the revenue chart skipped a month. Both now use the previous month."
+    "shopperlabs/shopper#857": "On month-end days such as 31 December, the dashboard compared the month with itself, so a store with 2 orders in November and 1 in December showed 0% instead of 50% down, and the revenue chart skipped a month. Both now use the previous month.",
+    "kalil0321/reverse-api-engineer#380": "Runs with the Antigravity SDK showed a cost of $0 on its default model, because the Gemini 4 models had no price. A run with 2 million prompt tokens now shows $1.31 on the default model and $3.50 on the largest one.",
+    "GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK#1291": "An agent issue can now be closed on production evidence, such as 5 of 20 sessions failing before a fix and 0 of 20 after it. The same issue reopens if it comes back, and without a clear yes the command only shows what it would change.",
+    "d-kavinraja/revora#146": "A cost budget could cover a provider or a feature, but not one API key, so a runaway test key could use up the whole budget. A budget can now cover a single key: with $20 on the test key, that key stops at about $20 and the others go on."
   }
 }
