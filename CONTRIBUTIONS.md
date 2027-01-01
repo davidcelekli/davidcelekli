@@ -2,7 +2,7 @@
 
 <!-- Written by tools/update_contributions.py every day. Edit tools/contributions.json instead. -->
 
-**623 pull requests merged across 164 projects, and 303 open across 215 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on January 1, 2027.</sub>
+**623 pull requests merged across 164 projects, and 305 open across 216 projects.** Most fix a wrong result at its cause; the rest add tests, features or reference material a project was missing. <sub>Counts and stars update daily from GitHub, last on January 1, 2027.</sub>
 
 Back to [the profile](README.md) · [The same fixes grouped by theme](https://davidcelekli.github.io/#upstream)
 
@@ -365,11 +365,12 @@ Back to [the profile](README.md) · [The same fixes grouped by theme](https://da
 | [ServiceNow/EnterpriseOps-Gym](https://github.com/ServiceNow/EnterpriseOps-Gym) | 152 | [1](https://github.com/ServiceNow/EnterpriseOps-Gym/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [evaleval/every_eval_ever](https://github.com/evaleval/every_eval_ever) | 149 | [1](https://github.com/evaleval/every_eval_ever/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [hidai25/eval-view](https://github.com/hidai25/eval-view) | 146 | [1](https://github.com/hidai25/eval-view/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
+| [d-kavinraja/revora](https://github.com/d-kavinraja/revora) | 142 | [1](https://github.com/d-kavinraja/revora/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [godatadriven/dbt-bouncer](https://github.com/godatadriven/dbt-bouncer) | 142 | [1](https://github.com/godatadriven/dbt-bouncer/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [microsoft/cat-agent-skills](https://github.com/microsoft/cat-agent-skills) | 139 | [1](https://github.com/microsoft/cat-agent-skills/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [ahaan-shah/opentern](https://github.com/ahaan-shah/opentern) | 120 | [1](https://github.com/ahaan-shah/opentern/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [GoogleCloudPlatform/evalbench](https://github.com/GoogleCloudPlatform/evalbench) | 116 | [1](https://github.com/GoogleCloudPlatform/evalbench/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
-| [OfinTech/ofinTech-Desk](https://github.com/OfinTech/ofinTech-Desk) | 115 | [1](https://github.com/OfinTech/ofinTech-Desk/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
+| [OfinTech/ofinTech-Desk](https://github.com/OfinTech/ofinTech-Desk) | 115 | [2](https://github.com/OfinTech/ofinTech-Desk/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [NVIDIA/cloudai](https://github.com/NVIDIA/cloudai) | 106 | [1](https://github.com/NVIDIA/cloudai/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [MemTensor/OmniMemEval](https://github.com/MemTensor/OmniMemEval) | 104 | [1](https://github.com/MemTensor/OmniMemEval/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
 | [microsoft/scope](https://github.com/microsoft/scope) | 99 | [1](https://github.com/microsoft/scope/pulls?q=is%3Apr+is%3Aopen+author%3Adavidcelekli) |
