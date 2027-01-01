@@ -746,6 +746,9 @@
     "zioder/TaskbarQuota#191": "Every Claude Haiku model was priced as Claude 3.5 Haiku. The same usage showed $3.40, but costs $4.25 on Haiku 4.5 and $0.43 on Haiku 5.5. Each model now has its own rates, including the higher ones for long prompts.",
     "kittendevv/Invio#220": "When prices included tax, the invoice PDF printed the full 119.00 as the taxable amount, while the XML inside the same file said 100.00. The PDF now shows the net amount too, also after a discount.",
     "ellite/Wallos#1362": "The dashboard only showed what was needed for the pay period, which can end next month. It now also shows what is still due this calendar month: in the example, €29.50 this month and €69.50 for the pay period.",
-    "genspark-ai/genoffice#3551": "Consolidating a sheet where a customer was typed as Acme, ACME and acme gave three rows that added up to 330 instead of 180, because spellings were counted twice. They are now one row with 180."
+    "genspark-ai/genoffice#3551": "Consolidating a sheet where a customer was typed as Acme, ACME and acme gave three rows that added up to 330 instead of 180, because spellings were counted twice. They are now one row with 180.",
+    "GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK#1227": "After a fix goes live, teams can check whether the agent problem really stopped. The check compares sessions before and after the deployment, and says there isn't enough data yet when too few sessions have been checked: a 5% problem needs 59.",
+    "xiufengsun/TokenTracker#1417": "Compressed Codex sessions that unpack to more than 256 MB were skipped, which hid 1.44 billion tokens of use for the person who reported it. They are now unpacked piece by piece and counted.",
+    "cheaper-inference/OmniRoute#25157": "The usage forecast mixed up an account's weekly and session limits, so a weekly limit falling from 45% to 25% in a day showed no warning. Each limit is now followed by itself, and the one that runs out first is shown."
   }
 }
