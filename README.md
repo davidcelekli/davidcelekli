@@ -102,7 +102,7 @@ Most bugs in evaluation, billing and reporting code don't crash. They return a p
 Every project, sorted by stars, is in [CONTRIBUTIONS.md](CONTRIBUTIONS.md).
 
 <details>
-<summary><b>11 more fixes</b>, from AWS Labs, NVIDIA NeMo, Google, Tencent, LangChain and projects with over 40,000 stars</summary>
+<summary><b>14 more fixes</b>, from AWS Labs, NVIDIA NeMo, Google, Tencent, LangChain, Genspark and projects with over 40,000 stars</summary>
 
 | Project | What was wrong | Merged |
 |:--|:--|:--|
@@ -111,11 +111,14 @@ Every project, sorted by stars, is in [CONTRIBUTIONS.md](CONTRIBUTIONS.md).
 | **Google** AgentMesh | Built-in rates stopped at older models, so a Claude Opus 4.6 request read $3.94 instead of $1.31. | [#1162](https://github.com/google/agentmesh/pull/1162) |
 | **Tencent** TeamAI CLI | An ended promotion price charged 100 sample GPT-5.6 Sol requests $12.00 instead of $16.00. | [#2715](https://github.com/Tencent/teamai-cli/pull/2715) |
 | **LangChain** Azure | Evaluators that need the agent's tool definitions never received them, so they gave no score. | [#1538](https://github.com/langchain-ai/langchain-azure/pull/1538) |
+| **Genspark** GenOffice | A customer typed as Acme, ACME and acme made three rows that added up to 330 instead of 180. | [#3551](https://github.com/genspark-ai/genoffice/pull/3551) |
 | claude-mem | The agent cost report showed $0.00 for a second computer although the total included its cost. | [#8621](https://github.com/thedotmack/claude-mem/pull/8621) |
 | OmniRoute | Cached and reasoning tokens counted twice, so a plan showed 4.12 billion tokens used instead of 2.12 billion. | [#24759](https://github.com/cheaper-inference/OmniRoute/pull/24759) |
+| career-ops | An interview that ended in rejection counted as no progress, so 4 of 12 applications through one channel showed as 0 of 12. | [#10538](https://github.com/career-ops-hq/career-ops/pull/10538) |
 | last30days | A revision returning one good result scored P@5 1.00, above a baseline with 4 good of 5. | [#2035](https://github.com/mvanhorn/last30days-skill/pull/2035) |
 | AnythingLLM | A Postgres query's sales total of 1,500.00 was dropped and only the refunds reached the model. | [#7915](https://github.com/Mintplex-Labs/anything-llm/pull/7915) |
 | CowAgent | With 100 of 1,540 judge calls failing, a 76.3% memory-benchmark score showed as about 71%. | [#4838](https://github.com/zhayujie/CowAgent/pull/4838) |
+| WrenAI | A filter with an "or" in it let rows past the other filters, so at-risk revenue in one region showed 600 instead of 400. | [#2968](https://github.com/Canner/WrenAI/pull/2968) |
 | Invio, DeskcommCRM | A dashboard added euros and yen into one total; a deal moved between pipelines counted twice in the win rate. | [#212](https://github.com/kittendevv/Invio/pull/212) [#6916](https://github.com/melgarafael/DeskcommCRM/pull/6916) |
 
 </details>
