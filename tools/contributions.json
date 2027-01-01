@@ -761,6 +761,7 @@
     "rasonyang/ai-native-callcenter#1242": "When a campaign call produced a hot lead and filed a callback, no event was sent, so a CRM or screen waiting for it never heard about the callback. Each one is now announced once, after it is safely stored.",
     "GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK#1290": "The documented export of agent issues picked each session's newest diagnosis, so it could show a different issue than the summary when two overlapping checks ended out of order. It now takes the diagnosis that saw the most of the session, as the summary does.",
     "llmmanorg/llmman#1416": "The report on AI requests, tokens and cost could only group time by day, while bills come by the month. You can now group it by week, starting on Monday, or by month, in local time.",
-    "algorithmicsuperintelligence/optillm#387": "Best of N returned the wrong answer when the judge wrote more than a bare number: with ratings 4, 9/10 and 3, the 9/10 counted as 0 and the answer rated 4 won. Ratings like 9/10 or Rating: 9 are now read."
+    "algorithmicsuperintelligence/optillm#387": "Best of N returned the wrong answer when the judge wrote more than a bare number: with ratings 4, 9/10 and 3, the 9/10 counted as 0 and the answer rated 4 won. Ratings like 9/10 or Rating: 9 are now read.",
+    "DRYTRIX/TimeTracker#1188": "Time entries sent to the API with a time zone were stored unconverted: with the app set to New York, 2:30 on 1 February UTC was billed in February instead of January. They are now converted first, also when previewing and editing."
   }
 }
