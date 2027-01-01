@@ -1,6 +1,7 @@
 {
   "years": "14+ years",
   "names": {
+    "OpnForm/OpnForm": "OpnForm",
     "kalil0321/reverse-api-engineer": "reverse-api-engineer",
     "d-kavinraja/revora": "revora",
     "btsouth/toolport": "Toolport",
@@ -775,6 +776,11 @@
     "shopperlabs/shopper#857": "On month-end days such as 31 December, the dashboard compared the month with itself, so a store with 2 orders in November and 1 in December showed 0% instead of 50% down, and the revenue chart skipped a month. Both now use the previous month.",
     "kalil0321/reverse-api-engineer#380": "Runs with the Antigravity SDK showed a cost of $0 on its default model, because the Gemini 4 models had no price. A run with 2 million prompt tokens now shows $1.31 on the default model and $3.50 on the largest one.",
     "GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK#1291": "An agent issue can now be closed on production evidence, such as 5 of 20 sessions failing before a fix and 0 of 20 after it. The same issue reopens if it comes back, and without a clear yes the command only shows what it would change.",
-    "d-kavinraja/revora#146": "A cost budget could cover a provider or a feature, but not one API key, so a runaway test key could use up the whole budget. A budget can now cover a single key: with $20 on the test key, that key stops at about $20 and the others go on."
+    "d-kavinraja/revora#146": "A cost budget could cover a provider or a feature, but not one API key, so a runaway test key could use up the whole budget. A budget can now cover a single key: with $20 on the test key, that key stops at about $20 and the others go on.",
+    "IamRamgarhia/Free-GST-Billing-Software#352": "The GSTR-1 B2B CSV and Excel marked every invoice N and Regular, so reverse-charge, SEZ and deemed-export invoices looked ordinary to whoever checked the return. They now show the same reverse charge and invoice type as the JSON.",
+    "OpnForm/OpnForm#1623": "A computed Total of price + shipping showed 120 on the form but 10020 in the email, because the server joined number answers as text. It now adds them as the browser does, so emails, PDFs and conditions get the sum.",
+    "algorithmicsuperintelligence/optillm#388": "With the default two simulations, MCTS broke ties between equally visited answers by taking the first one, so it returned the best scored answer only 49.7% of the time. The score now decides ties, with the same number of model calls.",
+    "algorithmicsuperintelligence/optillm#389": "The PVG verifier's score counted as 0 when written in bold or in the brackets the prompt shows, so every solution could score 0 and the first one won. Scores such as **Score:** 9 and Score: [9] are now read as 9.",
+    "shopperlabs/shopper#860": "On 3.x, the revenue chart opened on 31 January started in March and showed 11 months, leaving out February of last year. It now shows all twelve months on the last day of any month."
   }
 }
