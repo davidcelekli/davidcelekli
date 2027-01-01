@@ -1,6 +1,8 @@
 {
   "years": "14+ years",
   "names": {
+    "btsouth/toolport": "Toolport",
+    "warmbly/warmbly": "Warmbly",
     "llmmanorg/llmman": "llmman",
     "missuo/tokens": "tokens",
     "rasonyang/ai-native-callcenter": "AI-Native Call Center",
@@ -763,6 +765,10 @@
     "llmmanorg/llmman#1416": "The report on AI requests, tokens and cost could only group time by day, while bills come by the month. You can now group it by week, starting on Monday, or by month, in local time.",
     "algorithmicsuperintelligence/optillm#387": "Best of N returned the wrong answer when the judge wrote more than a bare number: with ratings 4, 9/10 and 3, the 9/10 counted as 0 and the answer rated 4 won. Ratings like 9/10 or Rating: 9 are now read.",
     "DRYTRIX/TimeTracker#1188": "Time entries sent to the API with a time zone were stored unconverted: with the app set to New York, 2:30 on 1 February UTC was billed in February instead of January. They are now converted first, also when previewing and editing.",
-    "radzenhq/radzen-blazor#2958": "A chart trend line that started or ended outside the chart was drawn too flat: a trend of 20 for March showed as 35. The line now keeps its slope and is cut where it leaves the chart."
+    "radzenhq/radzen-blazor#2958": "A chart trend line that started or ended outside the chart was drawn too flat: a trend of 20 for March showed as 35. The line now keeps its slope and is cut where it leaves the chart.",
+    "ahaan-shah/opentern#177": "Walk-forward Efficiency counted open trades in the out-of-sample profit but not in the in-sample profit, so a strategy that really scored 50% showed 500%. Both sides now count them.",
+    "google-deepmind/gbench#286": "Comparing two runs counted one question asked in ten languages as ten, so a single changed question read as a real difference (p = 0.002). Each question now counts once, and the same runs show no clear difference (p = 1.0).",
+    "btsouth/toolport#1574": "The usage report priced Opus 5.6, Sonnet 5.6 and Fable 5.1 with older models' rates: one Opus 5.6 session read $61.25 instead of $39.00. Each now has its own rates, and saved costs are worked out again.",
+    "warmbly/warmbly#1645": "Campaign emails from a self-hosted install with no public address carried an unsubscribe link to localhost that no recipient could open. They now ask the reader to reply \"stop\" instead, and leave out the broken header."
   }
 }
