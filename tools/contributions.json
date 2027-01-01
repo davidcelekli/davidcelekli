@@ -756,6 +756,7 @@
     "google-deepmind/gbench#281": "A right math answer written as a calculation, such as 120 + 84 = 204, was read as 120 and marked wrong, while 37.5 passed for 37. The grader now reads the result of the calculation and the full decimal.",
     "rasonyang/ai-native-callcenter#1238": "A webhook that alerts sales got every finished campaign call. It can now ask for chosen lead levels only, such as HIGH, decided by the final judgement of the call.",
     "rasonyang/ai-native-callcenter#1239": "The daily report cut its days in the wrong time zone, so four calls made on 30 December in Shanghai showed as two on the 29th and two on the 30th. Each call now counts on the local day it started.",
-    "missuo/tokens#212": "Submitting usage sent messages that had no price at $0 without a word: in one report, 276,459,614 tokens went out at $0.00. The submit now warns, names each unpriced model and gives the token total."
+    "missuo/tokens#212": "Submitting usage sent messages that had no price at $0 without a word: in one report, 276,459,614 tokens went out at $0.00. The submit now warns, names each unpriced model and gives the token total.",
+    "rasonyang/ai-native-callcenter#1242": "When a campaign call produced a hot lead and filed a callback, no event was sent, so a CRM or screen waiting for it never heard about the callback. Each one is now announced once, after it is safely stored."
   }
 }
