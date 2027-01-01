@@ -1,6 +1,8 @@
 {
   "years": "14+ years",
   "names": {
+    "openqodex/openqodex": "OpenQodex",
+    "mikekeith52/scalecast": "scalecast",
     "OpnForm/OpnForm": "OpnForm",
     "kalil0321/reverse-api-engineer": "reverse-api-engineer",
     "d-kavinraja/revora": "revora",
@@ -781,6 +783,13 @@
     "OpnForm/OpnForm#1623": "A computed Total of price + shipping showed 120 on the form but 10020 in the email, because the server joined number answers as text. It now adds them as the browser does, so emails, PDFs and conditions get the sum.",
     "algorithmicsuperintelligence/optillm#388": "With the default two simulations, MCTS broke ties between equally visited answers by taking the first one, so it returned the best scored answer only 49.7% of the time. The score now decides ties, with the same number of model calls.",
     "algorithmicsuperintelligence/optillm#389": "The PVG verifier's score counted as 0 when written in bold or in the brackets the prompt shows, so every solution could score 0 and the first one won. Scores such as **Score:** 9 and Score: [9] are now read as 9.",
-    "shopperlabs/shopper#860": "On 3.x, the revenue chart opened on 31 January started in March and showed 11 months, leaving out February of last year. It now shows all twelve months on the last day of any month."
+    "shopperlabs/shopper#860": "On 3.x, the revenue chart opened on 31 January started in March and showed 11 months, leaving out February of last year. It now shows all twelve months on the last day of any month.",
+    "openqodex/openqodex#659": "When two AI reviewers ran side by side and each hid a different minor finding, the report said one finding was hidden. It now counts both, joining hidden findings by the same rules as shown ones.",
+    "igerber/diff-diff#1470": "An event study with balance_e dropped a cohort from every event time, without a warning, when nobody was surveyed in its balance year, so the effect read 5.0 instead of 3.5. The cohort now stays, matching R's did package.",
+    "Dolibarr/dolibarr#45059": "The invoice list total row showed sums such as 0.20000000 when an invoice and its credit note almost cancelled out, and a row's remaining amount could show 0.10000000. They are now rounded to 0.20 and 0.10.",
+    "mikekeith52/scalecast#290": "Tuning and cross-validation scored models with regressor values from later dates, so an exact line showed errors of 18 to 54 and tuning dropped a real promotion effect in 161 of 200 series. They now use the validation dates' values.",
+    "davidjurgens/potato#223": "The cost alert on the analytics page counted traces with no known cost as $0, so a doubling from $0.03 to $0.06 per trace raised no alert. Cost per trace is now averaged over traces with a known cost, and the count is reported.",
+    "davidjurgens/potato#224": "With more than 5,000 traces, the analytics page read the oldest 5,000 and ignored newer ones, so 60 recent failures showed as 0 errors and no alert. It now covers the newest 5,000.",
+    "DRYTRIX/TimeTracker#1193": "The DATEV, Dexxter, QuickBooks and Xero exports left out invoices once they became overdue, so ten invoices of 1,000 with four overdue exported 5,000 instead of 9,000. Overdue invoices are now exported."
   }
 }
