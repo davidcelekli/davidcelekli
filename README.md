@@ -80,7 +80,7 @@ Most bugs in evaluation, billing and reporting code don't crash. They return a p
 <table>
 <tr><th align="left">Record</th><th align="right">Value</th></tr>
 <tr><td>Merged pull requests</td><td align="right">649 across 173 projects</td></tr>
-<tr><td>Decided pull requests merged</td><td align="right">95% (647 of 679; 95% CI 93.4–96.6%)</td></tr>
+<tr><td>Decided pull requests merged</td><td align="right">95% (649 of 681; 95% CI 93.4–96.7%)</td></tr>
 <tr><td>Median time to merge</td><td align="right">9.4 hours</td></tr>
 <tr><td>Open pull requests</td><td align="right">314 across 214 projects</td></tr>
 <tr><td>Star reach, projects with a merged pull request</td><td align="right">1.52M stars across 173 projects</td></tr>
