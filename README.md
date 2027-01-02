@@ -3,7 +3,7 @@
   <img src="./assets/hero.svg" width="100%" alt="David M. Celekli. AI-native revenue operations. Run by AI agents, checked with evals.">
 </picture>
 
-<p align="center"><a href="https://cal.com/david-m-celekli-tzxl2e/30min"><picture><source media="(max-width: 600px)" srcset="./assets/box-call-mobile.svg"><img src="./assets/box-call.svg" width="16.6%" alt="Book a 30-minute call"></picture></a><a href="https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-website-mobile.svg"><img src="./assets/box-website.svg" width="16.6%" alt="Website: davidcelekli.com"></picture></a><a href="https://www.linkedin.com/in/davidmcelekli"><picture><source media="(max-width: 600px)" srcset="./assets/box-linkedin-mobile.svg"><img src="./assets/box-linkedin.svg" width="16.6%" alt="LinkedIn"></picture></a><a href="https://davidcelekli.com/wiki/?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-wiki-mobile.svg"><img src="./assets/box-wiki.svg" width="16.6%" alt="Read the RevOps wiki"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-merged-mobile.svg?v=649"><img src="./assets/box-merged.svg?v=649" width="16.6%" alt="Pull requests merged into other people's projects"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-open-mobile.svg?v=314"><img src="./assets/box-open.svg?v=314" width="16.6%" alt="Pull requests open in other people's projects"></picture></a></p>
+<p align="center"><a href="https://cal.com/david-m-celekli-tzxl2e/30min"><picture><source media="(max-width: 600px)" srcset="./assets/box-call-mobile.svg"><img src="./assets/box-call.svg" width="16.6%" alt="Book a 30-minute call"></picture></a><a href="https://davidcelekli.com?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-website-mobile.svg"><img src="./assets/box-website.svg" width="16.6%" alt="Website: davidcelekli.com"></picture></a><a href="https://www.linkedin.com/in/davidmcelekli"><picture><source media="(max-width: 600px)" srcset="./assets/box-linkedin-mobile.svg"><img src="./assets/box-linkedin.svg" width="16.6%" alt="LinkedIn"></picture></a><a href="https://davidcelekli.com/wiki/?utm_source=github&utm_medium=profile-readme&utm_campaign=box"><picture><source media="(max-width: 600px)" srcset="./assets/box-wiki-mobile.svg"><img src="./assets/box-wiki.svg" width="16.6%" alt="Read the RevOps wiki"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Amerged+-user%3Adavidcelekli+-user%3Arudycelekli+-repo%3Aespocrm%2Fcla&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-merged-mobile.svg?v=661"><img src="./assets/box-merged.svg?v=661" width="16.6%" alt="Pull requests merged into other people's projects"></picture></a><a href="https://github.com/search?q=author%3Adavidcelekli+type%3Apr+is%3Aopen+-user%3Adavidcelekli+-user%3Arudycelekli&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="./assets/box-open-mobile.svg?v=300"><img src="./assets/box-open.svg?v=300" width="16.6%" alt="Pull requests open in other people's projects"></picture></a></p>
 
 **14+ years building the systems underneath revenue:** territories, forecasting, pipeline, quote-to-cash, usage-based billing and GTM data. Now I work on one question: when an AI agent does revenue work, how do you know its numbers and advice are right?
 
@@ -79,15 +79,15 @@ Most bugs in evaluation, billing and reporting code don't crash. They return a p
 <!-- glance:start -->
 <table>
 <tr><th align="left">Record</th><th align="right">Value</th></tr>
-<tr><td>Merged pull requests</td><td align="right">649 across 173 projects</td></tr>
+<tr><td>Merged pull requests</td><td align="right">661 across 176 projects</td></tr>
 <tr><td>Decided pull requests merged</td><td align="right">95% (649 of 681; 95% CI 93.4–96.7%)</td></tr>
 <tr><td>Median time to merge</td><td align="right">9.4 hours</td></tr>
-<tr><td>Open pull requests</td><td align="right">314 across 214 projects</td></tr>
-<tr><td>Star reach, projects with a merged pull request</td><td align="right">1.52M stars across 173 projects</td></tr>
-<tr><td>Star reach, all projects contributed to</td><td align="right">3.32M stars across 327 projects</td></tr>
+<tr><td>Open pull requests</td><td align="right">300 across 204 projects</td></tr>
+<tr><td>Star reach, projects with a merged pull request</td><td align="right">1.63M stars across 176 projects</td></tr>
+<tr><td>Star reach, all projects contributed to</td><td align="right">3.32M stars across 326 projects</td></tr>
 </table>
 
-<sub>From GitHub's public API, updated daily, last on January 1, 2027; merge rate and time from the record on davidcelekli.github.io. Projects I own or collaborate on are left out.</sub>
+<sub>From GitHub's public API, updated daily, last on January 2, 2027; merge rate and time from the record on davidcelekli.github.io. Projects I own or collaborate on are left out.</sub>
 <!-- glance:end -->
 
 | Project | What was wrong | Merged |
