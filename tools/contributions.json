@@ -1,6 +1,7 @@
 {
   "years": "14+ years",
   "names": {
+    "QWED-AI/qwed-verification": "QWED",
     "openqodex/openqodex": "OpenQodex",
     "mikekeith52/scalecast": "scalecast",
     "OpnForm/OpnForm": "OpnForm",
@@ -790,6 +791,8 @@
     "mikekeith52/scalecast#290": "Tuning and cross-validation scored models with regressor values from later dates, so an exact line showed errors of 18 to 54 and tuning dropped a real promotion effect in 161 of 200 series. They now use the validation dates' values.",
     "davidjurgens/potato#223": "The cost alert on the analytics page counted traces with no known cost as $0, so a doubling from $0.03 to $0.06 per trace raised no alert. Cost per trace is now averaged over traces with a known cost, and the count is reported.",
     "davidjurgens/potato#224": "With more than 5,000 traces, the analytics page read the oldest 5,000 and ignored newer ones, so 60 recent failures showed as 0 errors and no alert. It now covers the newest 5,000.",
-    "DRYTRIX/TimeTracker#1193": "The DATEV, Dexxter, QuickBooks and Xero exports left out invoices once they became overdue, so ten invoices of 1,000 with four overdue exported 5,000 instead of 9,000. Overdue invoices are now exported."
+    "DRYTRIX/TimeTracker#1193": "The DATEV, Dexxter, QuickBooks and Xero exports left out invoices once they became overdue, so ten invoices of 1,000 with four overdue exported 5,000 instead of 9,000. Overdue invoices are now exported.",
+    "MervinPraison/PraisonAI#9116": "A binary judge that wrote its verdict in bold, such as **RESULT:** PASS, had the pass counted as a fail, so four passes showed a 25% pass rate. Bold, bracketed and other common forms are now read, with 100% in that case.",
+    "QWED-AI/qwed-verification#894": "The published benchmark scores were graded against six wrong reference answers, and the hard suite read the first number in an answer instead of the last. Regraded with no new model calls: finance 9/15 (was 11/15), hard 37/40 (was 32/40)."
   }
 }
